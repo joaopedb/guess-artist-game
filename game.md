@@ -64,7 +64,7 @@ Descobrir o **artista secreto do dia** na categoria escolhida, usando trechos pr
 
 Ordem fixa das colunas no grid:
 
-| # | Campo | 🟢 Verde | 🟡 Amarelo | 🔴 Vermelho |
+| # | Campo | 🟢 Verde (exato) | 🟡 Âmbar (próximo) | ⚪ Cinza (incorreto) |
 | :-- | :--- | :--- | :--- | :--- |
 | 1 | Nome | Normalizado idêntico | — | Qualquer outro |
 | 2 | Gênero / subgêneros | Conjunto idêntico | Interseção não vazia | Nenhuma tag em comum |
@@ -105,8 +105,9 @@ Os limiares `1–5 anos`, o número de tentativas e a tabela de durações ficam
 - **Replays ilimitados** do trecho já liberado.
 - Não é possível avançar além do limite pela interface. Um jogador com DevTools pode burlar — aceito, porque o segredo protegido é o **nome** do artista, não a música.
 - **Falha nas faixas do iTunes:**
-  - se **ninguém jogou ainda**, o desafio do dia é trocado por outro artista;
-  - se a partida **já começou**, o jogador é avisado e segue sem áudio, usando apenas as pistas comparativas.
+  - se **ainda não houve nenhum palpite** naquela categoria, o desafio do dia é trocado por outro artista — uma sessão criada pelo bootstrap, sem palpites, não conta como partida iniciada;
+  - **após o primeiro palpite**, o jogador é avisado e segue sem áudio, usando apenas as pistas comparativas;
+  - erro **transitório** da Apple (429/5xx/rede) nunca troca o desafio: a categoria segue sem áudio até o cache de curtíssima duração expirar.
 - Na revelação (vitória ou derrota), os **30s completos** são liberados.
 
 ---
@@ -151,7 +152,7 @@ Artistas com dados incompletos ficam **fora do sorteio e fora do autocomplete**.
 | Artista com várias faixas válidas | Usar a `is_primary`; as demais servem como fallback |
 | Empate em qualquer campo | Verde, sem seta |
 | Mesmo artista em várias categorias | Pode aparecer em dias diferentes, nunca no mesmo dia |
-| Todas as faixas falharem no iTunes | Trocar o desafio se ninguém jogou; se já começou, avisar e seguir sem áudio |
+| Todas as faixas falharem no iTunes | Trocar até o primeiro palpite; depois, avisar e seguir sem áudio. Erro transitório nunca troca o desafio |
 | Limpar cookie | Recomeço permitido no mesmo dia |
 
 ---
@@ -170,7 +171,7 @@ Artistas com dados incompletos ficam **fora do sorteio e fora do autocomplete**.
 - [x] Categoria "Geral" = todos os elegíveis
 - [x] Autocomplete só com artistas elegíveis
 - [x] Sem desafios de dias anteriores
-- [x] Fallback de áudio: trocar antes do 1º palpite; depois, seguir sem áudio
+- [x] Fallback de áudio: trocar até o 1º palpite (sessão sem palpite não bloqueia); depois, seguir sem áudio; erros transitórios não trocam
 - [x] Nomes duplicados desambiguados com país
 - [x] Sem pontuação e sem ranking
 - [x] País de formação/nascimento, fixo

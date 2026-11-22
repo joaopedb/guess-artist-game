@@ -1,6 +1,6 @@
 # Documento de Visão e Decisões Técnicas — Jogo de Adivinhação Musical
 
-> ⚠️ Este é o documento de **visão original**. As regras detalhadas e atualizadas ficam em `game.md`, que prevalece em caso de conflito — em especial na semântica das setas de ano e na origem dos artistas do autocomplete.
+> ⚠️ Este é o documento de **visão original**. As versões atualizadas prevalecem em caso de conflito: regras em `game.md` (setas de ano, paleta 🟢🟡⚪, autocomplete só com elegíveis), stack em `stack.md` e design em `front.md`.
 
 ## 1. Visão Geral do Produto
 Um jogo web diário de adivinhação musical em português, inspirado na mecânica de investigação por dicas visuais do **Gamedle / Spotle** combinada com a reprodução progressiva de áudio do **Heardle**.
@@ -20,7 +20,7 @@ Um jogo web diário de adivinhação musical em português, inspirado na mecâni
 2. O player inicia liberando apenas um trecho curto da música (ex: **2 segundos**).
 3. O jogador digita o nome de um artista no campo de busca (autocompletar) e envia seu palpite.
 4. **Se errar:**
-   * O sistema exibe uma linha comparando o **Artista Chutado** com o **Artista Secreto** usando códigos de cores (Verde = exato, Amarelo = próximo/parcial, Vermelho = incorreto) e setas direcionais ($\uparrow$ / $\downarrow$).
+   * O sistema exibe uma linha comparando o **Artista Chutado** com o **Artista Secreto** usando códigos de cores (Verde = exato, Âmbar = próximo/parcial, Cinza = incorreto — ver `game.md`) e setas direcionais ($\uparrow$ / $\downarrow$).
    * Um trecho maior da música é desbloqueado (ex: $2\text{s} \rightarrow 4\text{s} \rightarrow 7\text{s} \rightarrow 11\text{s} \rightarrow 15\text{s}$).
 5. **Se acertar (ou esgotar as tentativas):** O artista secreto, a capa do álbum e o trecho completo de 30 segundos são revelados, gerando um resumo compartilhável (estilo *Termo*).
 

@@ -1,0 +1,55 @@
+name,artist_key,country,continent,formation,debut_year,genres,primary_track,fallback_track
+Legião Urbana,legiao-urbana-br,Brasil,América do Sul,banda,1985,rock|brasil,Tempo Perdido,Que País É Este
+Titãs,titas-br,Brasil,América do Sul,banda,1984,rock|brasil,Sonífera Ilha,Comida
+Os Mutantes,os-mutantes-br,Brasil,América do Sul,banda,1968,rock|brasil,Panis et Circenses,A Minha Menina
+Sepultura,sepultura-br,Brasil,América do Sul,banda,1986,rock|brasil,Roots Bloody Roots,Beneath the Remains
+Os Paralamas do Sucesso,os-paralamas-do-sucesso-br,Brasil,América do Sul,banda,1983,rock|brasil,Alagados,Lanterna dos Afogados
+Kid Abelha,kid-abelha-br,Brasil,América do Sul,banda,1984,pop|brasil,Pintura Íntima,Como Eu Quero
+RPM,rpm-br,Brasil,América do Sul,banda,1985,rock|brasil,Revoluções por Minuto,Olhar 43
+Engenheiros do Hawaii,engenheiros-do-hawaii-br,Brasil,América do Sul,banda,1986,rock|brasil,Infinita Highway,A Revolta dos Dândis
+Barão Vermelho,barao-vermelho-br,Brasil,América do Sul,banda,1982,rock|brasil,Maior Abandonado,Pro Dia Nascer Feliz
+Cássia Eller,cassia-eller-br,Brasil,América do Sul,solo,1990,rock|brasil,O Segundo Sol,Por Enquanto
+Rita Lee,rita-lee-br,Brasil,América do Sul,solo,1970,pop|brasil,Mania de Você,Lança Perfume
+Elis Regina,elis-regina-br,Brasil,América do Sul,solo,1961,pop|brasil,Águas de Março,Como Nossos Pais
+Chico Buarque,chico-buarque-br,Brasil,América do Sul,solo,1966,pop|brasil,Construção,Geni e o Zepelim
+Caetano Veloso,caetano-veloso-br,Brasil,América do Sul,solo,1968,pop|brasil,Tropicália,Qualquer Coisa
+Gilberto Gil,gilberto-gil-br,Brasil,América do Sul,solo,1967,pop|brasil,Aquele Abraço,Queremos Saber
+Djavan,djavan-br,Brasil,América do Sul,solo,1976,pop|brasil,Sina,Meu Bem Querer
+Milton Nascimento,milton-nascimento-br,Brasil,América do Sul,solo,1967,pop|brasil,Canção da América,Vera Cruz
+João Gilberto,joao-gilberto-br,Brasil,América do Sul,solo,1959,pop|brasil,Chega de Saudade,The Girl from Ipanema
+Zé Ramalho,ze-ramalho-br,Brasil,América do Sul,solo,1978,rock|brasil,Avôhai,Admirável Gado Novo
+Skank,skank-br,Brasil,América do Sul,banda,1992,rock|brasil,Garota Nacional,Vamos Fugir
+Jota Quest,jota-quest-br,Brasil,América do Sul,banda,1996,pop|brasil,Só Hoje,Dias Melhores
+Charlie Brown Jr.,charlie-brown-jr-br,Brasil,América do Sul,banda,1997,rock|brasil,Zoio de Lula,"Dias de Luta, Dias de Glória"
+O Rappa,o-rappa-br,Brasil,América do Sul,banda,1994,rock|brasil,Me Deixa,Minha Alma (A Paz Que Eu Não Quero)
+Alceu Valença,alceu-valenca-br,Brasil,América do Sul,solo,1972,pop|brasil,Anunciação,Tropicana
+Ney Matogrosso,ney-matogrosso-br,Brasil,América do Sul,solo,1975,pop|brasil,Homem com H,Sangue Latino
+The Beatles,the-beatles-uk,Reino Unido,Europa,banda,1963,rock,Hey Jude,Let It Be
+Led Zeppelin,led-zeppelin-uk,Reino Unido,Europa,banda,1969,rock,Stairway to Heaven,Whole Lotta Love
+Queen,queen-uk,Reino Unido,Europa,banda,1973,rock,Bohemian Rhapsody,We Will Rock You
+The Rolling Stones,the-rolling-stones-uk,Reino Unido,Europa,banda,1964,rock,Paint It Black,Satisfaction
+Pink Floyd,pink-floyd-uk,Reino Unido,Europa,banda,1967,rock,Wish You Were Here,Another Brick in the Wall
+Nirvana,nirvana-us,EUA,América do Norte,banda,1989,rock,Smells Like Teen Spirit,Come as You Are
+Pearl Jam,pearl-jam-us,EUA,América do Norte,banda,1991,rock,Alive,Even Flow
+Foo Fighters,foo-fighters-us,EUA,América do Norte,banda,1995,rock,Everlong,The Pretender
+Red Hot Chili Peppers,red-hot-chili-peppers-us,EUA,América do Norte,banda,1984,rock,Californication,Under the Bridge
+Guns N' Roses,guns-n-roses-us,EUA,América do Norte,banda,1987,rock,Sweet Child O' Mine,Welcome to the Jungle
+Metallica,metallica-us,EUA,América do Norte,banda,1983,rock,Nothing Else Matters,Enter Sandman
+AC/DC,ac-dc-au,Austrália,Oceania,banda,1975,rock,Back in Black,Thunderstruck
+U2,u2-ie,Irlanda,Europa,banda,1980,rock,With or Without You,One
+Michael Jackson,michael-jackson-us,EUA,América do Norte,solo,1972,pop,Billie Jean,Thriller
+Madonna,madonna-us,EUA,América do Norte,solo,1983,pop,Like a Virgin,Material Girl
+Beyoncé,beyonce-us,EUA,América do Norte,solo,2003,pop,Single Ladies,Crazy in Love
+Lady Gaga,lady-gaga-us,EUA,América do Norte,solo,2008,pop,Bad Romance,Poker Face
+Taylor Swift,taylor-swift-us,EUA,América do Norte,solo,2006,pop,Shake It Off,Blank Space
+The Weeknd,the-weeknd-ca,Canadá,América do Norte,solo,2013,pop,Blinding Lights,Can't Feel My Face
+Bruno Mars,bruno-mars-us,EUA,América do Norte,solo,2010,pop,Just the Way You Are,24K Magic
+Ed Sheeran,ed-sheeran-uk,Reino Unido,Europa,solo,2011,pop,Shape of You,Perfect
+Adele,adele-uk,Reino Unido,Europa,solo,2008,pop,Rolling in the Deep,Hello
+Shakira,shakira-co,Colômbia,América do Sul,solo,1991,pop,Hips Don't Lie,Whenever Wherever
+The Strokes,the-strokes-us,EUA,América do Norte,banda,2001,indie,Last Nite,Someday
+Arctic Monkeys,arctic-monkeys-uk,Reino Unido,Europa,banda,2006,indie|rock,Do I Wanna Know?,Fluorescent Adolescent
+Vampire Weekend,vampire-weekend-us,EUA,América do Norte,banda,2008,indie,A-Punk,Cape Cod Kwassa Kwassa
+Arcade Fire,arcade-fire-ca,Canadá,América do Norte,banda,2004,indie,Wake Up,Rebellion (Lies)
+Bon Iver,bon-iver-us,EUA,América do Norte,solo,2007,indie,Skinny Love,Flume
+Coldplay,coldplay-uk,Reino Unido,Europa,banda,2000,indie|pop,Viva La Vida,Yellow

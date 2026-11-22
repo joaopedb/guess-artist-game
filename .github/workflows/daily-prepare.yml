@@ -1,0 +1,23 @@
+name: Preparar desafio diário
+
+on:
+  schedule:
+    # 03:00 UTC = 00:00 em America/Sao_Paulo (sem DST desde 2019).
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gerar desafios e aquecer os previews do dia
+        env:
+          PREPARE_URL: ${{ secrets.DAILY_PREPARE_URL }}
+          PREPARE_TOKEN: ${{ secrets.DAILY_PREPARE_TOKEN }}
+        run: |
+          # O job também resolve os previews na Apple (cache de 24h), então
+          # precisa de mais tempo que a criação pura dos desafios.
+          curl --fail --show-error --silent --max-time 180 \
+            --request POST \
+            --header "X-Daily-Token: $PREPARE_TOKEN" \
+            "$PREPARE_URL"

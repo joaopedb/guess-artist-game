@@ -33,7 +33,7 @@
 | Gerenciador de pacotes | npm | Definido para evitar ambiguidade de lockfile |
 | Roteamento | React Router (leve) | URLs compartilháveis por gênero/dia (`/?genre=rock`) |
 | Estado do servidor | TanStack Query v5 | Cache das respostas da API, refetch e estados de loading/error prontos |
-| Estilo | Tailwind CSS v4 + CSS custom properties | Consistência de cores do grid (🟢🟡🔴) e responsividade rápida |
+| Estilo | Tailwind CSS v4 + CSS custom properties | Consistência do grid (🟢🟡⚪) e responsividade rápida; tokens em `front.md` |
 | Componentes | Próprios, sem biblioteca pesada | O jogo tem poucos componentes; evita bundle e dependência extra |
 | Testes | Vitest + Testing Library | Testa a lógica de UI e o autocomplete sem browser |
 | Deploy | Cloudflare Pages, `npm run build` → `dist/` | Estático, barato, CDN global |
@@ -59,19 +59,19 @@
 | Lint / tipos | Ruff + mypy | Pega erros de typo em regras de comparação |
 | Testes | pytest + pytest-asyncio + TestClient do FastAPI | Foco nas regras de comparação e validação server-side |
 
-**Endpoint de áudio:** `/api/audio/{track_id}` resolve a URL do preview da Apple (cache 24h) e responde com `302` para o `previewUrl`. Se houver problema de CORS/range, o modo de fallback é proxyar o stream pelo próprio FastAPI (documentado em `architecture.md`).
+**Endpoint de áudio (F3):** `/api/audio/{track_id}` resolve a URL do preview da Apple (cache 24h em `external_cache` para sucesso/ausência permanente e 10 min para erro transitório) e responde com `302` para o `previewUrl`; `404` quando não há áudio. O job noturno aquece o cache e, se a principal e a reserva falharem **permanentemente**, troca o artista até o primeiro palpite — sessões sem palpite não bloqueiam e erros transitórios nunca trocam. Se houver problema de CORS/range, o modo de fallback é proxyar o stream pelo próprio FastAPI (documentado em `architecture.md`).
 
 ---
 
 ## 4. Banco de dados (Supabase Postgres)
 
 - **Postgres 16**, usando o pooler de transações do Supabase (`?pgbouncer=true`) para conexões do FastAPI.
-- **pg_trgm** habilitado para autocomplete por similaridade de nome (`normalized_name`).
+- **pg_trgm** mantido para o endpoint legado `/api/search/artists`; o autocomplete da F2 usa `GET /api/search/catalog` uma vez e filtra localmente (`normalized_name`).
 - **JSONB** para tags/subgêneros e para o resultado de cada palpite (`result_json`).
 - **Alembic** para todas as mudanças de schema — nunca editar tabelas à mão em produção.
 - Modelo resumido: `genres`, `artists`, `artist_genres`, `tracks`, `daily_challenges`, `game_sessions`, `guesses`, `external_cache`. Detalhes em `architecture.md` §3.
 
-> **Decisão fechada:** usar **apenas o Postgres** do Supabase. A URL da capa fica em `tracks.cover_url` e é renovada junto com o cache de áudio. Auth, Storage e Edge Functions ficam de fora por enquanto.
+> **Decisão fechada:** usar **apenas o Postgres** do Supabase. A URL da capa fica em `tracks.cover_url`, vinda do catálogo revisado (CSV, 600x600); o `external_cache` guarda somente a URL do preview resolvida, sem duplicar capas nem reescrever `tracks`. Auth, Storage e Edge Functions ficam de fora por enquanto.
 
 ---
 
@@ -134,7 +134,7 @@ Você já usa Render e tem costume — isso pesa mais do que migração por conv
 | ~750 horas/mês de runtime gratuito | Um serviço sempre ligado (~720 h/mês) cabe, mas sem folga para múltiplos serviços | Manter **um único** Web Service; pipeline roda local/CI, não no Render |
 | Filesystem efêmero | Nada pode depender de disco local persistente | Já é o nosso caso: cache vai no Postgres, CSVs versionados no Git, capas na URL da Apple |
 | Sem suporte a Docker Compose | Cada serviço é isolado | Não precisamos de compose em produção: front no Pages, API no Render, DB no Supabase |
-| Recursos limitados (RAM/CPU) | Autocomplete e comparação são leves | Consultas com índice; evitar carregar catálogo inteiro em memória |
+| Recursos limitados (RAM/CPU) | Catálogo atual é pequeno (54 elegíveis) | Prefetch único ao abrir evita RTT por tecla; endpoint legado com índice fica só para compatibilidade |
 
 > Quando o projeto crescer (ou o cold start virar reclamação), a migração para um plano pago do Render não exige mudança de código — basta trocar o tipo de instância. Cloudflare e Supabase permanecem como estão.
 

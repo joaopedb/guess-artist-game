@@ -103,13 +103,14 @@ daily_artist_usage                  -- garante: mesmo artista não em 2 gêneros
   PK (challenge_date, artist_id)
 
 game_sessions
-  id               uuid PK           -- também é o valor opaco do cookie 'sid'
+  id               uuid PK
+  visitor_id       uuid             -- valor opaco do cookie 'sid'
   challenge_date   date
   genre_id         FK
   status           enum             -- 'playing' | 'won' | 'lost'
   started_at       timestamptz
   updated_at       timestamptz
-  UNIQUE (id)
+  UNIQUE (visitor_id, challenge_date, genre_id)
 
 guesses
   id                serial PK
@@ -133,12 +134,12 @@ external_cache
   "attempt": 2,
   "guessed": { "id": 42, "name": "Legião Urbana" },
   "fields": {
-    "name":       { "status": "wrong",  "label": "Legião Urbana" },
-    "genre":      { "status": "partial", "matched": ["Rock"] },
-    "debut_year": { "status": "lower", "arrow": "down", "value": 1982 },
-    "track_year": { "status": "higher", "arrow": "up", "value": 1985 },
-    "country":    { "status": "same_continent", "label": "Brasil" },
-    "formation":  { "status": "exact", "label": "Banda" }
+    "name":       { "status": "wrong", "label": "Legião Urbana" },
+    "genre":      { "status": "near", "labels": ["Rock", "Brasil"], "matched": ["Rock"] },
+    "debut_year": { "status": "near", "arrow": "down", "value": 1982 },
+    "track_year": { "status": "exact", "arrow": null, "value": 1985 },
+    "country":    { "status": "exact", "label": "Brasil", "continent": "América do Sul" },
+    "formation":  { "status": "exact", "label": "banda" }
   },
   "unlocked_seconds": 7,
   "solved": false,
@@ -152,29 +153,51 @@ external_cache
 
 ## 4. Fluxos principais
 
-### 4.1 Geração do desafio diário (preguiçosa / lazy)
+### 4.1 Geração do desafio diário (cron + fallback preguiçoso)
 
-1. Front pede `GET /api/game/today?genre=rock`.
-2. API calcula a "data do jogo" em `America/Sao_Paulo` (não UTC).
-3. Se não existe `daily_challenges` para `(data, gênero)`:
-   - Transação com `SELECT ... FOR UPDATE` (ou advisory lock) para evitar corrida entre jogadores;
-   - Escolhe um `track` cujo artista tenha o gênero e **não** esteja em `daily_artist_usage` na mesma data;
-   - Insere o desafio e o registro de uso do artista.
-4. API cria ou recupera a `game_sessions` pelo cookie `sid`.
-5. Resposta pública: gênero, número de tentativas, `unlocked_seconds: 2`, lista de palpites vazia. **Nada sobre o segredo.**
+1. GitHub Actions dispara às 03:00 UTC (00:00 em `America/Sao_Paulo`) e chama
+   `POST /api/internal/daily/prepare` com o header `X-Daily-Token`. O Render Free
+   não tem scheduler confiável, então o cron fica fora da API.
+2. A API calcula a "data do jogo" em `America/Sao_Paulo` (não UTC) e cria, numa
+   transação, os desafios `(data, categoria)` ainda faltantes. Um **advisory lock
+   por data** é compartilhado por todas as categorias e pelos dois caminhos de
+   criação: sem ele, duas transações poderiam escolher o mesmo artista antes de
+   comitarem o `daily_artist_usage`. A operação é idempotente: a
+   `UniqueConstraint (challenge_date, genre_id)` impede duplicatas se o job rodar
+   duas vezes. O parâmetro opcional `?day=` só aceita ontem, hoje ou amanhã
+   (recuperação operacional); fora disso, a API responde `400`.
+3. Ainda no job, `prepare_previews` faz leituras curtas, chama a Apple fora de
+   qualquer transação e grava o `previewUrl` no `external_cache` por 24h; responde
+   com `without_audio` quando alguma categoria ficou sem áudio. Erro transitório
+   (429/5xx/rede) usa TTL de 10 min e nunca troca o desafio (ver §4.3).
+4. Se o job falhar ou atrasar, `GET /api/game/bootstrap` cria o desafio faltante
+   pelo mesmo caminho e aquece os previews; `GET /api/game/today` mantém apenas a
+   criação preguiçosa (o `/api/audio/{track_id}` resolve sob demanda, sem transação
+   aberta durante a chamada externa). O cron é
+   uma otimização, não um ponto único de falha.
+5. `GET /api/game/bootstrap` devolve em **uma** resposta: `challenge_date`, o
+   catálogo elegível e o estado público das cinco categorias. O cookie `sid`
+   identifica o visitante, não uma sessão única: existe uma `game_sessions` por
+   `(visitante, data, categoria)`, então trocar de aba não exige nova chamada.
+6. Resposta pública por categoria: gênero, número de tentativas,
+   `unlocked_seconds`, palpites e — **somente se `finished=True`** — a revelação.
+   **Nada sobre o segredo antes disso.**
 
-> Alternativa futura: job agendado via GitHub Actions cron (não depende do Render, que não tem scheduler confiável no free tier) para gerar todos os gêneros à meia-noite. Lazy generation evita infra extra e é suficiente no início.
+> O front compara o `challenge_date` recebido com a data local em
+> `America/Sao_Paulo` e refaz o bootstrap quando a aba volta do segundo plano
+> após a virada do dia. Assim quem deixou a página aberta às 23:59 não continua
+> vendo o desafio anterior.
 
 ### 4.2 Palpite
 
 ```
-[Front] POST /api/game/guess  { "genre": "rock", "artistId": 42 }
+[Front] POST /api/game/guess  { "genre": "rock", "artist_id": 42 }
    │
    v
-[API] 1. lê cookie 'sid' e valida assinatura
-      2. carrega sessão + desafio do dia (data local)
+[API] 1. lê cookie 'sid' opaco (assinatura prevista para F4)
+      2. carrega sessão com `SELECT ... FOR UPDATE` + desafio do dia (data local)
       3. se sessão encerrada -> 409
-      4. valida que artistId=42 existe no catálogo e é **elegível** (autocomplete é só UX)
+      4. valida que artist_id=42 existe no catálogo e é **elegível** (autocomplete é só UX)
       4b. se o artista já foi tentado nesta sessão -> 409, sem consumir tentativa nem liberar dica
       5. RECUPERA o secret_artist_id do banco
       6. compara os 6 campos (§5) => result_json
@@ -189,25 +212,27 @@ external_cache
 ### 4.3 Áudio progressivo
 
 - A cada erro, o back devolve `unlocked_seconds`: `2 → 4 → 7 → 11 → 15`; ao terminar, `30` com a revelação.
-- O front usa um único `<audio>` apontando para `/api/audio/{track_id}` e para a reprodução em `timeupdate` quando `currentTime >= unlocked_seconds`.
-- O endpoint de áudio:
-  1. Procura `external_cache['itunes:track:{id}']`;
-  2. Se expirado, chama iTunes `lookup?id=...&entity=song` (com timeout e retry) e salva por 24h;
-  3. Responde `302` ao `previewUrl` da Apple.
-- **Fallback:** se a faixa principal falhar, o back tenta outra faixa marcada no catálogo para o mesmo artista.
+- O `AudioPlayer` usa um único `<audio>` apontando para `/api/audio/{track_id}` e pausa/rebobina em `timeupdate` quando `currentTime >= unlocked_seconds`. Replays ilimitados do trecho liberado; espaço alterna play/pause fora de campos de texto.
+- **Resolução (`services/itunes.py`):** chave `itunes:track:{itunes_track_id}` em `external_cache`, TTL de 24h configurável por `ITUNES_CACHE_TTL_SECONDS`. Cache hit é imediato; miss chama `itunes.apple.com/lookup?id=...&entity=song&country=br` (timeout de 8s, até 3 tentativas). O resultado é classificado em `found`, `not_found` (4xx permanente ou `results` vazio) ou `transient_error` (403/429/5xx/transporte). Somente `found`/`not_found` usam 24h; transitório usa `ITUNES_TRANSIENT_CACHE_TTL_SECONDS` (10 min) e **nunca** é tratado como faixa sem áudio. A escrita usa `INSERT ... ON CONFLICT DO UPDATE` para duas requisições frias não colidirem na PK. O cache guarda apenas a URL do preview; a capa 600x600 vem do catálogo em `tracks.cover_url`.
+- **Endpoint `GET /api/audio/{track_id}`:** `302` ao `previewUrl` oficial da Apple; `404` para faixa desconhecida ou sem preview. A leitura do cache e o upsert acontecem em transações curtas separadas pela chamada externa. O navegador busca a URL da Apple diretamente — a API não faz proxy nem redistribui o áudio.
+- **Preparação noturna (`services/preview.py`):** o job e o bootstrap (quando o cron não rodou) aquecem o cache de todas as faixas do dia **fora de qualquer transação**, para não segurar advisory lock durante chamadas externas. Cada decisão é revalidada por PK dentro de uma transação curta. Se a principal falhar **de forma permanente**, tenta a faixa reserva do mesmo artista e atualiza `daily_challenges.track_id` sob o `lock_day`. Se ambas falharem:
+  - **até o primeiro palpite:** `swap_challenge` troca o artista do dia sob o `lock_day`, num savepoint — se não houver substituto, o rollback preserva desafio e `daily_artist_usage`. Sessões criadas pelo bootstrap, sem palpites, não bloqueiam;
+  - **após o primeiro palpite:** mantém o desafio e devolve o slug em `without_audio` (`DailyPreparationResponse`), e o front mostra “Sem áudio hoje — use as pistas abaixo.” Erros transitórios também seguem sem áudio, sem trocar.
+- **Serialização:** `lock_day` é adquirido também por `/guess`, `/today` e pela leitura de categorias do bootstrap, na mesma ordem usada pelo `prepare_previews`. Assim um palpite nunca fica preso entre a leitura do desafio e uma troca concorrente.
+- A revelação inclui `preview_url` lido apenas do cache (nunca dispara iTunes) para os 30s completos.
 - **Hardening opcional:** se o browser não respeitar o limite por `timeupdate`, trocar por endpoint que faz proxy com `Range` limitado. Isso não impede que alguém reconheça a música — o anti-trapaça do jogo protege o **nome do artista**, não a audição.
 
 ### 4.4 Fim de jogo e compartilhamento
 
 - Condição de fim: acerto **ou** 6 tentativas.
 - Nesse momento (e somente nele) a API passa a incluir `reveal: { artist, track, cover_url, preview_url }`.
-- O front monta o resumo estilo Termo (grid de 🟢🟡🔴 + "3/6" + data + gênero) e copia para a área de transferência. Não precisa de endpoint de compartilhamento.
+- O front monta o resumo estilo Termo (grid de 🟢🟡⚪ + "3/6" + data + gênero) e copia para a área de transferência. Não precisa de endpoint de compartilhamento. Cores e ícones definidos em `front.md`.
 
 ---
 
 ## 5. Regras de comparação (especificação das cores)
 
-| Campo | 🟢 Verde | 🟡 Amarelo | 🔴 Vermelho |
+| Campo | 🟢 Verde | 🟡 Âmbar | ⚪ Cinza |
 | :--- | :--- | :--- | :--- |
 | Nome | Normalizado idêntico | — | Qualquer outro |
 | Gêneros | Conjunto de tags idêntico | Interseção não vazia | Nenhuma tag em comum |
@@ -227,6 +252,7 @@ external_cache
 - **`Cache-Control: no-store`** nos endpoints de jogo para evitar respostas com revelação em cache de proxy/browser.
 - **Rate limiting:** máximo de 1 palpite a cada 2s por sessão, 6 palpites por sessão/dia, 60 req/min por IP.
 - **CORS** restrito ao domínio do Cloudflare Pages.
+- **RLS habilitado nas 9 tabelas, sem políticas:** defesa em profundidade. A role `postgres` usada pela API é dona das tabelas e bypassa RLS; as roles `anon`/`authenticated` não veem nenhuma linha mesmo que a chave anon vaze. Aplicado por migração Alembic (`enable row level security`), não pelo dashboard. O jogo **não** usa Auth/PostgREST.
 - **Secrets de infra** apenas em variáveis de ambiente do Render (Environment Variables do Web Service) e do pipeline; nada no bundle do front.
 - **Logs:** nunca registrar o artista secreto; registrar apenas `session_id`, `genre`, `attempt` e latência.
 - **Limitação conhecida e aceita:** DevTools permite inspecionar o DOM e o áudio. Isso é inevitável; o objetivo é impedir acesso direto à resposta no JS/API, não impedir que o jogador reconheça a música.
@@ -300,7 +326,7 @@ O código de comparação fica em `domain/comparison.py` como funções puras �
 
 ## 10. Dívidas e decisões em aberto
 
-**Decisões fechadas:** host da API (Render Free), Cloudflare (Pages/DNS/CDN), limiares de ano (1–5), sem ranking, capas via URL da Apple em `tracks.cover_url` (sem Storage), geração lazy do desafio, 6 tentativas, sem histórico jogável.
+**Decisões fechadas:** host da API (Render Free), Cloudflare (Pages/DNS/CDN), limiares de ano (1–5), sem ranking, capas via URL da Apple em `tracks.cover_url` (sem Storage), geração lazy do desafio, 6 tentativas, sem histórico jogável, RLS habilitado sem políticas como defesa em profundidade.
 
 **Dívidas restantes (operacionais, não bloqueiam a implementação):**
 1. Validar os limiares de 1–5 anos com dados reais do catálogo e ajustar `GAME_RULES` se necessário.
