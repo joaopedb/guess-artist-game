@@ -1,0 +1,3 @@
+# Áudio direto da Apple, liberado faixa a faixa
+
+O navegador toca o preview oficial da Apple diretamente, e o servidor só entrega a URL de uma faixa depois que ela é desbloqueada (a faixa N após o erro N−1). Aceitamos que quem abre o DevTools possa ouvir os 30s de uma faixa **já liberada**: isso não revela o nome do artista nem as faixas futuras. Descartamos passar o áudio pelo nosso servidor cortado em 3s porque custaria banda (~100 KB × 8 trechos × 6 desafios por jogador por dia, além dos limites gratuitos), traria risco técnico de cortar áudio em tempo real e nos faria redistribuir áudio em vez de usar o preview oficial.

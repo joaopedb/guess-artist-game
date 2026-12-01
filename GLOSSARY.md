@@ -6,12 +6,12 @@ Jogo diário em PT-BR em que o jogador descobre um artista a partir de trechos p
 
 ### Sorteio e dia
 
-**Nível**:
-A dificuldade de um Desafio (Fácil, Médio ou Difícil), definida pela popularidade do artista no catálogo.
-_Evitar_: Categoria, modo, dificuldade (como coluna)
+**Modo**:
+Nacional (artistas brasileiros, pela origem) ou Internacional (os demais); o jogador escolhe antes de jogar, e cada Modo tem seus próprios Desafios, catálogo e Rede de semelhança.
+_Evitar_: Categoria, nível, dificuldade
 
 **Gênero**:
-Os subgêneros musicais atribuídos a um artista, usados apenas como coluna do grid. O jogador nunca escolhe gênero.
+De 1 a 3 etiquetas musicais de um artista, tiradas de uma lista fechada do seu Modo; usadas apenas como coluna do grid. O jogador nunca escolhe gênero.
 _Evitar_: Categoria, tag
 
 **Artista secreto**:
@@ -19,11 +19,11 @@ O artista que o jogador precisa descobrir em um Desafio.
 _Evitar_: Resposta, artista do dia
 
 **Desafio**:
-Um dos três artistas a descobrir num dia, identificado por (data do jogo, Nível), com seu Artista secreto e a faixa que toca.
+Um dos três artistas a descobrir por dia em um Modo, identificado por (data do jogo, Modo, número 1–3), com seu Artista secreto e a faixa que toca.
 _Evitar_: Puzzle, rodada
 
 **Ciclo de sorteio**:
-A passagem por todos os Artistas sorteáveis de um Nível, em ordem embaralhada, sem repetir nenhum; ao esgotar, começa um novo ciclo com outra ordem.
+A passagem por todos os Artistas sorteáveis de um Modo, em ordem embaralhada, sem repetir nenhum; ao esgotar, começa um novo ciclo com outra ordem.
 _Evitar_: Rotação, fila
 
 **Artista palpitável**:
@@ -47,6 +47,14 @@ _Evitar_: Ano de formação, ano do primeiro álbum, ano da faixa
 **Trecho**:
 Os 3 primeiros segundos do preview de uma das faixas do Desafio; cada tentativa libera um Trecho de uma faixa diferente.
 _Evitar_: Clipe, sample, amostra
+
+**Rede de semelhança**:
+As ligações de "artista similar" entre artistas do catálogo, sem direção, congeladas na curadoria.
+_Evitar_: Grafo, artistas relacionados
+
+**Parecidos**:
+A Pista que diz a quantos passos, na Rede de semelhança, o Palpite está do Artista secreto: Quente (1), Morno (2) ou Frio (3 ou mais).
+_Evitar_: Similaridade, temperatura (como nome da coluna)
 
 **Pista**:
 O resultado colorido (exato, próximo, incorreto, mais seta quando houver) de um campo ao comparar o Palpite com o Artista secreto.
