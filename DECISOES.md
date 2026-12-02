@@ -2,13 +2,19 @@
 
 > Replanejamento iniciado em 2026-11-28. A implementação anterior foi removida
 > e continua acessível no histórico do git (commit `ff1b33e`).
-> Termos em `GLOSSARY.md`. Tecnologias só serão decididas depois das regras.
+> Termos em `GLOSSARY.md`.
+
+## Nome
+
+**WhoSing** (escrito assim, com o S maiúsculo, para não ser lido como "hosing"). Domínio preferido: `whosing.com.br` (alternativa: `whosing.app`); disponibilidade ainda a confirmar no registrador. Descartados: "Heardle" (já existe e é marca do Spotify) e nomes com "-le"/"song", que estão saturados.
 
 ## Conceito
 
 Jogo diário em PT-BR. O jogador ouve um trecho de música e descobre **qual artista está tocando**, com ajuda de um **grid de pistas** que compara cada palpite com o artista secreto (inspirado no modo Enigma do Gamedle e no Spotle, mais o áudio progressivo do Heardle).
 
-Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io (grid de artista, 10 tentativas, ~1.000 artistas), gamedle.wtf/guess (grid com ✓/≈/✕, seta só em ano, dica única).
+Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io (grid de artista, 10 tentativas, ~1.000 artistas), gamedle.wtf/guess (grid com ✓/≈/✕, seta só em ano, dica única), lessgames.com/songless (adivinha a música a partir de 0,1s que vai crescendo), **artistle.io** (o mais parecido: adivinha o artista em 8 tentativas com grid de gênero, país, idade, carreira e colaborações, com "quente/frio"; **sem áudio**, global, 2.500 artistas) e Artle da National Gallery of Art (4 obras diferentes do mesmo pintor, da menos para a mais conhecida).
+
+**Diferencial**: o áudio (2s de 8 músicas diferentes do artista) e o foco brasileiro (modo Nacional com Estado). O grid sozinho não diferencia, porque o Artistle já o tem.
 
 ## Decidido
 
@@ -21,40 +27,35 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 5. **8 tentativas; cada uma libera um trecho de uma faixa diferente do artista.**
    - As 8 faixas vêm das até 20 mais ouvidas no **Last.fm** (congeladas na curadoria, só as com preview no iTunes), fixas no Desafio e iguais para todos.
    - Ordem crescente de popularidade: a 1ª tentativa toca a menos ouvida das 8; a 8ª, a mais ouvida.
-   - Cada trecho tem **3s fixos**, a partir do **início do preview** de 30s.
+   - Cada trecho tem **2s fixos**, começando **1s depois do início** do preview de 30s (pula o fade-in da Apple).
    - Todos os trechos já liberados podem ser reouvidos à vontade.
    - Na revelação, as 8 faixas ficam liberadas inteiras (30s).
    - Artista sem 8 faixas com preview não é sorteável.
 6. **A cada erro, áudio e grid avançam juntos.** Botão **Pular** consome a tentativa e libera a próxima faixa, sem gerar linha no grid.
-7. **Grid com 6 colunas**, todas atributos do artista que o ouvido não revela:
+7. **Grid enxuto com 4 colunas**: o grid é apoio; o áudio é o protagonista.
 
    | Coluna | 🟢 | 🟡 | Seta |
    | :- | :- | :- | :- |
-   | Gênero (1–3 subgêneros) | todos iguais | algum em comum | — |
    | Estreia (1º lançamento oficial) | mesmo ano | ±5 anos | ↑↓ |
    | **Nacional:** Estado | mesmo estado | mesma região | — |
    | **Internacional:** País | mesmo país | mesmo continente | — |
    | Formação (solo / dupla / banda) | igual | — | — |
-   | Status (ativo / encerrado / falecido) | igual | — | — |
    | Parecidos (ver abaixo) | — | — | — |
 
    **Parecidos** mede quantos passos separam o palpite do secreto na **Rede de semelhança**: ligações de "artista similar" do Last.fm, restritas ao catálogo do Modo, nos dois sentidos, congeladas e revisadas na curadoria. 🔥 Quente = 1 passo · 🌡️ Morno = 2 passos · ❄️ Frio = 3 ou mais (ou sem ligação). Usa cores e ícones de temperatura, distintos do verde/amarelo/cinza, porque indica proximidade e não acerto.
 
-   Descartadas: Popularidade, Discografia (difícil de curar, pouco intuitiva) e Integrantes (ambígua, porque formações mudam).
-8. **Nome é o rótulo da linha**, não uma coluna de pista. O resumo compartilhável mostra 6 quadrados por linha.
+   Descartadas: Popularidade, Discografia (difícil de curar), Integrantes (ambígua), Gênero (o ouvido já revela parte e se sobrepõe ao Parecidos) e Status (quase sempre igual). O grid foi enxugado depois de comparar com o Artistle, que já tem grid com "quente/frio" sem áudio.
+8. **Nome é o rótulo da linha**, não uma coluna de pista. O resumo compartilhável mostra 4 quadrados por linha.
 9. **Artista palpitável ≠ Artista sorteável.** O autocomplete aceita qualquer artista com as colunas preenchidas; só os que também têm 8 faixas com preview podem ser o secreto.
-10. **Cada nome de artista é um artista independente.** Carreira solo e grupo anterior são artistas distintos, cada um com sua Estreia, Formação e Status (Rita Lee ≠ Os Mutantes; Michael Jackson ≠ Jackson 5).
-11. **Estatísticas locais por Modo**, só no navegador e sem login: partidas jogadas, % de vitórias, sequência atual e maior sequência, distribuição de acertos.
+10. **Cada nome de artista é um artista independente.** Carreira solo e grupo anterior são artistas distintos, cada um com sua Estreia, Origem e Formação (Rita Lee ≠ Os Mutantes; Michael Jackson ≠ Jackson 5).
+11. **Estatísticas locais por Modo**, só no navegador e sem login:
+    - **Sequência atual / maior sequência**: dias seguidos com **Dia perfeito** (os 3 desafios do Modo acertados). Errar um, deixar um sem jogar ou pular o dia zera.
+    - **Jogos, % de vitórias e distribuição de acertos**: contam todos os desafios terminados (vitória ou derrota), mesmo em dias incompletos; partida abandonada pela metade não entra.
 12. **Resumo compartilhável**: por Modo, placar dos 3 desafios (uma linha cada) mais o link, sem revelar artistas. O grid detalhado fica no compartilhamento de um desafio específico.
 13. **Catálogo mínimo para lançar, por Modo**: 90 sorteáveis (1 mês sem repetir, com 3 por dia) e 250 palpitáveis.
 14. **Origem (Estado/País)**: banda ou dupla usa onde se formou; artista solo usa onde nasceu. Fixo na curadoria.
-15. **Status**: *Ativo* = lançou algo ou fez shows nos últimos 5 anos (reuniões contam, ex.: Oasis 2025); *Encerrado* = banda ou dupla que acabou; *Falecido* = só para artista solo. Banda cujo vocalista morreu é Encerrado, ou Ativo se continua.
-16. **Faixas do desafio sem convidados nem repetições**: ficam fora faixas com feat./"with", ao vivo, remixes e versões repetidas da mesma música; entra a próxima do top 20.
-17. **Gênero usa lista fechada por Modo**, 1 a 3 etiquetas por artista:
-    - Nacional: Rock Nacional, MPB, Samba, Pagode, Sertanejo, Forró, Axé, Funk, Rap, Pop, Bossa Nova, Tropicália, Reggae, Metal, Brega.
-    - Internacional: Rock, Pop, Indie, Hip-Hop, R&B, Metal, Eletrônica, Punk, Folk, Soul, Reggaeton, Country.
-18. **Virada do dia** à meia-noite de `America/Sao_Paulo`, a mesma para os dois Modos.
-19. **Protótipo descartável** antes de escolher tecnologias, para validar a diversão.
+15. **Faixas do desafio sem convidados nem repetições**: ficam fora faixas com feat./"with", ao vivo, remixes e versões repetidas da mesma música; entra a próxima do top 20.
+16. **Virada do dia** à meia-noite de `America/Sao_Paulo`, a mesma para os dois Modos.
 
 ## Tecnologia
 
@@ -70,6 +71,27 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 - **Partida em sessão anônima no servidor** (ID em cookie) com limite de requisições por IP; o navegador guarda só uma cópia para exibir e as estatísticas locais.
 - **Áudio direto da Apple**, liberando só a URL das faixas já desbloqueadas ([ADR 0002](docs/adr/0002-audio-direto-da-apple-faixa-a-faixa.md)).
 
+## Implementação
+
+- **Repositório**: um único projeto Cloudflare Pages em `app/` (`src/` React, `functions/api/` servidor, `shared/` regras e tipos usados pelos dois lados, `migrations/` schema do D1); `curadoria/` em Python; `catalogo/` com os dados revisados; `docs/adr/`. As regras do jogo ficam escritas uma vez só, em `shared/`, e quem as executa é o servidor.
+- **Catálogo revisado**: um YAML por artista, separado por Modo (`catalogo/nacional/legiao-urbana.yaml`), com atributos (estreia, origem, formação), parecidos (sugeridos pelo Last.fm e revisados) e faixas (vazio = só palpitável).
+- **Parecidos pré-calculado**: a curadoria calcula as distâncias (1 ou 2 passos) entre os artistas de cada Modo e grava no D1; o jogo só consulta.
+- **Desafios sorteados com 30 dias de antecedência** pelo GitHub Actions, gravados no D1 (nunca lido pelo navegador). Verificação diária dos previews dos próximos 7 dias: se um falhar, troca pela próxima faixa válida do top 20 e avisa (issue no GitHub).
+
+- **API** (mesmo domínio do site):
+  - lista de artistas do Modo (nome + ID) como arquivo estático gerado do `catalogo/` a cada deploy;
+  - `GET /api/dia?modo=` → estado dos 3 desafios do jogador (linhas, tentativas, URLs das faixas liberadas e, se terminou, a revelação);
+  - `POST /api/palpite` com `{modo, desafio, artista}` ou `{modo, desafio, pular: true}` → nova linha, próxima faixa e, se terminou, a revelação.
+- **Sessão**: ID aleatório em cookie `HttpOnly`/`Secure`/`SameSite`; no D1, cada partida guarda (sessão, data, modo, desafio, palpites, status). O limite de 8 tentativas fica no código; o limite por IP é uma regra de rate limiting do Cloudflare.
+- **Virada do dia com partida aberta**: a partida continua até terminar, presa ao dia em que começou; ao recarregar a página, o jogo passa para o dia novo.
+- **"X% acertaram hoje"** e média de tentativas do desafio aparecem na revelação.
+- **Retenção**: partidas com mais de 90 dias são apagadas por uma rotina mensal; fica só um resumo agregado por desafio (jogaram, acertaram, média).
+
+- **Curadoria em Python**: `buscar` (monta o YAML inicial: MusicBrainz → estreia, origem, formação; Last.fm → top 20 e parecidos; iTunes → faixas com preview, sem feat./ao vivo/remix) → revisão humana e commit → `validar` (também no CI) → `publicar` (catálogo e distâncias para o D1). Lista inicial: mais ouvidos no Brasil (Nacional) e ranking global (Internacional) do Last.fm, ajustada à mão.
+- **Testes e deploy**: Vitest para `shared/` e Functions (D1 local via `wrangler`), pytest para a curadoria; CI no GitHub Actions (testes, tipos, `validar`); deploy automático pela integração do Cloudflare Pages com o GitHub, com URL de pré-visualização por branch.
+
 ## Em aberto
 
+- **Visual**: será discutido mais adiante e registrado em `front.md`.
 - Fora da v1, por enquanto: histórico de dias anteriores e inicial do nome como dica tardia.
+- Fora de escopo, para manter o jogo simples: desafiar um amigo.

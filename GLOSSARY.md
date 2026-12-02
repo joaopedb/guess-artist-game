@@ -1,4 +1,4 @@
-# Adivinhe o Artista
+# WhoSing
 
 Jogo diário em PT-BR em que o jogador descobre um artista a partir de trechos progressivos de uma música e de pistas comparativas.
 
@@ -10,16 +10,12 @@ Jogo diário em PT-BR em que o jogador descobre um artista a partir de trechos p
 Nacional (artistas brasileiros, pela origem) ou Internacional (os demais); o jogador escolhe antes de jogar, e cada Modo tem seus próprios Desafios, catálogo e Rede de semelhança.
 _Evitar_: Categoria, nível, dificuldade
 
-**Gênero**:
-De 1 a 3 etiquetas musicais de um artista, tiradas de uma lista fechada do seu Modo; usadas apenas como coluna do grid. O jogador nunca escolhe gênero.
-_Evitar_: Categoria, tag
-
 **Artista secreto**:
 O artista que o jogador precisa descobrir em um Desafio.
 _Evitar_: Resposta, artista do dia
 
 **Desafio**:
-Um dos três artistas a descobrir por dia em um Modo, identificado por (data do jogo, Modo, número 1–3), com seu Artista secreto e a faixa que toca.
+Um dos três artistas a descobrir por dia em um Modo, identificado por (data do jogo, Modo, número 1–3), com seu Artista secreto e as 8 faixas que tocam.
 _Evitar_: Puzzle, rodada
 
 **Ciclo de sorteio**:
@@ -34,6 +30,10 @@ _Evitar_: Artista elegível, artista válido
 Artista palpitável que também tem 8 faixas com preview; só ele pode ser o Artista secreto.
 _Evitar_: Artista elegível, artista ativo
 
+**Dia perfeito**:
+Dia em que o jogador acerta os 3 Desafios de um Modo; só ele faz a sequência avançar.
+_Evitar_: Dia completo, dia concluído
+
 ### Partida
 
 **Palpite**:
@@ -45,7 +45,7 @@ Ano do primeiro lançamento oficial com aquele nome de artista, seja álbum ou s
 _Evitar_: Ano de formação, ano do primeiro álbum, ano da faixa
 
 **Trecho**:
-Os 3 primeiros segundos do preview de uma das faixas do Desafio; cada tentativa libera um Trecho de uma faixa diferente.
+Os 2 segundos do preview de uma das faixas do Desafio, a partir do segundo 1; cada tentativa libera um Trecho de uma faixa diferente.
 _Evitar_: Clipe, sample, amostra
 
 **Rede de semelhança**:
@@ -57,5 +57,5 @@ A Pista que diz a quantos passos, na Rede de semelhança, o Palpite está do Art
 _Evitar_: Similaridade, temperatura (como nome da coluna)
 
 **Pista**:
-O resultado colorido (exato, próximo, incorreto, mais seta quando houver) de um campo ao comparar o Palpite com o Artista secreto.
+O resultado de um campo ao comparar o Palpite com o Artista secreto: exato, próximo ou incorreto (mais seta quando houver), ou Quente, Morno ou Frio na coluna Parecidos.
 _Evitar_: Dica, enigma
