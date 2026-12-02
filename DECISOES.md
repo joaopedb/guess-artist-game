@@ -51,7 +51,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 11. **Estatísticas locais por Modo**, só no navegador e sem login:
     - **Sequência atual / maior sequência**: dias seguidos com **Dia perfeito** (os 3 desafios do Modo acertados). Errar um, deixar um sem jogar ou pular o dia zera.
     - **Jogos, % de vitórias e distribuição de acertos**: contam todos os desafios terminados (vitória ou derrota), mesmo em dias incompletos; partida abandonada pela metade não entra.
-12. **Resumo compartilhável**: por Modo, placar dos 3 desafios (uma linha cada) mais o link, sem revelar artistas. O grid detalhado fica no compartilhamento de um desafio específico.
+12. **Resumo compartilhável**: por Modo, placar dos 3 desafios (uma linha cada) mais o link, sem revelar artistas. Só pode ser compartilhado no fim do dia do Modo (card Resumo do dia); não há compartilhamento de um desafio isolado.
 13. **Catálogo mínimo para lançar, por Modo**: 90 sorteáveis (1 mês sem repetir, com 3 por dia) e 250 palpitáveis.
 14. **Origem (Estado/País)**: banda ou dupla usa onde se formou; artista solo usa onde nasceu. Fixo na curadoria.
 15. **Faixas do desafio sem convidados nem repetições**: ficam fora faixas com feat./"with", ao vivo, remixes e versões repetidas da mesma música; entra a próxima do top 20.
@@ -90,8 +90,11 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 - **Curadoria em Python**: `buscar` (monta o YAML inicial: MusicBrainz → estreia, origem, formação; Last.fm → top 20 e parecidos; iTunes → faixas com preview, sem feat./ao vivo/remix) → revisão humana e commit → `validar` (também no CI) → `publicar` (catálogo e distâncias para o D1). Lista inicial: mais ouvidos no Brasil (Nacional) e ranking global (Internacional) do Last.fm, ajustada à mão.
 - **Testes e deploy**: Vitest para `shared/` e Functions (D1 local via `wrangler`), pytest para a curadoria; CI no GitHub Actions (testes, tipos, `validar`); deploy automático pela integração do Cloudflare Pages com o GitHub, com URL de pré-visualização por branch.
 
+## Visual
+
+Direção visual ("noite de show") decidida e registrada em [`front.md`](front.md).
+
 ## Em aberto
 
-- **Visual**: será discutido mais adiante e registrado em `front.md`.
 - Fora da v1, por enquanto: histórico de dias anteriores e inicial do nome como dica tardia.
 - Fora de escopo, para manter o jogo simples: desafiar um amigo.
