@@ -1,0 +1,233 @@
+{
+  "regiaoDaUf": {
+    "AC": "Norte",
+    "AP": "Norte",
+    "AM": "Norte",
+    "PA": "Norte",
+    "RO": "Norte",
+    "RR": "Norte",
+    "TO": "Norte",
+    "AL": "Nordeste",
+    "BA": "Nordeste",
+    "CE": "Nordeste",
+    "MA": "Nordeste",
+    "PB": "Nordeste",
+    "PE": "Nordeste",
+    "PI": "Nordeste",
+    "RN": "Nordeste",
+    "SE": "Nordeste",
+    "DF": "Centro-Oeste",
+    "GO": "Centro-Oeste",
+    "MT": "Centro-Oeste",
+    "MS": "Centro-Oeste",
+    "ES": "Sudeste",
+    "MG": "Sudeste",
+    "RJ": "Sudeste",
+    "SP": "Sudeste",
+    "PR": "Sul",
+    "RS": "Sul",
+    "SC": "Sul"
+  },
+  "paises": {
+    "US": {
+      "nome": "EUA",
+      "continente": "América do Norte"
+    },
+    "CA": {
+      "nome": "Canadá",
+      "continente": "América do Norte"
+    },
+    "MX": {
+      "nome": "México",
+      "continente": "América do Norte"
+    },
+    "PR": {
+      "nome": "Porto Rico",
+      "continente": "América Central e Caribe"
+    },
+    "JM": {
+      "nome": "Jamaica",
+      "continente": "América Central e Caribe"
+    },
+    "BB": {
+      "nome": "Barbados",
+      "continente": "América Central e Caribe"
+    },
+    "CU": {
+      "nome": "Cuba",
+      "continente": "América Central e Caribe"
+    },
+    "DO": {
+      "nome": "República Dominicana",
+      "continente": "América Central e Caribe"
+    },
+    "TT": {
+      "nome": "Trinidad e Tobago",
+      "continente": "América Central e Caribe"
+    },
+    "PA": {
+      "nome": "Panamá",
+      "continente": "América Central e Caribe"
+    },
+    "CO": {
+      "nome": "Colômbia",
+      "continente": "América do Sul"
+    },
+    "AR": {
+      "nome": "Argentina",
+      "continente": "América do Sul"
+    },
+    "CL": {
+      "nome": "Chile",
+      "continente": "América do Sul"
+    },
+    "UY": {
+      "nome": "Uruguai",
+      "continente": "América do Sul"
+    },
+    "PE": {
+      "nome": "Peru",
+      "continente": "América do Sul"
+    },
+    "VE": {
+      "nome": "Venezuela",
+      "continente": "América do Sul"
+    },
+    "GB": {
+      "nome": "Reino Unido",
+      "continente": "Europa"
+    },
+    "IE": {
+      "nome": "Irlanda",
+      "continente": "Europa"
+    },
+    "FR": {
+      "nome": "França",
+      "continente": "Europa"
+    },
+    "DE": {
+      "nome": "Alemanha",
+      "continente": "Europa"
+    },
+    "ES": {
+      "nome": "Espanha",
+      "continente": "Europa"
+    },
+    "PT": {
+      "nome": "Portugal",
+      "continente": "Europa"
+    },
+    "IT": {
+      "nome": "Itália",
+      "continente": "Europa"
+    },
+    "NL": {
+      "nome": "Países Baixos",
+      "continente": "Europa"
+    },
+    "BE": {
+      "nome": "Bélgica",
+      "continente": "Europa"
+    },
+    "SE": {
+      "nome": "Suécia",
+      "continente": "Europa"
+    },
+    "NO": {
+      "nome": "Noruega",
+      "continente": "Europa"
+    },
+    "DK": {
+      "nome": "Dinamarca",
+      "continente": "Europa"
+    },
+    "FI": {
+      "nome": "Finlândia",
+      "continente": "Europa"
+    },
+    "IS": {
+      "nome": "Islândia",
+      "continente": "Europa"
+    },
+    "AT": {
+      "nome": "Áustria",
+      "continente": "Europa"
+    },
+    "CH": {
+      "nome": "Suíça",
+      "continente": "Europa"
+    },
+    "PL": {
+      "nome": "Polônia",
+      "continente": "Europa"
+    },
+    "GR": {
+      "nome": "Grécia",
+      "continente": "Europa"
+    },
+    "RU": {
+      "nome": "Rússia",
+      "continente": "Europa"
+    },
+    "UA": {
+      "nome": "Ucrânia",
+      "continente": "Europa"
+    },
+    "NG": {
+      "nome": "Nigéria",
+      "continente": "África"
+    },
+    "ZA": {
+      "nome": "África do Sul",
+      "continente": "África"
+    },
+    "GH": {
+      "nome": "Gana",
+      "continente": "África"
+    },
+    "SN": {
+      "nome": "Senegal",
+      "continente": "África"
+    },
+    "ML": {
+      "nome": "Mali",
+      "continente": "África"
+    },
+    "CV": {
+      "nome": "Cabo Verde",
+      "continente": "África"
+    },
+    "AO": {
+      "nome": "Angola",
+      "continente": "África"
+    },
+    "KR": {
+      "nome": "Coreia do Sul",
+      "continente": "Ásia"
+    },
+    "JP": {
+      "nome": "Japão",
+      "continente": "Ásia"
+    },
+    "CN": {
+      "nome": "China",
+      "continente": "Ásia"
+    },
+    "IN": {
+      "nome": "Índia",
+      "continente": "Ásia"
+    },
+    "IL": {
+      "nome": "Israel",
+      "continente": "Ásia"
+    },
+    "AU": {
+      "nome": "Austrália",
+      "continente": "Oceania"
+    },
+    "NZ": {
+      "nome": "Nova Zelândia",
+      "continente": "Oceania"
+    }
+  }
+}

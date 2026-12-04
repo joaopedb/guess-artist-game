@@ -1,0 +1,19 @@
+import { diaDoJogo } from "../../shared/dia";
+import { estadoPublico } from "../../server/estado";
+import { ehModo, erro, json } from "../../server/http";
+import { buscarDesafios, buscarPartidas } from "../../server/repositorio";
+import { sessaoDa } from "../../server/sessao";
+import type { Env } from "../env";
+
+/** GET /api/dia?modo= → estado dos 3 Desafios de hoje para esta sessão. */
+export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
+  const sessao = sessaoDa(request);
+  const modo = new URL(request.url).searchParams.get("modo");
+  if (!ehModo(modo)) return erro(400, "modo-invalido", sessao.setCookie);
+
+  const data = diaDoJogo(new Date());
+  const [desafios, partidas] = await Promise.all([buscarDesafios(env.DB, data, modo), buscarPartidas(env.DB, sessao.id, data, modo)]);
+  if (desafios.length === 0) return erro(404, "sem-desafios", sessao.setCookie);
+
+  return json({ data, modo, desafios: desafios.map((d) => estadoPublico(d, partidas.get(d.numero) ?? null)) }, 200, sessao.setCookie);
+};

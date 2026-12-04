@@ -1,0 +1,72 @@
+nome: Queen
+revisado: true
+revisar: []
+estreia: 1973
+origem: GB
+formacao: banda
+cor: '#a73688'
+parecidos: []
+fontes:
+  musicbrainz: 0383dadf-2a4e-4d10-a46a-e9e041da8eb3
+  deezer: 412
+faixas:
+- titulo: Bohemian Rhapsody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/10/de/4410de9b-4b10-c763-baf8-c4911c032248/mzaf_3700911105004619705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/97/622e97c4-d620-2ae1-2a47-a32e16a01492/602567988847.jpg/600x600bb.jpg
+- titulo: Don't Stop Me Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/20/ca/fb20cadd-5000-9aeb-fbb4-aa6f570dcf5f/mzaf_15909217563133234477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ae/4a/9eae4a23-130a-4ed7-d590-bfa701f9acaf/602527717685.jpg/600x600bb.jpg
+- titulo: Another One Bites The Dust
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/ea/28/e5ea2844-5287-bb2b-6584-90517524e92a/mzaf_3277645367450225031.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/97/622e97c4-d620-2ae1-2a47-a32e16a01492/602567988847.jpg/600x600bb.jpg
+- titulo: Radio Ga Ga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/39/47/7f3947f5-e0fb-b33d-6bb7-b7b4a40e2a4c/mzaf_5431185938588880245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/97/622e97c4-d620-2ae1-2a47-a32e16a01492/602567988847.jpg/600x600bb.jpg
+- titulo: A Kind of Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/40/34/c5403456-623f-b3a6-0708-aaaa560610b0/mzaf_18227512575854768142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/a3/f5/4da3f5b2-b8fd-0988-cef0-48711a149f28/602527799742.jpg/600x600bb.jpg
+- titulo: I Want to Break Free
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/7b/34/837b3417-e98c-cb99-789b-6e02591ac7d3/mzaf_2580454238131929737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/38/5c/34385cb8-81bf-5c7f-993d-103bcf4a7cfa/602527717661.jpg/600x600bb.jpg
+- titulo: Somebody To Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/3a/74/323a74cc-4098-e7f0-e4a2-cebf8c1b8767/mzaf_2248972625608441971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/600x600bb.jpg
+- titulo: The Show Must Go On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/09/c7/1109c744-3638-28ef-4622-8422677fe80f/mzaf_426825901484806279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/600x600bb.jpg
+- titulo: I Want It All (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/bd/93/b2bd93fe-a5c7-8d53-9318-4932f46dc6b2/mzaf_1210939702308608791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/e4/45/d8e4457a-a86f-cded-c9b2-3c167d822e9c/602448658999.jpg/600x600bb.jpg
+- titulo: Crazy Little Thing Called Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/0a/e1/ad0ae194-c97f-f9de-fff1-e1741628c753/mzaf_2516106292959125153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/600x600bb.jpg
+- titulo: Killer Queen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/99/f6/7399f637-a44a-62b5-f0d5-bd96c66340cc/mzaf_7600764426903592980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/7d/c2/0f7dc2da-f5c1-3252-a8bc-55b541451a52/602527644141.jpg/600x600bb.jpg
+- titulo: We Will Rock You (Movie Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/71/a2/3d71a2f1-29e8-ecca-ae85-432d378ba691/mzaf_13842665508691965988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/2e/97/622e97c4-d620-2ae1-2a47-a32e16a01492/602567988847.jpg/600x600bb.jpg
+- titulo: Cool Cat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/ef/6d/86ef6dc7-de55-fff9-c062-ff7eb2e16390/mzaf_15767256673495325111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/91/ac/ce91ac8d-99d8-b82b-6431-bef658189b28/602527717579.jpg/600x600bb.jpg
+- titulo: Fat Bottomed Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/d4/fc/d6d4fc63-d2f1-bcad-a995-8c71391bce01/mzaf_11638424999705744981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ae/4a/9eae4a23-130a-4ed7-d590-bfa701f9acaf/602527717685.jpg/600x600bb.jpg
+- titulo: Thank God It's Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/5f/63/905f636a-db7b-3488-8d2e-2c503fb5e2a2/mzaf_6499295881348310922.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/600x600bb.jpg
+- titulo: You're My Best Friend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/b1/53/40b15352-e188-68b1-95f2-f6cd152cdb93/mzaf_17745968712599089911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/0a/ea/8b0aea60-6f4a-195b-5958-cdf459c2333b/602527644271.jpg/600x600bb.jpg
+- titulo: Princes Of The Universe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/b4/1a/53b41a54-0e4a-2403-1246-4cd2d1fdfac5/mzaf_3850787809023369287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c7/55/15c755bc-7603-3ce3-e243-e59f1f9863ea/602527724171.jpg/600x600bb.jpg
+- titulo: Bicycle Race
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ab/d9/14abd939-e753-5da8-f155-8d91280cfda9/mzaf_11017281535240025955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/ae/4a/9eae4a23-130a-4ed7-d590-bfa701f9acaf/602527717685.jpg/600x600bb.jpg
+- titulo: I Was Born To Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/f1/a5/76f1a526-2b83-e4b2-ad6d-8517e89e6a86/mzaf_12115268703340698578.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/88/83/a6888328-4836-cdf1-0f10-05fb35207ccf/602547040954.jpg/600x600bb.jpg
+- titulo: Good Old-Fashioned Lover Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/a8/47/c7a84732-6a5c-cf84-70ea-f61147d0613e/mzaf_9758111869909379150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/7c/fb/547cfbf0-1df2-9907-20a9-b486d3e832c4/602527644202.jpg/600x600bb.jpg

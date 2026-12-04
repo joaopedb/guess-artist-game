@@ -1,0 +1,27 @@
+nome: Henrique & Juliano
+revisado: true
+revisar: []
+estreia: 2012
+origem: TO
+formacao: dupla
+cor: '#594b48'
+parecidos:
+- jorge-mateus
+- gusttavo-lima
+- maiara-maraisa
+fontes:
+  musicbrainz: 99329c41-2069-4c12-8e8c-035fdf5127a5
+  deezer: 4876653
+faixas:
+- titulo: Xonei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/93/64/4793648d-c5a4-0e02-8126-ff411db81c58/mzaf_14310232449647195656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/f3/bd/ccf3bdf5-e1dd-a8d4-83c0-211d3eaf1528/196872349641.jpg/600x600bb.jpg
+- titulo: Paredões
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/44/34/8e4434bf-5ee2-83e5-6edd-e65d9c0ee806/mzaf_15688039120523554350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/e6/44/f7e64453-aebb-d857-0ace-bf2d7ed5ef00/25UM2IM00694.rgb.jpg/600x600bb.jpg
+- titulo: Ali Te Ama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/af/f2/97/aff2973d-7cf9-2958-a705-42a838575211/mzaf_18388810717785872479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/ba/d0/02bad020-df87-6977-6ea3-96a583218e06/0.jpg/600x600bb.jpg
+- titulo: BEATRIZ
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d0/56/66d056c0-7a27-a7fe-e66a-49051c9d7094/mzaf_2955718532024857717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/dc/56/d1dc56d9-310e-5072-1db5-fe2e3aef8551/fbbbc6ff-b898-4147-af19-7f2255768c62.jpg/600x600bb.jpg

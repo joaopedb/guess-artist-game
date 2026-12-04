@@ -14,7 +14,7 @@ Jogo diário em PT-BR. O jogador ouve um trecho de música e descobre **qual art
 
 Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io (grid de artista, 10 tentativas, ~1.000 artistas), gamedle.wtf/guess (grid com ✓/≈/✕, seta só em ano, dica única), lessgames.com/songless (adivinha a música a partir de 0,1s que vai crescendo), **artistle.io** (o mais parecido: adivinha o artista em 8 tentativas com grid de gênero, país, idade, carreira e colaborações, com "quente/frio"; **sem áudio**, global, 2.500 artistas) e Artle da National Gallery of Art (4 obras diferentes do mesmo pintor, da menos para a mais conhecida).
 
-**Diferencial**: o áudio (2s de 8 músicas diferentes do artista) e o foco brasileiro (modo Nacional com Estado). O grid sozinho não diferencia, porque o Artistle já o tem.
+**Diferencial**: o áudio (1,5s de 8 músicas diferentes do artista) e o foco brasileiro (modo Nacional com Estado). O grid sozinho não diferencia, porque o Artistle já o tem.
 
 ## Decidido
 
@@ -25,9 +25,9 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
    - Autocomplete, sorteio e Rede de semelhança ficam restritos ao catálogo do Modo.
 4. **Ciclo de sorteio por Modo**: um artista não se repete até o Modo esgotar; depois, nova ordem embaralhada.
 5. **8 tentativas; cada uma libera um trecho de uma faixa diferente do artista.**
-   - As 8 faixas vêm das até 20 mais ouvidas no **Last.fm** (congeladas na curadoria, só as com preview no iTunes), fixas no Desafio e iguais para todos.
+   - As 8 faixas vêm das até 20 mais ouvidas no **Deezer** (congeladas na curadoria, só as com preview no iTunes), fixas no Desafio e iguais para todos.
    - Ordem crescente de popularidade: a 1ª tentativa toca a menos ouvida das 8; a 8ª, a mais ouvida.
-   - Cada trecho tem **2s fixos**, começando **1s depois do início** do preview de 30s (pula o fade-in da Apple).
+   - Cada trecho tem **1,5s fixos**, começando **1s depois do início** do preview de 30s (pula o fade-in da Apple). Reduzido de 2s em 2026-12-04, depois de testado: com 2s, quem conhece muita música acertava fácil demais.
    - Todos os trechos já liberados podem ser reouvidos à vontade.
    - Na revelação, as 8 faixas ficam liberadas inteiras (30s).
    - Artista sem 8 faixas com preview não é sorteável.
@@ -42,7 +42,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
    | Formação (solo / dupla / banda) | igual | — | — |
    | Parecidos (ver abaixo) | — | — | — |
 
-   **Parecidos** mede quantos passos separam o palpite do secreto na **Rede de semelhança**: ligações de "artista similar" do Last.fm, restritas ao catálogo do Modo, nos dois sentidos, congeladas e revisadas na curadoria. 🔥 Quente = 1 passo · 🌡️ Morno = 2 passos · ❄️ Frio = 3 ou mais (ou sem ligação). Usa cores e ícones de temperatura, distintos do verde/amarelo/cinza, porque indica proximidade e não acerto.
+   **Parecidos** mede quantos passos separam o palpite do secreto na **Rede de semelhança**: ligações de "artistas relacionados" do Deezer (até 20 por artista), restritas ao catálogo do Modo, nos dois sentidos, congeladas e revisadas na curadoria. 🔥 Quente = 1 passo · 🌡️ Morno = 2 passos · ❄️ Frio = 3 ou mais (ou sem ligação). Usa cores e ícones de temperatura, distintos do verde/amarelo/cinza, porque indica proximidade e não acerto.
 
    Descartadas: Popularidade, Discografia (difícil de curar), Integrantes (ambígua), Gênero (o ouvido já revela parte e se sobrepõe ao Parecidos) e Status (quase sempre igual). O grid foi enxugado depois de comparar com o Artistle, que já tem grid com "quente/frio" sem áudio.
 8. **Nome é o rótulo da linha**, não uma coluna de pista. O resumo compartilhável mostra 4 quadrados por linha.
@@ -74,7 +74,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 ## Implementação
 
 - **Repositório**: um único projeto Cloudflare Pages em `app/` (`src/` React, `functions/api/` servidor, `shared/` regras e tipos usados pelos dois lados, `migrations/` schema do D1); `curadoria/` em Python; `catalogo/` com os dados revisados; `docs/adr/`. As regras do jogo ficam escritas uma vez só, em `shared/`, e quem as executa é o servidor.
-- **Catálogo revisado**: um YAML por artista, separado por Modo (`catalogo/nacional/legiao-urbana.yaml`), com atributos (estreia, origem, formação), parecidos (sugeridos pelo Last.fm e revisados) e faixas (vazio = só palpitável).
+- **Catálogo revisado**: um YAML por artista, separado por Modo (`catalogo/nacional/legiao-urbana.yaml`), com atributos (estreia, origem, formação), parecidos (sugeridos pelo Deezer e revisados) e faixas (vazio = só palpitável).
 - **Parecidos pré-calculado**: a curadoria calcula as distâncias (1 ou 2 passos) entre os artistas de cada Modo e grava no D1; o jogo só consulta.
 - **Desafios sorteados com 30 dias de antecedência** pelo GitHub Actions, gravados no D1 (nunca lido pelo navegador). Verificação diária dos previews dos próximos 7 dias: se um falhar, troca pela próxima faixa válida do top 20 e avisa (issue no GitHub).
 
@@ -87,7 +87,8 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 - **"X% acertaram hoje"** e média de tentativas do desafio aparecem na revelação.
 - **Retenção**: partidas com mais de 90 dias são apagadas por uma rotina mensal; fica só um resumo agregado por desafio (jogaram, acertaram, média).
 
-- **Curadoria em Python**: `buscar` (monta o YAML inicial: MusicBrainz → estreia, origem, formação; Last.fm → top 20 e parecidos; iTunes → faixas com preview, sem feat./ao vivo/remix) → revisão humana e commit → `validar` (também no CI) → `publicar` (catálogo e distâncias para o D1). Lista inicial: mais ouvidos no Brasil (Nacional) e ranking global (Internacional) do Last.fm, ajustada à mão.
+- **Curadoria em Python**: `buscar` (monta o YAML inicial: MusicBrainz → estreia, origem, formação; Deezer → top 20 e parecidos; iTunes → faixas com preview, sem feat./ao vivo/remix) → revisão humana e commit → `validar` (também no CI) → `publicar` (catálogo e distâncias para o D1). Lista inicial: ranking de artistas do Deezer no Brasil (Nacional) e artistas da playlist Top Mundial do Deezer, sem os brasileiros (Internacional), ajustada à mão (os rankings por gênero do Deezer vêm localizados no Brasil).
+- **Deezer no lugar do Last.fm** (decidido em 2026-12-03): a API do Last.fm passou a exigir assinatura do Last.fm Pro para criar e usar chaves; a API pública do Deezer é gratuita, não exige chave e reflete melhor o público brasileiro. Custo aceito: no máximo 20 relacionados por artista (Rede de semelhança mais esparsa). O áudio continua sendo o preview da Apple (as URLs de preview do Deezer expiram).
 - **Testes e deploy**: Vitest para `shared/` e Functions (D1 local via `wrangler`), pytest para a curadoria; CI no GitHub Actions (testes, tipos, `validar`); deploy automático pela integração do Cloudflare Pages com o GitHub, com URL de pré-visualização por branch.
 
 ## Visual

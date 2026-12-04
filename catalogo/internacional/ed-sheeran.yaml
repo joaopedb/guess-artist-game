@@ -1,0 +1,75 @@
+nome: Ed Sheeran
+revisado: true
+revisar: []
+estreia: 2005
+origem: GB
+formacao: solo
+cor: '#1aba4e'
+parecidos:
+- coldplay
+- maroon-5
+- dua-lipa
+fontes:
+  musicbrainz: b8a7c51f-362c-4dcb-a259-bc6e0095f0a6
+  deezer: 384236
+faixas:
+- titulo: Photograph
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/56/ff/5556ffa5-25d1-d3f7-68ef-b01b1acc8e04/mzaf_15229870235895172661.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/7b/92/a77b92fc-d331-dd1b-8772-80597dc51fd0/dj.xllwtvne.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/ba/bc/c7babc66-f598-aaa6-bcf6-307281795817/mzaf_16337361235117168274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: Thinking out Loud
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/56/88/6d568857-11dc-2c15-acb9-4a3735f23051/mzaf_840485559124453765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/29/0b/34290bc3-31b8-3ba3-0d21-b9182a77fe98/5021732391735.jpg/600x600bb.jpg
+- titulo: Shape of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/c7/4f/44c74f0d-72dc-6143-d4d0-ba14d661ca0d/mzaf_9566898362556366703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: I Don't Care
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/d5/2c/93d52cfc-81fd-95b0-585b-2e047c32a811/mzaf_17941390958402269937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/af/5b/38af5bd4-02c2-18d3-c8a4-c122994c98f8/190295408626.jpg/600x600bb.jpg
+- titulo: Eyes Closed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/ea/17/15ea171d-169b-7ac9-a388-868f68b93a03/mzaf_18169731938001158680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/4c/36/c24c3631-08b8-b576-345a-259b395f8dbd/5054197591464.jpg/600x600bb.jpg
+- titulo: Galway Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/98/fc/2698fc53-3774-bd3c-8b22-f1f845eacdaf/mzaf_11930414004759637913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: Happier
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/a3/4e/a5a34ec0-b0d1-a1c5-32ef-31795d968b5f/mzaf_6657904390746527335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: Sing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/46/96/e446965c-75fd-f0b7-139f-e5b540eddee7/mzaf_5288619912744999749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/a7/7b/92/a77b92fc-d331-dd1b-8772-80597dc51fd0/dj.xllwtvne.jpg/600x600bb.jpg
+- titulo: Castle on the Hill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/be/08/07be085d-6f06-8b4e-cea1-f40b4dca3815/mzaf_12958775594313934161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: Hips Don't Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/e5/e7/d5e5e748-140a-141b-4b34-bc5ef547c284/mzaf_5404619224819236747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/6e/8d/f26e8d1a-dd8e-b30b-77aa-92d6dac3857d/196873692777.jpg/600x600bb.jpg
+- titulo: Camera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/36/ef/d636ef7a-ce76-b95b-e610-a7bd3d4e33c1/mzaf_12448854133445548461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/dd/17/cbdd17d5-22e4-bdc7-5dde-00ec0c55d086/5021732960955.jpg/600x600bb.jpg
+- titulo: Bad Habits
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/4a/8c/154a8c88-75cb-fc5d-fcd8-fbad80e4d965/mzaf_16553542036206256386.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/03/f5/2503f572-6ceb-ee9f-8ab2-ec7d330b698c/190296514418.jpg/600x600bb.jpg
+- titulo: Don't
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/60/96/a6609693-5843-2028-aaa6-916c29fb5bc3/mzaf_11123107333457462011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/29/0b/34290bc3-31b8-3ba3-0d21-b9182a77fe98/5021732391735.jpg/600x600bb.jpg
+- titulo: Give Me Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/ef/df/b7efdfe7-c56f-dc4c-99a0-af7229a4793a/mzaf_1739226333660035818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/fb/84/65fb8432-f539-d67d-0670-b1358d16e5af/contsched.zkbwdtfj.jpg/600x600bb.jpg
+- titulo: Dive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/09/a2/e009a2a8-0631-e674-08ab-c4dfef784ee7/mzaf_6040868619573536593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/e6/e8/15e6e8a4-4190-6a8b-86c3-ab4a51b88288/190295851286.jpg/600x600bb.jpg
+- titulo: Shivers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/dd/de/f3ddde97-e8f1-439b-fe1d-105e76f29075/mzaf_17413124138440356145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/4a/01/534a01d1-d7c6-db04-7e00-b78cd4e50bfc/5054197180880.jpg/600x600bb.jpg
+- titulo: Azizam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/c5/af/9ac5afd1-f92c-64cb-248e-25d49dbe6c2d/mzaf_10187891700821463266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/0e/d8/a40ed838-b4c5-ba93-5138-d9566f73b099/5021732749611.jpg/600x600bb.jpg
+- titulo: Repeat It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/d2/85/59d285f6-f222-e095-9dad-cf6fd7efe3c8/mzaf_15697992086604634711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/ff/06/b6ff0680-de02-58f6-361a-7fcd0c21ab28/823375636151_Cover.jpg/600x600bb.jpg
+- titulo: The A Team
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/10/2c/ac102c22-cd64-b2ad-5d2e-03923594c1a3/mzaf_3740743634676510964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/65/fb/84/65fb8432-f539-d67d-0670-b1358d16e5af/contsched.zkbwdtfj.jpg/600x600bb.jpg

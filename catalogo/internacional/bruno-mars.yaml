@@ -1,0 +1,76 @@
+nome: Bruno Mars
+revisado: true
+revisar: []
+estreia: 2010
+origem: US
+formacao: solo
+cor: '#023552'
+parecidos:
+- maroon-5
+- rihanna
+- ed-sheeran
+- beyonce
+- adele
+- michael-jackson
+- lady-gaga
+fontes:
+  musicbrainz: afb680f2-b6eb-4cd7-a70b-a63b25c763d5
+  deezer: 429675
+faixas:
+- titulo: Die With A Smile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/6a/99/076a99ed-b946-431b-6f1f-54fa187ca5bd/mzaf_8102882277995122875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/ae/f2/11aef294-f57c-bab9-c9fc-529162984e62/24UMGIM85348.rgb.jpg/600x600bb.jpg
+- titulo: Locked out of Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/05/04/d5050434-1278-6b8e-9cd8-6261ea319fd1/mzaf_9746689865251353718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/a4/7c/e0a47c6f-005a-9f9f-ce29-8e858e2bcfcb/075679957283.jpg/600x600bb.jpg
+- titulo: When I Was Your Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/86/81/6b868187-1d8c-a6c1-51ca-f1f0fbd4a7ac/mzaf_4398730586437868651.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/a4/7c/e0a47c6f-005a-9f9f-ce29-8e858e2bcfcb/075679957283.jpg/600x600bb.jpg
+- titulo: Just the Way You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/36/d3/5c36d391-5880-e0c5-a56e-68ac7d77229b/mzaf_9299593821852203765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/ae/c2/98aec2e1-3be4-0311-1b44-69348fc87abb/075679956484.jpg/600x600bb.jpg
+- titulo: I Just Might
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/ef/58/86ef584b-cb46-43df-12e3-fce4b436688c/mzaf_10081886156675578892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/600x600bb.jpg
+- titulo: That's What I Like
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/12/69/ea/1269eab8-c18b-7a64-cb22-f8d3cf46e902/mzaf_4268330043218526645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/37/54/d9375422-66a8-c7ac-0441-3eb75dc0425f/075679895851.jpg/600x600bb.jpg
+- titulo: Treasure
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ac/eb/0e/aceb0e57-389e-2e4e-ddd0-cdd2d1133c0c/mzaf_3322411881949791036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/84/28/a5/8428a58d-bb58-3bce-0e48-1a29ab2682eb/075679949516.jpg/600x600bb.jpg
+- titulo: The Lazy Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/83/19/b3831988-b8e7-315b-ad85-7b2d05a7b22b/mzaf_12485043422166387557.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/ae/c2/98aec2e1-3be4-0311-1b44-69348fc87abb/075679956484.jpg/600x600bb.jpg
+- titulo: Talking to the Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/17/ba/9417ba90-6e1e-3f72-0996-8436fa5a6757/mzaf_7404335121290443768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/6d/95/256d95ea-c58c-074d-b6f1-18f5cb4e6b96/075679956293.jpg/600x600bb.jpg
+- titulo: It Will Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/f5/c7/5ef5c704-12ed-ec94-c827-bf33aba25829/mzaf_5812689242162999497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/69/89/98/dj.ntfqqrnx.jpg/600x600bb.jpg
+- titulo: 24K Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/c4/cb/45c4cb28-670f-f1fe-9678-7fa1601bbb5a/mzaf_2006385778979520718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/47/a0/e347a0cc-87ce-5d05-d560-176c7d48f66e/075679904119.jpg/600x600bb.jpg
+- titulo: Marry You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/97/a2/d197a2c2-fde1-1236-1a87-522408b3ec4a/mzaf_4209160621342890082.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/ae/c2/98aec2e1-3be4-0311-1b44-69348fc87abb/075679956484.jpg/600x600bb.jpg
+- titulo: Leave The Door Open
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/43/f5/ba43f52f-2bb0-4cde-a5d0-89fc01ec14d7/mzaf_1992637601291938921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/33/dc/c533dc8e-2baa-94f9-22be-e6e28945f932/075679754134.jpg/600x600bb.jpg
+- titulo: Grenade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/aa/8f/6faa8f47-0994-86a6-e957-c17e544e5398/mzaf_16091907750497124617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/ae/c2/98aec2e1-3be4-0311-1b44-69348fc87abb/075679956484.jpg/600x600bb.jpg
+- titulo: Please Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/38/1d/56381d1c-e3e0-631e-baf6-c2b45c646f1c/mzaf_18272091278319378003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/f8/1b/81f81b47-6068-3fdb-29ae-ae032c519ef7/075679852168.jpg/600x600bb.jpg
+- titulo: On My Soul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/2b/2e/eb2b2eee-27cf-000b-4265-cbcd384a62e6/mzaf_15185023703646674432.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/600x600bb.jpg
+- titulo: Cha Cha Cha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/83/e1/7283e131-b88c-d161-6530-d756b2787119/mzaf_15828045577199837508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/46/bf/ed46bf4e-7cb9-965a-54f3-03059977fe6c/075679589293.jpg/600x600bb.jpg
+- titulo: Versace on the Floor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/d3/c6/a4d3c60f-4a17-67c4-9f33-f4aa7dffe90e/mzaf_2845608869356945131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/1b/89/2d/1b892d31-17b2-61bf-a05f-98d6ace004d2/075679891778.jpg/600x600bb.jpg
+- titulo: APT.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/41/42/70414259-14f5-245e-bd79-93c80401d556/mzaf_8687698460653166345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/14/66/2d14661b-345b-d0f3-4e86-56ef626e68aa/075679629203.jpg/600x600bb.jpg

@@ -1,0 +1,11 @@
+.btn {
+  padding: 12px 20px; border-radius: 999px; font-weight: 600; background: var(--s2); border: 1px solid var(--line);
+  display: inline-flex; gap: 8px; align-items: center; justify-content: center;
+  transition: transform 0.25s var(--spring), background 0.2s, box-shadow 0.25s, filter 0.2s;
+}
+.btn:hover:not(:disabled) { background: var(--s3); }
+.btn:disabled { opacity: 0.4; }
+.primario { background: var(--accent); border-color: transparent; color: #fff; box-shadow: 0 6px 22px color-mix(in oklch, var(--accent) 40%, transparent); }
+.primario:hover:not(:disabled) { filter: brightness(1.1); background: var(--accent); }
+@media (hover: hover) { .btn:hover:not(:disabled) { transform: scale(1.03); } }
+.btn:active:not(:disabled) { transform: scale(0.95); transition-duration: 0.08s; }

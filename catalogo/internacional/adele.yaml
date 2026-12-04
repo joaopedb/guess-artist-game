@@ -1,0 +1,77 @@
+nome: Adele
+revisado: true
+revisar: []
+estreia: 2007
+origem: GB
+formacao: solo
+cor: '#3c3d40'
+parecidos:
+- lady-gaga
+- ed-sheeran
+- bruno-mars
+- maroon-5
+- rihanna
+fontes:
+  musicbrainz: cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493
+  deezer: 75798
+faixas:
+- titulo: Set Fire to the Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/8b/3f/968b3f92-f082-c8c2-47ba-ab7add22dfdc/mzaf_7388168289354543091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Rolling in the Deep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/4f/03/4c4f032a-3d2b-853d-da81-996602355b42/mzaf_11625850023134180491.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Easy On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/08/30/4c08305e-0556-30a1-d1ba-2f916b56d62c/mzaf_10419822985277809788.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/600x600bb.jpg
+- titulo: Hello
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/7e/9d/107e9dc0-c13b-eace-2486-84a3c694b075/mzaf_6267923862748965591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: Someone Like You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/22/2e/08222e25-43f5-20e6-a442-b8127ac83368/mzaf_1689070223363740216.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Love In The Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/9b/81/3b9b81f4-102f-277a-6bac-3dfd7a66d09c/mzaf_9349188022356596274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: Skyfall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/48/0e/6c480edc-89f5-a9cf-b309-63c5237efe92/mzaf_3142604484249449871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b3/fe/cf/b3fecf76-0359-8e14-0651-4b101fc68a3f/886443673632.jpg/600x600bb.jpg
+- titulo: Send My Love (To Your New Lover)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/78/ac/a878acab-3521-d480-1e9b-7c340988fcde/mzaf_2543120675258451649.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: When We Were Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/04/d1/be04d191-023c-411e-7601-f5809d74ba84/mzaf_674429680158000018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: Oh My God
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/48/40/904840f9-1373-a488-bcc5-994cd042d3f7/mzaf_8960422291857711142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/600x600bb.jpg
+- titulo: Water Under the Bridge
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/71/36/ae7136f1-3ca0-135c-cff1-1356d1fd1403/mzaf_15524745611386956421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: Lovesong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/45/8f/8c458f15-14be-3264-a352-5a2c72ff1f85/mzaf_1129462131250421857.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Hometown Glory
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/e9/d2/5be9d2fa-2533-5cad-bc7e-6aad0ab79ac8/mzaf_9220792807441656259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/31/03/bf/3103bfa8-0d4b-3bcd-df46-c56a1af354c7/191404094068.png/600x600bb.jpg
+- titulo: One And Only
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/43/f7/7343f7e1-d2e9-c733-3cf6-cb806319c508/mzaf_1026572145437175627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Turning Tables
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/03/56/c0035646-f7d3-3da9-b9b6-530177f38802/mzaf_5712784109324584229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg
+- titulo: Make You Feel My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/e2/dc/6fe2dc59-ba18-07e8-ce73-9756bc4d17fd/mzaf_17804441590473215728.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/24/51/bf/2451bfd0-281e-4349-b7fd-92ee1c6b2e53/191404094167.png/600x600bb.jpg
+- titulo: Chasing Pavements
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/20/43/a22043f2-a3a5-919a-c0b0-5020aeea69e9/mzaf_11108675227984718533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/3b/dd/933bddde-bd73-0fd2-70f5-f4cf683c34f7/191404093863.png/600x600bb.jpg
+- titulo: I Drink Wine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/12/e3/9d12e3be-5c26-7975-8bfd-0dbf88da33f8/mzaf_11694468594237696450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/600x600bb.jpg
+- titulo: All I Ask
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/e0/37/dae037b6-c654-2a21-5009-94fa4c0be566/mzaf_17504062358216573228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg
+- titulo: Rumour Has It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/13/3c/70133c86-3954-682b-a62c-3886f5edd48f/mzaf_2367818398299018759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/ca/25/ebca2596-cd1e-b295-91a3-771c868d0a79/191404113868.png/600x600bb.jpg

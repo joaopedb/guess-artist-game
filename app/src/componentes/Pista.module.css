@@ -1,0 +1,14 @@
+.celula { border-radius: var(--r-in); padding: 10px 6px; min-height: 44px; display: flex; gap: 6px; align-items: center; justify-content: center;
+  font-weight: 600; font-size: 14px; text-transform: capitalize; }
+.nova { animation: virar 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both; animation-delay: calc(var(--i) * 110ms); }
+@keyframes virar { from { transform: rotateX(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.pequena { min-height: 0; padding: 4px 8px; font-size: 12px; border-radius: 8px; text-transform: none; }
+.exato { background: var(--exact); color: var(--exact-t); }
+.proximo { background: var(--near); color: var(--near-t); }
+.incorreto { background: var(--wrong); color: var(--wrong-t); }
+.quente { background: var(--hot); color: var(--hot-t); }
+.morno { background: var(--warm); color: var(--warm-t); }
+.frio { background: var(--cold); color: var(--cold-t); }
+@media (max-width: 860px) {
+  .celula:not(.pequena) { border-radius: calc(8px - 2px); font-size: 13px; padding: 8px 2px; flex-direction: column; gap: 2px; }
+}

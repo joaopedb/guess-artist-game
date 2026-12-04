@@ -1,0 +1,67 @@
+nome: Ariana Grande
+revisado: true
+revisar: []
+estreia: 2011
+origem: US
+formacao: solo
+cor: '#383838'
+parecidos:
+- taylor-swift
+- sabrina-carpenter
+- rihanna
+- dua-lipa
+fontes:
+  musicbrainz: f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387
+  deezer: 1562681
+faixas:
+- titulo: hate that i made you love me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/fb/65/cdfb65fe-7d80-abde-0153-d698d1e7bde1/mzaf_14991009929085569283.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/f4/96/56f49612-02dd-83f4-44fe-d2118cc70707/26UMGIM51129.rgb.jpg/600x600bb.jpg
+- titulo: no tears left to cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/08/c7/f508c718-1958-46de-1092-5ff9dab86bdf/mzaf_2451337165221190709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/aa/71/7eaa717a-857e-6d7a-c03c-8d67b3719706/18UMGIM36924.rgb.jpg/600x600bb.jpg
+- titulo: Love Me Harder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/2c/50/132c50ef-6878-fc27-c598-e8b5e86db791/mzaf_5762032887897236189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/04/fa/1e04fa35-29e3-2252-a6a0-b3438d5a1ef0/14UMGIM28137.rgb.jpg/600x600bb.jpg
+- titulo: petal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/e7/49/f8e7493f-646b-032d-70b2-c3097a0d18c6/mzaf_1782513975775586053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/f4/96/56f49612-02dd-83f4-44fe-d2118cc70707/26UMGIM51129.rgb.jpg/600x600bb.jpg
+- titulo: we can't be friends (wait for your love)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/40/98/504098b5-c008-d726-334d-e90b94574d71/mzaf_15598331648080030139.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/ac/49/44ac49c3-fa2f-5241-873e-31fc86ffafda/24UMGIM19152.rgb.jpg/600x600bb.jpg
+- titulo: Into You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/d7/a6/1dd7a60d-bd93-4be4-4fc2-32a37d48c372/mzaf_11748079115747040226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fc/38/e6/fc38e60e-02f5-882d-689b-f8f40f842a3e/16UMGIM12432.rgb.jpg/600x600bb.jpg
+- titulo: Dangerous Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/28/d6/ce28d681-2edc-6273-f96e-da954e5abf6d/mzaf_16686315709489616808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/f7/50/89f750bf-8666-0913-4771-b3ece21c4c34/26UMGIM64773.rgb.jpg/600x600bb.jpg
+- titulo: Stuck with U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/fd/79/ccfd79fc-5a33-094a-4022-7b7a08f97395/mzaf_16948304895316565766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ee/ec/56eeecfb-a5f3-ced0-fa69-4eda0e474aec/20UMGIM34924.rgb.jpg/600x600bb.jpg
+- titulo: One Last Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/cb/7b/5ccb7b97-02c7-4eef-ddbc-c1b1f7a5b5e2/mzaf_15411485207213611938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/4e/24/c64e2450-2dfe-0d50-b660-d98220ea9d69/24UMGIM87706.rgb.jpg/600x600bb.jpg
+- titulo: Problem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/33/99/cb33994d-4f74-f476-673f-006ee02b6a3e/mzaf_14840988296321266659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/39/86/a5398609-ad90-50d3-57ad-0f87a4df5ac4/14UMGIM28138.rgb.jpg/600x600bb.jpg
+- titulo: God is a woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/aa/32/eeaa32f7-23df-39ff-eada-f31c2de3768e/mzaf_16264875587053843766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/6e/0c/ea6e0c99-0099-2c74-33d5-23d829c8202f/19UM1IM13288.rgb.jpg/600x600bb.jpg
+- titulo: positions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/cd/b2/46cdb240-11e4-4aed-31bd-6fb953752580/mzaf_15823372495978399916.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/18/75/d5/1875d587-3892-c732-8edb-e864c5a53b5b/21UMGIM11942.rgb.jpg/600x600bb.jpg
+- titulo: Rain On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/4d/f9/5d4df96a-e95e-2fe9-404a-5d570513762d/20UMGIM15390.rgb.jpg/600x600bb.jpg
+- titulo: yes, and?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/81/01/53810170-0c88-8983-13e4-87921d7a58bf/mzaf_14901350030424460682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/07/63/f3/0763f32b-6bff-da4c-f5c6-e5fb89e2a38a/24UMGIM05700.rgb.jpg/600x600bb.jpg
+- titulo: like i do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/20/bb/1220bb18-7590-9e7c-a6ed-beca1dc47620/mzaf_667380891852406034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/f4/96/56f49612-02dd-83f4-44fe-d2118cc70707/26UMGIM51129.rgb.jpg/600x600bb.jpg
+- titulo: twilight zone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/b7/bc/91b7bcc5-ee19-cbd9-cdea-90652b788ff5/mzaf_11289126783043972198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/2a/2d/142a2d3e-fb3a-e818-8c7b-6eeb92990084/25UMGIM42095.rgb.jpg/600x600bb.jpg
+- titulo: Let Me Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/9c/32/d09c322f-6e60-a403-12cf-061ef6010e78/mzaf_12206140111038440513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/f7/50/89f750bf-8666-0913-4771-b3ece21c4c34/26UMGIM64773.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,72 @@
+nome: Linkin Park
+revisado: true
+revisar: []
+estreia: 1999
+origem: US
+formacao: banda
+cor: '#443734'
+parecidos: []
+fontes:
+  musicbrainz: f59c5520-5f46-4d2c-b2c4-822eabf53419
+  deezer: 92
+faixas:
+- titulo: In the End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/33/34/d933341d-ba95-dc3b-11a3-34d6632dd62e/mzaf_10942671303595386057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/600x600bb.jpg
+- titulo: Numb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/dc/45/93dc455c-483f-8931-ef2e-cec30e2ed4bb/mzaf_3013383482601094146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/600x600bb.jpg
+- titulo: Faint
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/e5/03/0ce50328-0a6b-cb85-5393-0807999be481/mzaf_2560588539705886086.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/600x600bb.jpg
+- titulo: What I've Done
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/36/af/b336afe5-d663-8b2b-5b3d-957f40894fe6/mzaf_3514142483449050079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/97/15/1c971565-51d9-3971-30d5-dcad48ef1f12/mzi.urgimuoq.jpg/600x600bb.jpg
+- titulo: Somewhere I Belong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/05/2f/4b052ff5-8c0a-0464-00bd-8d4c46e55881/mzaf_15534123479240945126.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bb/66/49/bb664991-467a-4e91-120c-17808b222eb9/093624856634_01.jpg/600x600bb.jpg
+- titulo: Crawling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/0e/57/7d0e5799-d6bc-44ab-78c2-9393cecb25d5/mzaf_16121807791083799156.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/600x600bb.jpg
+- titulo: Breaking the Habit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/94/fc/8594fcfd-7c9b-eb5e-4b6c-269ced015637/mzaf_15323864155724477985.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/600x600bb.jpg
+- titulo: Papercut
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/cf/11/cecf1179-5a05-8339-3bf9-ffe73f8f2074/mzaf_7581585113581535407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/600x600bb.jpg
+- titulo: Given Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/96/db/7e96db7a-8e95-2b4d-f6a8-120ae46d95b5/mzaf_7323329535492440993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b9/23/32/b92332a6-51d1-0420-96b2-29858b73efe5/093624869610.jpg/600x600bb.jpg
+- titulo: One Step Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/61/90/896190bb-cdf1-7a14-88bc-d6012c899879/mzaf_3487353057077382403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/600x600bb.jpg
+- titulo: Numb / Encore
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/6b/37/6b6b378f-5e28-110a-f616-87a2e7c0c858/mzaf_2954004440962729088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/7f/a1/4e7fa1ef-c8e7-1dee-3fd2-16aa0024feae/dj.agjbqcjv.jpg/600x600bb.jpg
+- titulo: BURN IT DOWN
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/13/d6/5513d6c4-01ac-7bd0-43a2-853cfa92f246/mzaf_1556423931249443390.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/ae/96/55/ae965544-a29d-5355-910a-1cc14dab7542/contsched.ltemslzy.jpg/600x600bb.jpg
+- titulo: The Emptiness Machine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/a6/2e/00a62e99-9490-05bb-bf2b-d2e4a970cccf/mzaf_11652535840552440791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/35/8b/af358b06-ed22-f8d2-bbf9-1cd38b6f2762/093624833802.jpg/600x600bb.jpg
+- titulo: Lying from You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/f4/81/f6f48173-14a1-1a7e-56ab-2017a4423cef/mzaf_1898543181549003449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/44/05/134405bd-9e27-a678-8953-b5f724201f95/093624948988.jpg/600x600bb.jpg
+- titulo: Leave Out All The Rest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/e7/23/62e72387-8b1f-b70b-7049-07996106c6c5/mzaf_12947344965723930258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/73/03/56/730356d5-a510-3d3f-d3c6-171f64700d35/093624948971.jpg/600x600bb.jpg
+- titulo: Heavy Is the Crown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/20/48/6e204829-429a-5020-bf45-98535cc2fe6a/mzaf_4958342078224274841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/21/cf/6921cff3-7074-118a-ece2-4012450e6c75/093624839811.jpg/600x600bb.jpg
+- titulo: From the Inside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/65/ba/9165ba64-e456-2e5f-ace0-5574d56f4c4e/mzaf_14755078310670291090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/dd/7d/72/dd7d7259-d27f-5b3e-ce64-9e304d2cb40f/dj.rxzrauer.jpg/600x600bb.jpg
+- titulo: A Place for My Head
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/97/bc/bb97bcc6-a60f-2952-65c9-aa85de311fd4/mzaf_5173851636098997776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/600x600bb.jpg
+- titulo: Figure.09
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/ba/8e/88ba8e87-e462-4d52-72ac-5a5f33395eeb/mzaf_15451441026581302228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/44/05/134405bd-9e27-a678-8953-b5f724201f95/093624948988.jpg/600x600bb.jpg
+- titulo: Points of Authority
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/0c/6f/230c6f8f-1c93-d9c5-b6d1-6837a980b428/mzaf_3294024820930011728.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/a7/7f/53a77fab-c54c-a57b-8130-248fc12d0c80/093624948995.jpg/600x600bb.jpg

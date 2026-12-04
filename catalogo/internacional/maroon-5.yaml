@@ -1,0 +1,74 @@
+nome: Maroon 5
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: banda
+cor: '#61080a'
+parecidos:
+- ed-sheeran
+- coldplay
+- dua-lipa
+- imagine-dragons
+- bruno-mars
+fontes:
+  musicbrainz: 0ab49580-c84f-44d4-875f-d83760ea2cfe
+  deezer: 1188
+faixas:
+- titulo: She Will Be Loved
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/26/06/dd26062f-52bb-17a3-0a53-6f781989e513/mzaf_11609398938796069875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/eb/12/fe/eb12fe62-1e28-ebfd-0daa-f9aa66bbb882/12UMGIM15818.rgb.jpg/600x600bb.jpg
+- titulo: Memories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/6c/4f/3a6c4f77-50a1-3936-1794-cd636ef0e4e5/mzaf_3813450707784399955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/20/10/692010ef-8e2d-0137-b060-ff4fa420062a/21UMGIM44927.rgb.jpg/600x600bb.jpg
+- titulo: Moves Like Jagger (Studio Recording From "The Voice" Performance)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/5c/58/325c58ab-40b0-2240-d6bf-30ae36942167/mzaf_13611002857810198378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/a6/b0/8aa6b03c-44c9-0b41-b9b2-7e8d5bb32f70/12UMGIM20010.rgb.jpg/600x600bb.jpg
+- titulo: Sugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/1b/1b/261b1bec-d490-172b-d8b4-5a6a3e608da3/mzaf_619783954445900898.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/af/f5/09aff5b2-a9a0-a357-7d0f-70a937e391b1/00602547297396.rgb.jpg/600x600bb.jpg
+- titulo: Payphone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/b7/38/71b738d2-2288-7e7b-4de8-d982066fa544/mzaf_8354939999401685722.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d3/b1/f9/d3b1f91c-f2c0-7cc8-97fb-035db64b0ab2/12UMGIM26179.rgb.jpg/600x600bb.jpg
+- titulo: One More Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/2c/ed/1e2ced9e-2b6a-c5e3-9cab-c619d6024ae8/mzaf_5092393168155055451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d3/b1/f9/d3b1f91c-f2c0-7cc8-97fb-035db64b0ab2/12UMGIM26179.rgb.jpg/600x600bb.jpg
+- titulo: Maps
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/f2/de/73f2de90-0a3d-6e50-0d41-840e611096c9/mzaf_11347322871566129657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/f0/8b/0df08b64-3743-4ae0-f3cc-1314716d841d/14UMGIM31675.rgb.jpg/600x600bb.jpg
+- titulo: Animals
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/53/e6/df53e64c-9194-b9a9-fe8e-d67aaf489bee/mzaf_5406508836538687399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0d/f0/8b/0df08b64-3743-4ae0-f3cc-1314716d841d/14UMGIM31675.rgb.jpg/600x600bb.jpg
+- titulo: This Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/0b/8d/790b8d2f-dae6-9380-87ec-6acd52806e49/mzaf_4263648516794463383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/eb/12/fe/eb12fe62-1e28-ebfd-0daa-f9aa66bbb882/12UMGIM15818.rgb.jpg/600x600bb.jpg
+- titulo: Cold
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/9b/b9/fc9bb9a3-855e-44e1-5a5a-a58a4361fa1d/mzaf_3298377884115024328.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/f4/78/a4f478d2-58d9-e34f-cda5-d5040ce2f1e2/00602557591286.rgb.jpg/600x600bb.jpg
+- titulo: Sunday Morning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/25/67/152567f2-72bf-be05-e0fd-cd413a06837d/mzaf_15981746673146698020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/eb/12/fe/eb12fe62-1e28-ebfd-0daa-f9aa66bbb882/12UMGIM15818.rgb.jpg/600x600bb.jpg
+- titulo: What Lovers Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/b5/4d/8bb54d48-a326-bed7-bf75-f62d5ad458b8/mzaf_4438671938396665689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/02/e7/f902e79b-3e31-ceca-7a4c-de016c966d0c/17UM1IM23795.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful Mistakes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/af/66/28af66c6-a078-c347-0bfb-aeb424d71073/mzaf_6961760642750253209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/20/10/692010ef-8e2d-0137-b060-ff4fa420062a/21UMGIM44927.rgb.jpg/600x600bb.jpg
+- titulo: Don't Wanna Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/21/2d/2f212dbd-573d-f1c6-6d3f-4680f90c6192/mzaf_15450242027972482865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/55/e5/69/55e56934-252b-2049-3a16-3660ddfd6d94/00602557359565.rgb.jpg/600x600bb.jpg
+- titulo: Daylight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/af/75/35af7516-7676-e35e-b1a3-f673f557e9a8/mzaf_1313803952034304048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/a6/b0/8aa6b03c-44c9-0b41-b9b2-7e8d5bb32f70/12UMGIM20010.rgb.jpg/600x600bb.jpg
+- titulo: Makes Me Wonder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/be/b2/0bbeb280-7ff4-af6c-8eeb-76890dd83803/mzaf_4634830754744923823.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/4e/09/564e0953-8253-3706-85b0-5a231d5c1a7e/09UMGIM44207.rgb.jpg/600x600bb.jpg
+- titulo: Won't Go Home Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/37/f1/bb37f125-5ee6-9a89-b6f2-3342bd491e30/mzaf_6527393461362275715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d1/f6/02/d1f602c4-e185-4ce5-c361-23af7c857628/07UMGIM06094.rgb.jpg/600x600bb.jpg
+- titulo: All Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/02/2f/c9022f4f-ff7b-7071-fc66-be6f855ff66e/mzaf_1071004603841087295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/69/c4/9769c478-dcb8-989b-13e6-8e81743128fc/25UM1IM20112.rgb.jpg/600x600bb.jpg
+- titulo: Harder To Breathe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/6a/89/fd6a8927-b107-e33e-d0bd-1b29e3cab29e/mzaf_14072670684419681004.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/6b/27/f16b27d1-7cd2-09be-0dcc-d1b3f05fd216/00828766246827.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,27 @@
+/** Nacional (artistas brasileiros, pela origem) ou Internacional (os demais). */
+export type Modo = "nacional" | "internacional";
+
+export type Formacao = "solo" | "dupla" | "banda";
+
+/** Atributos de um artista usados no grid. */
+export interface Artista {
+  id: string;
+  nome: string;
+  /** Ano do primeiro lançamento oficial com esse nome. */
+  estreia: number;
+  /** UF no Nacional; país no Internacional. */
+  origem: string;
+  formacao: Formacao;
+}
+
+export type Coluna = "estreia" | "origem" | "formacao" | "parecidos";
+export type EstadoPista = "exato" | "proximo" | "incorreto" | "quente" | "morno" | "frio";
+
+/** Resultado de um campo ao comparar o Palpite com o Artista secreto. */
+export interface Pista {
+  coluna: Coluna;
+  estado: EstadoPista;
+  valor: string;
+  /** Só na Estreia: "depois" = o secreto estreou depois do palpite (↑); "antes" = antes (↓). */
+  seta?: "depois" | "antes";
+}

@@ -1,0 +1,74 @@
+nome: Lady Gaga
+revisado: true
+revisar: []
+estreia: 2006
+origem: US
+formacao: solo
+cor: '#28212b'
+parecidos:
+- rihanna
+- beyonce
+- dua-lipa
+- maroon-5
+- ed-sheeran
+fontes:
+  musicbrainz: 650e7db6-b795-4eb5-a702-5ea2fc46c848
+  deezer: 75491
+faixas:
+- titulo: Die With A Smile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/99/b0/1e99b094-e7f1-fec1-d500-0991dcb59da4/mzaf_18284251449791584449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/12/80/08128053-d7df-489d-bfde-be6f45f075be/26UMGIM57129.rgb.jpg/600x600bb.jpg
+- titulo: Abracadabra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/ab/a2/fbaba252-9d07-cb79-6691-cf709025d983/mzaf_16102172141284581899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/12/80/08128053-d7df-489d-bfde-be6f45f075be/26UMGIM57129.rgb.jpg/600x600bb.jpg
+- titulo: Shallow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/cc/ed/0ccced59-6e6f-f0a0-0c9a-d20bfd475052/mzaf_26600833784075363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b1/9f/ef/b19fef51-79de-a940-e8ab-9e4e07b04d96/18UMGIM53752.rgb.jpg/600x600bb.jpg
+- titulo: Always Remember Us This Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/b8/f3/e4b8f37d-91b4-ca6f-d903-604bb3ada165/mzaf_17531851350070402784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b1/9f/ef/b19fef51-79de-a940-e8ab-9e4e07b04d96/18UMGIM53752.rgb.jpg/600x600bb.jpg
+- titulo: Judas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/24/e8/8124e8e7-de27-653a-c480-9f9716d64c7d/mzaf_17545522228483478691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/93/89/56938950-da09-e3fe-6696-6aea0820e39e/11UMGIM12476.rgb.jpg/600x600bb.jpg
+- titulo: Alejandro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/57/a5/e657a55f-f098-bc2a-e44b-cc2957d882f6/mzaf_7908821600095310510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/600x600bb.jpg
+- titulo: Paparazzi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/ee/71/45ee713a-2622-cbc2-64c0-7462a1f66b93/mzaf_8957498022842499667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bd/93/69/bd9369ff-9ed1-d395-5595-3c653273f475/00602527159386.rgb.jpg/600x600bb.jpg
+- titulo: Bad Romance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/03/95/3903956c-6b40-b709-a65b-d99f928478ac/mzaf_3550423689496302548.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4a/f1/23/4af123aa-c30e-db5d-c095-1c140fd37550/09UMGIM39393.rgb.jpg/600x600bb.jpg
+- titulo: Telephone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/1b/cc/f01bccb8-947e-f156-5545-e37a2688b26d/mzaf_17143113665317901063.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/600x600bb.jpg
+- titulo: Bloody Mary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/d8/26/bed826da-2347-7f60-c3f9-27399fb99a13/mzaf_9909339202905107609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/93/89/56938950-da09-e3fe-6696-6aea0820e39e/11UMGIM12476.rgb.jpg/600x600bb.jpg
+- titulo: The Dead Dance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1f/c3/fe1fc300-b49f-19f9-fd4d-82d5fdcd5bbd/mzaf_11224227969533282270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/6c/b2/056cb283-3f22-a807-44d5-72c144ecf7d6/25UM1IM35276.rgb.jpg/600x600bb.jpg
+- titulo: Million Reasons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/0a/0d/460a0d2d-4552-3c3e-35da-4e0263764bd3/mzaf_580843918842170099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/79/a9/c779a941-7961-7dfa-99b8-0a99ebbfd1b8/16UMGIM68302.rgb.jpg/600x600bb.jpg
+- titulo: Applause
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/d7/e9/e1d7e9de-ba38-9ed8-a336-429b078c1517/mzaf_10486153033645638575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/33/64/0c336478-aaa9-95dc-d373-f6fb8510b170/13UAAIM69752.rgb.jpg/600x600bb.jpg
+- titulo: Vanish Into You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/2e/00/fb2e0051-4b52-495c-c312-9ad26e985df2/mzaf_17608169123493227147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/43/8b/c5438b81-75e8-3a0a-05ee-4f29ae0b9bb3/25UMGIM07433.rgb.jpg/600x600bb.jpg
+- titulo: Rain On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/63/c4/5263c44d-04c6-a6b8-dbe2-3cebdb7f4445/mzaf_16942108133093318443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/4d/f9/5d4df96a-e95e-2fe9-404a-5d570513762d/20UMGIM15390.rgb.jpg/600x600bb.jpg
+- titulo: RUNWAY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/42/b8/f542b86f-4f75-c4df-c445-787402cefffb/mzaf_9812221921991254898.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/7d/f5/407df595-1203-41db-9e84-9d303b5d43ca/26UMGIM41541.rgb.jpg/600x600bb.jpg
+- titulo: Garden Of Eden
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/1f/5f/ed1f5f8e-80bd-3713-c095-fa4a8c455f95/mzaf_786322956581769458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/43/8b/c5438b81-75e8-3a0a-05ee-4f29ae0b9bb3/25UMGIM07433.rgb.jpg/600x600bb.jpg
+- titulo: LoveGame
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/50/fc/4850fcaf-f485-8a0f-59d1-02e90dbf7017/mzaf_913340218591723157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a6/68/28/a66828c0-3fe3-5419-374d-ad98739f3166/08UMGIM13954.rgb.jpg/600x600bb.jpg
+- titulo: Hold My Hand
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/bc/3f/41bc3f0d-2570-7efc-d8c2-893b860dbfff/mzaf_15746704449626026617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bf/63/f7/bf63f79c-2b0d-92bc-9b4a-4c454b473fdf/22UMGIM46440.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,69 @@
+nome: Rihanna
+revisado: true
+revisar: []
+estreia: 2005
+origem: BB
+formacao: solo
+cor: '#609a9e'
+parecidos:
+- beyonce
+- lady-gaga
+- ariana-grande
+fontes:
+  musicbrainz: 73e5e69d-3554-40d8-8516-00cb38737a1c
+  deezer: 564
+faixas:
+- titulo: Umbrella
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/22/7b452241-882c-409b-3a9b-23306b14286a/mzaf_8588243939716013218.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg
+- titulo: Love On The Brain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/d3/3e/09d33e17-2511-26cd-66df-929eb5b7b61e/mzaf_7759943791600950757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/da/90/9cda90c9-df1a-078b-319c-bdf2801e8d1f/16UMGIM03373.rgb.jpg/600x600bb.jpg
+- titulo: This Is What You Came For
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/b2/a0/22b2a00e-9734-1c46-855c-09470c9edc14/mzaf_14283555684840743291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/59/57/a6/5957a66e-fb10-4065-5739-7c54236339e4/886445857290.jpg/600x600bb.jpg
+- titulo: Don't Stop The Music
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/34/b8/9734b88b-438b-18cb-232f-b19b46ed6666/mzaf_8719043511928056454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a3/f4/0f/a3f40f3b-edc8-a457-20b2-6954f3172ff3/08UMGIM08538.rgb.jpg/600x600bb.jpg
+- titulo: We Found Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/29/22/e1292247-bea6-939e-7464-658b9fb92aac/mzaf_9099819119343711746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/61/43/5e614337-97cb-08a6-7c83-599d2603bf35/11UMGIM38934.rgb.jpg/600x600bb.jpg
+- titulo: Only Girl (In The World)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/a3/fb/83a3fbf9-d1fe-348d-77ee-b1a4c610493f/mzaf_7562798833695597913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/25/c8/2925c817-58a0-6d68-8fa8-0242b6c53c44/10UMGIM29109.rgb.jpg/600x600bb.jpg
+- titulo: Diamonds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/6a/f3/206af306-c50e-6246-5d37-7fdf72eea77a/mzaf_15984864802690379945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/24/4f/99/244f99bf-4417-421e-0ee6-934b02ff4b1b/16UMGIM59235.rgb.jpg/600x600bb.jpg
+- titulo: Where Have You Been (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/72/89/c57289d3-52b5-4d54-c849-fb45254693c8/mzaf_4117001700276232725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ae/46/51/ae465169-b0a4-3c10-42a0-63e4448d1508/16UMGIM59230.rgb.jpg/600x600bb.jpg
+- titulo: Stay
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/d7/9d/cdd79dd0-9b20-13d4-5e8d-4fc00dff3572/mzaf_11421533311210214903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/24/4f/99/244f99bf-4417-421e-0ee6-934b02ff4b1b/16UMGIM59235.rgb.jpg/600x600bb.jpg
+- titulo: Disturbia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/10/48/a510486f-6ae2-63be-86cb-25e1be8125b2/mzaf_16451062589614299862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg
+- titulo: Kiss It Better
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/69/d3/5b69d385-79dd-2fe6-5998-4700297d6625/mzaf_13526520324281644522.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/da/90/9cda90c9-df1a-078b-319c-bdf2801e8d1f/16UMGIM03373.rgb.jpg/600x600bb.jpg
+- titulo: S&M
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/98/2e/a3982e56-97c5-dac5-e840-d0085909b3a7/mzaf_11927229513423682515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/8c/06/1c8c06c4-56e0-c89a-6936-3b4871e05917/11UMGIM10184.rgb.jpg/600x600bb.jpg
+- titulo: Work
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/de/8e/b8de8e33-7ff1-9138-1d39-e3896f2cbeea/mzaf_8152061522966058173.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9c/da/90/9cda90c9-df1a-078b-319c-bdf2801e8d1f/16UMGIM03373.rgb.jpg/600x600bb.jpg
+- titulo: Rehab
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/26/9a/b9269ac5-8c9a-4686-7903-40897737e028/mzaf_11024078486761399051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg
+- titulo: Take A Bow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/bf/83/b5bf8325-b040-7f45-5cdc-2e7e4ac0cd87/mzaf_218598789686031577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg
+- titulo: Needed Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/4e/d4/6b4ed474-e1fa-ebce-9a59-d20385338946/mzaf_3455983135013706621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/27/57/132757ba-42e6-9584-7390-ca694292a20e/16UMGIM03372.rgb.jpg/600x600bb.jpg
+- titulo: Hate That I Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/d7/27/efd72781-97ab-2886-f3e1-7bbb42aecb73/mzaf_5259283354282093543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/c0/81/2bc081c8-25f0-ba43-d451-587a54613778/16UMGIM59202.rgb.jpg/600x600bb.jpg
+- titulo: Rude Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/ff/ac/b8ffac6c-70ba-89f5-82a7-e6fff5e74365/mzaf_9626824163114105568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/02/59/bf/0259bf62-eb75-e984-c935-2ac09a2eec12/10UMGIM00728.rgb.jpg/600x600bb.jpg

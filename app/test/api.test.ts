@@ -1,0 +1,121 @@
+import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
+import { onRequestGet as getDia } from "../functions/api/dia";
+import { onRequestPost as postPalpite } from "../functions/api/palpite";
+import type { Env } from "../functions/env";
+import { criarAmbiente, semear } from "./ambiente";
+
+let amb: Awaited<ReturnType<typeof criarAmbiente>>;
+beforeAll(async () => {
+  amb = await criarAmbiente();
+  await semear(amb.db, "2026-12-02");
+  await semear(amb.db, "2026-12-03");
+});
+afterAll(() => amb.fechar());
+afterEach(() => vi.useRealTimers());
+
+/** Relógio do jogo: um instante em UTC. */
+const as = (iso: string) => vi.useFakeTimers({ toFake: ["Date"], now: new Date(iso) });
+
+type Ctx = Parameters<PagesFunction<Env>>[0];
+const chamar = (fn: PagesFunction<Env>, request: Request) => fn({ request, env: amb.env } as unknown as Ctx) as Promise<Response>;
+
+function cliente() {
+  let cookie = "";
+  const guardar = (r: Response) => {
+    const set = r.headers.get("set-cookie");
+    if (set) cookie = set.split(";")[0]!;
+    return r;
+  };
+  return {
+    get cookie() { return cookie; },
+    dia: async (modo = "nacional") =>
+      guardar(await chamar(getDia, new Request(`https://whosing.test/api/dia?modo=${modo}`, { headers: { cookie } }))),
+    palpite: async (corpo: object) =>
+      guardar(await chamar(postPalpite, new Request("https://whosing.test/api/palpite", {
+        method: "POST", headers: { cookie, "content-type": "application/json" }, body: JSON.stringify(corpo),
+      }))),
+  };
+}
+
+describe("GET /api/dia", () => {
+  it("cria uma sessão anônima e devolve os 3 Desafios de hoje, cada um com só a 1ª faixa", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    const r = await c.dia();
+    expect(r.status).toBe(200);
+    expect(r.headers.get("set-cookie")).toMatch(/^sessao=[\w-]{20,}; .*HttpOnly.*/);
+    expect(r.headers.get("set-cookie")).toMatch(/Secure/);
+    expect(r.headers.get("set-cookie")).toMatch(/SameSite=Lax/);
+    const corpo = await r.json() as { data: string; desafios: { status: string; faixas: unknown[] }[] };
+    expect(corpo.data).toBe("2026-12-03");
+    expect(corpo.desafios.map((d) => [d.status, d.faixas.length])).toEqual([["jogando", 1], ["jogando", 1], ["jogando", 1]]);
+  });
+
+  it("recusa Modo inválido", async () => {
+    expect((await cliente().dia("rock")).status).toBe(400);
+  });
+});
+
+describe("POST /api/palpite", () => {
+  it("palpite errado vira linha de Pistas (com Parecidos do banco), libera a próxima faixa e fica salvo na sessão", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    await c.dia();
+    const r = await c.palpite({ modo: "nacional", desafio: 1, artista: "titas" });
+    expect(r.status).toBe(200);
+    const d = await r.json() as { faixas: unknown[]; tentativas: { pistas: { estado: string }[] }[] };
+    expect(d.faixas).toHaveLength(2);
+    expect(d.tentativas[0]!.pistas.map((p) => p.estado)).toEqual(["proximo", "incorreto", "exato", "quente"]);
+
+    const dia = await (await c.dia()).json() as { desafios: { tentativas: unknown[] }[] };
+    expect(dia.desafios[0]!.tentativas).toHaveLength(1);
+  });
+
+  it("um desafio inteiro: 7 pulos e o acerto; nada do secreto sai antes da revelação", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    const respostas: string[] = [];
+    for (let i = 0; i < 7; i++) {
+      const r = await c.palpite({ modo: "nacional", desafio: 1, pular: true });
+      expect(r.status).toBe(200);
+      respostas.push(await r.text());
+    }
+    for (const texto of respostas) {
+      for (const segredo of ["Legião", "1985", "Música secreta", "capa.exemplo", "#c0ffee"]) expect(texto).not.toContain(segredo);
+    }
+    const fim = await (await c.palpite({ modo: "nacional", desafio: 1, artista: "legiao-urbana" })).json() as {
+      status: string; revelacao: { artista: { nome: string } };
+    };
+    expect(fim.status).toBe("venceu");
+    expect(fim.revelacao.artista.nome).toBe("Legião Urbana");
+  });
+
+  it("recusa palpite repetido, artista fora do Modo, desafio inexistente e jogada após o fim", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    await c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" });
+    expect((await c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" })).status).toBe(409);
+    expect((await c.palpite({ modo: "nacional", desafio: 2, artista: "queen" })).status).toBe(400);
+    expect((await c.palpite({ modo: "nacional", desafio: 4, pular: true })).status).toBe(400);
+    expect((await c.palpite({ modo: "internacional", desafio: 1, pular: true })).status).toBe(404);
+    await c.palpite({ modo: "nacional", desafio: 2, artista: "titas" });
+    expect((await c.palpite({ modo: "nacional", desafio: 2, pular: true })).status).toBe(409);
+  });
+});
+
+describe("virada do dia", () => {
+  it("partida começada antes da meia-noite continua no dia dela; não dá para começar outra desse dia", async () => {
+    as("2026-12-03T02:50:00Z"); // 23:50 de 02/12 em Brasília
+    const c = cliente();
+    await c.palpite({ modo: "nacional", desafio: 1, pular: true });
+
+    as("2026-12-03T03:10:00Z"); // 00:10 de 03/12
+    const r = await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 1, pular: true });
+    expect(r.status).toBe(200);
+    expect((await r.json() as { tentativas: unknown[] }).tentativas).toHaveLength(2);
+
+    expect((await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 2, pular: true })).status).toBe(409);
+    expect((await c.palpite({ data: "2026-12-04", modo: "nacional", desafio: 1, pular: true })).status).toBe(400);
+    expect((await (await c.dia()).json() as { data: string }).data).toBe("2026-12-03");
+  });
+});

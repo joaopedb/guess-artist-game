@@ -1,0 +1,10 @@
+# Configuração do Cloudflare Pages. Em desenvolvimento tudo roda local (D1 em .wrangler/).
+name = "whosing"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "whosing"
+database_id = "local-dev" # trocar pelo ID real na fase 9 (lançamento)
+migrations_dir = "migrations"

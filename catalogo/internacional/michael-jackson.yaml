@@ -1,0 +1,72 @@
+nome: Michael Jackson
+revisado: true
+revisar: []
+estreia: 1972
+origem: US
+formacao: solo
+cor: '#3f2628'
+parecidos: []
+fontes:
+  musicbrainz: f27ec8db-af05-4f36-916e-3d57f91ecf5e
+  deezer: 259
+faixas:
+- titulo: Billie Jean
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/cc/15/1bcc156d-bffe-7987-0c73-e0f339549fcd/mzaf_12904974792433162697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3d/9d/38/3d9d3811-71f0-3a0e-1ada-3004e56ff852/827969428726.jpg/600x600bb.jpg
+- titulo: Beat It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/cd/46/88cd46bd-dba7-1dc2-a63b-e8c111ac4fc3/mzaf_4042555053237612653.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg
+- titulo: Thriller
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/8c/cb/588ccb9a-ab79-4a38-43b5-d4c24ea42859/mzaf_2083607504726567992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg
+- titulo: Smooth Criminal (Remastered Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/43/98/88439876-5bcd-9eaa-49e5-cddbc4e2e44d/mzaf_5800607107638806256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/c6/c9/67c6c9b0-e879-7e4d-fcda-dc52f758ec43/888880457066.jpg/600x600bb.jpg
+- titulo: Human Nature
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/4c/2a/ba4c2a0a-18ff-1350-4ec6-c4e75e053600/mzaf_9049310839196982005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg
+- titulo: Don't Stop 'Til You Get Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/8b/f4/028bf436-7279-0dd0-4b10-adbf2275ab80/mzaf_7743925534490811276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/a3/0cfea324-57c1-d530-5248-9bb591bbd7bf/074643574525.jpg/600x600bb.jpg
+- titulo: Chicago
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/11/8f/23118fbe-d3de-63e7-71e5-0f2b8024b85c/mzaf_427303662240716556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/15/cc/8315ccdd-5a8d-8344-fa15-72e4cb64145e/886444533171.jpg/600x600bb.jpg
+- titulo: They Don't Care About Us (Remastered Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/d8/3c/7bd83c67-daf5-1588-5ab7-a1a322bfa78a/mzaf_7553543206297870119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/8d/b1/c58db1f1-0249-7a52-b58c-6f4eb145b06a/884977149166.jpg/600x600bb.jpg
+- titulo: Bad (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/f9/43/30f94399-c427-c5ee-e3d2-125a4c0175f4/mzaf_8436053573765616411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/5f/28/d55f28f4-610c-ee81-dc16-a01cda46bbc4/886443546264.jpg/600x600bb.jpg
+- titulo: You Are Not Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/aa/91/aaaa914d-161a-3cb8-ba9d-c4d30c3d7f89/mzaf_12685500688377800961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/8d/b1/c58db1f1-0249-7a52-b58c-6f4eb145b06a/884977149166.jpg/600x600bb.jpg
+- titulo: Heaven Can Wait
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/b5/27/d6b527e2-3ae7-a519-f73e-ee8ae9ba37b2/mzaf_13061719184787976623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a5/5c/1a/mzi.kkfgskoz.jpg/600x600bb.jpg
+- titulo: Heal the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b8/2a/afb82ab9-4d03-b411-28e0-e1147a63d7f3/mzaf_9153062902493431263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/68/f9/cf68f9d4-e395-9ced-3e50-8cf7f1f9d3e0/884977307832.jpg/600x600bb.jpg
+- titulo: Remember the Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/20/8c/04208c8c-d0c6-8c68-e8a5-a8b68a7f84bf/mzaf_4848794313180257737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/68/f9/cf68f9d4-e395-9ced-3e50-8cf7f1f9d3e0/884977307832.jpg/600x600bb.jpg
+- titulo: Love Never Felt So Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/6b/43/b96b4370-a28e-83e7-b18d-98af457dd43d/mzaf_1958918681291604697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/15/cc/8315ccdd-5a8d-8344-fa15-72e4cb64145e/886444533171.jpg/600x600bb.jpg
+- titulo: The Way You Make Me Feel (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/2c/ac/852cac8a-03b6-16f6-80f3-d6a6dabe5526/mzaf_4219499635052100711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0b/fb/b5/0bfbb592-e2ce-065a-a098-09f55cee22db/dj.iziroksp.jpg/600x600bb.jpg
+- titulo: Rock with You (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/c3/12/bac31216-bfc5-68dd-1f86-955777ba5c77/mzaf_5177525496066876810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/a3/0cfea324-57c1-d530-5248-9bb591bbd7bf/074643574525.jpg/600x600bb.jpg
+- titulo: Man in the Mirror (Remastered Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/a7/47/16a74768-fb69-222f-df93-71712a8a92bb/mzaf_16043816600232794671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0b/fb/b5/0bfbb592-e2ce-065a-a098-09f55cee22db/dj.iziroksp.jpg/600x600bb.jpg
+- titulo: Black or White
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/e4/5a/7be45aee-69a0-c6d3-102c-6658ab463b22/mzaf_5458873194560250720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/68/f9/cf68f9d4-e395-9ced-3e50-8cf7f1f9d3e0/884977307832.jpg/600x600bb.jpg
+- titulo: Wanna Be Startin' Somethin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/9a/e4/819ae4ff-12b7-35c4-6fca-2923fb16852c/mzaf_10788836398273150393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/4f/fd/324ffda2-9e51-8f6a-0c2d-c6fd2b41ac55/074643811224.jpg/600x600bb.jpg
+- titulo: Dirty Diana (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/23/21/5f232152-e6b4-c6e6-d4a1-2c7bbf58ec51/mzaf_16376436957965864463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0b/fb/b5/0bfbb592-e2ce-065a-a098-09f55cee22db/dj.iziroksp.jpg/600x600bb.jpg

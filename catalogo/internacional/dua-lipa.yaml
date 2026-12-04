@@ -1,0 +1,71 @@
+nome: Dua Lipa
+revisado: true
+revisar: []
+estreia: 2015
+origem: GB
+formacao: solo
+cor: '#390709'
+parecidos:
+- lady-gaga
+- ed-sheeran
+fontes:
+  musicbrainz: 6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f
+  deezer: 8706544
+faixas:
+- titulo: Training Season
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/8a/6d/0e8a6dbd-feb2-0e55-149e-72b08d48d950/mzaf_15766175317704968405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/c1/57/0ec1575f-5153-ac4b-d578-c5fa3a90bfe1/5021732511676.jpg/600x600bb.jpg
+- titulo: New Rules
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/19/d9/6e19d9ca-1321-1eea-e797-51d7ab5b56c2/mzaf_5898999508314966855.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/54/2d/c1542d45-c6c2-12ca-7308-6eacd762c562/190295807870.jpg/600x600bb.jpg
+- titulo: 'Go Easy (from GTAVI: The Album)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/e6/65/b2e6650d-f69b-4516-b001-971260f588a1/mzaf_5174736518170331568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/600x600bb.jpg
+- titulo: Levitating
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/dc/4d/59dc4dda-93ff-8f1c-c536-f005f6ea6af5/mzaf_3066686759813252385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg
+- titulo: Break My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/60/7d/a9607d7a-60c1-cd9b-ecac-6824416c6b8e/mzaf_7676775499730930191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/cd/d4/25cdd423-4a23-1913-04ed-921a58cccb7d/190295000639.jpg/600x600bb.jpg
+- titulo: Love Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/bb/b9/f6bbb9fa-b879-4354-b11f-f785e4bb69d2/mzaf_18323733844470528436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg
+- titulo: Don't Start Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/3d/34/243d3413-a0fc-b229-f54a-1715ebd3a9ca/mzaf_11578996572221800393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/41/ee/66/41ee66fa-f8dd-7e82-155a-3a1b360dc562/190295322175.jpg/600x600bb.jpg
+- titulo: Scared to Be Lonely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/b7/8b/84b78b3a-bb87-88d2-c36f-0a43e0fafeef/mzaf_13871132869080298962.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/0f/b9/d5/0fb9d5b1-f43d-b0b1-bb68-ca8b4ba5c6b8/886446436005.jpg/600x600bb.jpg
+- titulo: Be the One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/17/84/9817849f-0330-f3dc-c4f0-470a651776fa/mzaf_4538652990273307718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/54/2d/c1542d45-c6c2-12ca-7308-6eacd762c562/190295807870.jpg/600x600bb.jpg
+- titulo: Dance The Night (From Barbie The Album)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/9f/56/9d9f566f-abf6-5f10-bcdb-09e14dcace42/mzaf_10277018989080903908.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/54/97/c05497aa-c19f-bf4f-de29-71edf30fbefb/075679688767.jpg/600x600bb.jpg
+- titulo: Houdini
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/da/b5/2cdab5c6-04a8-5231-c697-00101e876479/mzaf_5586859405346659517.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/af/ea/ddafeab5-797a-5b6f-7735-f96c537b45e0/5054197894091.jpg/600x600bb.jpg
+- titulo: Illusion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/04/d9/2504d908-2a6a-64df-be8d-c6916ff0b763/mzaf_11647511398423168038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/e8/1c/ede81c4b-593d-913a-cfe4-3b12496f67e5/5021732254870.jpg/600x600bb.jpg
+- titulo: Sweetest Pie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/00/68/5500680e-9a4b-d089-3575-a743b200d3e0/mzaf_765082947658524743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ac/a8/ef/aca8efd2-10be-0930-4605-c2c3e6f21552/850039440304.jpg/600x600bb.jpg
+- titulo: Blow Your Mind (Mwah)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/79/fb/e579fb12-4a18-27d6-e788-f8471fa1f0ce/mzaf_2325220747945175128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/e1/9c/f7/e19cf7b9-7ea2-9b69-a1fb-7dd575ec59e5/190295917708.jpg/600x600bb.jpg
+- titulo: These Walls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/dd/d3/37ddd359-fcca-93d8-82e7-aee34cb2e235/mzaf_503192228886033776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/c1/57/0ec1575f-5153-ac4b-d578-c5fa3a90bfe1/5021732511676.jpg/600x600bb.jpg
+- titulo: Kiss and Make Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/fb/0207fb2d-82b0-de3c-3ff7-693b5be10c74/mzaf_12128320187362754916.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/94/fc/6d/94fc6d23-7257-8fe3-fa19-fdcc22e90856/190295559472.jpg/600x600bb.jpg
+- titulo: UN DIA (ONE DAY)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d5/2b/40d52beb-0340-3cdd-87e2-381dc7d395ce/mzaf_15479019833935841785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/93/50/c793507d-c4df-4c05-80bb-3a02d9f95113/20UMGIM38540.rgb.jpg/600x600bb.jpg
+- titulo: Hallucinate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/d0/03/a6d00338-e931-3051-1f20-401bc02a6c26/mzaf_17950841898190837535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/11/d6/6c11d681-aa3a-d59e-4c2e-f77e181026ab/190295092665.jpg/600x600bb.jpg
+- titulo: End Of An Era
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/66/bc/d966bc23-c69e-024c-5660-f1c698553faa/mzaf_15504292121299820703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/e8/1c/ede81c4b-593d-913a-cfe4-3b12496f67e5/5021732254870.jpg/600x600bb.jpg

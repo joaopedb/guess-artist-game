@@ -1,0 +1,75 @@
+nome: Taylor Swift
+revisado: true
+revisar: []
+estreia: 2006
+origem: US
+formacao: solo
+cor: '#80032f'
+parecidos:
+- sabrina-carpenter
+- ed-sheeran
+- dua-lipa
+fontes:
+  musicbrainz: 20244d07-534f-4eff-b4d4-930878889970
+  deezer: 12246
+faixas:
+- titulo: The Fate of Ophelia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/a1/e4/4ba1e412-7882-7c93-b7d5-99db9f001dcc/mzaf_7320860636202995227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/600x600bb.jpg
+- titulo: Cruel Summer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/af/81/44af8168-9609-1b85-5048-ada08dceacf3/mzaf_1341699644335558812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg
+- titulo: Patient Zero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/e7/50/dbe750f6-2ca3-d653-06cc-d610343c8ccf/mzaf_2287096821380446766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/600x600bb.jpg
+- titulo: Opalite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/c2/a7/6fc2a706-8afb-8af0-1cf6-d03ee789e0a0/mzaf_8872870595003858492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/8f/a9/588fa9a2-7cc5-f02c-9ce6-c986e0dc1c15/25UM1IM19577.rgb.jpg/600x600bb.jpg
+- titulo: Blank Space
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/fb/ae/86fbae33-25de-15c0-7c2a-ddff0184015d/mzaf_702089464259026596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/35/6c/8e356cc2-0be4-b83b-d29e-b578623df2ac/23UM1IM34052.rgb.jpg/600x600bb.jpg
+- titulo: I Knew It, I Knew You (From "Toy Story 5")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/76/42/737642e6-c478-bed7-f11f-efee96072450/mzaf_5163950318414409594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/35/6c/34356cb4-bd0b-3bac-b118-1a6d7264dc64/26UMGIM69942.rgb.jpg/600x600bb.jpg
+- titulo: Anti-Hero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/d0/d4/26d0d467-254d-1f63-2422-067463b5a362/mzaf_3728111332541259783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/85/b9/a685b9f8-dad3-2ed7-58b2-ab7f64304505/23UMGIM58157.rgb.jpg/600x600bb.jpg
+- titulo: Look What You Made Me Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/95/26/709526b7-f949-7635-754c-7c3f5f2e7de8/mzaf_14773928985794110537.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/64/85/77648585-afe7-7036-c506-88dcd8f344b8/00843930034963.rgb.jpg/600x600bb.jpg
+- titulo: Style
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/72/b8/8572b86b-bd43-cc6d-7c04-3f5b163dadbd/mzaf_16034194193844734410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/57/5f/fe575f85-b843-e190-b043-2605d5f6ec59/14UMGIM34830.rgb.jpg/600x600bb.jpg
+- titulo: cardigan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/e7/4e/dde74e07-38b9-eae8-3457-e70325e561fd/mzaf_9927054631891495931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/80/dc/b580dca0-349d-036b-e09b-bd849f6affd8/20UMGIM64216.rgb.jpg/600x600bb.jpg
+- titulo: Don’t Blame Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/7f/e3/897fe3af-e50c-5056-76c8-94d944406980/mzaf_5316514300927719419.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e6/06/ebe606da-e00f-82d3-47f3-b79904eed541/17UM1IM24651.rgb.jpg/600x600bb.jpg
+- titulo: Wildest Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/ac/59/36ac591f-d9cf-d84f-36ca-0c505fea67be/mzaf_10003533563651108361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ed/30/f4/ed30f477-eb14-00f9-1769-47bd822a03d6/21UM1IM17048.rgb.jpg/600x600bb.jpg
+- titulo: '...Ready For It?'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/4c/66/ec4c6665-6fdd-e31f-984d-60ab919e865b/mzaf_11118961438428757175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e6/06/ebe606da-e00f-82d3-47f3-b79904eed541/17UM1IM24651.rgb.jpg/600x600bb.jpg
+- titulo: Daylight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/10/f6/9d10f6cc-8fa8-8ea1-1323-edabdcdeadae/mzaf_15969938021558823306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg
+- titulo: Lover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/db/47/e0db47b0-7f70-0631-0414-cd4777d2fb3e/mzaf_6362891154838442638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/3d/ab/493dab54-f920-9043-6181-80993b8116c9/19UMGIM53909.rgb.jpg/600x600bb.jpg
+- titulo: Love Story
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/56/96/6d569608-914f-1d41-7796-6a679d258468/mzaf_14908337953300182278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/5b/4f/9a5b4f88-ef7e-093c-48bd-ce3fb72fa7dc/09UMGIM38836.rgb.jpg/600x600bb.jpg
+- titulo: Babylon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/e9/78/b9e97897-bdec-c02c-9f51-d968752ec25e/mzaf_11048189585806059246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/dd/fd/a0ddfd72-ee9e-f046-6466-a5dbefc696fa/26UM1IM21436.rgb.jpg/600x600bb.jpg
+- titulo: Elizabeth Taylor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/69/d6/d369d634-1e1c-4f87-3891-5c0109bfb2de/mzaf_15635160825036306172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/a3/c7/f1a3c711-ff60-caee-2314-37c0dd3f7616/26UM1IM21436.rgb.jpg/600x600bb.jpg
+- titulo: I Knew You Were Trouble (Taylor's Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/b9/ca/e5b9cac2-50d9-cb06-3a9d-e31419f9e59d/mzaf_1801164314787982667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/38/9b/15389bf4-8074-06c3-11ee-655b5453af68/21UM1IM25046.rgb.jpg/600x600bb.jpg
+- titulo: Fortnight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/dd/8c/81dd8cab-d9ef-2f39-3d7b-69ad2c9510eb/mzaf_3608641701483306759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/45/fd/a845fd82-d5c1-bffe-806a-ed0700b1c589/24UMGIM29563.rgb.jpg/600x600bb.jpg

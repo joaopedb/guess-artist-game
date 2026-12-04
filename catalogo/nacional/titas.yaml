@@ -1,0 +1,79 @@
+nome: Titãs
+revisado: true
+revisar: []
+estreia: 1984
+origem: SP
+formacao: banda
+cor: '#372934'
+parecidos:
+- barao-vermelho
+- os-paralamas-do-sucesso
+- capital-inicial
+- engenheiros-do-hawaii
+- legiao-urbana
+- skank
+- jota-quest
+fontes:
+  musicbrainz: c1a669b9-30f4-4171-a2a9-a15d9461ca04
+  deezer: 17005
+faixas:
+- titulo: Epitáfio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/71/ad/9871ad16-d752-dba5-3cea-71b8c8951b53/mzaf_3834544525320830269.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/23/23/dd232396-4f77-3822-84a7-5fd58339aa8c/mzi.zeqjfsrw.jpg/600x600bb.jpg
+- titulo: Enquanto Houver Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/88/84/308884a6-38ce-47ce-f168-73a953d66c6c/mzaf_2507924992011788567.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/02/07/5f/02075ff9-5d6c-2c3a-02ef-fa907fdae486/888880313645.jpg/600x600bb.jpg
+- titulo: É preciso saber viver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/e3/6b/69e36b10-c8f2-de46-505b-b68ea7e93eee/mzaf_8738911372263434783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b9/a5/d1/b9a5d1d3-1565-36fb-3b18-615e2eab8b2e/825646594757.jpg/600x600bb.jpg
+- titulo: Sonífera ilha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/07/99/2b0799de-3920-94bd-84ae-3b9315236511/mzaf_2196370254015572339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/cb/16/e5cb1663-39b4-2aa2-df0f-2e1037c38d71/825646924424.jpg/600x600bb.jpg
+- titulo: Homem primata
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/71/df/8171df86-07a5-0d32-80bf-3625bdab8f6d/mzaf_4315983272289564476.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/92/67/ba/9267ba29-3742-f1ff-7223-e90da6c7940f/825646582488.jpg/600x600bb.jpg
+- titulo: Isso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/91/ae/d791aee7-27bb-07a6-6b8e-84d64f538128/mzaf_17823102918207643333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/23/23/dd232396-4f77-3822-84a7-5fd58339aa8c/mzi.zeqjfsrw.jpg/600x600bb.jpg
+- titulo: Flores
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/83/d9/a883d9a6-af25-2478-8631-389036587fbb/mzaf_9592849885477278450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/85/1f/b6851f21-d6c3-38e6-3f8e-6f7df8ba3ac5/022925704269.jpg/600x600bb.jpg
+- titulo: Domingo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/78/71/82787155-a96c-40dc-a786-b7482e0e0eac/mzaf_10400168837692224323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/92/1c/53921cba-44c2-2f37-5448-eaea0d8d7781/706301711767.jpg/600x600bb.jpg
+- titulo: Bichos escrotos (Vinheta)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/4d/53/1d4d5389-36b4-e5de-9ef9-38fe3b14e3b2/mzaf_14262563669448129539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/8b/23/f1/8b23f112-5da0-95c2-e718-291fa1089135/825646319619.jpg/600x600bb.jpg
+- titulo: A Melhor Banda de Todos os Tempos da Última Semana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/74/a2/9174a2bb-f519-6d6d-37bb-75b9a727dcd9/mzaf_15115437076966485193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/23/23/dd232396-4f77-3822-84a7-5fd58339aa8c/mzi.zeqjfsrw.jpg/600x600bb.jpg
+- titulo: Televisão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/f8/dc/b1f8dca0-6cec-3875-2b52-769354683204/mzaf_15454627892303940455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/59/77/70597708-a7e9-bdb0-9f55-73e069f1a74c/090317296869.jpg/600x600bb.jpg
+- titulo: Marvin (Microfonado)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/67/01/21670118-0141-6478-61f1-e640efdb3910/mzaf_13295410623696453591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/7e/ee/837eee6b-c95f-9a2c-f3fc-29f3db764053/198588388914.jpg/600x600bb.jpg
+- titulo: Não vou me adaptar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/6f/a9/746fa94c-1de5-0ce0-2429-705c7d52a405/mzaf_4026990587306398535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/59/77/70597708-a7e9-bdb0-9f55-73e069f1a74c/090317296869.jpg/600x600bb.jpg
+- titulo: Gostava tanto de você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/56/85/6556855d-ebc9-55b8-98f3-69669bcd1f40/mzaf_17966505467336376008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/be/60/57/be6057e6-e119-1916-d210-39a815d49f71/825646014699.jpg/600x600bb.jpg
+- titulo: Insensível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/e6/8d/86e68d82-18d9-7e73-99fc-d553b8621e45/mzaf_17013725895677041152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b9/a5/d1/b9a5d1d3-1565-36fb-3b18-615e2eab8b2e/825646594757.jpg/600x600bb.jpg
+- titulo: O Mundo é Bão, Sebastião
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/00/a9/8b00a980-ed54-20e6-0e35-2da2a6344e07/mzaf_7865529357105338020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/23/23/dd232396-4f77-3822-84a7-5fd58339aa8c/mzi.zeqjfsrw.jpg/600x600bb.jpg
+- titulo: Por que eu sei que é amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/33/9b/09/339b09ac-861c-4494-0840-c08922de121d/mzaf_1780930232974394216.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5a/3c/e6/5a3ce604-3333-6cbd-6599-37799b70ae99/4050538662573.jpg/600x600bb.jpg
+- titulo: Polícia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/dc/cf/f2dccf16-caab-be18-d56d-ba200d513cf1/mzaf_16762392357322031738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/55/4a/18/mzi.knvkeynj.jpg/600x600bb.jpg
+- titulo: Aa uu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/9b/1f/709b1f98-3d5e-1a4e-fd85-663514e3edad/mzaf_15245986346592667937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/92/67/ba/9267ba29-3742-f1ff-7223-e90da6c7940f/825646582488.jpg/600x600bb.jpg
+- titulo: Vossa Excelência
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/dc/42/c4dc4252-8343-e147-f3e6-bdfb73063121/mzaf_12960328205837519173.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/9e/c8/eb/9ec8eb97-06c7-f234-f3be-80080356990a/886443259447.jpg/600x600bb.jpg

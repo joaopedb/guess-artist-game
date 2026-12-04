@@ -1,0 +1,69 @@
+nome: Arctic Monkeys
+revisado: true
+revisar: []
+estreia: 2004
+origem: GB
+formacao: banda
+cor: '#252c2d'
+parecidos: []
+fontes:
+  musicbrainz: ada7a83c-e3e1-40f1-93f9-3e73dbc9298a
+  deezer: 1182
+faixas:
+- titulo: Do I Wanna Know?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: I Wanna Be Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/0c/df/8b0cdfe6-f619-1ab0-366a-73be84c04dec/mzaf_14055369509528206797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: '505'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/69/9b/e5699b1f-19bb-1e1b-ccd7-f8e5113edd5a/mzaf_11259426210084492241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/46/84/1f468438-c8ff-6c7c-d790-7d9ad31a55b6/dj.ofwxjvjm.jpg/600x600bb.jpg
+- titulo: R U Mine?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/fd/27/fcfd2723-dc17-039b-cffa-17a41bca595a/mzaf_15495936821441564222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ed/a7/a1eda740-f49a-fd6e-9fb1-d38f49f606cf/887828049066.png/600x600bb.jpg
+- titulo: Why'd You Only Call Me When You're High?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/56/1f/93561f10-2fe1-c5e7-ae70-02fcdf98b671/mzaf_14080748142817680547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ed/a7/a1eda740-f49a-fd6e-9fb1-d38f49f606cf/887828049066.png/600x600bb.jpg
+- titulo: Fluorescent Adolescent
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/18/64/9e186459-e108-2d30-ac48-90212e0caed8/mzaf_4975078054369120830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/8c/e0/3b8ce0aa-7927-13de-c538-0b660cbf7ad1/mzi.jtwwbexy.tif/600x600bb.jpg
+- titulo: No. 1 Party Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/32/b4/ea32b4ce-8211-8e63-024e-cf18c42e2eda/mzaf_15252909301723072031.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Snap Out Of It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/f7/57/8bf757a5-26c6-a66e-fdfe-7ca271e09646/mzaf_2399808092218944871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Arabella
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/2c/64/f42c647f-a3b8-424f-e599-9160ac4231f8/mzaf_6009683166111527253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Knee Socks
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/85/51/e0855198-d284-738d-98f1-3699ab97c0a7/mzaf_8363209069003571680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: I Bet You Look Good On The Dancefloor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1e/04/fe1e0418-bb71-7d68-d54b-1cb7a65eb89b/mzaf_17247549451194532748.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/9b/96/cf9b9637-f619-eceb-5382-e9b4d44e74fb/dj.npwkgmai.jpg/600x600bb.jpg
+- titulo: Crying Lightning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/80/79/8780790f-fc51-a13e-417d-ce1f449e5542/mzaf_5971917429981500357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/07/92/4a0792a5-03c9-10d8-a60c-94fa8bb6508a/mzi.nlrajrgr.jpg/600x600bb.jpg
+- titulo: When The Sun Goes Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/35/db/1935db5c-408e-cc9a-5469-59d4d7670c5c/mzaf_13726081216120397927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/8d/0b/6b/dj.vbphmcid.jpg/600x600bb.jpg
+- titulo: One For The Road
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/18/f7/a018f738-6882-74ab-d985-65190d39fe7b/mzaf_14184526855571769887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Fireside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/39/4a/48394aaf-216c-a760-b5fd-31a5a56a7975/mzaf_6127933094081028655.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Mardy Bum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ca/2b/8eca2b46-f92d-0d30-9958-655aa7cc06a1/mzaf_13574770153578890892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/cf/9b/96/cf9b9637-f619-eceb-5382-e9b4d44e74fb/dj.npwkgmai.jpg/600x600bb.jpg
+- titulo: Brianstorm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/0b/23/840b2326-20a6-8acb-3fae-48213916db48/mzaf_5697333615897323044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/46/84/1f468438-c8ff-6c7c-d790-7d9ad31a55b6/dj.ofwxjvjm.jpg/600x600bb.jpg
+- titulo: I Want It All
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/b5/85/ffb585dd-6914-f89d-d846-37dbd86739da/mzaf_4640195351415956621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/600x600bb.jpg
+- titulo: Stop The World I Wanna Get Off With You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/8a/52/b28a52fd-2225-e6d4-8a2b-cf5ee9ac6657/mzaf_6263888565053506937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3a/b9/2e/3ab92ee4-6ae7-b233-2dac-5d27e8d4ac57/ams_whydyouonlycall.jpg/600x600bb.jpg

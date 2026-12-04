@@ -1,0 +1,145 @@
+"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,buscar,atualizar-parecidos,lista-inicial}."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import random
+import sys
+from dataclasses import asdict
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+from . import d1
+from .catalogo import MODOS, ler_yaml, montar, slug
+from .rede import distancias
+from .sorteio import Desafio, faixas_do_desafio, sortear
+from .validar import validar
+
+CATALOGO = d1.RAIZ / "catalogo"
+GEOGRAFIA = d1.RAIZ / "app" / "shared" / "geografia.json"
+
+
+def carregar_validado():
+    entradas = ler_yaml(CATALOGO)
+    erros = validar(entradas, json.loads(GEOGRAFIA.read_text(encoding="utf-8")))
+    if erros:
+        print("\n".join(erros), file=sys.stderr)
+        sys.exit(f"{len(erros)} erro(s) no catálogo.")
+    return [montar(m, i, dados) for m, i, dados in entradas]  # type: ignore[arg-type]
+
+
+def cmd_validar(_: argparse.Namespace) -> None:
+    artistas = carregar_validado()
+    for modo in MODOS:
+        do_modo = [a for a in artistas if a.modo == modo]
+        provisorios = sum(a.provisorio for a in do_modo)
+        print(f"{modo}: {len(do_modo)} palpitáveis, {sum(a.sorteavel for a in do_modo)} sorteáveis"
+              + (f" ({provisorios} provisórios)" if provisorios else ""))
+    print("Catálogo válido.")
+
+
+def cmd_publicar(_: argparse.Namespace) -> None:
+    artistas = carregar_validado()
+    d1.aplicar_migracoes()
+    t = d1.texto
+    linhas = ["DELETE FROM distancias;", "DELETE FROM artistas;"]
+    for a in artistas:
+        linhas.append(f"INSERT INTO artistas VALUES ({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)});")
+    for modo in MODOS:
+        rede = distancias({a.id: list(a.parecidos) for a in artistas if a.modo == modo})
+        for (origem, destino), passos in sorted(rede.items()):
+            linhas.append(f"INSERT INTO distancias VALUES ({t(modo)}, {t(origem)}, {t(destino)}, {passos});")
+    d1.executar_sql("\n".join(linhas))
+    escrever_listas(artistas)
+    print(f"Publicados {len(artistas)} artistas e a Rede de semelhança no D1 local.")
+
+
+def escrever_listas(artistas) -> None:
+    """Lista do autocomplete (só nome + ID), servida como arquivo estático pelo site."""
+    pasta = d1.APP / "public" / "artistas"
+    pasta.mkdir(parents=True, exist_ok=True)
+    for modo in MODOS:
+        lista = sorted(({"id": a.id, "nome": a.nome} for a in artistas if a.modo == modo), key=lambda a: a["nome"])
+        (pasta / f"{modo}.json").write_text(json.dumps(lista, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def cmd_sortear(args: argparse.Namespace) -> None:
+    artistas = {(a.modo, a.id): a for a in carregar_validado()}
+    inicio = date.fromisoformat(args.inicio) if args.inicio else datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    rng = random.Random(args.semente)
+    t = d1.texto
+    linhas = []
+    for modo in MODOS:
+        historico = [Desafio(r["data"], r["numero"], r["artista_id"], r["ciclo"])
+                     for r in d1.consultar(f"SELECT data, numero, artista_id, ciclo FROM desafios WHERE modo = {t(modo)} ORDER BY data, numero")]
+        sorteaveis = [a.id for (m, _), a in artistas.items() if m == modo and a.sorteavel]
+        novos = sortear(sorteaveis, historico, inicio, args.dias, rng)
+        for d in novos:
+            faixas = json.dumps([asdict(f) for f in faixas_do_desafio(artistas[(modo, d.artista_id)].faixas)], ensure_ascii=False)
+            cor = artistas[(modo, d.artista_id)].cor
+            linhas.append(f"INSERT INTO desafios (data, modo, numero, artista_id, ciclo, faixas, cor) VALUES "
+                          f"({t(d.data)}, {t(modo)}, {d.numero}, {t(d.artista_id)}, {d.ciclo}, {t(faixas)}, {t(cor)});")
+        print(f"{modo}: {len(novos) // 3} dia(s) sorteado(s).")
+    if linhas:
+        d1.executar_sql("\n".join(linhas))
+
+
+def cmd_buscar(args: argparse.Namespace) -> None:
+    from .coletar import coletar, escrever
+    geografia = json.loads(GEOGRAFIA.read_text(encoding="utf-8"))
+    pasta = CATALOGO / args.modo
+    for nome in args.nomes:
+        arquivo = pasta / f"{slug(nome)}.yaml"
+        if arquivo.exists() and not args.substituir:
+            print(f"{arquivo.name}: já existe (use --substituir)")
+            continue
+        catalogo = {a.stem for a in pasta.glob("*.yaml")}
+        try:
+            dados = coletar(nome, args.modo, geografia, catalogo)
+        except Exception as e:  # um artista com problema não derruba o lote
+            print(f"{arquivo.name}: FALHOU ({e}); rode de novo depois")
+            continue
+        escrever(arquivo, dados)
+        print(f"{arquivo.name}: {len(dados['faixas'])} faixas, {len(dados['revisar'])} item(ns) a revisar")
+
+
+def cmd_atualizar_parecidos(args: argparse.Namespace) -> None:
+    from .coletar import atualizar_parecidos
+    for modo in [args.modo] if args.modo else MODOS:
+        print(f"{modo}: {atualizar_parecidos(CATALOGO / modo)} arquivo(s) atualizado(s)")
+
+
+def cmd_lista_inicial(args: argparse.Namespace) -> None:
+    from .coletar import lista_inicial
+    print("\n".join(lista_inicial(args.modo, args.limite)))
+
+
+def main() -> None:
+    p = argparse.ArgumentParser(prog="python -m whosing_curadoria")
+    sub = p.add_subparsers(required=True)
+    sub.add_parser("validar", help="confere o catálogo").set_defaults(func=cmd_validar)
+    sub.add_parser("publicar", help="publica catálogo e Rede de semelhança no D1 local").set_defaults(func=cmd_publicar)
+    s = sub.add_parser("sortear", help="sorteia os Desafios dos próximos dias no D1 local")
+    s.add_argument("--dias", type=int, default=30)
+    s.add_argument("--inicio", help="AAAA-MM-DD (padrão: hoje em Brasília)")
+    s.add_argument("--semente", type=int, help="só para testes reproduzíveis")
+    s.set_defaults(func=cmd_sortear)
+    b = sub.add_parser("buscar", help="gera rascunhos de YAML a partir de MusicBrainz, Deezer e iTunes")
+    b.add_argument("modo", choices=MODOS)
+    b.add_argument("nomes", nargs="+")
+    b.add_argument("--substituir", action="store_true", help="sobrescreve um YAML existente")
+    b.set_defaults(func=cmd_buscar)
+    a = sub.add_parser("atualizar-parecidos", help="refaz os Parecidos com o catálogo atual")
+    a.add_argument("modo", nargs="?", choices=MODOS)
+    a.set_defaults(func=cmd_atualizar_parecidos)
+    li = sub.add_parser("lista-inicial", help="nomes dos rankings do Deezer para começar o catálogo")
+    li.add_argument("modo", choices=MODOS)
+    li.add_argument("--limite", type=int, default=100)
+    li.set_defaults(func=cmd_lista_inicial)
+    args = p.parse_args()
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()

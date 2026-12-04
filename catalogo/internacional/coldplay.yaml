@@ -1,0 +1,76 @@
+nome: Coldplay
+revisado: true
+revisar: []
+estreia: 1998
+origem: GB
+formacao: banda
+cor: '#c7700d'
+parecidos:
+- ed-sheeran
+- maroon-5
+- imagine-dragons
+- dua-lipa
+fontes:
+  musicbrainz: cc197bad-dc9c-440d-a5b5-d52ba2e14234
+  deezer: 892
+faixas:
+- titulo: Yellow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/f3/1a/66f31a76-a6ed-cb4c-f353-23310a7ae9a8/mzaf_10593596652344378873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg
+- titulo: Viva La Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/30/8e/a3308eed-d8b7-e0b3-f09d-5e1b0f4d660a/mzaf_8517946447501075134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/aa/85/52aa851f-15b7-6322-f91f-df84b15b7b19/190295978044.jpg/600x600bb.jpg
+- titulo: The Scientist
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a1/55/a0a1551d-a63e-d41e-4dda-763fd3662f02/mzaf_11563341196545674667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/45/37/af/4537afff-4f4b-d43f-c05d-fedd879c747c/dj.fefhxxym.jpg/600x600bb.jpg
+- titulo: Something Just Like This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/de/d5/53ded520-24a9-5f3c-e2fd-7e8bd42c0d4b/mzaf_5846498425266222648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/0a/43/f90a43c2-fae6-02ba-2505-563c6d3879c9/190295771454.jpg/600x600bb.jpg
+- titulo: Clocks
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/9b/17/d29b173f-546a-606b-378f-8f3c333e81f1/mzaf_3952108508633208951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/b4/2a/b9b42ad1-1e25-5096-da43-497a247e69a3/190295978051.jpg/600x600bb.jpg
+- titulo: Paradise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/3e/62/aa3e6293-da9a-bba2-15da-0acf90282a5f/mzaf_9828018370517979528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/41/1c/fa411c37-7a65-8a3e-71c9-4b566c49617c/5099967983858_1562x1562_300dpi.jpg/600x600bb.jpg
+- titulo: Hymn for the Weekend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/ea/e5/88eae5a0-e6b7-f7bf-c764-3264fa64041f/mzaf_7367784822013036863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/0a/6d/c80a6df9-e55a-fb83-0311-f4776984ac67/mzm.lasidxkv.jpg/600x600bb.jpg
+- titulo: Fix You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/42/e3/e542e340-a45c-695e-e0b8-6155e222ebc0/mzaf_14955746616030397665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/82/48/0c8248a8-4a5b-d30d-8056-f32d650d2fc9/190295978068.jpg/600x600bb.jpg
+- titulo: My Universe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/9a/20/ac9a20f7-0065-92f0-7fbe-c136bc5ddcf4/mzaf_10985566651421931051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/60/00/df600071-c5c7-24e7-e4d7-1a6b71fa44e7/190296529818.jpg/600x600bb.jpg
+- titulo: In My Place
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/fe/e8/6ffee8f5-1b0e-f221-ad8a-7c4b21302dfa/mzaf_4072163964954194385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/56/47/e856478e-cee8-f49d-db83-fb3f0d5c5448/724355112651.jpg/600x600bb.jpg
+- titulo: Adventure of a Lifetime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/df/83/e8df830f-e6b4-e1df-863e-7c7a9b56b642/mzaf_4564048335141026337.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/0a/6d/c80a6df9-e55a-fb83-0311-f4776984ac67/mzm.lasidxkv.jpg/600x600bb.jpg
+- titulo: Speed of Sound
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/86/15/678615a0-c023-e4ff-8b62-6f9c6f9f765a/mzaf_14402848459315908531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a0/57/fc/a057fc6a-f75b-0dcc-8bd7-236941db5d5d/724387262454.jpg/600x600bb.jpg
+- titulo: Trouble
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/e9/92/25e9922c-1808-4198-4c94-ff8a58475dd9/mzaf_16674087831264377666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg
+- titulo: Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/31/d3/b631d3e0-db35-7d24-6adb-71cbf264ddbd/mzaf_8630578792645750897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/60/90/ad/6090adc3-8863-861d-afcc-23c55c6fe5da/dj.vmtulfyu.jpg/600x600bb.jpg
+- titulo: Charlie Brown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/d0/84/12d08418-0718-56f4-cd03-3ad36463947a/mzaf_1779112745123229801.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fa/41/1c/fa411c37-7a65-8a3e-71c9-4b566c49617c/5099967983858_1562x1562_300dpi.jpg/600x600bb.jpg
+- titulo: A Sky Full of Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ab/c2/45abc2f4-cbb5-9680-cd26-c495e0ef3598/mzaf_10302341888163327958.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/9c/66/fa9c6633-551b-9bd5-1cc4-13c71dd56aa9/825646169092.jpg/600x600bb.jpg
+- titulo: The Hardest Part
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/0b/f4/bd0bf426-d1bc-48c5-507b-7b974116d31d/mzaf_15076394679861486944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0c/82/48/0c8248a8-4a5b-d30d-8056-f32d650d2fc9/190295978068.jpg/600x600bb.jpg
+- titulo: Every Teardrop Is a Waterfall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/75/64/027564b1-be48-c3d0-33ac-3fda2f3b7a65/mzaf_1349488044338672023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/db/bd/c8/dbbdc8e3-f286-bfe0-544b-1e91984f3eef/5099908794956_1417x1417_300dpi.jpg/600x600bb.jpg
+- titulo: Don't Panic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/1b/e2/0b1be29c-df3f-38e5-3dfd-9609d71319fd/mzaf_5477629674077666453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/600x600bb.jpg
+- titulo: Higher Power
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/98/9f/ab989fad-aa1b-06b6-a35a-47c9195fb425/mzaf_9522994336672865496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/da/68/4cda687a-bce3-4dcf-3df0-6e1fedae0e3b/190296697883.jpg/600x600bb.jpg

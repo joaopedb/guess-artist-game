@@ -1,0 +1,19 @@
+[project]
+name = "whosing-curadoria"
+version = "0.0.0"
+description = "Curadoria do catálogo e sorteio dos desafios do WhoSing"
+requires-python = ">=3.12"
+dependencies = ["pyyaml>=6", "pillow>=10"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["whosing_curadoria"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

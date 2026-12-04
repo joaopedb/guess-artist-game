@@ -1,0 +1,58 @@
+nome: Jorge & Mateus
+revisado: true
+revisar: []
+estreia: 2010
+origem: GO
+formacao: dupla
+cor: '#594b48'
+parecidos:
+- henrique-juliano
+- gusttavo-lima
+- maiara-maraisa
+- marilia-mendonca
+fontes:
+  musicbrainz: 311e7141-051a-40bc-bce5-7998b6c869ee
+  deezer: 3881631
+faixas:
+- titulo: Xonei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/93/64/4793648d-c5a4-0e02-8126-ff411db81c58/mzaf_14310232449647195656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/f3/bd/ccf3bdf5-e1dd-a8d4-83c0-211d3eaf1528/196872349641.jpg/600x600bb.jpg
+- titulo: Sol Nos Olhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/b9/db/69b9db2b-74a4-b158-d53e-a8cc377c81c5/mzaf_12325985358301539586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/7b/16/717b16cd-86be-d570-129b-90a3e868ef34/196873734446.jpg/600x600bb.jpg
+- titulo: Primavera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/f3/4e/60f34ebb-47a8-0e32-2fcb-12d5a1d5a63f/mzaf_8270955939402732293.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/98/a0/1b98a0f2-a9b9-c591-6ea1-acb26bd80f62/196874875773.jpg/600x600bb.jpg
+- titulo: Gaivota
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/cc/02/d6cc02cf-496a-c8e2-95bb-b113a8c33d5a/mzaf_2016813641179791054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/f7/3f/29f73fca-2a88-0bc4-adb8-9a6a3c6f692b/ticket.cfalkray.jpg/600x600bb.jpg
+- titulo: Molhando o Volante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/9a/fe/299afeb6-3392-52cf-bd3d-b9bd7f3b1209/mzaf_12031915917737625839.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/c0/ba/8cc0ba34-0422-b493-445f-ff393703bbe5/7891430624576.jpg/600x600bb.jpg
+- titulo: Logo Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/2f/37/8e2f3723-3a35-0ed3-aafc-94360243393b/mzaf_12862909250863695972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8f/01/e6/8f01e621-e2e8-0398-395c-27b933e93c56/7891430330521.jpg/600x600bb.jpg
+- titulo: Geleira do tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/3b/8d/4a3b8dbc-dd24-f49c-e8ec-de850a3e0f21/mzaf_480035938378304532.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/55/9b/ba559b4b-aaaf-7add-4e7a-329901bccf3e/192641839061_Cover.jpg/600x600bb.jpg
+- titulo: Os Anjos Cantam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/ad/e1/deade1a1-31ba-d893-d7e3-d59e16c9d243/mzaf_16231907813812620619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/b1/13/deb1133a-2388-c753-a5ad-4d4659cef9f9/7891430378028.jpg/600x600bb.jpg
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Troca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/f4/d6/adf4d6e7-de28-9f71-6c08-69bfa7d59af8/mzaf_17771536417407644227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/e1/b3/67e1b31e-7ce9-653c-74a2-c5b6883824ac/7891430540173.jpg/600x600bb.jpg
+- titulo: Nocaute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/1b/af/b31bafcd-6d76-c21a-230f-f36d17290bbf/mzaf_16516262564545832030.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/b1/13/deb1133a-2388-c753-a5ad-4d4659cef9f9/7891430378028.jpg/600x600bb.jpg
+- titulo: Amo Noite E Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/47/53/c4475363-1fc4-fe0d-4998-a1bfb41ded42/mzaf_5640987992992010739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/0e/c8/3f0ec8ff-317f-86eb-37a8-1c3b8bffdba6/10UMGIM26382.rgb.jpg/600x600bb.jpg
+- titulo: Calma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/91/80/be9180b9-cfe4-aaad-22b6-10acffb3bacf/mzaf_6613429401737935187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/71/61/41/71614128-b6a8-28ec-dce3-ae5c9b6979cf/7891430013172.jpg/600x600bb.jpg
+- titulo: Paradigmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/8a/12/178a12bb-0218-1b65-5889-c37124b4cc85/mzaf_16011525880620851424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/60/92/a46092b9-677c-fb4f-75bc-01700dd7ca02/7891430538576.jpg/600x600bb.jpg

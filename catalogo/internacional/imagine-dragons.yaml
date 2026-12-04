@@ -1,0 +1,75 @@
+nome: Imagine Dragons
+revisado: true
+revisar: []
+estreia: 2009
+origem: US
+formacao: banda
+cor: '#1a1b2b'
+parecidos:
+- coldplay
+- ed-sheeran
+- maroon-5
+fontes:
+  musicbrainz: 012151a8-0f9a-44c9-997f-ebd68b5389f9
+  deezer: 416239
+faixas:
+- titulo: Demons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/e7/d1/6fe7d154-e085-3707-6346-4d9463be12de/mzaf_36787912245082336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/1a/fa/c11afaa1-26fc-9829-a6cf-9d1dd228ec06/12UMGIM46901.rgb.jpg/600x600bb.jpg
+- titulo: Bad Liar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/65/30/916530e1-5150-a2bb-56d1-5ebf41cf103e/mzaf_11674568934919540408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/99/b0/ae99b033-76aa-580c-f6b0-2d374e89763d/18UMGIM65849.rgb.jpg/600x600bb.jpg
+- titulo: Natural
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/67/68/d76768cb-3f68-a6f6-6ca5-ecad99332bdc/mzaf_6905444897920875158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/99/b0/ae99b033-76aa-580c-f6b0-2d374e89763d/18UMGIM65849.rgb.jpg/600x600bb.jpg
+- titulo: Birds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/4b/5a/804b5a78-e3e1-8265-a173-1f7bd4e27940/mzaf_10588949038764750287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3f/80/a8/3f80a8ef-5409-42ac-c126-c7354698c7fc/18UMGIM65849.rgb.jpg/600x600bb.jpg
+- titulo: Whatever It Takes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/9f/69/cd9f6979-271e-60d7-8b64-2e1039ad3093/mzaf_11482633419661299974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg
+- titulo: Enemy (from the series Arcane League of Legends)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/1e/c4/881ec4c9-5c55-2796-c06c-99034e4ee21f/mzaf_6991313184662423805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/d8/fc/5dd8fc36-85ad-e7c9-8288-e7d12d332934/21UM1IM39402.rgb.jpg/600x600bb.jpg
+- titulo: Bones
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0f/5f/360f5f1f-ef75-2a95-6a3d-8c57d4f39fc8/mzaf_17577034629718020372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/600x600bb.jpg
+- titulo: It's Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/d5/58/66d558f4-57b5-913b-2a4c-a82f9607711f/mzaf_17325045318893391430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/1a/fa/c11afaa1-26fc-9829-a6cf-9d1dd228ec06/12UMGIM46901.rgb.jpg/600x600bb.jpg
+- titulo: Wrecked
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/8b/6c/598b6c1b-bffb-ac51-b874-a1423e9dc783/mzaf_9721509482651445912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/600x600bb.jpg
+- titulo: On Top Of The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/75/98/9e7598cd-0f6c-b8a9-93cb-17fa48bdd1ab/mzaf_17690821923742552820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/47/fd/f147fd03-d70a-1449-3fa4-1b1d544efdb2/12UMGIM46901.rgb.jpg/600x600bb.jpg
+- titulo: Sharks
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/46/2a/fe462a67-c454-b59c-41b0-4211be3e44de/mzaf_3734666400078197911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2d/54/70/2d5470e7-ab60-f062-7ac8-e950e9726cba/22UMGIM37171.rgb.jpg/600x600bb.jpg
+- titulo: Follow You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/b5/fc/c7b5fc68-ded0-d50c-d25d-f7a299e3598b/mzaf_15898481186576452404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/fe/b7/4ffeb7fd-e789-4faf-db3d-8145e19775fd/21UMGIM17772.rgb.jpg/600x600bb.jpg
+- titulo: Next To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/ea/77/9cea776e-8618-e58d-8f24-23915582494f/mzaf_8090979462345066312.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg
+- titulo: Sucker for Pain (with Logic, Ty Dolla $ign & X Ambassadors)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/5b/3b/f75b3b87-dffa-7401-7cf2-7e599d232ae7/mzaf_3446054766661894606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/7b/3a/ea7b3a69-b589-603a-037c-b161f328afb1/075679910462.jpg/600x600bb.jpg
+- titulo: Warriors
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/72/d8/bb72d87f-c6e5-b2c2-c2da-f09b1329a9d0/mzaf_14405083140077388552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/a8/b0/b3a8b05f-7dfe-f557-6147-57e74dfdbebe/15UMGIM53209.rgb.jpg/600x600bb.jpg
+- titulo: Born To Be Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/5d/13/cc5d139e-9615-ee3b-0442-e7054b4d546d/mzaf_5974366410696635994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/14/c6/7514c685-209f-baff-888a-9cecd34992f6/886447165485.jpg/600x600bb.jpg
+- titulo: Radioactive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/84/70/0d847025-9a7e-b7c0-f68c-275cb6ec4823/mzaf_428103983649322895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c1/9d/f1/c19df16e-8cfe-84f9-3401-47b6a9085e99/23UMGIM84011.rgb.jpg/600x600bb.jpg
+- titulo: Walking The Wire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/4f/a5/f74fa5c3-f30c-e46d-c3ac-3b753f6e5cb2/mzaf_4148579853936611124.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg
+- titulo: Thunder / Young Dumb & Broke (Medley)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/99/ef/ba99efd8-789c-14a6-2260-48b80dc635ea/mzaf_11388906707616090609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/c0/23/b4c0236c-0eb0-0ea8-85fe-ab8cc8b08041/00602567341468.rgb.jpg/600x600bb.jpg
+- titulo: Believer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/be/7b/3fbe7bab-772a-74b4-aff1-dde886777041/mzaf_1432381717249619694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/38/1a/46/381a4625-ac30-5e10-a25a-28d4e4629ec8/00602557741261.rgb.jpg/600x600bb.jpg
