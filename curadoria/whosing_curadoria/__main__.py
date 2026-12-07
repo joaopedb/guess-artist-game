@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import sys
 from dataclasses import asdict
@@ -53,7 +54,7 @@ def cmd_publicar(_: argparse.Namespace) -> None:
             linhas.append(f"INSERT INTO distancias VALUES ({t(modo)}, {t(origem)}, {t(destino)}, {passos});")
     d1.executar_sql("\n".join(linhas))
     escrever_listas(artistas)
-    print(f"Publicados {len(artistas)} artistas e a Rede de semelhança no D1 local.")
+    print(f"Publicados {len(artistas)} artistas e a Rede de semelhança no D1 {'remoto' if os.environ.get('WHOSING_D1') == 'remoto' else 'local'}.")
 
 
 def escrever_listas(artistas) -> None:
