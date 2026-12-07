@@ -1,6 +1,7 @@
 import { MusicNotesIcon } from "@phosphor-icons/react";
 import type { EstadoDesafio } from "../../shared/api";
 import type { Modo } from "../../shared/tipos";
+import { COLUNAS, rotuloDaColuna } from "../logica/colunas";
 import s from "./Grid.module.css";
 import { Pista } from "./Pista";
 
@@ -21,11 +22,9 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
     <div className={s.grid}>
       <div className={s.cabecalho} aria-hidden>
         <span>Artista</span>
-        <span>Estreia</span>
-        <span>{modo === "nacional" ? "Estado" : "País"}</span>
-        <span>Formação</span>
-        <span>Gênero</span>
-        <span>Parecidos</span>
+        {COLUNAS.map((c) => (
+          <span key={c}>{rotuloDaColuna(c, modo)}</span>
+        ))}
       </div>
       {linhas.map((l, i) => {
         const nova = novaLinha && i === linhas.length - 1;

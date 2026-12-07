@@ -54,29 +54,42 @@ export async function buscarResumos(db: D1Database, data: string, modo: Modo): P
   return new Map(results.map((l) => [l.numero, { jogaram: l.jogaram, acertaram: l.acertaram, somaTentativas: l.soma_tentativas }]));
 }
 
-/** Salva a partida e, se ela acabou de terminar, soma no Resumo do Desafio, numa transação só. */
-export async function salvarPartida(db: D1Database, sessao: string, data: string, modo: Modo, numero: number, p: Partida, terminouAgora = false) {
-  const comandos = [salvar(db, sessao, data, modo, numero, p)];
+/** Salva a partida e, se ela acabou de terminar, soma no Resumo do Desafio, numa transação só.
+ *  Concorrência otimista: só grava se a partida no banco ainda é a `anterior` (null = ainda não existia).
+ *  Devolve false quando outra jogada chegou antes; nesse caso nada muda, nem o Resumo. */
+export async function salvarPartida(
+  db: D1Database, sessao: string, data: string, modo: Modo, numero: number,
+  anterior: Partida | null, p: Partida, terminouAgora = false,
+): Promise<boolean> {
+  const agora = new Date().toISOString();
+  const tentativas = JSON.stringify(p.tentativas);
+  const gravar = anterior
+    ? db
+        .prepare(
+          `UPDATE partidas SET status = ?, tentativas = ?, atualizada = ?
+           WHERE sessao = ? AND data = ? AND modo = ? AND numero = ? AND status = 'jogando' AND json_array_length(tentativas) = ?`,
+        )
+        .bind(p.status, tentativas, agora, sessao, data, modo, numero, anterior.tentativas.length)
+    : db
+        .prepare(
+          `INSERT INTO partidas (sessao, data, modo, numero, status, tentativas, atualizada) VALUES (?, ?, ?, ?, ?, ?, ?)
+           ON CONFLICT (sessao, data, modo, numero) DO NOTHING`,
+        )
+        .bind(sessao, data, modo, numero, p.status, tentativas, agora);
+  const comandos = [gravar];
   if (terminouAgora) {
     const venceu = p.status === "venceu";
+    // changes() = linhas alteradas pelo comando anterior do lote: só soma se a partida foi mesmo gravada.
     comandos.push(
       db
         .prepare(
-          `INSERT INTO resumos (data, modo, numero, jogaram, acertaram, soma_tentativas) VALUES (?, ?, ?, 1, ?, ?)
+          `INSERT INTO resumos (data, modo, numero, jogaram, acertaram, soma_tentativas) SELECT ?, ?, ?, 1, ?, ? WHERE changes() = 1
            ON CONFLICT (data, modo, numero) DO UPDATE SET jogaram = jogaram + 1, acertaram = acertaram + excluded.acertaram,
              soma_tentativas = soma_tentativas + excluded.soma_tentativas`,
         )
         .bind(data, modo, numero, venceu ? 1 : 0, venceu ? p.tentativas.length : 0),
     );
   }
-  await db.batch(comandos);
-}
-
-function salvar(db: D1Database, sessao: string, data: string, modo: Modo, numero: number, p: Partida) {
-  return db
-    .prepare(
-      `INSERT INTO partidas (sessao, data, modo, numero, status, tentativas, atualizada) VALUES (?, ?, ?, ?, ?, ?, ?)
-       ON CONFLICT (sessao, data, modo, numero) DO UPDATE SET status = excluded.status, tentativas = excluded.tentativas, atualizada = excluded.atualizada`,
-    )
-    .bind(sessao, data, modo, numero, p.status, JSON.stringify(p.tentativas), new Date().toISOString());
+  const [resultado] = await db.batch(comandos);
+  return resultado!.meta.changes === 1;
 }

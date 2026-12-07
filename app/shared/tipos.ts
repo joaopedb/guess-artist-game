@@ -1,5 +1,6 @@
 /** Nacional (artistas brasileiros, pela origem) ou Internacional (os demais). */
 export type Modo = "nacional" | "internacional";
+export const MODOS: readonly Modo[] = ["nacional", "internacional"];
 
 export type Formacao = "solo" | "dupla" | "banda";
 

@@ -3,10 +3,11 @@ import {
 } from "@phosphor-icons/react";
 import type { EstadoDesafio } from "../../shared/api";
 import type { Numeros as TNumeros } from "../../shared/numeros";
-import { TENTATIVAS, TRECHO_DURACAO_S } from "../../shared/partida";
+import { TRECHO_DURACAO_S } from "../../shared/partida";
 import type { Modo } from "../../shared/tipos";
 import type { Player } from "../hooks/usePlayer";
 import type { Estatisticas as TEstatisticas } from "../logica/estatisticas";
+import { placarTexto } from "../logica/resumo";
 import { Botao } from "./Botao";
 import s from "./Cartoes.module.css";
 import { Pista } from "./Pista";
@@ -23,7 +24,7 @@ export function Revelacao({ desafio, player, proximo, onProximo }: { desafio: Es
           <p className={s.artista}>{r.artista.nome}</p>
           <div className={`${s.resultado} ${venceu ? s.venceu : s.perdeu}`}>
             {venceu ? <ConfettiIcon weight="bold" aria-hidden /> : <SmileySadIcon weight="bold" aria-hidden />}
-            {venceu ? `Acertou em ${desafio.tentativas.length}/${TENTATIVAS}!` : "Não foi dessa vez"}
+            {venceu ? `Acertou em ${placarTexto({ status: "venceu", tentativas: desafio.tentativas.length })}!` : "Não foi dessa vez"}
           </div>
         </div>
       </div>
@@ -106,7 +107,7 @@ export function ResumoDoDia(props: {
         {props.desafios.map((d) => (
           <div key={d.numero} className={`${s.placar} ${d.status === "venceu" ? s.venceu : s.perdeu}`}>
             <span>Desafio {d.numero} · {d.revelacao?.artista.nome}</span>
-            <b>{d.status === "venceu" ? `${d.tentativas.length}/${TENTATIVAS}` : `X/${TENTATIVAS}`}</b>
+            <b>{placarTexto({ status: d.status === "venceu" ? "venceu" : "perdeu", tentativas: d.tentativas.length })}</b>
           </div>
         ))}
       </div>

@@ -11,6 +11,8 @@ from . import buscar as regras
 from . import fontes
 from .catalogo import slug
 
+TOP_MUNDIAL = 3155776842  # playlist "Top Mundial" do Deezer
+
 
 def _escolher(candidatos: list[dict], nome: str, campo: str, fonte: str, avisos: list[str]) -> dict | None:
     if not candidatos:
@@ -100,8 +102,6 @@ def lista_inicial(modo: str, limite: int) -> list[str]:
         return fontes.dz_ranking(0, limite)
     return fontes.dz_playlist_artistas(TOP_MUNDIAL)[:limite]  # brasileiros são barrados no `buscar`
 
-
-TOP_MUNDIAL = 3155776842
 
 
 def preencher_generos(pasta: Path, modo: str) -> int:

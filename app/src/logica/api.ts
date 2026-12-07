@@ -32,6 +32,7 @@ const MENSAGENS: Record<string, string> = {
   "artista-desconhecido": "Escolha um artista da lista.",
   "partida-terminada": "Esse desafio já terminou.",
   "dia-encerrado": "Esse dia já virou. Recarregue a página para jogar os desafios de hoje.",
+  "jogada-simultanea": "Essa jogada cruzou com outra. Recarregue a página para ver o desafio atualizado.",
   "sem-desafios": "Os desafios de hoje ainda não chegaram. Volte daqui a pouco.",
 };
 

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { onRequestGet } from "./saude";
 
-// Teste de fumaça da fase 0; os testes com D1 local de verdade chegam na fase 3.
+// Teste de fumaça; os testes com D1 local de verdade ficam em test/api.test.ts.
 describe("GET /api/saude", () => {
   it("responde ok quando o banco responde", async () => {
     const DB = { prepare: () => ({ first: async () => ({ ok: 1 }) }) } as unknown as D1Database;

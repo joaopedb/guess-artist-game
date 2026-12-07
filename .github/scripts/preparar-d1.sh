@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Prepara o D1 para os workflows agendados.
 # - Com WHOSING_D1=remoto (secrets da Cloudflare cadastrados): usa o banco de produção, só aplica migrações.
-# - Sem eles (modo ensaio, até a fase 9): monta um D1 local temporário com o catálogo e 37 dias sorteados,
+# - Sem eles (modo ensaio): monta um D1 local temporário com o catálogo e 37 dias sorteados,
 #   para o workflow provar que roda de ponta a ponta.
 set -euo pipefail
 cd curadoria

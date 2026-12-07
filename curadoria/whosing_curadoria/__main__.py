@@ -1,4 +1,4 @@
-"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,atualizar-parecidos,lista-inicial}."""
+"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,atualizar-parecidos,preencher-generos,lista-inicial}."""
 
 from __future__ import annotations
 
@@ -13,6 +13,7 @@ from zoneinfo import ZoneInfo
 
 from . import d1
 from .catalogo import MODOS, ler_yaml, montar, slug
+from .consistencia import removidos_em_uso, sorteaveis_publicados
 from .rede import distancias
 from .sorteio import Desafio, faixas_do_desafio, sortear
 from .validar import validar
@@ -41,10 +42,21 @@ def cmd_validar(_: argparse.Namespace) -> None:
     print("Catálogo válido.")
 
 
-def cmd_publicar(_: argparse.Namespace) -> None:
+def _hoje() -> date:
+    return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+
+
+def cmd_publicar(args: argparse.Namespace) -> None:
     artistas = carregar_validado()
     d1.aplicar_migracoes()
     t = d1.texto
+    em_uso = {(r["modo"], r["artista_id"]) for r in d1.consultar(
+        f"SELECT DISTINCT modo, artista_id FROM desafios WHERE data >= {t(_hoje().isoformat())}")}
+    sumiriam = removidos_em_uso({(a.modo, a.id) for a in artistas}, em_uso)
+    if sumiriam and not args.forcar:
+        lista = ", ".join(f"{m}/{i}" for m, i in sumiriam)
+        sys.exit(f"Esses artistas têm Desafio sorteado de hoje em diante e sairiam do D1: {lista}.\n"
+                 "Volte o YAML (ou o nome) ou use --forcar sabendo que esses Desafios somem do jogo.")
     linhas = ["DELETE FROM distancias;", "DELETE FROM artistas;"]
     for a in artistas:
         linhas.append(f"INSERT INTO artistas VALUES ({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)}, {t(a.genero)});")
@@ -68,14 +80,17 @@ def escrever_listas(artistas) -> None:
 
 def cmd_sortear(args: argparse.Namespace) -> None:
     artistas = {(a.modo, a.id): a for a in carregar_validado()}
-    inicio = date.fromisoformat(args.inicio) if args.inicio else datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    inicio = date.fromisoformat(args.inicio) if args.inicio else _hoje()
     rng = random.Random(args.semente)
     t = d1.texto
     linhas = []
     for modo in MODOS:
         historico = [Desafio(r["data"], r["numero"], r["artista_id"], r["ciclo"])
                      for r in d1.consultar(f"SELECT data, numero, artista_id, ciclo FROM desafios WHERE modo = {t(modo)} ORDER BY data, numero")]
-        sorteaveis = [a.id for (m, _), a in artistas.items() if m == modo and a.sorteavel]
+        publicados = {r["id"] for r in d1.consultar(f"SELECT id FROM artistas WHERE modo = {t(modo)}")}
+        sorteaveis, faltando = sorteaveis_publicados([a.id for (m, _), a in artistas.items() if m == modo and a.sorteavel], publicados)
+        if faltando:
+            print(f"{modo}: {len(faltando)} sorteável(is) ainda não publicado(s) ficam de fora (rode `publicar`): {', '.join(faltando)}")
         novos = sortear(sorteaveis, historico, inicio, args.dias, rng)
         for d in novos:
             faixas = json.dumps([asdict(f) for f in faixas_do_desafio(artistas[(modo, d.artista_id)].faixas)], ensure_ascii=False)
@@ -167,8 +182,10 @@ def main() -> None:
     p = argparse.ArgumentParser(prog="python -m whosing_curadoria")
     sub = p.add_subparsers(required=True)
     sub.add_parser("validar", help="confere o catálogo").set_defaults(func=cmd_validar)
-    sub.add_parser("publicar", help="publica catálogo e Rede de semelhança no D1 local").set_defaults(func=cmd_publicar)
-    s = sub.add_parser("sortear", help="sorteia os Desafios dos próximos dias no D1 local")
+    pb = sub.add_parser("publicar", help="publica catálogo e Rede de semelhança no D1 (local; remoto com WHOSING_D1=remoto)")
+    pb.add_argument("--forcar", action="store_true", help="publica mesmo tirando do D1 artistas com Desafio futuro")
+    pb.set_defaults(func=cmd_publicar)
+    s = sub.add_parser("sortear", help="sorteia os Desafios dos próximos dias no D1 (local; remoto com WHOSING_D1=remoto)")
     s.add_argument("--dias", type=int, default=30)
     s.add_argument("--inicio", help="AAAA-MM-DD (padrão: hoje em Brasília)")
     s.add_argument("--semente", type=int, help="só para testes reproduzíveis")
@@ -185,7 +202,7 @@ def main() -> None:
     g = sub.add_parser("preencher-generos", help="preenche o gênero (Deezer) dos YAML que ainda não têm")
     g.add_argument("modo", nargs="?", choices=MODOS)
     g.set_defaults(func=cmd_preencher_generos)
-    lp = sub.add_parser("limpar", help="apaga partidas antigas do D1 local (os resumos ficam)")
+    lp = sub.add_parser("limpar", help="apaga partidas antigas do D1 (local; remoto com WHOSING_D1=remoto; os resumos ficam)")
     lp.add_argument("--dias", type=int, default=90)
     lp.set_defaults(func=cmd_limpar)
     vp = sub.add_parser("verificar-previews", help="testa os previews dos próximos dias e troca os quebrados")

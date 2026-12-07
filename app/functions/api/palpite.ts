@@ -44,7 +44,8 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (!r.ok) return falha(409, r.erro);
   // aplicar() recusa jogada em partida terminada, então só chega aqui terminando quem ainda jogava: conta uma vez.
   const terminouAgora = r.partida.status !== "jogando";
-  await salvarPartida(env.DB, sessao.id, data, modo, numero, r.partida, terminouAgora);
+  const gravou = await salvarPartida(env.DB, sessao.id, data, modo, numero, existente, r.partida, terminouAgora);
+  if (!gravou) return falha(409, "jogada-simultanea");
   const resumo = terminouAgora ? (await buscarResumos(env.DB, data, modo)).get(numero) : undefined;
   return json(estadoPublico(desafio, r.partida, resumo), 200, sessao.setCookie);
 };

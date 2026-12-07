@@ -1,0 +1,94 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { ArtistaDaLista, EstadoDesafio, EstadoDia } from "../../shared/api";
+import { MODOS, type Modo } from "../../shared/tipos";
+import { buscarArtistas, buscarDia, jogar, mensagemDeErro, type Jogada } from "../logica/api";
+import { registrarDia } from "../logica/armazenamento";
+import { terminou } from "../logica/resumo";
+
+export interface Reacoes {
+  /** O Desafio acabou de terminar (vitória ou derrota). */
+  onTerminou: (desafio: EstadoDesafio) => void;
+  /** Erro ou Pular liberou um novo Trecho (índice da faixa). */
+  onTrechoLiberado: (preview: string, indice: number) => void;
+}
+
+/** Estado do dia nos dois Modos: carrega Desafios e listas de artistas, guarda o Desafio escolhido e envia as jogadas. */
+export function useDia(modo: Modo, reacoes: Reacoes) {
+  const [dias, setDias] = useState<Partial<Record<Modo, EstadoDia>>>({});
+  const [artistas, setArtistas] = useState<Partial<Record<Modo, ArtistaDaLista[]>>>({});
+  const [numero, setNumero] = useState<Record<Modo, number>>({ nacional: 1, internacional: 1 });
+  const [erroGeral, setErroGeral] = useState("");
+  const [ocupado, setOcupado] = useState(false);
+  const [mensagem, setMensagem] = useState("");
+  const [novaLinha, setNovaLinha] = useState(false);
+  // As reações mudam a cada render do App; o ref evita refazer `enviar` por causa delas.
+  const ultimas = useRef(reacoes);
+  ultimas.current = reacoes;
+
+  // Carrega os dois Modos de uma vez: o resumo do dia precisa saber se o outro já foi jogado.
+  useEffect(() => {
+    for (const m of MODOS) {
+      buscarDia(m)
+        .then((dia) => {
+          registrarDia(dia);
+          setDias((d) => ({ ...d, [m]: dia }));
+          setNumero((n) => ({ ...n, [m]: primeiroAberto(dia) }));
+        })
+        .catch((e) => setErroGeral(mensagemDeErro(e)));
+      buscarArtistas(m)
+        .then((lista) => setArtistas((a) => ({ ...a, [m]: lista })))
+        .catch(() => setErroGeral("Não deu para carregar a lista de artistas. Recarregue a página."));
+    }
+  }, []);
+
+  const dia = dias[modo];
+  const desafio = dia?.desafios.find((d) => d.numero === numero[modo]);
+  const nomes = useMemo(() => new Map((artistas[modo] ?? []).map((a) => [a.id, a.nome])), [artistas, modo]);
+
+  const limparAvisos = useCallback(() => {
+    setMensagem("");
+    setNovaLinha(false);
+  }, []);
+
+  const escolherDesafio = useCallback(
+    (n: number) => {
+      setNumero((x) => ({ ...x, [modo]: n }));
+      limparAvisos();
+    },
+    [modo, limparAvisos],
+  );
+
+  const enviar = useCallback(
+    async (jogada: Jogada) => {
+      if (!dia) return;
+      setOcupado(true);
+      setMensagem("");
+      try {
+        const atualizado = await jogar(jogada);
+        const novoDia = { ...dia, desafios: dia.desafios.map((d) => (d.numero === atualizado.numero ? atualizado : d)) };
+        setDias((d) => ({ ...d, [dia.modo]: novoDia }));
+        setNovaLinha("artista" in jogada);
+        if (terminou(atualizado)) {
+          registrarDia(novoDia);
+          ultimas.current.onTerminou(atualizado);
+        } else {
+          const n = atualizado.faixas.length;
+          setMensagem("artista" in jogada ? `Errou! Trecho ${n} liberado.` : `Pulou. Trecho ${n} liberado.`);
+          const proxima = atualizado.faixas[n - 1];
+          if (proxima) ultimas.current.onTrechoLiberado(proxima.preview, n - 1);
+        }
+      } catch (e) {
+        setMensagem(mensagemDeErro(e));
+      } finally {
+        setOcupado(false);
+      }
+    },
+    [dia],
+  );
+
+  return { dias, dia, desafio, artistas, nomes, numero, erroGeral, ocupado, mensagem, novaLinha, escolherDesafio, limparAvisos, enviar };
+}
+
+function primeiroAberto(dia: EstadoDia): number {
+  return dia.desafios.find((d) => !terminou(d))?.numero ?? 1;
+}

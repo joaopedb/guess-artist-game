@@ -136,6 +136,36 @@ describe("números da revelação", () => {
   });
 });
 
+describe("jogadas simultâneas", () => {
+  it("duas jogadas ao mesmo tempo na mesma partida: só uma vale, a outra é recusada", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    await c.dia();
+    const [r1, r2] = await Promise.all([
+      c.palpite({ modo: "nacional", desafio: 2, artista: "titas" }),
+      c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" }),
+    ]);
+    expect([r1.status, r2.status].sort()).toEqual([200, 409]);
+    const recusada = [r1, r2].find((r) => r.status === 409)!;
+    expect(((await recusada.json()) as { erro: string }).erro).toBe("jogada-simultanea");
+    const dia = (await (await c.dia()).json()) as { desafios: { tentativas: unknown[] }[] };
+    expect(dia.desafios[1]!.tentativas).toHaveLength(1);
+  });
+
+  it("a jogada final repetida ao mesmo tempo conta uma vez só no Resumo", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    await c.dia();
+    for (let i = 0; i < 7; i++) await c.palpite({ modo: "nacional", desafio: 2, pular: true });
+    const rs = await Promise.all([1, 2, 3].map(() => c.palpite({ modo: "nacional", desafio: 2, pular: true })));
+    expect(rs.filter((r) => r.status === 200)).toHaveLength(1);
+    const ok = rs.find((r) => r.status === 200)!;
+    const { revelacao } = (await ok.json()) as { revelacao: { numeros: { jogaram: number } } };
+    const depois = (await (await c.dia()).json()) as { desafios: { revelacao?: { numeros: { jogaram: number } } }[] };
+    expect(depois.desafios[1]!.revelacao!.numeros.jogaram).toBe(revelacao.numeros.jogaram);
+  });
+});
+
 describe("virada do dia", () => {
   it("partida começada antes da meia-noite continua no dia dela; não dá para começar outra desse dia", async () => {
     as("2026-12-03T02:50:00Z"); // 23:50 de 02/12 em Brasília

@@ -100,10 +100,10 @@ Objetivo: substituir o catálogo provisório por dados de verdade.
 
 Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7 e 8.
 
-- [ ] Nacional: 90 sorteáveis e 250 palpitáveis
-- [ ] Internacional: 90 sorteáveis e 250 palpitáveis
+- [x] Nacional: 90 sorteáveis e 250 palpitáveis (277 palpitáveis, 239 sorteáveis)
+- [x] Internacional: 90 sorteáveis e 250 palpitáveis (321 palpitáveis, 319 sorteáveis)
 - [x] Pista de Gênero (regra, API, grid e `preencher-generos` na curadoria)
-- [ ] Gênero revisado em todos os artistas dos dois Modos
+- [x] Gênero revisado em todos os artistas dos dois Modos
 
 **Pronto quando**: `validar` confirma os mínimos nos dois Modos.
 
@@ -119,14 +119,14 @@ Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7
 
 - [x] `validar` no CI
 - [x] GitHub Actions: sorteio dos desafios com 30 dias de antecedência
-- [x] Verificação diária dos previews dos próximos 7 dias: troca pela próxima faixa válida do top 20 e abre issue no GitHub
+- [x] Verificação diária dos previews dos próximos 7 dias: troca pela próxima faixa válida do top 20 e abre (ou comenta na) issue com rótulo `previews` no GitHub
 
 **Pronto quando**: os workflows rodam com sucesso contra o D1 local ou de teste.
 
 ## Fase 9: lançamento
 
-- [ ] Conta e projeto no Cloudflare Pages, integração com o GitHub (deploy automático e pré-visualização por branch)
-- [ ] D1 remoto, migrações e publicação do catálogo
+- [x] Conta e projeto no Cloudflare Pages (`whosing`, raiz `app/`), integração com o GitHub (deploy automático e pré-visualização por branch)
+- [x] D1 remoto, migrações e publicação do catálogo (desafios sorteados até 2027-01-12)
 - [ ] Regra de rate limiting por IP na Cloudflare
 - [ ] Domínio (`whosing.com.br` ou `whosing.app`)
 - [ ] Automações da fase 8 apontando para o D1 remoto (cadastrar os secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` no GitHub)

@@ -35,12 +35,20 @@ python3 -m venv .venv
 .venv/bin/python -m whosing_curadoria buscar nacional "Legião Urbana" # rascunho em catalogo/ (revisado: false)
 .venv/bin/python -m whosing_curadoria atualizar-parecidos             # refaz Parecidos após cada lote
 .venv/bin/python -m whosing_curadoria validar     # confere o catálogo
-.venv/bin/python -m whosing_curadoria publicar    # catálogo → D1 local
-.venv/bin/python -m whosing_curadoria sortear     # Desafios dos próximos 30 dias → D1 local
+.venv/bin/python -m whosing_curadoria publicar    # catálogo → D1 local (recusa tirar artista com Desafio futuro; --forcar)
+.venv/bin/python -m whosing_curadoria sortear     # Desafios dos próximos 30 dias → D1 local (só artistas já publicados)
 .venv/bin/python -m whosing_curadoria limpar      # apaga partidas com mais de 90 dias (resumos ficam)
 .venv/bin/python -m whosing_curadoria verificar-previews  # testa as faixas dos próximos 7 dias e troca as quebradas
 ```
 
 Formato do catálogo em [`catalogo/README.md`](catalogo/README.md).
 
-Tudo roda local: o D1 de desenvolvimento fica em `app/.wrangler/`. Nada é publicado na Cloudflare até a fase de lançamento.
+Por padrão tudo roda local: o D1 de desenvolvimento fica em `app/.wrangler/`.
+
+## Produção
+
+- Site: https://whosing.pages.dev (Cloudflare Pages, deploy automático a cada push na `main`, raiz `app/`).
+- Banco: D1 `whosing`, ID no `app/wrangler.toml`. Migrações: `cd app && npx wrangler d1 migrations apply whosing --remote`.
+- Comandos da curadoria contra produção: prefixe com `WHOSING_D1=remoto` (exige `npx wrangler login` ou o token no ambiente).
+- Depois de `publicar`, faça commit de `app/public/artistas/*.json`: são as listas do autocomplete servidas pelo site.
+- Workflows (`.github/workflows/`): sorteio semanal, verificação diária de previews e limpeza mensal. Sem os secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` eles rodam só como ensaio. Os três usam o mesmo grupo de `concurrency`, então nunca escrevem no D1 ao mesmo tempo; previews quebrados viram uma única issue com rótulo `previews`, comentada a cada dia.

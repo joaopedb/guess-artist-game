@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { TRECHO_DURACAO_S, TRECHO_INICIO_S } from "../../shared/partida";
 
 export type Tocando = { tipo: "trecho" | "inteira"; indice: number } | null;
@@ -30,11 +30,14 @@ export function usePlayer() {
       a.preload = "auto";
       a.src = url;
       setCarregando(indice);
+      const soltar = () => {
+        setCarregando(null);
+        setTocando(null);
+      };
       const falhar = () => {
         if (minha !== vez.current) return;
         setFalhas((f) => new Set(f).add(url));
-        setCarregando(null);
-        setTocando(null);
+        soltar();
       };
       a.onerror = falhar;
       a.onended = () => minha === vez.current && setTocando(null);
@@ -50,6 +53,7 @@ export function usePlayer() {
         a.play()
           .then(() => {
             if (minha !== vez.current) return;
+            setFalhas((f) => (f.has(url) ? new Set([...f].filter((u) => u !== url)) : f));
             setCarregando(null);
             setTocando({ tipo, indice });
             // Corte preciso: o timeupdate só dispara a cada ~250ms; o timer fecha o Trecho na hora.
@@ -62,7 +66,12 @@ export function usePlayer() {
               }, Math.max(0, restante));
             }
           })
-          .catch(falhar);
+          .catch((e: unknown) => {
+            // Navegador bloqueou o play() fora de um toque (comum no iOS): o áudio está bom, basta tocar o pad.
+            if (e instanceof DOMException && e.name === "NotAllowedError") {
+              if (minha === vez.current) soltar();
+            } else falhar();
+          });
       };
     },
     [parar],
@@ -70,7 +79,10 @@ export function usePlayer() {
 
   useEffect(() => () => audio.current?.pause(), []);
 
-  return { tocando, carregando, falhas, parar, tocarTrecho: (url: string, i: number) => tocar(url, i, "trecho"), tocarInteira: (url: string, i: number) => tocar(url, i, "inteira") };
+  const tocarTrecho = useCallback((url: string, i: number) => tocar(url, i, "trecho"), [tocar]);
+  const tocarInteira = useCallback((url: string, i: number) => tocar(url, i, "inteira"), [tocar]);
+  // Objeto estável entre renders: quem depende do player (useCallback, useEffect) não refaz à toa.
+  return useMemo(() => ({ tocando, carregando, falhas, parar, tocarTrecho, tocarInteira }), [tocando, carregando, falhas, parar, tocarTrecho, tocarInteira]);
 }
 
 export type Player = ReturnType<typeof usePlayer>;

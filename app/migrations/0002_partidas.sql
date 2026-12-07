@@ -7,6 +7,6 @@ CREATE TABLE partidas (
   numero      INTEGER NOT NULL,
   status      TEXT    NOT NULL CHECK (status IN ('jogando', 'venceu', 'perdeu')),
   tentativas  TEXT    NOT NULL, -- JSON: Tentativa[] de shared/partida.ts
-  atualizada  TEXT    NOT NULL, -- ISO 8601, para a limpeza de 90 dias (fase 7)
+  atualizada  TEXT    NOT NULL, -- ISO 8601, última jogada (a limpeza de 90 dias usa a coluna data)
   PRIMARY KEY (sessao, data, modo, numero)
 );

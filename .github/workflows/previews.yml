@@ -10,8 +10,13 @@ permissions:
   contents: read
   issues: write
 
+# Nunca dois workflows escrevendo no D1 ao mesmo tempo.
+concurrency:
+  group: d1-producao
+  cancel-in-progress: false
+
 env:
-  # Com os secrets da Cloudflare (fase 9), roda no banco de produção; sem eles, em modo ensaio.
+  # Com os secrets da Cloudflare, roda no banco de produção; sem eles, em modo ensaio.
   WHOSING_D1: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && 'remoto' || 'ensaio' }}
   CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
   CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -40,6 +45,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -s "$RUNNER_TEMP/relatorio.md" ]; then
-            gh issue create --repo "$GITHUB_REPOSITORY" --title "Previews quebrados em $(date -u +%F)" --body-file "$RUNNER_TEMP/relatorio.md"
+          [ -s "$RUNNER_TEMP/relatorio.md" ] || exit 0
+          # Uma issue aberta por vez: os dias seguintes viram comentários nela.
+          gh label create previews --repo "$GITHUB_REPOSITORY" --color d73a4a --force >/dev/null
+          aberta=$(gh issue list --repo "$GITHUB_REPOSITORY" --label previews --state open --json number --jq '.[0].number')
+          if [ -n "$aberta" ]; then
+            gh issue comment "$aberta" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/relatorio.md"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --label previews --title "Previews quebrados desde $(date -u +%F)" --body-file "$RUNNER_TEMP/relatorio.md"
           fi
