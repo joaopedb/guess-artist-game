@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Smiths
+revisado: true
+revisar: []
+estreia: 1983
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#39493e'
+parecidos:
+- the-cure
+- r-e-m
+- radiohead
+- tears-for-fears
+- duran-duran
+- the-cranberries
+fontes:
+  musicbrainz: 40f5d9e4-2de7-4f2d-ad41-e31a9a9fea27
+  deezer: 1297
+faixas:
+- titulo: There Is a Light That Never Goes Out (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/c9/1d/4ec91df8-8524-b6ac-812c-fb38054be09d/mzaf_3253228293752173874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/e8/70/1ae870c3-b402-096b-c4c4-8022af5a2ed9/745099189662.jpg/600x600bb.jpg
+- titulo: Bigmouth Strikes Again (2017 Master)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/76/d5/db76d58b-74a8-6356-96bb-0261ff2dc052/mzaf_17458716525709998670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/e8/70/1ae870c3-b402-096b-c4c4-8022af5a2ed9/745099189662.jpg/600x600bb.jpg
+- titulo: The Boy with the Thorn in His Side (Single Version; 2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/f4/6c/dff46c82-2254-14ef-f0bd-1f0bc50d74e3/mzaf_13365020168874215140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/43/58/28435864-ffce-dc2e-f443-25b6f9d47277/827568013989.jpg/600x600bb.jpg
+- titulo: Heaven Knows I'm Miserable Now (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/9a/e7/2d9ae7d5-0c3d-d667-4591-efbd3283ead4/mzaf_15840955228956343412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/46/db/da46dbff-71cb-e4b3-2b0b-8c8d4b51e16d/825646937097.jpg/600x600bb.jpg
+- titulo: How Soon Is Now? (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/dc/c1/70dcc178-da8b-3e03-9315-3dcdf1ae84da/mzaf_3275746290621935227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: Ask (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/6a/26/5e6a263a-f224-6678-37f4-70c7f1befef3/mzaf_6529161467505304190.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/43/58/28435864-ffce-dc2e-f443-25b6f9d47277/827568013989.jpg/600x600bb.jpg
+- titulo: Back to the Old House (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/81/85/ef818517-36a2-26d8-6a3f-684c5fdae908/mzaf_13971560576341542319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/df/31/b6df310e-6ba1-bac5-8929-68e48bf56033/825646642854.jpg/600x600bb.jpg
+- titulo: Please, Please, Please, Let Me Get What I Want (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/28/15/ff2815f2-ce87-994b-6ba0-d6bc89d46ab8/mzaf_2615753380140600361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/3a/62/023a629e-1541-c493-0b45-536cbe9b59dd/825646642847.jpg/600x600bb.jpg
+- titulo: This Night Has Opened My Eyes (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/bd/60/47bd6072-bf98-6736-ea56-74ff92c3820c/mzaf_4281021826642023481.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/df/31/b6df310e-6ba1-bac5-8929-68e48bf56033/825646642854.jpg/600x600bb.jpg
+- titulo: Panic (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/9c/2c/7e9c2c7b-5fcf-61d4-6979-1ef7c1993855/mzaf_10776683460983907589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: I Know It's Over (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/bc/48/19bc48e0-ca37-3720-e361-1f52ab4e8056/mzaf_4827638567725072885.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/e8/70/1ae870c3-b402-096b-c4c4-8022af5a2ed9/745099189662.jpg/600x600bb.jpg
+- titulo: Some Girls Are Bigger Than Others (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/23/5c/80235c66-dd9b-4d1d-884c-e1d9672c6ca5/mzaf_9213473637486263526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: What Difference Does It Make? (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/b4/73/b8b473d6-1380-3fbb-651d-791daa10ef72/mzaf_1562832447558695243.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: Hand in Glove (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/51/80/3b5180c2-0c79-df63-3201-17d2614ae0eb/mzaf_2959870701438929609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: Girlfriend in a Coma (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/32/40/da324079-c19d-5caf-a991-f76789472c37/mzaf_11676482130348117221.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/82/5f/7c825fb1-b443-647a-f3b4-107979f88e1f/827568013972.jpg/600x600bb.jpg
+- titulo: Well I Wonder (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/43/56/b743564f-f5b1-d771-1d1e-2415840a30bd/mzaf_2147532278290060172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/1f/ff/741fff7e-e99e-757d-e600-e19d9df0d078/745099189563.jpg/600x600bb.jpg
+- titulo: Still Ill (2011 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d6/9b/13d69bf2-a983-78a3-7ea2-71f28ec8f858/mzaf_6622064600892758863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/43/58/28435864-ffce-dc2e-f443-25b6f9d47277/827568013989.jpg/600x600bb.jpg

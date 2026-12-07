@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Adriana Calcanhotto
+revisado: true
+revisar: []
+estreia: 1990
+origem: RS
+formacao: solo
+genero: MPB
+cor: '#d71730'
+parecidos:
+- caetano-veloso
+- gal-costa
+- marisa-monte
+- ney-matogrosso
+- zelia-duncan
+- gilberto-gil
+- vanessa-da-mata
+- djavan
+- maria-bethania
+- zeca-baleiro
+- elis-regina
+- milton-nascimento
+fontes:
+  musicbrainz: bd4d397a-849a-48bf-be24-52eec87feeee
+  deezer: 4333
+faixas:
+- titulo: Esquadros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/7f/c4/9e7fc489-17b9-387f-2751-347ac931574a/mzaf_1144782091219860520.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/6b/ff/84/6bff8432-19b8-dd1c-92fb-586ec72c556a/contsched.twzqmbsg.jpg/600x600bb.jpg
+- titulo: Mentiras
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/64/96/7c6496e3-2f56-5127-ac0f-6d6cdc85791d/mzaf_2446666217038214115.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/6b/ff/84/6bff8432-19b8-dd1c-92fb-586ec72c556a/contsched.twzqmbsg.jpg/600x600bb.jpg
+- titulo: Metade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/c8/93/75c8935d-3ab5-59db-2eb9-e2100ef6068d/mzaf_17873600094452515336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c6/ae/3f/c6ae3fa8-b1cc-0d32-c184-a089fb761efd/V4HttpAssetRepositoryClient-ticket.xxejiwko.jpg-8582171981503321135.jpg/600x600bb.jpg
+- titulo: Vambora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/09/5f/01095f02-8054-f7f1-18a6-070e8f4fc19d/mzaf_41184195117125795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/24/81/1c248195-f6ae-b793-d49a-f22ca326b1a5/mzi.hblwbecm.jpg/600x600bb.jpg
+- titulo: Inverno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/57/12/77571290-8c84-e7ff-4dc4-6357c1f662f9/mzaf_15578661960165531798.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c6/ae/3f/c6ae3fa8-b1cc-0d32-c184-a089fb761efd/V4HttpAssetRepositoryClient-ticket.xxejiwko.jpg-8582171981503321135.jpg/600x600bb.jpg
+- titulo: Do Fundo Do Meu Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/fc/52/a6fc5276-c230-6716-dbba-64d93dd1aee8/mzaf_1559925594371156211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5e/6b/91/5e6b9191-55e2-98e5-5e69-52a747cfae52/00731453124929.rgb.jpg/600x600bb.jpg
+- titulo: Por Isso Corro Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/0a/c4/200ac4e0-cb77-ed9c-4398-2cefecdca76d/mzaf_11149498202173403722.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9d/57/0e/9d570e30-42da-5d4c-f934-2e2beadef3a4/5099749207226.jpg/600x600bb.jpg
+- titulo: Mulher Sem Razão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/33/a4/7633a43a-6000-2d6e-b829-efa532df2d00/mzaf_10397804101722637985.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/34/ef/0b/mzi.rawnhhty.jpg/600x600bb.jpg
+- titulo: Você Não Vai Me Achar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/02/98/df029873-515d-d616-0f22-4fc79adee5f7/mzaf_893863688576539040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/3e/5c/383e5c76-e6a9-2511-878f-21403876e389/26UM1IM08447.rgb.jpg/600x600bb.jpg
+- titulo: Naquela Estação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/cf/21/fccf2162-6fbe-5950-6338-62b1ddc0eb49/mzaf_17336416542479720970.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ab/86/10/mzi.jazpqpyj.jpg/600x600bb.jpg
+- titulo: Vumbora Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e1/f5/9d/e1f59d2f-41db-95fc-2b3c-fe22b2470360/mzaf_16729137721083434777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f6/5c/42/f65c4224-1951-e45c-6da1-1a08e5ddacd9/cover.jpg/600x600bb.jpg
+- titulo: Cariocas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/aa/fa/fcaafa0a-15e0-7402-90bd-b6253486613a/mzaf_511901367847405936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/c6/ae/3f/c6ae3fa8-b1cc-0d32-c184-a089fb761efd/V4HttpAssetRepositoryClient-ticket.xxejiwko.jpg-8582171981503321135.jpg/600x600bb.jpg
+- titulo: Senhas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/dd/86/f0dd8640-3c89-a49d-d8b8-b067dd5e9480/mzaf_3772244906911642370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/6b/ff/84/6bff8432-19b8-dd1c-92fb-586ec72c556a/contsched.twzqmbsg.jpg/600x600bb.jpg
+- titulo: Medo De Amar Nº 3
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/90/e3/b490e37c-5a4b-478e-c6f3-4e85c57afe58/mzaf_13388676299834397721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/53/4b/64/534b6468-a2a8-ee5a-ce59-c0d5a2f767a2/mzm.iokeximu.jpg/600x600bb.jpg
+- titulo: Pelos Ares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/22/81/b52281ae-b738-e300-2cec-91eb83d9e398/mzaf_16093453030718076858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/44/82/c4/mzi.icacvbyc.jpg/600x600bb.jpg
+- titulo: Para Lá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/cd/857dcdcc-4a82-2ba8-bde5-5863ebfae17a/mzaf_5504250952586417898.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/53/4b/64/534b6468-a2a8-ee5a-ce59-c0d5a2f767a2/mzm.iokeximu.jpg/600x600bb.jpg
+- titulo: Se For Pra Ser Agora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/4c/17/934c17e6-68da-99a4-6feb-0050b42c28c1/mzaf_16418455164050646409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/3e/5c/383e5c76-e6a9-2511-878f-21403876e389/26UM1IM08447.rgb.jpg/600x600bb.jpg
+- titulo: ESQUADROS 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/fe/fd/fcfefd00-b63b-5a0b-b7fa-e24fca5c9767/mzaf_5410029966427361835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/cc/14/facc145d-864f-6a1a-39fe-0e51abec624a/26UMGIM32782.rgb.jpg/600x600bb.jpg

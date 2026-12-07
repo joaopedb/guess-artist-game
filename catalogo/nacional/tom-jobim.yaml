@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tom Jobim
+revisado: true
+revisar: []
+estreia: 1954
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#695540'
+parecidos:
+- joao-gilberto
+- toquinho
+- elis-regina
+- vinicius-de-moraes
+- gilberto-gil
+- gal-costa
+fontes:
+  musicbrainz: 7a8dbe84-f4c0-4457-bfa3-edced1f8cde0
+  deezer: 4085
+faixas:
+- titulo: Águas De Março
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/db/09/0bdb09e3-9b22-993c-d8f4-c1af14ca3d11/mzaf_5786767258306007415.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1f/2d/9d/1f2d9da4-1848-d451-e48f-67b2715cad49/00602547987341.rgb.jpg/600x600bb.jpg
+- titulo: Garota de Ipanema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/69/7c/09697cd5-aa05-e34b-8b91-63bfbc342573/mzaf_11624938030212274213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/77/db/dc77dba6-5063-7c18-4428-00a3be78b6b7/dj.ipjqpyna.jpg/600x600bb.jpg
+- titulo: The Girl From Ipanema (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/1d/05/a71d0555-afb2-380a-c310-9e292537df01/mzaf_12614771047316924189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Só Tinha De Ser Com Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/d1/72/a9d172e7-b8ac-e40a-00a8-a7cfd06084bf/mzaf_12068528012776934399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Eu Sei Que Vou Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/67/91/526791c5-cd2a-7d3b-8002-a1760c144e96/mzaf_6922943049619601008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/af/13/54/mzi.bgkpxlau.jpg/600x600bb.jpg
+- titulo: Chega de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/29/9b/a9299bf9-3b20-6dc3-4341-846e8022cd62/mzaf_15944632456058685033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/77/db/dc77dba6-5063-7c18-4428-00a3be78b6b7/dj.ipjqpyna.jpg/600x600bb.jpg
+- titulo: Wave
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/ba/5d/83ba5d49-7653-0bef-b8c3-9f6ab7860845/mzaf_2858694914923001373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4d/d3/f94dd36b-5729-9d63-7a1c-30c4a0b5fb98/14UMGIM16954.rgb.jpg/600x600bb.jpg
+- titulo: Brigas Nunca Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/8b/74/e88b74cb-62c0-8c3a-1e5a-1a70e2b42f05/mzaf_17060008124014365829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Corcovado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/91/31/5a913105-95e9-6669-1b1c-a3fe18560077/mzaf_8444170522757703263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg/600x600bb.jpg
+- titulo: Choro Bandido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/09/7f/59097f74-9724-a5a4-272a-ce3eef9d5e78/mzaf_10487914133904441005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/08/98/040898d3-f091-ff0f-1dae-8b48623e142f/7898324753121.jpg/600x600bb.jpg
+- titulo: Luiza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/de/86/e3de8631-9a68-2798-7454-749088b07951/mzaf_9176671459518805317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/89/5c/b0/895cb03c-d848-0ef7-6001-109e1c986eeb/00042283323421.rgb.jpg/600x600bb.jpg
+- titulo: Anos Dourados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/9f/a5/cb9fa522-8f2a-3fbe-e16e-4364d8b30913/mzaf_7931642597000490831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/89/5c/b0/895cb03c-d848-0ef7-6001-109e1c986eeb/00042283323421.rgb.jpg/600x600bb.jpg
+- titulo: Chovendo Na Roseira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/3a/30/463a3087-09f1-9476-00f4-1e02484db948/mzaf_1852618681932876140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Tide (Alternate Take)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/57/e9/6757e9b4-c3d2-3b64-0f7a-f1bd521a75c6/mzaf_6458958845625072984.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/09/0b/28/090b2820-355f-5155-af48-e57393c0a50f/00602567828532.rgb.jpg/600x600bb.jpg
+- titulo: Samba do Avião
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/70/aa/3e70aad1-42d1-0ba3-51f6-32fc650e5202/mzaf_6691852243818792487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/1f/a5/69/mzi.bnlzjhme.jpg/600x600bb.jpg
+- titulo: Saudade De Bahia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/f6/61/d7f661d8-55fc-267c-7a3c-0df8e63d3b27/mzaf_15961151081526998515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8e/e7/26/8ee7263f-9da9-741a-2a8a-ad67513a90b8/00602537778690.rgb.jpg/600x600bb.jpg
+- titulo: Triste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/f3/76/f1f376f4-4cb5-3451-5b9c-9b3d2de2688d/mzaf_10884660043181771287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Children's Games
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/93/d8/ce/93d8cea7-48d5-955d-4294-f2b112e73955/mzaf_3028731797959845505.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/3b/af/de/3bafde13-2f12-0560-706f-260396ad4b46/886445821840.jpg/600x600bb.jpg
+- titulo: Dindi (Original)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/72/63/77726389-3f06-3d5d-0fbe-1656d2163778/mzaf_6567795508985889468.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/43/a8/ea/43a8ea28-99dc-2c21-d9dd-85127eb7a1a5/603497880881.jpg/600x600bb.jpg
+- titulo: Água De Beber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/ad/99/bead9926-da94-1252-f280-e1e3a0fb3037/mzaf_384802930937967920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/27/13/3a/mzi.eahfcflh.jpg/600x600bb.jpg

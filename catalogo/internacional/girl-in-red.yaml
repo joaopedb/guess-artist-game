@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: girl in red
+revisado: true
+revisar: []
+estreia: 2015
+origem: 'NO'
+formacao: solo
+genero: Indie/Alternativo
+cor: '#c44232'
+parecidos:
+- conan-gray
+- lorde
+fontes:
+  musicbrainz: 4ae429fe-735c-4968-8253-a591421b1bd0
+  deezer: 14226477
+faixas:
+- titulo: we fell in love in october
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0b/0b/850b0b97-9255-b5f5-d05e-0e03a1e9b8e7/mzaf_9835609236239012360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/dd/cd/08ddcdac-2d09-c7eb-d2ab-6b3849b04a02/5054526166202.jpg/600x600bb.jpg
+- titulo: i wanna be your girlfriend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/93/8f/be938f2f-06d6-79f2-cb65-3e09ceb10cd1/mzaf_12172916578968459876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/bb/ff/71bbff5a-696e-ac75-f2fe-8a46579e0b2b/5054960920149.jpg/600x600bb.jpg
+- titulo: girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/96/97/9e96972d-80fc-0f64-6490-8bd931dede60/mzaf_1891951490718163646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/bb/ff/71bbff5a-696e-ac75-f2fe-8a46579e0b2b/5054960920149.jpg/600x600bb.jpg
+- titulo: midnight love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/37/9c/c4379cb8-70e1-664b-a900-83cd0e68e4d6/mzaf_4032250423396959836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/9b/30/8a9b3005-404b-b21e-8dd0-10c480209639/5056167122654.jpg/600x600bb.jpg
+- titulo: i'll die anyway.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/a4/67/eba46752-5fb5-77e9-4d37-83ea9f0e7fd3/mzaf_17890030138825177552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/d5/93/7ed593b5-6d94-b355-d2bb-05e259620896/5054526896222.jpg/600x600bb.jpg
+- titulo: October Passed Me By
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/62/b3/0a62b30b-d3e5-e892-937a-e58266b8c6f0/mzaf_13775902061194432305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/e9/68/8fe968ce-cae9-698c-c060-08289214a660/dj.actuezjx.jpg/600x600bb.jpg
+- titulo: I'll Call You Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/66/a0/e066a081-33a1-291d-5340-216bca0bf0f5/mzaf_1521501850289028541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/b0/43/c2b04314-f52f-3ef2-bb96-f03c0c5d1e54/5056167163206_1.jpg/600x600bb.jpg
+- titulo: watch you sleep.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/ef/2c/bdef2c8e-62d5-6854-3eee-1c02a0faebdf/mzaf_11373147398455165961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/be/e1/23bee1a8-3a9b-537f-b8ba-80c2405c1d4c/5054526402492.jpg/600x600bb.jpg
+- titulo: You Stupid Bitch
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/09/c1/4709c139-90fb-994a-890b-6478da4fea16/mzaf_13506151178689105002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/e6/bd/21e6bd51-515c-7586-d092-812344003745/5056167162902.jpg/600x600bb.jpg
+- titulo: Serotonin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/5a/41/ad5a41d4-eb32-d5ee-4c93-93791ee00dde/mzaf_17009296462082503805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/4d/d5/fa4dd52c-18fb-dc7d-e573-7cde5b5e8048/5056167163121.jpg/600x600bb.jpg
+- titulo: Apartment 402
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/71/d3/9671d339-f90f-cb08-a5e1-072d404ff5ee/mzaf_11526134664215845203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c2/b0/43/c2b04314-f52f-3ef2-bb96-f03c0c5d1e54/5056167163206_1.jpg/600x600bb.jpg
+- titulo: blue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/97/79/a79779e7-c6b5-7e7d-c7ee-b7f71d2e223c/mzaf_3962912769054922586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/14/e1/2914e1f9-c60d-e61c-94d4-dda389880422/196874792193.jpg/600x600bb.jpg
+- titulo: Rue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/d7/9a/8ad79a69-eca2-7326-10ec-41c93791258e/mzaf_7110365953459980255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/4d/d5/fa4dd52c-18fb-dc7d-e573-7cde5b5e8048/5056167163121.jpg/600x600bb.jpg
+- titulo: New Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/d6/4c/31d64c78-eb50-58c4-8fea-055ac5d28cd6/mzaf_11827194059737147398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/70/1c/f6701c37-b467-97f3-f753-b86e971d527a/196871778343.jpg/600x600bb.jpg

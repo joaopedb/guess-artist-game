@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: É o Tchan
+revisado: true
+revisar: []
+estreia: 1996
+origem: BA
+formacao: banda
+genero: Axé
+cor: '#f5db2a'
+parecidos:
+- harmonia-do-samba
+- psirico
+- leo-santana
+fontes:
+  musicbrainz: 04611209-2171-4652-98cd-e2c5e536ac04
+  deezer: 167531
+faixas:
+- titulo: Dança Da Cordinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/4d/f9/b14df9ca-e487-d40d-f94d-eddd09b2302b/mzaf_16906956195918841551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d4/81/7f/d4817f24-0a09-32aa-7201-211e123f2e0f/18UMGIM36752.rgb.jpg/600x600bb.jpg
+- titulo: Ralando O Tchan (Dança Do Ventre)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/36/4c/e8364cea-a781-8263-598f-a09253891936/mzaf_4891829476117352329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/1e/b0/0a1eb0af-4a2a-1705-1bdc-a4087b997062/18UMGIM36761.rgb.jpg/600x600bb.jpg
+- titulo: 'É O Tchan Medley: Pau Que Nasce Torto / Melô Do Tchan'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/61/c9/0361c94b-a622-265e-e06c-d55abd2c9c3b/mzaf_16729957229192827682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/0f/d6/3c0fd69b-0011-7a16-8e10-b298170910ad/18UMGIM36757.rgb.jpg/600x600bb.jpg
+- titulo: Sol, Verão, Relaxa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/1d/9e/521d9e5f-7487-bc52-6568-2055acb59a97/mzaf_4597895885405633742.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/61/2a/26612a28-6fb6-fbea-b1c9-c73d4e4bfebb/0.jpg/600x600bb.jpg
+- titulo: A Nova Loira Do Tchan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/fe/29/0bfe299a-c285-ff63-d623-ca018fd6725e/mzaf_12377928024338647637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/15/2b/76152bf2-5ea1-d5f8-dab0-44847aea88b6/17UM1IM52434.rgb.jpg/600x600bb.jpg
+- titulo: Princesinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/2d/55/342d5584-1ee6-499e-e0b2-15c420c54644/mzaf_4840645273614982637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/e7/98/fce7989b-ee44-66b0-23a2-da3161838221/0.jpg/600x600bb.jpg
+- titulo: A Dança Do Bumbum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/6f/27/c16f2773-e271-1479-4217-006f6284ba71/mzaf_9871539386042163964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/d6/4b/81d64b35-01b9-08e2-f2da-51a24c1fc2c4/18UMGIM37049.rgb.jpg/600x600bb.jpg
+- titulo: Danca Do Poe Poe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/50/c0/4650c0a2-9a45-9bd7-4118-4192f01c340a/mzaf_14030404315239063415.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/f5/23/87f52371-e4ee-2040-f8d9-e1f99eca4482/024543807582_cover.jpg/600x600bb.jpg
+- titulo: Paquerei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/23/58/dd23582f-1c9a-35c5-bb14-1adbedcab3f7/mzaf_13182872030119838417.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/d6/4b/81d64b35-01b9-08e2-f2da-51a24c1fc2c4/18UMGIM37049.rgb.jpg/600x600bb.jpg
+- titulo: Disque Tchan (Alo E Tchan)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/83/67/29/836729ad-e31f-d9ea-1e28-bf1452c4f2c6/mzaf_4637578522240638807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/db/a2/72/dba272f0-e13f-af03-b79e-5f79593a35b5/8023353042529.png/600x600bb.jpg
+- titulo: Rebola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/e7/73/b9e77321-bbb0-deb4-0925-b162d448ba56/mzaf_1449480296222016122.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/d6/4b/81d64b35-01b9-08e2-f2da-51a24c1fc2c4/18UMGIM37049.rgb.jpg/600x600bb.jpg
+- titulo: Ventilador (Papazoni Sunset)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/82/2d/51822d46-396d-ecc5-5503-8d2d9ffea109/mzaf_404280502928840878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/df/c8/7cdfc838-f3ae-4aa9-3f38-4c9def55a045/0.jpg/600x600bb.jpg
+- titulo: 'É O Tchan No Havaii / Citação Musical: Hawai 5-0'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/00/85/1c008584-1dae-069c-06c4-aa2721d1a693/mzaf_8444504480573202541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/81/d6/4b/81d64b35-01b9-08e2-f2da-51a24c1fc2c4/18UMGIM37049.rgb.jpg/600x600bb.jpg
+- titulo: Dengo De Mulheres
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/3d/c3/8b3dc3c6-3ee2-5f21-6287-4efdd79957ac/mzaf_1497423577128522547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/d0/c8/51d0c8bc-5b00-b965-b07c-25393a778330/08UMGIM01413.rgb.jpg/600x600bb.jpg
+- titulo: Pega No Bumbum / A Dança Do Bumbum / Melô Do Tchaco II (Dança Gostosa) (Medley)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/03/2f/26/032f260f-3178-a25c-64c2-7073e8f00b16/mzaf_7365908620376717590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/51/d0/c8/51d0c8bc-5b00-b965-b07c-25393a778330/08UMGIM01413.rgb.jpg/600x600bb.jpg
+- titulo: Ariga Tchan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/29/82/d92982c7-f750-044b-2f6c-5d0a405b4a54/mzaf_59087792589616043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/ff/f7/3ffff77b-294a-1dee-a0b3-fde7e5f1ea27/18UMGIM37040.rgb.jpg/600x600bb.jpg
+- titulo: A Tomada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/a6/bc/71a6bc3c-576f-a4b2-056e-cbbe1c1c94e5/mzaf_10102173328595844721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/e9/aa/bbe9aa58-6a3c-5893-79ed-66b1c8b1e51a/8023353054959.png/600x600bb.jpg
+- titulo: Rock Do Tchan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/8d/2f/aa8d2fe5-7cb8-fd01-91ff-e62ce5844648/mzaf_14902882507744927449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/1e/b0/0a1eb0af-4a2a-1705-1bdc-a4087b997062/18UMGIM36761.rgb.jpg/600x600bb.jpg
+- titulo: Pega No Bumbum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/4e/c6/994ec68a-1990-93d5-46b4-e104fdad2eea/mzaf_6836571828011835111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/f5/23/87f52371-e4ee-2040-f8d9-e1f99eca4482/024543807582_cover.jpg/600x600bb.jpg

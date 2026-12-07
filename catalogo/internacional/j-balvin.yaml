@@ -1,0 +1,68 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: J Balvin
+revisado: true
+revisar: []
+estreia: 2009
+origem: CO
+formacao: solo
+genero: Hip-hop
+cor: '#cccccc'
+parecidos:
+- maluma
+- daddy-yankee
+- karol-g
+fontes:
+  musicbrainz: 5bdeb32d-56a5-4b6d-a768-264101fa0a0a
+  deezer: 4860761
+faixas:
+- titulo: Downtown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/c2/0b/cbc20b0b-7fc0-d4e4-4389-bb47b4f8259e/mzaf_6422085914129634477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/73/79/dd7379d2-881e-1115-1259-00f1f17a9122/190296928536.jpg/600x600bb.jpg
+- titulo: PERVERSA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/fa/19/e8fa19db-5cdc-2beb-b7ca-844041984363/mzaf_14715687621561160900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/6e/3a/536e3a94-1999-0f41-8860-ce234ef00c57/5021732809407.jpg/600x600bb.jpg
+- titulo: Say My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3e/bc/a73ebcda-1e45-36ab-fd04-9150d608c426/mzaf_7005706670738466859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/14/b3/d114b316-2b51-4052-1fa8-f764475669c2/190295570378.jpg/600x600bb.jpg
+- titulo: RITMO (Bad Boys For Life)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/4d/78/224d786f-1d4c-d475-eeb8-7e20819ef998/mzaf_1480518821269320174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/01/a4/fc/01a4fce0-c900-9b19-169c-842df6e02fc8/886448206064.jpg/600x600bb.jpg
+- titulo: LA CANCIÓN
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/5f/ef/cf5fef49-8ab0-0d0b-f17a-d820cdca1d88/mzaf_3693019759359818051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/32/74/7732746d-25e5-baae-b921-bad4a07d87b1/19UMGIM55524.rgb.jpg/600x600bb.jpg
+- titulo: Mi Gente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/ee/fa/00eefa5b-cd0c-dacf-28b7-78729a53aad5/mzaf_8632100420690904949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/64/c1/30/64c1308e-c891-6492-12d2-292c73257047/17UM1IM08035.rgb.jpg/600x600bb.jpg
+- titulo: X
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/4e/a2/994ea296-de3e-1e4e-77c2-bd1b75057cbf/mzaf_5730952955027558785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/6b/0c/896b0c76-77d6-00e7-116f-8fcf8df3b6ab/886448082705.jpg/600x600bb.jpg
+- titulo: Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/ab/04/66ab04a6-5717-defb-9ddc-833e76ff0b29/mzaf_9591856143505691113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ae/b3/66/aeb36667-f9b2-c455-c3fc-a53bbd5ec4c1/20UMGIM10542.rgb.jpg/600x600bb.jpg
+- titulo: Ginza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/3b/b2/c43bb241-d474-750a-a752-8db42cea351f/mzaf_5471802131568316177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c3/76/54/c3765488-09a7-6d1c-3bb2-a8ded5898f11/17UMGIM93664.rgb.jpg/600x600bb.jpg
+- titulo: Loco Contigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/d7/c6/ead7c682-b34d-20af-0fb3-e15589371d47/mzaf_3845636005306541754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/61/3e/f4/613ef44a-f0cd-832d-d1d8-889dc82ad358/19UMGIM71350.rgb.jpg/600x600bb.jpg
+- titulo: Bola Rebola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/f4/f5/f0f4f569-5e27-ce82-db9c-f828b8e9550f/mzaf_12643572485273744542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ff/56/5d/ff565d96-da30-0bdf-4f90-279feaff4bbe/00602577499302.rgb.jpg/600x600bb.jpg
+- titulo: UN DIA (ONE DAY)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d5/2b/40d52beb-0340-3cdd-87e2-381dc7d395ce/mzaf_15479019833935841785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c7/93/50/c793507d-c4df-4c05-80bb-3a02d9f95113/20UMGIM38540.rgb.jpg/600x600bb.jpg
+- titulo: 6 AM
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/52/ec/0a52ec6c-3177-32c2-c765-de6b0592ea25/mzaf_4704492965978546334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/1e/01/b41e0185-01ad-57c3-9a59-b5779ebb5fd2/13UAEIM00023.rgb.jpg/600x600bb.jpg
+- titulo: Una Locura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/82/e1/1e82e1b3-055a-ae8d-1302-8b0974de102e/mzaf_2884227011146866980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/76/35/dd76359b-da45-3912-3800-e91d89229975/195497192175.jpg/600x600bb.jpg
+- titulo: Eyes Closed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/3a/19/f83a198e-4c6c-f1c3-0ece-cfb9ff24471c/mzaf_12965993532143341176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/ad/84/11ad84d7-2baa-cfe8-6616-02e7045d7ab0/24UMGIM43945.rgb.jpg/600x600bb.jpg
+- titulo: Ay Vamos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/0e/50/1a0e5015-b83a-c503-0df2-a91671645fd0/mzaf_10875595659491577461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/ac/fe/ddacfe4b-742e-a5ca-591e-190c9b7003fe/14UMGIM27311.rgb.jpg/600x600bb.jpg
+- titulo: Bum Bum Tam Tam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/42/d4/5642d496-c67f-72df-5098-c528397011dc/mzaf_15371245344293769453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/75/d7/07/75d707d9-0e1b-5131-39bb-274392480cfa/00602567689140.rgb.jpg/600x600bb.jpg

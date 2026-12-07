@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jason Derulo
+revisado: true
+revisar: []
+estreia: 2009
+origem: US
+formacao: solo
+genero: Pop
+cor: '#c25b4b'
+parecidos:
+- flo-rida
+- pitbull
+- rita-ora
+- david-guetta
+- usher
+- clean-bandit
+- jennifer-lopez
+- rihanna
+- bebe-rexha
+- ava-max
+- black-eyed-peas
+- sia
+- jonas-blue
+- chris-brown
+fontes:
+  musicbrainz: 6de0f914-3e60-4418-be3b-42e0feb6eb4d
+  deezer: 249599
+faixas:
+- titulo: Want to Want Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/95/54/80955452-02bb-39e5-e11e-a42bc1b98cec/mzaf_17801941515323864843.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/de/f1/31/def13157-554e-8c50-af36-6a2ebf0ffa4e/054391968166.jpg/600x600bb.jpg
+- titulo: Whatcha Say
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/73/27/48732781-f71c-1f87-96f8-6701192136ae/mzaf_7791459234149114436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a6/62/ff/a662ffc8-bd94-c317-8001-66dba4aeecfe/dj.cszggftt.jpg/600x600bb.jpg
+- titulo: Savage Love (Laxed - Siren Beat)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/d4/0e/ecd40e4b-8595-c431-2f1a-aa32fd26e58b/mzaf_4698749676542677606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1a/91/0a/1a910a77-abae-e390-5eb1-6965476f667b/886448561804.jpg/600x600bb.jpg
+- titulo: It Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/53/16/45531683-d1d6-852f-5e00-3213e18f5afd/mzaf_7858440727223383559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/c9/3e/c1c93e4d-df57-2002-39b1-cae59274d1cb/mzi.mpxaifjc.jpg/600x600bb.jpg
+- titulo: Trumpets
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/53/12/7e5312b7-c213-8d7b-392f-1cf7d16a167c/mzaf_2971457566280943737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/fa/8e/cbfa8e26-32d4-a68b-2904-993300c21e32/093624937685.jpg/600x600bb.jpg
+- titulo: Don't Cry For Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6d/c3/db6dc382-818b-2421-3ed3-6e855e59802b/mzaf_13939778535247007701.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3b/45/dd/3b45ddf2-31c2-4946-b4ba-2b541732b5e7/20UMGIM50050.rgb.jpg/600x600bb.jpg
+- titulo: Don't Wanna Go Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/2c/b4/c22cb4de-3d94-acee-8abf-d03e1bd9a27b/mzaf_9749308977691093273.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0f/8c/53/mzi.tzewotpv.jpg/600x600bb.jpg
+- titulo: Take You Dancing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/9c/a3/489ca370-8652-8ab2-5dcf-b3ed10db6be6/mzaf_255657527758668712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f0/4c/bf/f04cbf6a-cee0-04f8-cf03-032b63cc0377/075679808004.jpg/600x600bb.jpg
+- titulo: In My Head
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/41/be/ce41bebf-19a2-6687-94ce-f3f2cca4c2f3/mzaf_12443146771374096874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/2a/e1/fc/2ae1fc34-a98d-20bf-33ed-71e321773b0a/dj.lykipmdm.jpg/600x600bb.jpg
+- titulo: Love Not War (The Tampa Beat)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d9/ec/08/d9ec0885-bc81-b77c-eb59-3574940f10f4/mzaf_7345009209362057542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b2/cd/77/b2cd7796-5028-38e5-a86c-26fb604bc02f/886449019632.jpg/600x600bb.jpg
+- titulo: Ridin' Solo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/4b/e5/be4be593-5085-d003-88bf-30f3e1525884/mzaf_14713673847053827894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a6/62/ff/a662ffc8-bd94-c317-8001-66dba4aeecfe/dj.cszggftt.jpg/600x600bb.jpg
+- titulo: Acapulco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/98/b8/1398b81b-3225-37e0-7dd4-7017c6c36c89/mzaf_17544873509992725057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/b5/8e/54b58e6d-21c7-3d22-8e82-1276fa8f5ef5/075679777607.jpg/600x600bb.jpg
+- titulo: Spicy Margarita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/95/aa/6095aa7c-f80f-3034-b4e6-fc2ef0c04e01/mzaf_5301314490798344228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/2b/c4/5e2bc441-fabf-aca3-3093-74f5950c5ff6/075679659279.jpg/600x600bb.jpg
+- titulo: What If
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e2/bf/3fe2bfdd-abc1-035c-e016-1733bc24b1f1/mzaf_13493491101198288642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/a6/62/ff/a662ffc8-bd94-c317-8001-66dba4aeecfe/dj.cszggftt.jpg/600x600bb.jpg
+- titulo: The Other Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/f3/e0/63f3e09a-2aaf-7cbd-3618-43e31f892b67/mzaf_3413262574179406864.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/fa/8e/cbfa8e26-32d4-a68b-2904-993300c21e32/093624937685.jpg/600x600bb.jpg
+- titulo: Get Ugly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/30/79/4e3079f5-2389-7cca-1951-713eb596f039/mzaf_16095037528317008406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/97/d3/c3/97d3c3a6-73d3-c53a-0ba1-fa38f556a194/093624927327.jpg/600x600bb.jpg

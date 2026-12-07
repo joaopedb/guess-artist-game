@@ -59,6 +59,59 @@ def origem(areas: list[dict], modo: str, geografia: dict) -> tuple[str | None, s
     return None, f"origem: país não encontrado ({' > '.join(a.get('name', '?') for a in areas) or 'sem área'})"
 
 
+# Gêneros do Deezer (genre_id dos álbuns) → lista fechada do Modo. Ausente = fora da lista (revisar).
+_GENERO_DEEZER = {
+    "nacional": {80: "Sertanejo", 79: "Pagode/Samba", 78: "MPB", 152: "Rock", 85: "Rock", 464: "Rock",
+                 132: "Pop", 113: "Pop", 106: "Pop", 165: "Pop", 116: "Rap", 472: "Funk", 169: "Funk",
+                 76: "Forró/Piseiro", 144: "Reggae"},
+    "internacional": {132: "Pop", 152: "Rock", 464: "Metal", 116: "Hip-hop", 165: "R&B/Soul", 169: "R&B/Soul",
+                      153: "R&B/Soul", 113: "Eletrônica", 106: "Eletrônica", 122: "Latina", 71: "Latina",
+                      85: "Indie/Alternativo", 466: "Country", 16: "K-pop"},
+}
+# Categorias do Deezer que juntam dois gêneros nossos: o palpite automático precisa de conferência.
+_AMBIGUO = {("nacional", 472): "Rap/Funk Brasileiro no Deezer: confirmar Funk ou Rap",
+            ("nacional", 169): "Soul & Funk no Deezer: confirmar Funk (ou outro gênero)",
+            ("nacional", 76): "Axé/Forró no Deezer: confirmar Forró/Piseiro ou Axé",
+            ("internacional", 466): "Folk no Deezer: confirmar se é Country",
+            ("internacional", 16): "Música asiática no Deezer: confirmar se é K-pop"}
+
+
+# O Deezer marca como "Pop" boa parte dos álbuns brasileiros (e muitos estrangeiros): pesa menos.
+_PESO_POP = 0.4
+# Segundo colocado com pelo menos esta fração do primeiro: disputa apertada, pede revisão.
+_DISPUTA = 0.6
+
+
+def genero(generos_dos_albuns: list[int], modo: str) -> tuple[str | None, str | None]:
+    """Gênero principal pelos álbuns do Deezer, já convertido para a lista do Modo.
+    Devolve (gênero ou None, aviso para revisão ou None)."""
+    tabela = _GENERO_DEEZER[modo]
+    validos = [g for g in generos_dos_albuns if g and g > 0]
+    if not validos:
+        return None, "gênero: álbuns sem gênero no Deezer, preencher"
+    pontos: dict[str, float] = {}
+    origem: dict[str, int] = {}
+    fora: dict[int, int] = {}
+    for g in validos:
+        if g not in tabela:
+            fora[g] = fora.get(g, 0) + 1
+            continue
+        nome = tabela[g]
+        pontos[nome] = pontos.get(nome, 0) + (_PESO_POP if g == 132 else 1)
+        origem.setdefault(nome, g)
+    if not pontos:
+        return None, f"gênero: id {max(fora, key=fora.get)} do Deezer fora da lista do Modo, preencher"
+    ordem = sorted(pontos, key=lambda n: -pontos[n])
+    principal = ordem[0]
+    avisos = []
+    if len(ordem) > 1 and pontos[ordem[1]] >= _DISPUTA * pontos[principal]:
+        tipo = "empate" if pontos[ordem[1]] == pontos[principal] else "disputa apertada"
+        avisos.append(f"gênero: {tipo} entre {principal} e {ordem[1]}")
+    if (modo, origem[principal]) in _AMBIGUO:
+        avisos.append("gênero: " + _AMBIGUO[(modo, origem[principal])])
+    return principal, "; ".join(avisos) or None
+
+
 def filtrar_faixas(faixas: list[dict]) -> list[dict]:
     """Top do Deezer sem versões e sem repetidas, na ordem original, até 20."""
     vistas: set[str] = set()
@@ -114,7 +167,7 @@ def cor_dominante(imagem: Image.Image) -> str:
     return "#{:02x}{:02x}{:02x}".format(*melhor)
 
 
-def montar_yaml(*, nome, estreia, origem, formacao, parecidos, faixas, cor, avisos, fontes) -> dict:
+def montar_yaml(*, nome, estreia, origem, formacao, genero=None, parecidos, faixas, cor, avisos, fontes) -> dict:
     """Rascunho na ordem do YAML do catálogo; só vale depois da revisão humana."""
     return {
         "nome": nome,
@@ -123,6 +176,7 @@ def montar_yaml(*, nome, estreia, origem, formacao, parecidos, faixas, cor, avis
         "estreia": estreia,
         "origem": origem,
         "formacao": formacao,
+        "genero": genero,
         "cor": cor,
         "parecidos": parecidos,
         "fontes": fontes,

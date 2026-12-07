@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Black Sabbath
+revisado: true
+revisar: []
+estreia: 1970
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#c5201c'
+parecidos:
+- ozzy-osbourne
+- kiss
+- iron-maiden
+- deep-purple
+- scorpions
+- van-halen
+- aerosmith
+- ac-dc
+- metallica
+fontes:
+  musicbrainz: 5182c1d9-c7d2-4dad-afa0-ccfeada921a8
+  deezer: 647
+faixas:
+- titulo: Paranoid (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/db/4a/48/db4a48f4-01a3-ab8e-f0ff-b2cff713142f/mzaf_1687608787420965868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/94/4e/01944efa-e44e-c618-3b38-a054a4ba00c2/5414939682070.jpg/600x600bb.jpg
+- titulo: Iron Man (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/93/65/7d/93657d44-ffb3-43a9-a718-80abf4fd05fb/mzaf_7424039296338015657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/94/4e/01944efa-e44e-c618-3b38-a054a4ba00c2/5414939682070.jpg/600x600bb.jpg
+- titulo: War Pigs (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/f2/55/84/f255845c-4c8e-e72f-2fbd-4803d745e6a1/mzaf_6688342423915962751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/94/4e/01944efa-e44e-c618-3b38-a054a4ba00c2/5414939682070.jpg/600x600bb.jpg
+- titulo: Heaven and Hell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/44/da/c944da14-33d2-b3f6-56d6-803c42cb4123/mzaf_3518380634100433071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/eb/b0/59ebb02c-3bfa-a2a3-630a-7d71d0a8524c/5414939679674.jpg/600x600bb.jpg
+- titulo: Changes (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/5e/fb/895efb03-077a-8d9f-dfae-a8031d5115a8/mzaf_4134287599660282848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/94/4a/4c/944a4c5e-7725-500e-292f-5accc253cc40/5414939680878.jpg/600x600bb.jpg
+- titulo: N.I.B. (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/85/ce/0585ce3f-f72b-a996-60d0-ea5364963dbd/mzaf_15990218489824986580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/4f/3a/6f4f3a7d-8bad-c8a9-c65f-c525170aa1ed/0602537422630.jpg/600x600bb.jpg
+- titulo: Children of the Grave (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/d1/73/70d1732f-014a-2642-122a-dfb9c7a8f3df/mzaf_14955632964869689712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/0a/4a/ea0a4a35-2efd-3360-11f6-09efd7428a74/5414939679278.jpg/600x600bb.jpg
+- titulo: God Is Dead?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/9b/7a/929b7af6-994a-6006-8249-b81509ac4301/mzaf_2897037830569177210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/58/3d/63583dc0-ea28-28eb-37b0-55f05229826f/00602537387267.rgb.jpg/600x600bb.jpg
+- titulo: Into the Void (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/86/8c/0a868cb9-db05-7e33-ab65-5397ec1b1bf6/mzaf_3976806006095088423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/0a/4a/ea0a4a35-2efd-3360-11f6-09efd7428a74/5414939679278.jpg/600x600bb.jpg
+- titulo: Children of the Sea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/38/54/99385413-8c8f-ebc9-0b27-efb95124cf4c/mzaf_9775449270053224508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/eb/b0/59ebb02c-3bfa-a2a3-630a-7d71d0a8524c/5414939679674.jpg/600x600bb.jpg
+- titulo: Sabbath Bloody Sabbath (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/16/a2/2316a22b-cf58-557d-5c44-fdcd10beb597/mzaf_6870247612896153339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/0b/92/c20b928d-31fd-8130-c6ac-a183ac44a55b/5414939678974.jpg/600x600bb.jpg
+- titulo: Snowblind (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/d0/bb/3ad0bb96-e11c-df89-3eac-1aa4c18092ba/mzaf_11956573825060612329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/94/4e/01944efa-e44e-c618-3b38-a054a4ba00c2/5414939682070.jpg/600x600bb.jpg
+- titulo: The Wizard (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/96/b0/a996b0c5-a227-8535-c736-4c95808b0cf5/mzaf_9972578715861256387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/4f/3a/6f4f3a7d-8bad-c8a9-c65f-c525170aa1ed/0602537422630.jpg/600x600bb.jpg
+- titulo: Symptom of the Universe (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/1e/bf/111ebf63-3a9f-bb2d-8fbe-f10ca37d6c35/mzaf_14406909117722312201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ec/9f/6a/ec9f6ade-255d-f024-efa7-e98a5a20047a/5414939678875.jpg/600x600bb.jpg
+- titulo: Sweet Leaf (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/78/c3/d678c357-22c0-938a-c611-4a599cea9e51/mzaf_2461524387198878802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/0a/4a/ea0a4a35-2efd-3360-11f6-09efd7428a74/5414939679278.jpg/600x600bb.jpg
+- titulo: Black Sabbath (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/ef/fc/cdeffc15-5018-0a47-5212-acc00faa608d/mzaf_10372609783548400334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/4f/3a/6f4f3a7d-8bad-c8a9-c65f-c525170aa1ed/0602537422630.jpg/600x600bb.jpg
+- titulo: Solitude (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/04/12/5804128b-4b5f-f938-4855-0bf3adb795be/mzaf_8708471466110550005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/0a/4a/ea0a4a35-2efd-3360-11f6-09efd7428a74/5414939679278.jpg/600x600bb.jpg
+- titulo: Fairies Wear Boots (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/02/15/61/02156122-bb78-b6da-38ea-531b7f9fa0d0/mzaf_2809107456940773456.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/94/4e/01944efa-e44e-c618-3b38-a054a4ba00c2/5414939682070.jpg/600x600bb.jpg

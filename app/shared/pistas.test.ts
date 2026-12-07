@@ -2,12 +2,13 @@ import { describe, expect, it } from "vitest";
 import { compararPalpite } from "./pistas";
 import type { Artista } from "./tipos";
 
-const artista = (nome: string, estreia: number, origem: string, formacao: Artista["formacao"]): Artista => ({
+const artista = (nome: string, estreia: number, origem: string, formacao: Artista["formacao"], genero = "Rock"): Artista => ({
   id: nome.toLowerCase().replace(/\s+/g, "-"),
   nome,
   estreia,
   origem,
   formacao,
+  genero,
 });
 
 const legiao = artista("Legião Urbana", 1985, "DF", "banda");
@@ -79,7 +80,7 @@ describe("compararPalpite: Formação", () => {
 
 describe("compararPalpite: Parecidos", () => {
   const titas = artista("Titãs", 1984, "SP", "banda");
-  const parecidos = (distancia: number | null) => compararPalpite(titas, legiao, "nacional", distancia)[3];
+  const parecidos = (distancia: number | null) => compararPalpite(titas, legiao, "nacional", distancia)[4];
 
   it("1 passo na Rede de semelhança é Quente", () => {
     expect(parecidos(1)).toEqual({ coluna: "parecidos", estado: "quente", valor: "Quente" });
@@ -91,7 +92,26 @@ describe("compararPalpite: Parecidos", () => {
     expect(parecidos(3)).toEqual({ coluna: "parecidos", estado: "frio", valor: "Frio" });
     expect(parecidos(null)).toEqual({ coluna: "parecidos", estado: "frio", valor: "Frio" });
   });
-  it("acertar o artista deixa as 4 Pistas exatas", () => {
-    expect(compararPalpite(legiao, legiao, "nacional", 0).map((p) => p.estado)).toEqual(["exato", "exato", "exato", "exato"]);
+  it("acertar o artista deixa as 5 Pistas exatas", () => {
+    expect(compararPalpite(legiao, legiao, "nacional", 0).map((p) => p.estado)).toEqual(["exato", "exato", "exato", "exato", "exato"]);
+  });
+});
+
+describe("compararPalpite: Gênero", () => {
+  const genero = (g: string) => compararPalpite(artista("X", 1985, "DF", "banda", g), legiao, "nacional", null)[3];
+
+  it("mesmo gênero é exato", () => {
+    expect(genero("Rock")).toEqual({ coluna: "genero", estado: "exato", valor: "Rock" });
+  });
+
+  it("outro gênero é incorreto, sem 'próximo' (mesmo parecido, como Pop)", () => {
+    expect(genero("Pop")).toEqual({ coluna: "genero", estado: "incorreto", valor: "Pop" });
+  });
+});
+
+describe("compararPalpite: ordem das colunas", () => {
+  it("Estreia, Origem, Formação, Gênero, Parecidos", () => {
+    const colunas = compararPalpite(legiao, legiao, "nacional", 0).map((p) => p.coluna);
+    expect(colunas).toEqual(["estreia", "origem", "formacao", "genero", "parecidos"]);
   });
 });

@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Simple Minds
+revisado: true
+revisar: []
+estreia: 1979
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#9f8a81'
+parecidos:
+- tears-for-fears
+- inxs
+- duran-duran
+- eurythmics
+- depeche-mode
+- u2
+- david-bowie
+- genesis
+- a-ha
+- billy-idol
+fontes:
+  musicbrainz: f41490ce-fe39-435d-86c0-ab5ce098b423
+  deezer: 2454
+faixas:
+- titulo: Don't You (Forget About Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/38/f0/d238f015-847a-6a10-09e4-9f00391a59bb/mzaf_6669203872576217423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/28/6e/43/286e43ed-12e3-f007-966f-ebd6c25b96bf/15UMGIM42148.rgb.jpg/600x600bb.jpg
+- titulo: Mandela Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/d4/b5/98d4b521-3f11-34c1-7e68-570504912931/mzaf_13029450308911305986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/02/18/9f/02189fb4-c4a9-9689-fd06-601afd3328c9/00724381302255.jpg/600x600bb.jpg
+- titulo: Someone Somewhere (In Summertime)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/4f/81/4e4f8165-cbf8-3ebc-296b-fb94f1638d55/mzaf_5821896341696191224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/d6/31/65d63111-69f6-48f9-fa45-04e746e1adfb/00602547665898.rgb.jpg/600x600bb.jpg
+- titulo: All The Things She Said
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/57/3d/01573d69-5bc8-bdc3-d037-6e2204babefd/mzaf_14680885914518203305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/81/03/4e810314-d72c-ff4f-ec73-34f9858344e2/00602547447647.rgb.jpg/600x600bb.jpg
+- titulo: Beginner Boys
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/ca/91/68ca9144-381f-242e-a4ef-105a68fd0e11/mzaf_6679518691050181068.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/54/a4/1e54a47d-0386-f4e3-e573-004de9d64df8/4099964251142.jpg/600x600bb.jpg
+- titulo: Vision Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/77/44/0977440c-6014-df69-895b-5e4df43e1166/mzaf_3070679338261865904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/2e/fb/b32efbfb-999e-e523-7aaa-d67a0e7635bb/4050538825435.jpg/600x600bb.jpg
+- titulo: Elysium
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/87/e3/9087e33a-c2c6-30b4-54e6-33e86f4eaa34/mzaf_5879131208552835060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/54/a4/1e54a47d-0386-f4e3-e573-004de9d64df8/4099964251142.jpg/600x600bb.jpg
+- titulo: Soul Crying Out (Remastered 2002)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ca/0e/13ca0e68-d01f-0a30-1f3f-539582eac2f9/mzaf_15244766716376536627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7b/80/bb/7b80bb7d-ca0b-c8e4-0a33-63a40047eb54/18UMGIM53623.rgb.jpg/600x600bb.jpg
+- titulo: Belfast Child
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/37/3d/38373d22-842f-eb32-a3b7-674dbcb06c01/mzaf_13416357734540282139.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/02/18/9f/02189fb4-c4a9-9689-fd06-601afd3328c9/00724381302255.jpg/600x600bb.jpg
+- titulo: Waterfront (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/81/06/178106aa-43db-6999-44bc-283f3fe6fe9d/mzaf_13799652213351184540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/67/3f/30/673f3032-dbaa-c9de-6f64-785d936c0163/00602547112101.rgb.jpg/600x600bb.jpg
+- titulo: Promised You A Miracle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/60/26/bb60269f-0b6b-8f0b-4256-3f71113c5953/mzaf_10085608652052390502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/46/83/3d/46833d32-c8e3-84e7-1ab6-2ada51c70a61/00724381302057.rgb.jpg/600x600bb.jpg
+- titulo: First You Jump
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/63/ea/1d63ea91-e1ff-6f0b-4eec-6dff4ed0c5fe/mzaf_7750374227266856400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/2e/fb/b32efbfb-999e-e523-7aaa-d67a0e7635bb/4050538825435.jpg/600x600bb.jpg
+- titulo: Hunter And The Hunted (Remastered 2002)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/a4/7d/6ea47db1-075e-d359-563a-efa503bcd31c/mzaf_1213909170068420611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/65/d6/31/65d63111-69f6-48f9-fa45-04e746e1adfb/00602547665898.rgb.jpg/600x600bb.jpg

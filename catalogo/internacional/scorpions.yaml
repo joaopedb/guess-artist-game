@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Scorpions
+revisado: true
+revisar: []
+estreia: 1972
+origem: DE
+formacao: banda
+genero: Rock
+cor: '#c0bfc4'
+parecidos:
+- kiss
+- deep-purple
+- aerosmith
+- ac-dc
+- van-halen
+- ozzy-osbourne
+- queen
+- bon-jovi
+- motley-crue
+- guns-n-roses
+fontes:
+  musicbrainz: c3cceeed-3332-4cf0-8c4c-bbde425147b6
+  deezer: 863
+faixas:
+- titulo: Wind Of Change
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/f2/b7/5cf2b755-8c52-23eb-b3c2-0102158b1f5f/mzaf_1703631569254655176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/91/8b/82918b5d-2388-d8ea-ae9e-45c8222baf25/06UMGIM03503.rgb.jpg/600x600bb.jpg
+- titulo: Still Loving You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/09/ab/6609abb2-8f36-eb40-7141-a3f746715416/mzaf_820207235917672737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/6a/ff/196aff71-fbb8-22f3-ac2c-c12eaf9fb3b1/00602567826019.rgb.jpg/600x600bb.jpg
+- titulo: Send Me An Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/a7/9f/72a79f5e-5cca-b393-29d3-89c91e7b558b/mzaf_2388060417661809870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/91/8b/82918b5d-2388-d8ea-ae9e-45c8222baf25/06UMGIM03503.rgb.jpg/600x600bb.jpg
+- titulo: Rock You Like a Hurricane (2011)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/03/d7/8b03d7d9-c642-48b7-c40d-1b0a786cacb5/mzaf_13185518698807353184.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/6a/ff/196aff71-fbb8-22f3-ac2c-c12eaf9fb3b1/00602567826019.rgb.jpg/600x600bb.jpg
+- titulo: Always Somewhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/d0/5a/38d05a0a-86ab-8e2b-251f-a7cf40dfa0b4/mzaf_3211734827465879152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/ed/63/09ed635b-1fa1-fbce-cea8-7c8ea20315da/00731453478428.rgb.jpg/600x600bb.jpg
+- titulo: Under The Same Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/ba/f3/abbaf3aa-3d90-ba23-b5cf-e36439b0e8b0/mzaf_12710970182939312835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/a8/49/48a849a9-3538-1242-9659-a086f142eb1c/06UMGIM05582.rgb.jpg/600x600bb.jpg
+- titulo: No One Like You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/a2/f7/52a2f701-e117-4e58-fd64-c11381c237f0/mzaf_7791460876281450346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/a4/f9/8da4f95f-4162-9d31-7131-fe49337a1689/00731453478626.rgb.jpg/600x600bb.jpg
+- titulo: When The Smoke Is Going Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/bf/9b/0dbf9bda-556a-ba19-69ca-ca18fa09244c/mzaf_6404263890264601760.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/a4/f9/8da4f95f-4162-9d31-7131-fe49337a1689/00731453478626.rgb.jpg/600x600bb.jpg
+- titulo: Follow Your Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/f7/b5/2ef7b54f-ecff-cd8c-4728-27872d958870/mzaf_3417102296534045291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b5/ad/ee/b5adee0b-cc1c-3f13-67f8-2a710e2276fb/886443290587.jpg/600x600bb.jpg
+- titulo: Holiday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/87/99/e28799a0-7a98-1ce6-e00e-e4811764d6aa/mzaf_4241517375063990900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/ed/63/09ed635b-1fa1-fbce-cea8-7c8ea20315da/00731453478428.rgb.jpg/600x600bb.jpg
+- titulo: Big City Nights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/6b/8a/5b6b8a18-3d10-4524-9688-c447514de0d9/mzaf_11682709359906775801.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/6a/ff/196aff71-fbb8-22f3-ac2c-c12eaf9fb3b1/00602567826019.rgb.jpg/600x600bb.jpg
+- titulo: House of Cards
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/ee/a7/d9eea714-d722-461a-f78e-b9894dda772d/mzaf_14902251839832331880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/9a/ec/a79aece0-a013-d02c-a1f7-9df81f203a45/886445653342.jpg/600x600bb.jpg
+- titulo: The Zoo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/b9/0c/e7b90cb4-24e1-4913-2ba7-a54647dff28c/mzaf_6272042344826023086.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/93/9b/ba939bdc-1354-6f0b-6ab8-161431c4d2ca/00731453478527.rgb.jpg/600x600bb.jpg
+- titulo: When You Know (Where You Come From)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/db/c6/d4dbc61a-355f-dc72-bbb2-95129f391b13/mzaf_3029123435776379920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/3c/7d/bf3c7df7-d456-a547-614a-460f14da9930/21UMGIM84032.rgb.jpg/600x600bb.jpg
+- titulo: Lorelei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/c8/1e/11c81ee4-697a-b063-e7cb-2715a2c0420e/mzaf_14292697611714596917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/c6/9c/41c69ceb-ed0a-1e85-ca26-5c13d0303542/mzi.jlknmxgr.jpg/600x600bb.jpg
+- titulo: The Sails of Charon (Remastered 2015)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/7b/ba/457bba90-b5dd-f7ed-e699-6047a5b18889/mzaf_15698377733343237408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/04/11/43/041143bf-749b-ce0b-16a8-111c669eb469/4050538167542.jpg/600x600bb.jpg
+- titulo: Rhythm of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/da/a4/83daa457-fc45-e092-25fd-671d5d47c864/mzaf_10586211462348254887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/83/2e/fd832e1a-8f6d-1d5e-3162-b3a0c8a8ffaf/06UMGIM09202.rgb.jpg/600x600bb.jpg
+- titulo: To Be With You In Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/62/e2/e162e27e-3ee0-e04a-bcd9-86c0cd76ab33/mzaf_274600325031088794.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/91/8b/82918b5d-2388-d8ea-ae9e-45c8222baf25/06UMGIM03503.rgb.jpg/600x600bb.jpg
+- titulo: Tainted Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/ab/15/cdab1535-b5f9-cc5f-ee5f-f4685f0daba0/mzaf_13547809888950541519.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/97/10/2a/97102af8-39ca-602b-a7e4-10308d729832/886443240841.jpg/600x600bb.jpg

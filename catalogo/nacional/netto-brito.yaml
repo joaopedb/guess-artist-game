@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Netto Brito
+revisado: true
+revisar: []
+estreia: 2023
+origem: BA
+formacao: solo
+genero: Forró/Piseiro
+cor: '#286665'
+parecidos:
+- natanzinho-lima
+fontes:
+  musicbrainz: null
+  deezer: 239026701
+faixas:
+- titulo: A Cena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/60/8a/29608a48-358b-c839-5aa7-ec762755f34f/mzaf_4075696463305294385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/44/5d/46445dd1-5f01-04e7-e978-50bf392fd966/0.jpg/600x600bb.jpg
+- titulo: Se Eu Te Perdoar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/48/21/4948211f-b953-1617-c4f7-f10c63649ca6/mzaf_14270855013526775143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/a9/4d/c6a94d9d-438f-8e34-3eca-43633c3ad56a/0.jpg/600x600bb.jpg
+- titulo: Body Splash
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/2f/eb/8b2feb45-a710-3777-b13e-8af9e54d7f8d/mzaf_4266552381092028532.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/a9/4d/c6a94d9d-438f-8e34-3eca-43633c3ad56a/0.jpg/600x600bb.jpg
+- titulo: Biometria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/f2/8e/d4f28e3c-d6c0-3ec9-2269-b9ac602f4533/mzaf_3939437483636085934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/28/89/4128898b-4929-9cca-4e87-4c680df54669/0.jpg/600x600bb.jpg
+- titulo: Antes de Ir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/75/97/76759736-1a83-64f1-febd-ac95e98d6f49/mzaf_11001197873042678329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: A Grama do Vizinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/a5/41/31a541d1-0acc-a1a2-15f9-5288cb46b336/mzaf_13678251758724736488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Nem Foi e Já Voltou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/66/8e/a0668ec8-c26c-aa09-4fdf-18bb8ceeb982/mzaf_15305310026024130016.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Banco do Carona
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/79/ef/a979ef31-ef50-9c11-4c05-1a0660781e56/mzaf_538244412650556469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/a9/4d/c6a94d9d-438f-8e34-3eca-43633c3ad56a/0.jpg/600x600bb.jpg
+- titulo: Pergunta Boba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/66/f8/b166f8f7-51a8-dfe0-ed12-edcf1ea46e9a/mzaf_15412495091722441816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Mulher Gelada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/00/c8/b100c85d-caa1-52e2-c29c-ac7dda43a4a4/mzaf_12633650127608890599.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/35/9a/74359a8b-a49c-9796-8bcf-194c4d14c171/0.jpg/600x600bb.jpg
+- titulo: Sobrenome
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/c3/5b/f8c35b91-bcb8-db34-3915-804975b7e090/mzaf_10235679379879677043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Pior Parte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/d7/85/89d7851a-d71d-6afe-1456-8028a4a7d29a/mzaf_14900975706347829659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/db/cb/51dbcbb5-d9b9-0582-000b-cf9e96320b97/0.jpg/600x600bb.jpg
+- titulo: Triplex
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/53/f0/bb53f096-392b-36d3-875d-17950ad2b96f/mzaf_12697631930500777437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/a9/4d/c6a94d9d-438f-8e34-3eca-43633c3ad56a/0.jpg/600x600bb.jpg
+- titulo: Vai Doer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/a4/0f/0ba40fef-f3c4-3d16-a552-13a952cf7222/mzaf_5478440156223651642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f1/60/68f16071-a9d6-6457-040c-15017d1e960e/0.jpg/600x600bb.jpg
+- titulo: Traumas Recentes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/49/e0/d149e054-f8fd-08c7-d377-e2736b98d51b/mzaf_13496662605789680051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/28/89/4128898b-4929-9cca-4e87-4c680df54669/0.jpg/600x600bb.jpg
+- titulo: Cê Não Merece
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/37/34/c53734b5-f45f-41e7-db9c-f28bd4a943e6/mzaf_2796456931334234473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Modão Inglês
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d1/6c/67d16c10-7d01-38aa-26ef-9e8768cfb2a6/mzaf_14234867579907907439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Não Sei Se Tô Solteiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/74/91/9a749152-b73f-d894-4b5f-d59f18f13d62/mzaf_12140569578249596491.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Tanto Faz Nós Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/b3/c9/95b3c9ff-0a44-9feb-d08e-3c353f3478af/mzaf_6631314054027598712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/7f/b7/6c7fb7a7-0d11-e551-f334-6df42e27d3fe/0.jpg/600x600bb.jpg
+- titulo: Você e Eu (Tomara Deus)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/02/e0/1102e002-c44a-7813-fbff-237f4a8c3054/mzaf_7531261497126199244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/4b/cf/dc4bcf6b-d36f-bee5-23a5-7150576d2466/1200220431960.jpg/600x600bb.jpg

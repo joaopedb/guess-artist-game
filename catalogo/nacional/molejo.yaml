@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Molejo
+revisado: true
+revisar: []
+estreia: 1994
+origem: RJ
+formacao: banda
+genero: Pagode/Samba
+cor: '#473d63'
+parecidos:
+- so-pra-contrariar
+- exaltasamba
+- raca-negra
+- os-travessos
+- pique-novo
+- pixote
+- bom-gosto
+- pericles
+fontes:
+  musicbrainz: 6caa6105-e734-4017-95c8-16c93cb1b071
+  deezer: 281161
+faixas:
+- titulo: Cilada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/cf/63/6acf63c9-55ab-ae31-3ba2-34adc405b3a0/mzaf_18400936930004495824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e1/f6/b0/e1f6b027-31e2-c870-3758-ed36416b88d1/886444661300.jpg/600x600bb.jpg
+- titulo: Samba Rock do Molejão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/40/6d/73/406d73d6-56a7-8c3b-0505-a735ecdd953e/mzaf_13466081787272968886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Pensamento verde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/50/52/7b/50527bd7-9bc5-e052-3589-9e4076817354/mzaf_8368084335821576088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Paparico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/46/00/0d4600d5-1569-f9da-03a5-98b72aedc71b/mzaf_15107663242933682130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/81/95/c3/8195c32f-035b-975c-588e-0d1a16d9d969/745099942465.jpg/600x600bb.jpg
+- titulo: Brincadeira de criança
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/33/f2/b0/33f2b07f-c07c-3796-ee2a-a461fcf00fa5/mzaf_7619442853269060152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Dança da vassoura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/df/94/39df94fb-0651-5c43-654f-785e1fddc081/mzaf_15571584922062521762.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e1/f6/b0/e1f6b027-31e2-c870-3758-ed36416b88d1/886444661300.jpg/600x600bb.jpg
+- titulo: Caçamba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/79/63/59796333-5eac-dc65-7579-0230eff3b72c/mzaf_3868638605200076906.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e1/f6/b0/e1f6b027-31e2-c870-3758-ed36416b88d1/886444661300.jpg/600x600bb.jpg
+- titulo: Cilada / Nada Pra Fazer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cc/a8/f9/cca8f96a-9e86-26fa-7d6e-972ae9fd4ec4/mzaf_17364350852205487155.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2e/0b/14/2e0b1496-d8f8-53b5-4713-04a70595615f/886447828168.jpg/600x600bb.jpg
+- titulo: Ah! Moleque
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/71/65/787165c9-8912-2658-8c0a-a9be92d2e2f3/mzaf_18386623457986626143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/83/a6/3f/83a63fbe-5f99-9203-b48f-0a9d715f4049/706301488461.jpg/600x600bb.jpg
+- titulo: A bruxa está solta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/8c/4d/738c4dd2-588b-0b41-7d7e-4caa05c7a8e0/mzaf_11012846007541206342.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/81/95/c3/8195c32f-035b-975c-588e-0d1a16d9d969/745099942465.jpg/600x600bb.jpg
+- titulo: Clínica geral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/76/33/12/76331244-3f12-2aa8-bbbf-ef7aaa5e6a73/mzaf_1726217543852675021.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Se Depender de Mim Sextou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/93/88/9a/93889a45-d41b-0020-2805-6a5ab02f4324/mzaf_2847821651363290472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2c/3b/58/2c3b580b-2051-3c3b-4ce5-d6eb6bc21bf9/752489111448_cover.jpg/600x600bb.jpg
+- titulo: Doce inimigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4f/ee/1f/4fee1f66-a810-80c9-57a9-75af8e2e8a53/mzaf_12267100906752819895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Doidinha por meu samba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f2/62/67/f2626709-28a6-0524-11db-6630d95e6480/mzaf_8150492279313683406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/ab/32/c4/ab32c47a-89c2-f94e-d812-923321085624/mzm.rugsizsf.jpg/600x600bb.jpg
+- titulo: Fofoca é Lixo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/82/d1/70/82d1703e-6095-1dcd-9e85-a765ff160c13/mzaf_16627145786811706889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/eb/7e/9f/eb7e9fea-7140-60c6-ceca-b030f422cbf5/886445980530.jpg/600x600bb.jpg
+- titulo: Delirando de prazer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/c6/1d/ecc61d72-a4b3-b1d1-1abc-382e073cfd91/mzaf_9113616786602967133.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f4/52/8b/f4528b8f-1b47-343a-dc3f-797e887418bc/745099916060.jpg/600x600bb.jpg
+- titulo: Que Nem Iô Iô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d8/0a/2a/d80a2a9b-19f5-3840-ab72-0d874b15747a/mzaf_1834496084386936299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ce/81/14/ce81141f-758a-5143-cc3b-e55c510e624e/765855469449_cover.jpg/600x600bb.jpg

@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tribalistas
+revisado: true
+revisar: []
+estreia: 2002
+origem: BA
+formacao: banda
+genero: Pop
+cor: '#583d2e'
+parecidos:
+- marisa-monte
+- vanessa-da-mata
+- zeca-baleiro
+- maria-gadu
+- lenine
+- djavan
+- adriana-calcanhotto
+- ana-carolina
+- caetano-veloso
+- rita-lee
+- zelia-duncan
+- cassia-eller
+- jorge-vercillo
+- gilberto-gil
+- milton-nascimento
+- ney-matogrosso
+- nando-reis
+fontes:
+  musicbrainz: a27207ee-a79e-4887-aa65-e644d2702f5e
+  deezer: 8014
+faixas:
+- titulo: Velha Infância (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/75/b0/3575b0ec-081c-51fe-e309-6b471db1350b/mzaf_4480844379824079165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Já Sei Namorar (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/02/13/1f021305-4e44-8ab4-8404-ea3c4347b1a2/mzaf_8063994418691427498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: É Você (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/db/8c/b6db8c22-bccb-aa81-5a61-98b5d628b7ce/mzaf_11651921438580579866.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Carnavália (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/bc/19/f3bc19bf-2025-426a-c6ed-62dd8e116207/mzaf_12041423924193526345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Diáspora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/0a/bb/f00abba4-cbfe-ee8a-2423-6087c9ee45ca/mzaf_17456818543324340530.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/1e/a0/c91ea091-1fe7-1139-a488-aa1ccb98040d/196006380380.jpg/600x600bb.jpg
+- titulo: Passe Em Casa (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/10/f6/6a10f63a-ae13-d0cf-ed3b-1845d158491a/mzaf_12814172836943148542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Um a Um (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/b7/2b/64b72b3f-6c3c-10a5-a5d0-0c09c23b8922/mzaf_10409292715250288942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Tribalistas (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/33/db/da33dbd9-8852-b067-02a6-508d204f6bfa/mzaf_11436254049656553504.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Mary Cristo (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6a/85/dc6a857f-429f-492e-8d3c-d8b747839b32/mzaf_3939100404877136484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Lá de Longe (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/2e/f5/3a2ef58a-ef1d-1466-ae46-f1f7f047303e/mzaf_2122711884045621582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Pecado É Lhe Deixar de Molho (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/8d/8c/178d8ca1-8a42-0faf-ce29-e580c0a4915b/mzaf_10216599326152079979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: O Amor É Feio (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/f9/b6/61f9b6dd-0d41-ef60-f139-5258f5aa8799/mzaf_16561264190042664708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Anjo da Guarda (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/2e/b8/c02eb8b2-91e0-7001-8d79-279b6ad9112c/mzaf_6179672463892873640.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Carnalismo (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/8e/6a/0e8e6a0f-c2f6-930a-4acc-70c20f9f7047/mzaf_1327397636454094667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/15/14/75151472-b4a0-2323-28f0-d4316b94c851/195081588193.jpg/600x600bb.jpg
+- titulo: Trabalivre
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/42/ed/0642ed4e-4803-0d2c-2525-496adf05da60/mzaf_16872104100764236998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/1e/a0/c91ea091-1fe7-1139-a488-aa1ccb98040d/196006380380.jpg/600x600bb.jpg
+- titulo: Os Peixinhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/e3/35/37e3357e-53dd-7d6a-ed3a-bbcc8f157c4c/mzaf_14514529579831241603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/1e/a0/c91ea091-1fe7-1139-a488-aa1ccb98040d/196006380380.jpg/600x600bb.jpg
+- titulo: Fora da Memória
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/24/13/6024131b-104e-ec2f-73b9-e26558e6fd24/mzaf_3827157828988829927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/1e/a0/c91ea091-1fe7-1139-a488-aa1ccb98040d/196006380380.jpg/600x600bb.jpg
+- titulo: Feliz e Saudável
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/56/00/5156002c-bcb1-bac4-9798-6634313d22d0/mzaf_15359560293064991056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/1e/a0/c91ea091-1fe7-1139-a488-aa1ccb98040d/196006380380.jpg/600x600bb.jpg

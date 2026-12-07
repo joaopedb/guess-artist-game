@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Queens of the Stone Age
+revisado: true
+revisar: []
+estreia: 1996
+origem: US
+formacao: banda
+genero: Rock
+cor: '#ba1f3f'
+parecidos:
+- the-white-stripes
+- foo-fighters
+- kasabian
+- the-black-keys
+fontes:
+  musicbrainz: 7dc8f5bd-9d0b-4087-9f73-dc164950bbd8
+  deezer: 1177
+faixas:
+- titulo: No One Knows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/8d/ee/f38dee84-48ff-96d0-31c3-e9e4e3ea7e64/mzaf_14315768495943678989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/fc/cb/77fccb6d-96d8-3a6b-a71b-66c76b1fe4d3/00606949343521.rgb.jpg/600x600bb.jpg
+- titulo: Go With The Flow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/fd/52/3efd5255-dff4-52c7-e6c3-f5437a1a62c0/mzaf_9647802243224731911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/fc/cb/77fccb6d-96d8-3a6b-a71b-66c76b1fe4d3/00606949343521.rgb.jpg/600x600bb.jpg
+- titulo: Make It Wit Chu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/c4/f1/bac4f173-680c-67de-c736-06a08faaa08b/mzaf_14331535420006454766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/f1/82/a0f182a3-8e62-c282-80c7-a8f3a6b74598/00602517391345.rgb.jpg/600x600bb.jpg
+- titulo: Insignificant Other
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/8c/ce/578cceb3-e207-9b81-d7e9-1fa74011c1c1/mzaf_16136060741143588615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: Run Away From the Mob
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/a4/f8/2ba4f84d-2eb6-1ac6-f80f-93484415fa2e/mzaf_3952857608264308163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: In My Head
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/f7/32/e8f73264-d70c-1aa6-21e2-c3671812b319/mzaf_2198558583150047726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/ab/8f/80ab8fb1-619f-acd2-a1b0-4010fbbe09e7/00602498802960.rgb.jpg/600x600bb.jpg
+- titulo: Little Sister
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/da/b6/82dab62a-b64d-b56c-fc2a-86a4abbb4bfa/mzaf_4086407108257803121.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/ab/8f/80ab8fb1-619f-acd2-a1b0-4010fbbe09e7/00602498802960.rgb.jpg/600x600bb.jpg
+- titulo: I Sat by the Ocean
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/94/7d/ed947d2b-d8ad-74ff-32fd-06dd5ea3d939/mzaf_7189166631383583384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0c/73/3c/0c733c12-fc9a-bb06-da19-9f25d7c99050/744861104063.png/600x600bb.jpg
+- titulo: Song For The Dead
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/8a/d7/958ad787-7402-df17-a50b-782d6c612b26/mzaf_14085682306966453467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/77/47/6c/77476c03-a313-e740-5f4a-9dcff30432da/00602577036521.rgb.jpg/600x600bb.jpg
+- titulo: 3's & 7's
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/45/3f/b8453fba-2b9b-900c-f54b-55320b03ded3/mzaf_11101883765380349891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/f1/82/a0f182a3-8e62-c282-80c7-a8f3a6b74598/00602517391345.rgb.jpg/600x600bb.jpg
+- titulo: The Way You Used To Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/f5/65/4df56538-d0ef-5c52-139d-cfb41f6dd085/mzaf_3707228566571801929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d6/56/c2/d656c208-7525-0301-4c64-bdbc409fc48d/744861112563.png/600x600bb.jpg
+- titulo: It's Only Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/de/60/15de6034-a124-3c99-caa4-5cff72821ff5/mzaf_15049574300702826770.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: First It Giveth (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/ed/bc/03edbcee-590d-a037-b14c-e64c25b6218b/mzaf_15702213687631551366.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/fc/cb/77fccb6d-96d8-3a6b-a71b-66c76b1fe4d3/00606949343521.rgb.jpg/600x600bb.jpg
+- titulo: Sunday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/8e/e5/4b8ee5ca-5a79-355e-c31b-f55e0239cb63/mzaf_7689234368998232558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: Phantom Limb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/6c/74/b86c74df-7be2-15a1-3f9b-48c2c247dd92/mzaf_2974065816687101945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: Mono
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/7c/8d/337c8d3f-4bb2-6f70-d978-4a35cce68c55/mzaf_5231232658838678951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/4a/62/894a62a0-230a-cff6-e25a-a7de7e95fb40/191401225373.png/600x600bb.jpg
+- titulo: You Think I Ain't Worth A Dollar, But I Feel Like A Millionaire (Album Version With Interlude)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/a2/32/68a23218-c3eb-4d68-da97-f4e46c69650b/mzaf_15568113274938344301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/fc/cb/77fccb6d-96d8-3a6b-a71b-66c76b1fe4d3/00606949343521.rgb.jpg/600x600bb.jpg
+- titulo: Fortress
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/e7/0c/1ee70c34-103e-2752-97e2-ec9066f9c978/mzaf_12910300123738734052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d6/56/c2/d656c208-7525-0301-4c64-bdbc409fc48d/744861112563.png/600x600bb.jpg

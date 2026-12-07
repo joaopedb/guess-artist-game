@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Seu Jorge
+revisado: true
+revisar: []
+estreia: 2002
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#ae5e29'
+parecidos:
+- jorge-ben-jor
+- caetano-veloso
+- gilberto-gil
+- vanessa-da-mata
+- sandra-de-sa
+- erasmo-carlos
+- djavan
+- gal-costa
+- elis-regina
+- zeca-baleiro
+- maria-bethania
+- toquinho
+fontes:
+  musicbrainz: c73d651d-87c9-4c5e-8abb-4ec9c4077241
+  deezer: 1606
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: É Isso Aí (The Blower'S Daughter)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/93/a5/6593a562-d040-038f-76f1-3ce92c1895e3/mzaf_10069040965421849413.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/bf/a2/d4/mzi.ftyuuzpg.jpg/600x600bb.jpg
+- titulo: Burguesinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/79/4d/18794d60-95c2-0ae7-4ca4-da23df8de8f9/mzaf_3500789058711303827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/6d/1a/626d1a3f-15a0-5723-eb90-ee36640c48b9/8445162677134.jpg/600x600bb.jpg
+- titulo: Mina do Condomínio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/42/ae/b442ae2a-6c9f-607a-0ee8-55aaaa3a0861/mzaf_18005442460451429323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/6d/1a/626d1a3f-15a0-5723-eb90-ee36640c48b9/8445162677134.jpg/600x600bb.jpg
+- titulo: Amiga da Minha Mulher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/2c/c3/642cc3d0-eca1-f164-014d-00aa5c7606b9/mzaf_4789517190899413845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/49/4d/17/494d17db-3bb0-cee2-9d2a-6e4bc4118f5f/8445162675550.jpg/600x600bb.jpg
+- titulo: MTG QUEM NÃO QUER SOU EU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/1d/da/6e1dda59-6c8c-4f4e-0d93-385a738ca497/mzaf_2735027111829975066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/bf/b4/62bfb42c-0c5f-0d96-849a-313601cd29ef/1963629611066_cover.jpg/600x600bb.jpg
+- titulo: Felicidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/f2/a7/dff2a74a-5eaf-7b10-ca78-e1c7eb872367/mzaf_13044456197306446833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ba/77/a4/ba77a4ac-5c97-edb6-8482-760d367ddfe3/8445162677103.jpg/600x600bb.jpg
+- titulo: Espelhos d'Água
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/83/45/9d83456d-4e56-a6ce-e14c-efb2dcda6d76/mzaf_14716062529900097852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/8f/c9/858fc91e-4b5f-8311-40da-33237f5511ee/3615931011598.png/600x600bb.jpg
+- titulo: Final de Semana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/92/4b/12924b84-fb90-e0b1-f290-8e16e674e03b/mzaf_12110326157171710945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/c5/00/33c50051-cf9b-527c-317f-3993af6f3718/190296823589.jpg/600x600bb.jpg
+- titulo: Quando Chego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/36/2f/ec362f47-5a2b-314a-fbdd-989a4f4e5241/mzaf_1116080794903967855.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/1b/87/f81b8737-89ad-13ae-227b-c721e1bc8aac/820233346108.jpg/600x600bb.jpg
+- titulo: Ainda É Tempo pra Ser Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/1a/be/501abef8-bd11-c805-b55d-0fb937484558/mzaf_12926090786509711199.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/a5/17/1fa51782-0076-58e2-de74-fe0f9bb6e0ca/0.jpg/600x600bb.jpg
+- titulo: Tive Razão (Version Studio)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/b7/67/61b7672a-d008-2ad9-b592-c5b23b455316/mzaf_13409830057594709897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d8/46/f0/d846f01f-6323-d639-dc82-00626ed9de68/cover.jpg/600x600bb.jpg
+- titulo: Meu Bem Querer (JAH-VAN)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/3b/45/643b4513-0dd0-9119-1a9e-745fcd63a525/mzaf_8250600247247716028.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/27/36/4b/27364bf5-61fc-daf3-0422-7011e0e5e68a/886446639499.jpg/600x600bb.jpg
+- titulo: Praia do Futuro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/25/66/662566ea-d9af-c12b-506a-905ea248bab2/mzaf_7325820634274790938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/bb/64/b2bb6414-9b3e-6137-a91d-bf25c96917d8/199806579336.jpg/600x600bb.jpg
+- titulo: Mina Feia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/30/b2/e730b2a5-c259-cdde-7ebc-321abde8918e/mzaf_6335058562905847183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ba/77/a4/ba77a4ac-5c97-edb6-8482-760d367ddfe3/8445162677103.jpg/600x600bb.jpg
+- titulo: A Doida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c7/66/a7/c766a7d5-99a0-3752-1e36-637e6caf6d19/mzaf_15423842833384215264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f4/aa/6a/f4aa6a89-e6f0-e7f0-fbc6-26ce8985e6ff/8445162677035.jpg/600x600bb.jpg
+- titulo: Romaria (Duas Vozes)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/e1/02/f4e102a1-5c7e-973d-5caa-900ed63dd809/mzaf_11674011195460650790.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/7d/55/e67d55e4-bc03-52d9-ab38-687dbfdd1f7e/cover.jpg/600x600bb.jpg
+- titulo: Samba Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/44/e5/3844e5dc-84e8-2f21-e632-a2eb54641b50/mzaf_15855657703309918723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/6d/1a/626d1a3f-15a0-5723-eb90-ee36640c48b9/8445162677134.jpg/600x600bb.jpg
+- titulo: Abre Alas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/36/fb/4c36fba1-04c8-0fc4-2333-dccf52729d80/mzaf_12917109084116091332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/69/4c/f7694cb2-ce33-f00a-4772-9f9c8b123870/8721215650430.png/600x600bb.jpg

@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Gaab
+revisado: true
+revisar: []
+estreia: 2016
+origem: SP
+formacao: solo
+genero: Pagode/Samba
+cor: '#ff93b7'
+parecidos:
+- pk
+- vitao
+- um44k
+- l7nnon
+fontes:
+  musicbrainz: 26842064-d5cc-40ff-8066-6df8ec28336d
+  deezer: 364582
+faixas:
+- titulo: Tem Café
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/2f/bd/2a2fbddd-2b53-63fc-32d6-21e57df4e9a0/mzaf_9643411039631901508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/f5/2f/99f52fa9-a14c-5ed6-831f-79efec36e40b/0.jpg/600x600bb.jpg
+- titulo: Me Negaram Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/89/8a/c7898ac6-fc13-5c3b-7d55-e2f17487c6d8/mzaf_18336932332751122273.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/70/97/ea709799-0c25-ab89-40dc-a0376b92e61a/0.jpg/600x600bb.jpg
+- titulo: De Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/9a/54/5e9a542a-3c51-d62d-7f3c-f2019bec48b3/mzaf_4475914779580289351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a9/32/e5/a932e57c-0038-67af-7c11-c477f5dfe14d/0.jpg/600x600bb.jpg
+- titulo: Brigas Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/28/85/96288577-9ec8-c84b-1f50-3b580cd46660/mzaf_6261038456044652500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/27/24/02/272402a8-7f2b-65d4-8f73-840e17ef1ddc/5054197377464.jpg/600x600bb.jpg
+- titulo: Cuidado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/4c/18/ae4c182d-af40-04d8-4c1a-b7ba4a003ae1/mzaf_9862677630419836914.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/d6/24/0ad624fb-ba2c-52b4-1a93-7e7fc33ffb29/7891430530471.jpg/600x600bb.jpg
+- titulo: Solteiro Vs Casado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/03/12/020312c6-87a5-5876-b0ff-36b258d1dac3/mzaf_6885412276839922582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/4d/b8/6a4db8c7-0f3b-5f68-045c-578d114c88d9/4634499.jpg/600x600bb.jpg
+- titulo: Aonde Quer Chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/de/e6/14dee6c4-11f1-cc47-3e23-8ed9e341bf14/mzaf_17561599922312435365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1c/38/a2/1c38a2f0-b88e-c334-734c-e150ab6849b5/196589723987.jpg/600x600bb.jpg
+- titulo: Love 66
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/39/94/e439947a-f686-c8f5-b973-ba8510229b2e/mzaf_359543176721457303.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/38/c2/e838c2ee-7842-449e-8a5c-76819a44bda4/192641551369_Cover.jpg/600x600bb.jpg
+- titulo: Piloto da Nasa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2b/1a/4e/2b1a4e2b-981a-f642-87ff-88a095f15514/mzaf_13775961681973941669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/08/5e/b3/085eb391-7e31-8e4e-5089-e57e91ecfdc4/7891430864378.jpg/600x600bb.jpg
+- titulo: Tá Querendo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/68/02/ce/6802ce77-4ff1-c708-139a-93ff336e36af/mzaf_11740713313591349227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/01/d3/b901d33c-01f2-7170-03b1-f497fce2f52e/7891430843076.jpg/600x600bb.jpg
+- titulo: Espelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/c3/54/bec354d9-3c9f-8f1a-ddee-88191dcf52c5/mzaf_2605420183325910320.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/92/0a/ab/920aabaa-5701-c904-9cb5-3136d0c822a8/192641485084_Cover.jpg/600x600bb.jpg
+- titulo: Amor e Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/90/d5/47/90d5476a-9c9f-ef6f-225b-07c43289e814/mzaf_14140777825103964994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/36/19/62361971-2903-a194-1aff-d1aa80321cfe/7891430648879.jpg/600x600bb.jpg
+- titulo: Quando A Gente Briga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/21/6d/61/216d61de-4b48-09b5-7c89-9127075e5fd6/mzaf_5109166037336667831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/af/89/69/af896992-a4a9-8235-a80f-0f2e4f2b3bbf/192641930799_Cover.jpg/600x600bb.jpg
+- titulo: Tô Brisando Em Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/43/c5/2943c578-8c2d-cd00-85f0-66b581de64f3/mzaf_4978250723160502879.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fd/63/dd/fd63dd40-4baa-d1c5-9d88-83daa1b258ce/19UMGIM40332.rgb.jpg/600x600bb.jpg
+- titulo: Pressentimento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/ab/a4/34aba46b-6bed-df8a-61a5-2ffd4572e48c/mzaf_13026827671476639039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/70/97/ea709799-0c25-ab89-40dc-a0376b92e61a/0.jpg/600x600bb.jpg

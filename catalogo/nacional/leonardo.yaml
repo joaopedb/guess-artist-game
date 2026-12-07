@@ -1,0 +1,55 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Leonardo
+revisado: true
+revisar: []
+estreia: 1999
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#6a4e26'
+parecidos:
+- bruno-marrone
+- zeze-di-camargo-luciano
+- chitaozinho-xororo
+- leandro-leonardo
+- edson-hudson
+fontes:
+  musicbrainz: 14ddb467-b2e6-4fb0-88db-75ea45f23d5b
+  deezer: 109903
+faixas:
+- titulo: Sinônimos / Pense Em Mim / É o Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/e8/c4/e6e8c471-e4f8-1036-5a3e-e32080b4d374/mzaf_11386867467158498060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2f/ed/1c/2fed1c56-771a-73aa-2f30-b08cfc527f7a/7891430383374.jpg/600x600bb.jpg
+- titulo: Deixaria Tudo (Dejaria Todo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/fc/55/01fc555c-34e0-4db6-92f9-b90315f66c5d/mzaf_15111293783906582368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/1a/ee/08/dj.xgytcinu.jpg/600x600bb.jpg
+- titulo: Baby Fala Pra Mim (Quelq'um M'a Dit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/69/32/346932e8-37f4-4a5e-07d5-4d6c359795f8/mzaf_10246768554065638011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/8d/44/348d4419-fb0b-7581-dff1-f98350740624/15UMGIM53808.rgb.jpg/600x600bb.jpg
+- titulo: Ainda Ontem Chorei de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/e3/1c/98e31c6d-300a-cc74-f104-266ea8f415ad/mzaf_4809467590888388133.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/b8/ef/8f/b8ef8fc3-eb52-cd6d-8ed7-dbc100242293/886444772365.jpg/600x600bb.jpg
+- titulo: Bora Tomar Uma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/1e/c4/591ec45d-fcfd-db26-2f45-f2b5aea43f8a/mzaf_12622876199661209811.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/e9/8a/c5/e98ac509-a04c-3062-e07b-ce3dee3eb5d6/886445614275.jpg/600x600bb.jpg
+- titulo: Colcha De Retalhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/ab/1b/74ab1b85-914b-686e-b683-fd334d59c786/mzaf_3659677129870186745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/8f/90/bf8f90f4-ac2e-8b10-5965-487bf44ba81c/06UMGIM60304.rgb.jpg/600x600bb.jpg
+- titulo: Beber, Beber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/35/94/7a359420-cd5a-7106-2f95-1f8504163df9/mzaf_4894412443943546078.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6a/3f/58/6a3f58ba-b1c5-c071-cacb-7f11ad87219e/00602527835006.rgb.jpg/600x600bb.jpg
+- titulo: Boate Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/9e/f1/229ef1b3-6ac7-fc32-2ccc-9b5ae83da191/mzaf_1311665505273238922.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/4e/1f/3c4e1f63-d5bb-85a2-09b2-57b420e189d9/cover.jpg/600x600bb.jpg
+- titulo: Te Amo Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/30/ff/8330ff7b-92d2-51b7-1f63-98ca7c033b5c/mzaf_6516053216339905759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/47/07/ee/4707ee4f-3dfc-6474-40e0-0cb290cb039c/743219450128.jpg/600x600bb.jpg
+- titulo: India
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/6b/4b/dd6b4b3c-c70f-4763-bf28-debcca728bfe/mzaf_17824340412511514853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/1f/af/a6/1fafa6b4-0421-5330-5c1c-483e6db151a1/dj.aojfobgp.jpg/600x600bb.jpg
+- titulo: Flor Do Meu Sertão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/4c/14/b94c14c9-b288-0c8b-7ffc-58db28c236b6/mzaf_1560849729303346534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2e/1b/81/2e1b81e4-998b-9d1d-09d1-20dfc2b6a1dd/13UAEIM12112.rgb.jpg/600x600bb.jpg
+- titulo: Fiz Tudo Errado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/f9/0d/abf90d89-1dec-080c-d1ab-347c8920807f/mzaf_3604329655568102308.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/95/77/mzi.mwjwisra.jpg/600x600bb.jpg

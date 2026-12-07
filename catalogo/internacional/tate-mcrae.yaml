@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tate McRae
+revisado: true
+revisar: []
+estreia: 2016
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#992224'
+parecidos:
+- zara-larsson
+- madison-beer
+- shawn-mendes
+- sabrina-carpenter
+- taylor-swift
+- halsey
+- bebe-rexha
+- ariana-grande
+- demi-lovato
+- selena-gomez
+fontes:
+  musicbrainz: f9133869-f87c-459c-9aa7-2f176cda7e06
+  deezer: 13817211
+faixas:
+- titulo: Housewife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/27/d4/0527d4f3-f6af-1ef8-6a32-25477b7b00ba/mzaf_18270786579537755861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/64/e4/6964e483-c02c-e389-14f4-c426e8c65f2c/196874840146.jpg/600x600bb.jpg
+- titulo: greedy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/84/38/a88438cd-0279-def4-f7fb-d6d23f03a9bb/mzaf_14473936619147602478.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/06/78/89/067889d9-0087-4e42-94fd-fd2f87ab1166/196871361927.jpg/600x600bb.jpg
+- titulo: Sports car
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/c7/fe/d3c7fe5d-df0f-db73-fabd-3f8919ac513b/mzaf_6894695711715770553.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/a1/ba/53a1ba0d-440d-406f-19d5-e7cac8ac9375/196872870299.jpg/600x600bb.jpg
+- titulo: Just Keep Watching (From F1® The Movie)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/29/27/f129275c-b8e8-e313-f3cd-a93ae234a6b5/mzaf_9933112702187355547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/91/da/a691dac7-4cb7-82f5-0eda-e37b96f63f55/075679610720.jpg/600x600bb.jpg
+- titulo: Revolving door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/b8/16/d0b81695-d7db-366b-04bb-2abf7d458e90/mzaf_9192079443084523663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e2/fd/e0e2fdd8-e166-35a9-c23d-d9d1eab36943/196872983029.jpg/600x600bb.jpg
+- titulo: It's ok I'm ok
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/b4/7d/57b47dbc-d6ec-12d5-6f77-572437135be9/mzaf_832244393433722450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/f6/6d/62f66d3b-9539-51b9-8b3a-31a7a9c598ca/196872470574.jpg/600x600bb.jpg
+- titulo: What I Want
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/a6/25/9da62595-d503-7386-f2d1-c5b88445f127/mzaf_14086223011172851577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/600x600bb.jpg
+- titulo: you broke me first
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9b/3f/b5/9b3fb5fe-3893-68c4-c70a-d054e522c6db/mzaf_2626241275347749786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/e9/20/47e920ba-f3db-a9c7-0e1f-af2e997e9568/886448974383.jpg/600x600bb.jpg
+- titulo: Siren sounds (bonus)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/08/26/d2082650-e8c5-02e2-5b17-a66b7155aef8/mzaf_11297862017020541365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/a1/ba/53a1ba0d-440d-406f-19d5-e7cac8ac9375/196872870299.jpg/600x600bb.jpg
+- titulo: TIT FOR TAT
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/57/d9/a657d97d-af7b-9b18-9502-e18c244871a1/mzaf_11759566074437930615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/10/ce/4910cef7-177b-3608-8ec1-692e42e45983/196873833439.jpg/600x600bb.jpg
+- titulo: Dear god
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/d9/07/20d90739-d0d1-9eda-cb18-15c7f799da0c/mzaf_8112945920890609259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/8a/29/518a29f3-5915-662a-d861-663e6d0fbfe4/196872648911.jpg/600x600bb.jpg
+- titulo: run for the hills
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d1/ba/67d1ba59-1a7c-8885-6785-cc19c238ec1e/mzaf_1252603675185257404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/4a/c2/214ac20c-a66c-84a1-e357-f7e60b1932ca/196871542661.jpg/600x600bb.jpg
+- titulo: that way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/54/96/bf54969f-741e-a9ca-3c78-17b8d8559880/mzaf_1073431910912599319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4f/7a/b2/4f7ab2d1-7a23-8133-f5bd-773488e371b9/886448106043.jpg/600x600bb.jpg
+- titulo: NOBODY'S GIRL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/b1/16/53b11653-898c-85f9-1c57-c1453f8b8164/mzaf_8793044786444379236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/4d/17/e94d17d9-5745-b1cb-00a2-107b7091a0b7/196873763132.jpg/600x600bb.jpg
+- titulo: exes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/30/49/8b30493c-0bd7-d88f-2305-02054fc46a5c/mzaf_11515466648882944982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/19/00/73/190073c6-b7c2-16f1-a145-2f8a745546ab/196871639460.jpg/600x600bb.jpg
+- titulo: ANYTHING BUT LOVE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/81/7b/5d817bf8-59f0-712e-7588-e3f5bcc8d3c2/mzaf_17776271011420175449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/10/ce/4910cef7-177b-3608-8ec1-692e42e45983/196873833439.jpg/600x600bb.jpg
+- titulo: she's all i wanna be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/bb/35/4cbb35f6-38db-7548-4ab1-5fe4d3f12659/mzaf_11701790417244229973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/53/7e/40537e1e-263e-a069-a2c0-63c332180343/886449820757.jpg/600x600bb.jpg
+- titulo: Miss possessive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/c8/70/4ec8700f-d94d-5d57-1567-56d064b0c8e4/mzaf_6734385579345636309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e2/fd/e0e2fdd8-e166-35a9-c23d-d9d1eab36943/196872983029.jpg/600x600bb.jpg
+- titulo: You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/29/2e/85292ed4-e3f2-2d66-46dd-4bcd2c88479e/mzaf_13139541155562102200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/96/bb/bd/96bbbdf3-f50c-c042-693d-732b15fccb8e/886449359998.jpg/600x600bb.jpg
+- titulo: 2 hands
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/25/c3/a125c37c-8080-34b3-9a75-e2cafb5b5246/mzaf_15288460051331668611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e2/fd/e0e2fdd8-e166-35a9-c23d-d9d1eab36943/196872983029.jpg/600x600bb.jpg

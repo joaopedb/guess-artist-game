@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Simply Red
+revisado: true
+revisar: []
+estreia: 1985
+origem: GB
+formacao: banda
+genero: Pop
+cor: '#244797'
+parecidos:
+- george-michael
+- tina-turner
+- phil-collins
+- lionel-richie
+- elton-john
+- rod-stewart
+fontes:
+  musicbrainz: a9100753-f539-43cf-bcc9-579566fb512e
+  deezer: 1516
+faixas:
+- titulo: Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/80/d6/7e80d619-f79c-e7e5-98bd-b3b097edb84c/mzaf_16377716281264141017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/e2/b1/b1e2b124-7112-b069-b566-a6e482db833f/mzi.jaqbenfs.jpg/600x600bb.jpg
+- titulo: If You Don't Know Me by Now (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/d7/90/41d79011-756a-93d2-4880-37704e35ed15/mzaf_7776051149003840503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/b5/39/bfb5397a-bd99-d57c-62f9-6707c036c338/820233052351.jpg/600x600bb.jpg
+- titulo: For Your Babies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/af/07/67af074c-3057-1361-e3b2-bd9f76c98a0d/mzaf_9070160624140440616.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/09/48/4f/09484f8f-0ff1-4bd4-8a4b-4e6f113cfa40/5051442627329.jpg/600x600bb.jpg
+- titulo: Holding Back the Years (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/30/56/ab3056d3-be6f-8ef0-df1d-15a33c43bc92/mzaf_12095016604439251911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a9/67/39/a9673982-c12f-7756-62ef-93e47f036e1e/mzi.vykvsspo.jpg/600x600bb.jpg
+- titulo: Sunrise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/57/4e/7e574e81-3283-3f3d-7f5d-bfbde35d8e2c/mzaf_687963219301351933.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/de/7f/fcde7f76-4273-6633-0c94-6ce27ff37cb7/803680747803.jpg/600x600bb.jpg
+- titulo: Say You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/d5/23/2ed52316-855a-d684-fdc1-0be4538f2c54/mzaf_7693853526220460281.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5e/ec/db/mzi.wivedfgw.jpg/600x600bb.jpg
+- titulo: You Make Me Feel Brand New
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/3c/ef/243cefd9-e8a7-9c1c-4c45-96678add08e8/mzaf_10567359931003216381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/4a/df/424adf42-2216-6f11-6e95-e821a09d7c12/5055131701710.png/600x600bb.jpg
+- titulo: The Air That I Breathe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/98/d1/b598d1f7-63dd-41be-732d-074bf3ac8722/mzaf_9359140253314272138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5e/ec/db/mzi.wivedfgw.jpg/600x600bb.jpg
+- titulo: Never Never Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/ea/b3/7eeab30e-b6f9-1bc5-9a76-18018a68da3f/mzaf_8579148698126434662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/61/79/1d/mzi.cvoffyie.jpg/600x600bb.jpg
+- titulo: It's Only Love (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/c8/32/a8c83279-7b0b-a4ac-f6ff-0cd2dfc3f090/mzaf_16312038227239266412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/7b/77/c87b77aa-9234-e158-81ae-3fa308dda7f9/190295138981.jpg/600x600bb.jpg
+- titulo: Something Got Me Started (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c9/ac/6dc9ac28-63fa-13b2-24a9-2273a8f76cfa/mzaf_3520464003897214567.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/7b/77/c87b77aa-9234-e158-81ae-3fa308dda7f9/190295138981.jpg/600x600bb.jpg
+- titulo: Come to My Aid (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/1a/8a/2f1a8abe-17a9-4bc4-c844-f11ab2f12762/mzaf_9451587518962374865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/7b/77/c87b77aa-9234-e158-81ae-3fa308dda7f9/190295138981.jpg/600x600bb.jpg
+- titulo: Money's Too Tight (To Mention) (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/c8/ff/44c8ffc8-07a0-391f-551e-9e20893481fa/mzaf_15629113951642405058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/7b/77/c87b77aa-9234-e158-81ae-3fa308dda7f9/190295138981.jpg/600x600bb.jpg
+- titulo: Fairground
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/65/0d/3a650dda-65b5-526b-c88b-579781f03950/mzaf_12303831576922314892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/11/a3/30/mzi.myvrnbtb.jpg/600x600bb.jpg
+- titulo: You've Got It (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/a4/a6/d6a4a6e9-5a50-2e98-00e5-d8e490ba55e6/mzaf_1256937333289545356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/b5/39/bfb5397a-bd99-d57c-62f9-6707c036c338/820233052351.jpg/600x600bb.jpg
+- titulo: So Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/d6/b8/74d6b8c0-4176-ef5f-6408-7711a7f56c4c/mzaf_14333891960646719113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/44/bb/5844bbff-2069-881d-0814-35cfcba1590a/5054526825468_1.jpg/600x600bb.jpg
+- titulo: Ain't That a Lot of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/24/5d/52245da7-9725-1adb-5755-7f2d0db51f27/mzaf_17696053851517673641.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2a/5c/e7/mzi.mjovhcts.jpg/600x600bb.jpg

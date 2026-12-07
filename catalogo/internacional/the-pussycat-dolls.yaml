@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Pussycat Dolls
+revisado: true
+revisar: []
+estreia: 2004
+origem: US
+formacao: banda
+genero: Pop
+cor: '#725d55'
+parecidos:
+- jennifer-lopez
+- britney-spears
+- christina-aguilera
+- rihanna
+- beyonce
+- nicole-scherzinger
+- destiny-s-child
+- lady-gaga
+- fergie
+- madonna
+- justin-timberlake
+- nelly-furtado
+- black-eyed-peas
+- jessie-j
+- katy-perry
+- mariah-carey
+fontes:
+  musicbrainz: 1fda852b-92e9-4562-82fa-c52820a77b23
+  deezer: 83
+faixas:
+- titulo: Don't Cha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/6f/24/d66f2472-871b-b441-13ae-3dd183abfa2f/mzaf_1100531808151160287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/60/ce/8c/60ce8caa-2c1b-d426-37e3-5f3d02ebe5c5/00602498855188.rgb.jpg/600x600bb.jpg
+- titulo: Buttons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/ff/a9/a2ffa946-a2b2-98f2-e115-e0e4a3a3bdfb/mzaf_10994002957588990521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/52/46/5f52469a-61b3-5604-f7c8-84eb0cdb19a8/06UMGIM26943.rgb.jpg/600x600bb.jpg
+- titulo: Stickwitu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/5b/57/fe5b5764-144a-a01f-c540-41cd9f23ee6d/mzaf_11971349743509676529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/52/46/5f52469a-61b3-5604-f7c8-84eb0cdb19a8/06UMGIM26943.rgb.jpg/600x600bb.jpg
+- titulo: I Hate This Part
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/cb/31/f8cb31c5-de9c-72ec-42c8-d636d6d8af44/mzaf_14069743239925157467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/ec/8a/98ec8a05-70f0-a0ba-2897-e1cb180ba54b/08UMGIM15748.rgb.jpg/600x600bb.jpg
+- titulo: When I Grow Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/74/3b/c9743b26-4c6a-153c-b50a-c49b02c4be96/mzaf_12796277136307117878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/5b/f8/e75bf84f-4675-b33e-4e5e-66c9677f8ec1/08UMGIM19457.rgb.jpg/600x600bb.jpg
+- titulo: Beep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/a7/a7/82a7a7eb-7e5e-a773-c717-898029d95a80/mzaf_6847481364714307863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/52/46/5f52469a-61b3-5604-f7c8-84eb0cdb19a8/06UMGIM26943.rgb.jpg/600x600bb.jpg
+- titulo: Wait A Minute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/04/1e/12041ecd-d341-27e5-b399-03b1c90422fa/mzaf_517287969171595945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/52/46/5f52469a-61b3-5604-f7c8-84eb0cdb19a8/06UMGIM26943.rgb.jpg/600x600bb.jpg
+- titulo: Hush Hush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/5a/8d/e85a8dd7-6296-f210-ef5d-9c670aae0579/mzaf_11565636685478861230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/ec/8a/98ec8a05-70f0-a0ba-2897-e1cb180ba54b/08UMGIM15748.rgb.jpg/600x600bb.jpg
+- titulo: React
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/92/ad/e392adc1-4a89-a16e-970d-3b001ffef625/mzaf_2183167330873874044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/f4/86/e1f4863d-958a-f978-61b2-4ed2abfcfe0f/5060550031539_1.jpg/600x600bb.jpg
+- titulo: Club Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/b5/4e/9cb54e1b-4897-c820-f6f4-343da45b3608/mzaf_11970713749669817697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/97/e2/b397e209-1acb-f0aa-e7e5-d745fc688ab4/8721466111155.png/600x600bb.jpg
+- titulo: I Don't Need A Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/e1/9d/0ce19dca-038a-7d53-2744-735b0bb5c1f6/mzaf_3678148515758458248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/eb/7c/c4eb7c2e-bbf2-8da1-4752-dda69e8ba6b8/26UMGIM02033.rgb.jpg/600x600bb.jpg
+- titulo: Sway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/9a/b4/309ab44d-4048-e707-9c7a-f48682fcd7b0/mzaf_13388608549668065382.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/c5/1d/2bc51d96-d201-f5c8-5551-2290e03a3604/06UMGIM20356.rgb.jpg/600x600bb.jpg
+- titulo: Bottle Pop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/76/d2/9576d2e9-d187-a0be-e77d-70523e760252/mzaf_15080751748912931394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/ec/8a/98ec8a05-70f0-a0ba-2897-e1cb180ba54b/08UMGIM15748.rgb.jpg/600x600bb.jpg
+- titulo: Whatcha Think About That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/13/17/6f131777-5233-1ec1-5b5f-111a8151f45e/mzaf_13772409528238803134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/f1/f5/90f1f50d-b431-d962-9eb4-cfcc99fc2462/09UMGIM05272.rgb.jpg/600x600bb.jpg
+- titulo: Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/31/ca/6631caf7-950f-7092-700c-0bd2914dba73/mzaf_11338165755094256895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/5b/f8/e75bf84f-4675-b33e-4e5e-66c9677f8ec1/08UMGIM19457.rgb.jpg/600x600bb.jpg
+- titulo: Halo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/14/d1/eb14d1b1-51c5-fe2e-2a91-1b0acf8f202f/mzaf_17962926899437040011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/5b/f8/e75bf84f-4675-b33e-4e5e-66c9677f8ec1/08UMGIM19457.rgb.jpg/600x600bb.jpg
+- titulo: How Many Times, How Many Lies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/e7/b0/40e7b083-8481-bd60-dc0a-719aee5de47c/mzaf_3552218124708925424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/eb/7c/c4eb7c2e-bbf2-8da1-4752-dda69e8ba6b8/26UMGIM02033.rgb.jpg/600x600bb.jpg
+- titulo: Top Of The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a8/c0/1e/a8c01eb3-a6f8-0390-63c8-2f53a09693c1/mzaf_1033781671464845812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/55/a0/15/55a015a1-134d-0b3a-4d09-15f8b33b28c7/21UMGIM29501.rgb.jpg/600x600bb.jpg
+- titulo: Tainted Love / Where Did Our Love Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/45/a4/1c45a43b-9b9d-cdc7-2e68-f455748de13b/mzaf_5009946115063133453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/eb/7c/c4eb7c2e-bbf2-8da1-4752-dda69e8ba6b8/26UMGIM02033.rgb.jpg/600x600bb.jpg

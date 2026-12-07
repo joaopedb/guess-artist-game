@@ -1,4 +1,4 @@
-"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,buscar,atualizar-parecidos,lista-inicial}."""
+"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,atualizar-parecidos,lista-inicial}."""
 
 from __future__ import annotations
 
@@ -18,11 +18,12 @@ from .validar import validar
 
 CATALOGO = d1.RAIZ / "catalogo"
 GEOGRAFIA = d1.RAIZ / "app" / "shared" / "geografia.json"
+GENEROS = d1.RAIZ / "app" / "shared" / "generos.json"
 
 
 def carregar_validado():
     entradas = ler_yaml(CATALOGO)
-    erros = validar(entradas, json.loads(GEOGRAFIA.read_text(encoding="utf-8")))
+    erros = validar(entradas, json.loads(GEOGRAFIA.read_text(encoding="utf-8")), json.loads(GENEROS.read_text(encoding="utf-8")))
     if erros:
         print("\n".join(erros), file=sys.stderr)
         sys.exit(f"{len(erros)} erro(s) no catálogo.")
@@ -45,7 +46,7 @@ def cmd_publicar(_: argparse.Namespace) -> None:
     t = d1.texto
     linhas = ["DELETE FROM distancias;", "DELETE FROM artistas;"]
     for a in artistas:
-        linhas.append(f"INSERT INTO artistas VALUES ({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)});")
+        linhas.append(f"INSERT INTO artistas VALUES ({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)}, {t(a.genero)});")
     for modo in MODOS:
         rede = distancias({a.id: list(a.parecidos) for a in artistas if a.modo == modo})
         for (origem, destino), passos in sorted(rede.items()):
@@ -89,7 +90,11 @@ def cmd_buscar(args: argparse.Namespace) -> None:
     from .coletar import coletar, escrever
     geografia = json.loads(GEOGRAFIA.read_text(encoding="utf-8"))
     pasta = CATALOGO / args.modo
-    for nome in args.nomes:
+    nomes = list(args.nomes)
+    if args.arquivo:  # um artista por linha; "#" começa comentário
+        linhas = open(args.arquivo, encoding="utf-8").read().splitlines()
+        nomes += [l.split("#")[0].strip() for l in linhas if l.split("#")[0].strip()]
+    for nome in nomes:
         arquivo = pasta / f"{slug(nome)}.yaml"
         if arquivo.exists() and not args.substituir:
             print(f"{arquivo.name}: já existe (use --substituir)")
@@ -110,6 +115,48 @@ def cmd_atualizar_parecidos(args: argparse.Namespace) -> None:
         print(f"{modo}: {atualizar_parecidos(CATALOGO / modo)} arquivo(s) atualizado(s)")
 
 
+def cmd_preencher_generos(args: argparse.Namespace) -> None:
+    from .coletar import preencher_generos
+    for modo in [args.modo] if args.modo else MODOS:
+        print(f"{modo}: {preencher_generos(CATALOGO / modo, modo)} arquivo(s) com gênero preenchido")
+
+
+def cmd_limpar(args: argparse.Namespace) -> None:
+    from .limpeza import sql_limpeza
+    d1.aplicar_migracoes()
+    hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    antes = d1.consultar("SELECT COUNT(*) AS n FROM partidas")[0]["n"]
+    d1.executar_sql(sql_limpeza(hoje, args.dias))
+    depois = d1.consultar("SELECT COUNT(*) AS n FROM partidas")[0]["n"]
+    resumos = d1.consultar("SELECT COUNT(*) AS n FROM resumos")[0]["n"]
+    print(f"Apagadas {antes - depois} partida(s) com mais de {args.dias} dias; {depois} ficaram. Resumos mantidos: {resumos}.")
+
+
+def cmd_verificar_previews(args: argparse.Namespace) -> None:
+    from datetime import timedelta
+    from .fontes import link_funciona
+    from .previews import relatorio, trocar_quebradas
+    catalogo = {(m, i): d for m, i, d in ler_yaml(CATALOGO)}
+    hoje = datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    ate = (hoje + timedelta(days=args.dias - 1)).isoformat()
+    t = d1.texto
+    itens, linhas = [], []
+    for r in d1.consultar(f"SELECT data, modo, numero, artista_id, faixas FROM desafios WHERE data BETWEEN {t(hoje.isoformat())} AND {t(ate)} ORDER BY data, modo, numero"):
+        dados = catalogo.get((r["modo"], r["artista_id"])) or {}
+        novas, trocas = trocar_quebradas(json.loads(r["faixas"]), dados.get("faixas") or [], link_funciona)
+        for troca in trocas:
+            itens.append({"data": r["data"], "modo": r["modo"], "numero": r["numero"], "artista": dados.get("nome", r["artista_id"]), **troca})
+        if any(x["para"] for x in trocas):
+            linhas.append(f"UPDATE desafios SET faixas = {t(json.dumps(novas, ensure_ascii=False))} "
+                          f"WHERE data = {t(r['data'])} AND modo = {t(r['modo'])} AND numero = {r['numero']};")
+    if linhas:
+        d1.executar_sql("\n".join(linhas))
+    texto = relatorio(itens)
+    if args.relatorio:
+        open(args.relatorio, "w", encoding="utf-8").write(texto)
+    print(texto or f"Todos os previews de {hoje} a {ate} funcionam.")
+
+
 def cmd_lista_inicial(args: argparse.Namespace) -> None:
     from .coletar import lista_inicial
     print("\n".join(lista_inicial(args.modo, args.limite)))
@@ -127,12 +174,23 @@ def main() -> None:
     s.set_defaults(func=cmd_sortear)
     b = sub.add_parser("buscar", help="gera rascunhos de YAML a partir de MusicBrainz, Deezer e iTunes")
     b.add_argument("modo", choices=MODOS)
-    b.add_argument("nomes", nargs="+")
+    b.add_argument("nomes", nargs="*")
+    b.add_argument("--arquivo", help="lista de nomes, um por linha (ex.: catalogo/candidatos/nacional.txt)")
     b.add_argument("--substituir", action="store_true", help="sobrescreve um YAML existente")
     b.set_defaults(func=cmd_buscar)
     a = sub.add_parser("atualizar-parecidos", help="refaz os Parecidos com o catálogo atual")
     a.add_argument("modo", nargs="?", choices=MODOS)
     a.set_defaults(func=cmd_atualizar_parecidos)
+    g = sub.add_parser("preencher-generos", help="preenche o gênero (Deezer) dos YAML que ainda não têm")
+    g.add_argument("modo", nargs="?", choices=MODOS)
+    g.set_defaults(func=cmd_preencher_generos)
+    lp = sub.add_parser("limpar", help="apaga partidas antigas do D1 local (os resumos ficam)")
+    lp.add_argument("--dias", type=int, default=90)
+    lp.set_defaults(func=cmd_limpar)
+    vp = sub.add_parser("verificar-previews", help="testa os previews dos próximos dias e troca os quebrados")
+    vp.add_argument("--dias", type=int, default=7)
+    vp.add_argument("--relatorio", help="arquivo para o texto da issue (vazio se nada quebrou)")
+    vp.set_defaults(func=cmd_verificar_previews)
     li = sub.add_parser("lista-inicial", help="nomes dos rankings do Deezer para começar o catálogo")
     li.add_argument("modo", choices=MODOS)
     li.add_argument("--limite", type=int, default=100)

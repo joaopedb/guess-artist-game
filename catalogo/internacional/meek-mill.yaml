@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Meek Mill
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#5d503b'
+parecidos:
+- lil-wayne
+- tyga
+- big-sean
+- wiz-khalifa
+fontes:
+  musicbrainz: 31bcadcc-e1da-4cad-bec8-2f4f1d41b095
+  deezer: 413596
+faixas:
+- titulo: Dreams and Nightmares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/bd/f3/01bdf315-18bd-7d90-82fd-d0815ab23e50/mzaf_9011254463382881164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/8b/ce/128bce9f-0da5-3506-2b53-08bc5d7664c5/093624947172.jpg/600x600bb.jpg
+- titulo: Blue Notes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/58/e6/e258e6bf-3d17-9cfd-07a8-5c71e6b7eee6/mzaf_3167061977488503844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/db/7c/5ddb7c9e-1643-d79d-4509-04b16e85ac26/075679908636.jpg/600x600bb.jpg
+- titulo: Check
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/83/df/9083df30-2bc2-b002-c8af-d57e5cd5c649/mzaf_17586616540109570957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/47/7f/a3/477fa381-751d-e738-85bc-7d535b82c70c/075679923561.jpg/600x600bb.jpg
+- titulo: SHAQ & KOBE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/26/24/21262410-16d4-98e8-101b-8bcf7b901e24/mzaf_6556472908535282732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/df/f9/09dff967-e5a8-e573-f5d3-d9ac8982edc7/617513876307_cover.jpg/600x600bb.jpg
+- titulo: Otherside of America
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/de/f9/2ddef945-4171-8612-b10b-b8f911f6518a/mzaf_9554684207271023482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1e/c2/56/1ec256eb-3bd6-5a0a-0547-ad1d3a3aa309/075679810922.jpg/600x600bb.jpg
+- titulo: Wins & Losses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/72/16/397216ab-d7fb-fa28-35b5-6d6313412485/mzaf_16081314728717116397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d4/f0/af/d4f0af2c-44d4-7644-9765-3602ed5da852/075679893789.jpg/600x600bb.jpg
+- titulo: 1942 Flows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/39/1c/cf391cd4-6ec8-eeaf-be15-da6e15fb9aa9/mzaf_2831339916784527515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d4/f0/af/d4f0af2c-44d4-7644-9765-3602ed5da852/075679893789.jpg/600x600bb.jpg
+- titulo: Proud Of Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/6c/28/c06c28e1-4fd3-7d59-4ccb-2ddf5b9b3780/mzaf_1311551176221763660.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/b4/fe/ccb4fe82-0989-0226-ac7e-dc78de8b5a91/25UMGIM05458.rgb.jpg/600x600bb.jpg
+- titulo: Monster
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/4d/02/3c4d0248-8e24-164f-21da-3788eeede726/mzaf_4130303871618006652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/3c/5a/c9/3c5ac9ff-53fc-ef38-bf63-a993dc1a53f8/075679928375.jpg/600x600bb.jpg
+- titulo: Respect the Game
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/ac/5e/27ac5e4e-03db-8cc1-3f53-08ab635c6041/mzaf_14963056470077440960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f0/ba/cb/f0bacb31-0194-83c1-a97c-90b5b5639f75/075679862464.jpg/600x600bb.jpg
+- titulo: 600 Racks
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/79/62/817962fe-6d61-c05c-4ca7-aabfba1781a1/mzaf_11264158364976825351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/a1/f6/a8a1f6d8-da86-07f5-46d6-84d9227abc33/193436467001_racksBLUENOTE.jpg/600x600bb.jpg
+- titulo: Gave Em Hope
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/08/04/da08040c-7f05-f40b-a287-92fd4e88dc41/mzaf_4419430341231891236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/7a/d9/33/7ad933b8-3463-b47d-3ead-f70e84775b2f/191018196219.jpg/600x600bb.jpg
+- titulo: Seventeen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/e3/47/e3e3477b-450a-7dba-537f-d331baae0397/mzaf_9418336437688056873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/73/04/5e730455-4563-fdea-1e76-c07af7d4aa82/199355772264.png/600x600bb.jpg
+- titulo: Nightmares To Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/a3/cf/afa3cf16-2f93-eebc-30c7-378a326849f2/mzaf_13981210929014840005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/a6/09/e6a609f5-d03a-ff49-3267-43322651ea0b/193436480970_.jpg/600x600bb.jpg
+- titulo: HOW FAR WE CAME
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/42/28/7e422815-c6b2-cf41-bec6-87c34300e257/mzaf_8097147977541594482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/fe/70/e6fe7067-2ecf-250f-fa2f-be16c9c9b11d/193436448857_MMINDYClean.jpg/600x600bb.jpg
+- titulo: Intro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/58/9a/00589a3b-ab4d-0c88-b73e-505bf3294c93/mzaf_8259402507736993838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/fa/88/f4fa88cb-f8b2-5fad-be72-04cf93ad4469/075679769619.jpg/600x600bb.jpg
+- titulo: Giving Chanel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/74/42/5474422f-23b8-ec4d-a489-e429f290b2a1/mzaf_18196027550906506252.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f2/54/83/f25483ea-52b4-90de-2845-7b3fe4ae4709/00196922870156_Cover.jpg/600x600bb.jpg

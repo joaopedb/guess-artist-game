@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ellie Goulding
+revisado: true
+revisar: []
+estreia: 2009
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#8e7458'
+parecidos:
+- bebe-rexha
+- rita-ora
+- sia
+- foxes
+- katy-perry
+- anne-marie
+- sam-smith
+- zara-larsson
+- clean-bandit
+- onerepublic
+- ed-sheeran
+- charlie-puth
+- dua-lipa
+- miley-cyrus
+- maroon-5
+- tove-lo
+- nick-jonas
+fontes:
+  musicbrainz: 33ca19f4-18c8-4411-98df-ac23890ce9f5
+  deezer: 311820
+faixas:
+- titulo: Love Me Like You Do (From "Fifty Shades Of Grey")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/bf/1e/a3bf1e20-7ba6-fc78-f4ef-a1ecc13ba880/mzaf_8854911478612453276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/40/41/804041a9-f2d8-bf8c-c6a8-c781cb9ae169/15UMGIM48136.rgb.jpg/600x600bb.jpg
+- titulo: Burn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/31/38/af313894-7020-e994-60b8-9547e96b4865/mzaf_7111999645924782416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/ae/77/a7ae7777-e426-19cf-a6e6-86de240846b6/13UAAIM44623.rgb.jpg/600x600bb.jpg
+- titulo: All By Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/0f/77/3e0f77cf-3c8e-0105-9af9-bf5d332a20c4/mzaf_15331274746679450423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/97/38/4d/97384d5c-abe3-9571-a252-3cd173b370ee/196589502452.jpg/600x600bb.jpg
+- titulo: Miracle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/c4/2e/e2c42e1b-7e46-e2df-3195-d1be17879497/mzaf_15331585831243282568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/3b/3c/663b3cbf-4fdc-3806-e6e4-8a61c8a84ec0/196589934475.jpg/600x600bb.jpg
+- titulo: Still Falling For You (From "Bridget Jones's Baby")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/70/15/277015ce-2f2a-32b7-fdeb-7990b23143ea/mzaf_3254849202800371863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c9/dd/57/c9dd577c-a318-adc4-3a79-b81c3e92d07a/00602557121575.rgb.jpg/600x600bb.jpg
+- titulo: On My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fe/86/83fe864c-3140-2630-275f-6a1992689787/mzaf_6539918471024677070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/98/c6/6298c615-f82b-31fe-c2b8-ba7d2fa08a37/15UMGIM48136.rgb.jpg/600x600bb.jpg
+- titulo: How Long Will I Love You (Bonus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/11/65/0f116562-5dc1-4f2b-d17b-1ba797baa0f8/mzaf_5050110931185444765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/66/ad/c466ad2e-2fed-a504-161c-de2eca2678b6/13UAAIM47871.rgb.jpg/600x600bb.jpg
+- titulo: Close To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/ee/97/14ee972f-eb24-3f9b-7c53-15b1c8085931/mzaf_13224815783158083758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/78/9c/ab789c43-1f4d-6b37-26c3-f9d360a34cc6/26UM1IM19718.rgb.jpg/600x600bb.jpg
+- titulo: Hate Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/d1/39/d5d13943-dc4d-c775-4f22-1f2ac9965b39/mzaf_17419189015850942183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/78/9c/ab789c43-1f4d-6b37-26c3-f9d360a34cc6/26UM1IM19718.rgb.jpg/600x600bb.jpg
+- titulo: Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/96/a8/5396a8bc-ab12-87cd-2788-fa833cb2a7f6/mzaf_6257123099552824587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fb/ed/b4/fbedb4d4-7d83-e788-d5da-e9c0406ba1c3/22UMGIM66631.rgb.jpg/600x600bb.jpg
+- titulo: Free
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/f0/ba/1cf0bae9-aa16-8708-6ac7-c3c87255150f/mzaf_7691724021873281364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/58/b2/d458b28f-8a7c-9ad7-4626-c8728f9f6905/196872301731.jpg/600x600bb.jpg
+- titulo: My Blood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/c9/b6/55c9b668-4b90-ebed-330d-71f740223451/mzaf_17636618829789899170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/c1/06/c4c106dc-03de-8e6b-1f9d-e5a4e0c5a329/00602537651344.rgb.jpg/600x600bb.jpg
+- titulo: Hypnotized
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/d2/ce/81d2ce07-f432-034a-9185-d71f13c48820/mzaf_15019327052524778999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/e5/5d/58e55d84-6561-a981-d50d-a9e66a80bdd5/25UMGIM60463.rgb.jpg/600x600bb.jpg
+- titulo: First Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/1c/b3/8f1cb31a-eeea-9c4e-1a9b-acff333af2f8/mzaf_15788538634504284354.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/37/cc/72/37cc7221-979e-c8f4-714f-39b8fe519d47/886446483948.jpg/600x600bb.jpg
+- titulo: Anything Could Happen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/3b/3a/d03b3aae-de64-fed8-932f-a12e415876e6/mzaf_6030970145178799586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/66/ad/c466ad2e-2fed-a504-161c-de2eca2678b6/13UAAIM47871.rgb.jpg/600x600bb.jpg
+- titulo: Save My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/5a/3f/e15a3f42-a91e-1696-fe82-84e490ab40d8/mzaf_12282664328097041848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/82/fe/e082fe63-8c16-804d-d12e-2102e18632bc/25UMGIM77366.rgb.jpg/600x600bb.jpg
+- titulo: I Adore You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/e6/0c/e2e60cb1-a1c1-1444-36d5-c4e04e2ae747/mzaf_2086026228618204652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/b1/f6/31b1f62c-d510-72b1-e5e3-c76899ecb32c/24UM1IM17396.rgb.jpg/600x600bb.jpg
+- titulo: Don't Want Your Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/0c/f9/ca0cf9de-78cf-205b-0681-655857d3368d/mzaf_1921646298198711159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/d2/d8/4ad2d8a5-8cad-5c94-aeac-c25719bdf31e/25UM1IM72301.rgb.jpg/600x600bb.jpg
+- titulo: Hanging On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/2a/15/5c2a15ac-8e27-8ff4-464c-893bb6e27a58/mzaf_13467801653785673315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/73/34/47733429-76ae-427e-7ef5-a1d55355363b/14UMGIM06280.rgb.jpg/600x600bb.jpg

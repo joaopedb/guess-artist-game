@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Wanessa Camargo
+revisado: true
+revisar: []
+estreia: 2000
+origem: GO
+formacao: solo
+genero: Pop
+cor: '#363233'
+parecidos:
+- rouge
+- kelly-key
+- ivete-sangalo
+- manu-gavassi
+- gabi-luthai
+- priscilla
+fontes:
+  musicbrainz: d3acca3b-2a75-4b2d-b15c-a5f6ee723b45
+  deezer: 1611694
+faixas:
+- titulo: Não Resisto a nós Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/de/01/6fde0130-8e3b-591f-07aa-5b5458d918e4/mzaf_9242535687929969164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/24/cc/52/mzi.toaxfxxd.jpg/600x600bb.jpg
+- titulo: Amor, Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/fc/81/48fc8179-c61a-778e-143e-1c0807e36708/mzaf_9937261969311629534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/24/cc/52/mzi.toaxfxxd.jpg/600x600bb.jpg
+- titulo: O Amor Não Deixa (Love Won'T Let Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/b4/63/25b463c7-607f-746e-a22d-18f8f4719b1e/mzaf_13985580994262762038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/76/9a/d5769a8e-5737-a7bd-1675-38cdd7539ed3/mzi.ghanhwru.jpg/600x600bb.jpg
+- titulo: Tanta Saudade (Heaven Came Down)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/44/c2/7844c2f8-85db-4843-5966-800adc758dc3/mzaf_3553642603688647636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/ac/f0/42/acf042d3-7cef-6b42-5de9-09cbd7e43e51/888880313683.jpg/600x600bb.jpg
+- titulo: Filme De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6b/5e/f8/6b5ef82f-9052-d382-dd92-946db1997e66/mzaf_5555818115438950783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/d5/ef/96/mzi.qlyclcrg.jpg/600x600bb.jpg
+- titulo: Um Dia... Meu Primeiro Amor (My Sweet Someday)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d1/3e/44/d13e4495-65d1-80bd-aedd-14ec547db505/mzaf_1714386786985091804.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/d5/ef/96/mzi.qlyclcrg.jpg/600x600bb.jpg
+- titulo: Sem Querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/3a/cc/b43accfc-da44-4cdf-2372-d5be93a992e9/mzaf_16527771380722775240.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/d5/ef/96/mzi.qlyclcrg.jpg/600x600bb.jpg
+- titulo: Apaixonada por Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/18/68/951868d4-20d9-596e-7f65-45aebea69ec7/mzaf_15377439533833161841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/76/9a/d5769a8e-5737-a7bd-1675-38cdd7539ed3/mzi.ghanhwru.jpg/600x600bb.jpg
+- titulo: Eu Quero Ser O Seu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/44/c0/4044c0a8-b2eb-5c93-2b7c-661a878fc99e/mzaf_9787598945789507736.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/ac/f0/42/acf042d3-7cef-6b42-5de9-09cbd7e43e51/888880313683.jpg/600x600bb.jpg
+- titulo: Eu Posso Te Sentir (Breathe)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/66/e8/c166e8f2-cf03-4c9a-6f3d-3c96eb3251fb/mzaf_14931743509696659022.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/76/9a/d5769a8e-5737-a7bd-1675-38cdd7539ed3/mzi.ghanhwru.jpg/600x600bb.jpg
+- titulo: Metade de Mim (Hard to Let Go)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/67/f5/7667f54c-36fb-15e5-fd19-cbfd0e00d1fb/mzaf_5834765561347915882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f0/dd/1a/mzi.nbvczglf.jpg/600x600bb.jpg
+- titulo: Me Engana Que Eu Gosto (Mienteme)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/52/44/cf524492-2a0f-8668-8136-90a7cd20d605/mzaf_12309004631197732943.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f0/dd/1a/mzi.nbvczglf.jpg/600x600bb.jpg
+- titulo: Abrazamé / Me Abrace
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7d/f5/42/7df5422b-2052-b4db-1630-49443f77c153/mzaf_8674974259231830215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/61/f1/9a/mzi.enjegmlm.jpg/600x600bb.jpg
+- titulo: Louca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/a5/8a/b5a58a16-96ad-7d0a-5831-8e7f634793bb/mzaf_4995730403430073510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/24/cc/52/mzi.toaxfxxd.jpg/600x600bb.jpg
+- titulo: Leve
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/13/56/3a135613-4870-8b81-9d0d-f96ba321e158/mzaf_1749177747229886413.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ad/47/ed/ad47edfa-90ae-2262-d061-42731904ebea/22UM1IM01047.rgb.jpg/600x600bb.jpg
+- titulo: Me Abrace (Abrazamé)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/95/6c/8c956cfc-709b-6057-04c2-5ab831c219c1/mzaf_2320166489912520833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ad/7e/bcad7e19-c9e1-e24e-d6c8-872373a2170c/8721639237439.jpg/600x600bb.jpg
+- titulo: Não Tô Pronta Pra Perdoar (Not Ready To Make Nice)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/f8/20/fff82051-7309-1405-d22c-6edacd25ca31/mzaf_9641493598139821284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/3a/2c/a4/mzi.allicjcm.jpg/600x600bb.jpg
+- titulo: Pra Desbotar A Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/94/24/ea/9424eabf-5d61-979a-ef1c-0e7e524ddb4d/mzaf_11241658931581936422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/6c/7c/626c7c3e-80be-80db-4e50-9a3add8b3d8b/192641888076_Cover.jpg/600x600bb.jpg
+- titulo: LOKO!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/df/b2/b1dfb21e-45db-e455-a728-8ed7fdbe388e/mzaf_13519983482558907549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/68/e7/89/68e78945-be54-172a-1f88-5e0c22b921e8/7891430321871_Cover.jpg/600x600bb.jpg
+- titulo: Coração Embriagado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/97/2a/2c972a73-287d-23e8-3bb7-42424ae2da12/mzaf_1107501504468442533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/44/c6/47/44c647bc-92bd-3137-f369-0f4d233d17d7/0.jpg/600x600bb.jpg

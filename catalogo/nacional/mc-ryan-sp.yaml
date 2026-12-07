@@ -1,0 +1,30 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: MC Ryan SP
+revisado: true
+revisar: []
+estreia: 2020
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#301313'
+parecidos:
+- mc-ig
+- mc-gp
+- mc-hariel
+- mc-don-juan
+fontes:
+  musicbrainz: de5497bc-1323-46eb-a869-ef6c42c19e0c
+  deezer: 49259572
+faixas:
+- titulo: Nada Pra Fazer (Casa das P*)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/60/c9/bb60c99a-aa11-112f-ad4e-afb05c2eeb1c/mzaf_13886884924924107408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c7/df/cfc7df80-cd15-5755-1d26-b23cbd73eeae/1200214882686.jpg/600x600bb.jpg
+- titulo: Gauchinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/c7/bf/5bc7bfb8-7da8-f9fa-33ab-12429d0b35ee/mzaf_14868991343996281632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/28/fc/4728fcdf-f2f0-5762-15f8-5fa766d434dc/199806683392.jpg/600x600bb.jpg
+- titulo: Set Dj Gm 6.0
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/f4/3b/f2f43b99-39e9-af20-aa9d-abfbd6a3fa16/mzaf_16132848909905708889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/69/dd/ef69dde4-04a7-08b1-949a-92e8ad6481c8/0.jpg/600x600bb.jpg
+- titulo: Contagem Regressiva 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/ba/aadfba74-4360-2151-18a1-4aa9301ca35b/mzaf_2608014162735311925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/9d/74/da9d744d-d6e5-c231-b60d-a3170681ea7b/1200214415242.jpg/600x600bb.jpg

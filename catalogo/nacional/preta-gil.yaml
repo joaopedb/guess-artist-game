@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Preta Gil
+revisado: true
+revisar: []
+estreia: 2003
+origem: RJ
+formacao: solo
+genero: Pop
+cor: '#d12447'
+parecidos:
+- silva
+- carlinhos-brown
+- vanessa-da-mata
+- jorge-vercillo
+- ivete-sangalo
+- liniker
+- maria-gadu
+- ana-carolina
+- ana-canas
+fontes:
+  musicbrainz: 6348666a-b266-49d7-836c-b9d4741ba646
+  deezer: 195222
+faixas:
+- titulo: Sinais de fogo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/dc/d6/20dcd667-a798-ace4-2756-af06db8a1542/mzaf_12543631868756410330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/02/17/ea/0217ea95-460e-685c-f085-c8cc8f7b76f8/886444347105.jpg/600x600bb.jpg
+- titulo: Só o Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ab/31/b9ab316a-d226-5def-5ce1-1671a76e7368/mzaf_4409885446005419952.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/68/69/f8686999-b41c-9402-e877-0d408732fc40/193483858289.jpg/600x600bb.jpg
+- titulo: Disritmia / Ex-Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/80/99/65809924-410c-c2bd-a140-9fa11e7f5afa/mzaf_10014942375022472505.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/2a/71/8f2a7123-0ff2-8ac3-5b35-834de8667496/196872031393.jpg/600x600bb.jpg
+- titulo: Filhos do Arco-Íris
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/55/8c/e0558c80-cc4c-9185-b640-0dc765b0acc6/mzaf_18119018766812684894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/9a/a4/d6/9aa4d6d4-b3ff-aedd-bfbc-9067f65a9521/0.jpg/600x600bb.jpg
+- titulo: Espelhos d'água
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/7a/1d/117a1d9a-cd17-9c34-94f9-15ccdeb89079/mzaf_6155694496566559026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/f1/41/8bf141d9-3f7c-1c9d-5315-f3127db04b01/5050466573421.jpg/600x600bb.jpg
+- titulo: Meu Xodó
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/bd/21/f3bd21b8-802d-3ba6-01e8-83e657c32621/mzaf_17370845615812018644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/0e/4c/da0e4cc0-8117-6a99-b53b-618beb848d61/196292166101.jpg/600x600bb.jpg
+- titulo: O Doce do Mar - Ìyálóde ìyá, ìyálóde ìyá o! - Orixá Oxum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/e5/28/61e52842-571d-0060-3629-81ccb077fab5/mzaf_15716203942403740780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/a5/41/c1a541bf-cde6-c95d-77a3-429f4c9db3ef/8447053198988.jpg/600x600bb.jpg
+- titulo: Brisa Dendê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/c0/75/13c07539-3f5e-20c3-00c4-73378f74e81d/mzaf_6761786159886696772.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/03/f6/8d/03f68d1c-635f-ad54-96cf-b65451271dcb/199538496055.jpg/600x600bb.jpg
+- titulo: De toda maneira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/64/8f/25648f21-97f6-3d02-150a-092a490b6152/mzaf_1736159055706144356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/f1/41/8bf141d9-3f7c-1c9d-5315-f3127db04b01/5050466573421.jpg/600x600bb.jpg
+- titulo: Cheiro de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/02/6b/53026b72-5459-5851-15f4-de9bec3988a2/mzaf_13208251805965510356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/a8/52/a3a852a4-5d84-d3c9-5642-b53fc8444da6/195081541921.jpg/600x600bb.jpg
+- titulo: Na Batucada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bc/e2/27/bce22757-8aab-c999-a8c1-5fca1f46b574/mzaf_4783824718010229926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/1e/d6/6e1ed698-a518-ab6d-af71-378f13633f7b/197190820478.jpg/600x600bb.jpg
+- titulo: Andaraí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/00/78/380078df-2541-5180-c577-ffc8fd6b0488/mzaf_3705771163025871421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/f1/41/8bf141d9-3f7c-1c9d-5315-f3127db04b01/5050466573421.jpg/600x600bb.jpg
+- titulo: Eu Quero e Você Quer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/9c/ac/0c9cacca-1b2d-2506-e321-35d2836a5bfb/mzaf_1984269646407753531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/72/fa/11/72fa11ef-c386-dba3-78e4-e61889246da5/0.jpg/600x600bb.jpg
+- titulo: Axé Disco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/60/a6/6f/60a66fbc-47dd-3b5d-70b5-6acd1e881866/mzaf_4756211053633534272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/f4/21/87f4216e-5336-7137-e0f0-9a65fd1989b1/198391031069.jpg/600x600bb.jpg
+- titulo: Meio Rebolado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/6f/a9/d86fa98a-fc34-d8ef-87f6-4c7038469351/mzaf_4821425048727825049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cb/1d/95/cb1d95ba-4f11-54b3-caa5-a6d3c9468c0e/0.jpg/600x600bb.jpg
+- titulo: Mutante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/1d/ce/6b/1dce6b3f-311f-385b-7518-416a1f8621b6/mzaf_9194984291513771562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/c9/9e/aec99ef9-66bc-31fd-7060-d96044fc0e77/0051791960967.png/600x600bb.jpg
+- titulo: Coisas da Vida (Elas Por Elas)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/97/f4/37/97f43772-e1dc-1816-c638-7232f37085d3/mzaf_669688029821917131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/e3/5a/7ce35ab3-9ba6-3544-331b-b328e3d7c0f2/cover.jpg/600x600bb.jpg
+- titulo: De Volta Ao Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a7/a4/0f/a7a40f00-5951-6806-a169-9d5dac7f92b3/mzaf_15530921505672853979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/f4/21/87f4216e-5336-7137-e0f0-9a65fd1989b1/198391031069.jpg/600x600bb.jpg
+- titulo: Oro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/97/bf/56/97bf5673-af34-b43c-8794-d5bcb83ac78e/mzaf_5606935466605135921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/68/18/a16818ee-9637-add2-9ee6-105f7959402b/7891430621872.jpg/600x600bb.jpg
+- titulo: Mal de amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/44/15/df4415b6-f2fb-3c6b-ba3a-94c52a9f4166/mzaf_11927335796471825982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8b/f1/41/8bf141d9-3f7c-1c9d-5315-f3127db04b01/5050466573421.jpg/600x600bb.jpg

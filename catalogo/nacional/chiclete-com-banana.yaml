@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Chiclete com Banana
+revisado: true
+revisar: []
+estreia: 1982
+origem: BA
+formacao: banda
+genero: Axé
+cor: '#868467'
+parecidos:
+- asa-de-aguia
+- timbalada
+fontes:
+  musicbrainz: 4158202e-7fa6-4056-bb83-67c66eafea03
+  deezer: 298143
+faixas:
+- titulo: Não Vou Chorar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/36/29/213629b7-d153-2991-e8dd-2440e0689f8f/mzaf_6156078553861202845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/a3/d0/8ca3d0d2-888d-8443-61a0-8ce3e1249424/mzi.vvjvqete.jpg/600x600bb.jpg
+- titulo: Cara Caramba Sou Camaleão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/56/ba/2856bac1-b60a-7fbf-234f-ca7f9129357d/mzaf_2615633824877645912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/46/01/0d/mzi.xyusxdjw.jpg/600x600bb.jpg
+- titulo: Foi por Esse Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/3a/c0/e83ac0d9-cd74-3a6e-fb9a-c6412d56af9a/mzaf_5767905645531563774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/c0/2c/c2/dj.hposmzlh.jpg/600x600bb.jpg
+- titulo: Chicleteiro Eu, Chicleteira Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/de/02/99de02aa-d83c-d6dc-e392-edc782b41a2a/mzaf_2209247750148875275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e4/bb/c1/e4bbc13a-cbcf-5ddc-8960-3f9cf6611bb1/V4HttpAssetRepositoryClient-ticket.nokhskjf.jpg-8396670527343484015.jpg/600x600bb.jpg
+- titulo: Quero Chiclete
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/dd/1d/03dd1ddf-9bc6-80c7-c401-1f06e894e285/mzaf_11938460263733577617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/e8/e5/34/mzi.nnllnbqu.jpg/600x600bb.jpg
+- titulo: Saia Rodada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d0/e9/ef/d0e9ef08-2016-003a-486d-5fcaa152dee2/mzaf_7805083503189789810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ec/ee/64/mzi.xhwilxvo.jpg/600x600bb.jpg
+- titulo: Fogaréu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/55/3e/ab/553eabb8-ca66-2e89-2b5e-15423efa9e2f/mzaf_4862243141831939327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9d/e1/60/mzi.onferijy.jpg/600x600bb.jpg
+- titulo: Do Nosso Jeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/4a/16/314a1609-850d-8f06-363e-1843a4fa9123/mzaf_9965179973400716813.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/71/27/7a71272a-2ea4-65b2-0980-f5fe580078bc/mzi.xwmbnvcg.jpg/600x600bb.jpg
+- titulo: Delícia para Ti
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/13/32/b31332d2-9893-4e2e-62c8-6b0b1250071b/mzaf_13942832188980176142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2c/36/ed/mzi.wenxyhsh.jpg/600x600bb.jpg
+- titulo: Meu Cabelo Duro é Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/d3/0d/a2d30d78-6494-45a9-dd2a-65a2e89b3ce0/mzaf_14342884737982149115.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/c0/2c/c2/dj.hposmzlh.jpg/600x600bb.jpg
+- titulo: Erva Venenosa (Poison Ivy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/40/06/804006f3-ca81-979e-37f3-d9d50c7c85cd/mzaf_2931638684499372148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/e4/bb/c1/e4bbc13a-cbcf-5ddc-8960-3f9cf6611bb1/V4HttpAssetRepositoryClient-ticket.nokhskjf.jpg-8396670527343484015.jpg/600x600bb.jpg
+- titulo: Meu Bem Quero Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/b5/bf/54b5bfb5-dc72-1bd3-4f8d-74a524600c23/mzaf_18180572219678725591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/c0/2c/c2/dj.hposmzlh.jpg/600x600bb.jpg
+- titulo: Mulher Amada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/0f/55/0e0f55b2-b47b-6ac5-43b8-efc9355fbafe/mzaf_17393677250468042170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/71/27/7a71272a-2ea4-65b2-0980-f5fe580078bc/mzi.xwmbnvcg.jpg/600x600bb.jpg
+- titulo: Nana Banana / Marcha do Remador (Se a Canoa Não Virar)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/4a/34/0a4a340f-24e6-710e-dfbe-d86f34e4992d/mzaf_10652440588414997677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/3a/71/mzi.lrdkgfrj.jpg/600x600bb.jpg
+- titulo: É difícil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/7a/50/b97a5004-9129-8ebd-af80-f3e376451c00/mzaf_8595501473386616061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/c2/13/2a/c2132a9f-ba5c-4518-0f05-3a86671f7307/dj.fteutrrb.jpg/600x600bb.jpg
+- titulo: Selva Branca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/37/4a/71374a7d-8ee6-cd0e-6b9b-8b9cc3819c47/mzaf_4846395022666456260.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/e8/e5/34/mzi.nnllnbqu.jpg/600x600bb.jpg
+- titulo: Fé brasileira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/2d/50/442d50e9-5cb2-fd36-3111-44fbf64091ce/mzaf_2334484311436753059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/c2/13/2a/c2132a9f-ba5c-4518-0f05-3a86671f7307/dj.fteutrrb.jpg/600x600bb.jpg
+- titulo: Amar Você Nao Dói
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/6a/a7/5d6aa77f-38c0-aee9-7bca-c4a689f26c81/mzaf_12474459402214693037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/a3/d0/8ca3d0d2-888d-8443-61a0-8ce3e1249424/mzi.vvjvqete.jpg/600x600bb.jpg
+- titulo: Nana ê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/dc/3b/34dc3b1b-7fa5-3d74-520e-846e0b38af8f/mzaf_2275882514365091695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/e8/e5/34/mzi.nnllnbqu.jpg/600x600bb.jpg
+- titulo: Gritos de Guerra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/5e/a3/ea5ea367-0ada-cf0a-72c7-943dd5ae3edb/mzaf_11516653686291564450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6c/64/17/6c6417ca-09c0-69d5-c999-3f3435e00f42/745099595760.jpg/600x600bb.jpg

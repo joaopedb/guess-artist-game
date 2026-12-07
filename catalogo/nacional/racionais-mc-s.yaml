@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Racionais MC's
+revisado: true
+revisar: []
+estreia: 1990
+origem: SP
+formacao: banda
+genero: Rap
+cor: '#802125'
+parecidos:
+- sabotage
+- emicida
+fontes:
+  musicbrainz: 96351496-268f-4ef2-8f7d-768cffdef190
+  deezer: 4488457
+faixas:
+- titulo: Negro Drama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/16/97/601697ec-3341-d41e-6c1d-1d35e6f3baba/mzaf_5714290675508051196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/79/0a/f1790a95-0b5f-7ca5-ecc9-4fb0ec7932c0/0.jpg/600x600bb.jpg
+- titulo: Jesus Chorou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/08/97/660897cf-0a69-1c96-b823-002ec6e9d98d/mzaf_1568665211010922810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/79/0a/f1790a95-0b5f-7ca5-ecc9-4fb0ec7932c0/0.jpg/600x600bb.jpg
+- titulo: Vida Loka, Pt. 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c4/4a/fac44a0a-06a5-bf9f-cfbd-34655520f37a/mzaf_8392241549226578774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Vida Loka, Pt. 1
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/44/5e/31445efb-771d-ca70-8950-4851ecbfeea9/mzaf_16767306986127681971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4e/17/8b/4e178bdf-2622-24b0-e39f-14946f1deaac/0.jpg/600x600bb.jpg
+- titulo: Diário de um Detento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c5/d7/6dc5d7d5-d21e-a725-e5f8-350e0e6a65db/mzaf_12061586221025548849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/5a/8d/545a8d92-9f62-c4f7-fdf3-7b073291144c/0.jpg/600x600bb.jpg
+- titulo: Da Ponte pra Cá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/c6/8c/ebc68c64-ef0c-600a-ad95-759e64b0925c/mzaf_7244936020692580216.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: A Vida É Desafio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/43/fa/6543fa36-f2ee-be18-453d-320f6d68ac79/mzaf_18127186564284645075.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/79/0a/f1790a95-0b5f-7ca5-ecc9-4fb0ec7932c0/0.jpg/600x600bb.jpg
+- titulo: Capítulo 4, Versículo 3
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/11/0a/06110a3b-8251-bc4d-ad56-0d05304c8cfe/mzaf_9821872955029612131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4e/17/8b/4e178bdf-2622-24b0-e39f-14946f1deaac/0.jpg/600x600bb.jpg
+- titulo: Eu Sou 157
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/00/b5/d400b5a3-3781-d7f3-a536-0da023590086/mzaf_4323385409079955427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Estilo Cachorro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/3c/94/9e3c94b4-e56c-957f-8a0f-e286ee2dea44/mzaf_1245149217283475884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Homem na Estrada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/66/17/2e66178c-aac0-606c-9b3f-8fb943bbed16/mzaf_9318318752444927787.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/e1/b3/16/e1b3162f-15e6-1c84-11b7-9fe79263e8aa/0.jpg/600x600bb.jpg
+- titulo: Formula Mágica de Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/4c/95/cc4c95e5-a73d-a3c9-c8b4-f243abf2af48/mzaf_8299132049150806146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/5a/8d/545a8d92-9f62-c4f7-fdf3-7b073291144c/0.jpg/600x600bb.jpg
+- titulo: Mágico de Oz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/8c/22/ef8c2227-9ef2-1261-9dcc-b1ce5fee7b30/mzaf_8215995418564283853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/5a/8d/545a8d92-9f62-c4f7-fdf3-7b073291144c/0.jpg/600x600bb.jpg
+- titulo: A Vítima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/e0/55/93e055a9-2309-34aa-68cb-3741a8f76ec1/mzaf_9321401527274473930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Expresso da Meia-Noite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/54/bb/7554bb00-a061-47cc-04d7-916284081410/mzaf_16277570570104593603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Jorge da Capadócia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/b6/1b/8db61b3e-8d0e-c1a1-e7f4-7592736c9ef1/mzaf_14451748765477527088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/5a/8d/545a8d92-9f62-c4f7-fdf3-7b073291144c/0.jpg/600x600bb.jpg
+- titulo: 1 por Amor, 2 por Dinheiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/66/05/13660570-a55b-24ac-e7be-fa3dd606aab9/mzaf_16718507793088224127.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Crime Vai e Vem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/ae/43/4eae43bd-86ba-0ae8-b769-c843db435426/mzaf_6894440402536709920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/ca/fd/3fcafdad-07c1-c752-7878-39dfd32b3b28/0.jpg/600x600bb.jpg
+- titulo: Mente do Vilão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/8d/ce/af8dce24-b341-1c4a-bccb-053f53e05a1b/mzaf_8312793800884366003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/4e/17/8b/4e178bdf-2622-24b0-e39f-14946f1deaac/0.jpg/600x600bb.jpg

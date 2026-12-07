@@ -4,13 +4,29 @@ revisar: []
 estreia: 2006
 origem: US
 formacao: solo
+genero: Pop
 cor: '#28212b'
 parecidos:
+- britney-spears
+- katy-perry
 - rihanna
+- madonna
+- p-nk
+- miley-cyrus
+- christina-aguilera
+- kesha
+- david-guetta
 - beyonce
+- the-pussycat-dolls
 - dua-lipa
+- sia
+- kylie-minogue
+- black-eyed-peas
+- jessie-j
 - maroon-5
 - ed-sheeran
+- ellie-goulding
+- sam-smith
 fontes:
   musicbrainz: 650e7db6-b795-4eb5-a702-5ea2fc46c848
   deezer: 75491

@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Charli xcx
+revisado: true
+revisar: []
+estreia: 2008
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#f6a6c9'
+parecidos:
+- tove-lo
+- kesha
+- troye-sivan
+- zara-larsson
+- madison-beer
+- ariana-grande
+- selena-gomez
+fontes:
+  musicbrainz: 260b6184-8828-48eb-945c-bc4cb6fc34ca
+  deezer: 1462230
+faixas:
+- titulo: Boom Clap
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/a2/5a/24a25a3a-0963-74e1-c461-559eb486a7dc/mzaf_18384142289680397802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/40/ed/df40edf3-0870-2cf2-67dc-6007f8c72a31/825646148615.jpg/600x600bb.jpg
+- titulo: Guess featuring billie eilish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/4d/ac/fc4dac68-01c4-213c-3414-bfb1295e9b6e/mzaf_9756421198064977110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/a7/a2/2ca7a20f-13aa-81ac-9423-a09147acab76/075679636072.jpg/600x600bb.jpg
+- titulo: party 4 u
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/56/59/ad565928-39e7-e838-fe53-d802ed43028f/mzaf_6890154135250520322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/5c/e9/1a5ce93c-aef4-6667-b7d1-7162203e1c39/190295229993.jpg/600x600bb.jpg
+- titulo: Chains of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/5a/e0/aa5ae0ce-e22c-c992-5cf8-ca42922729f5/mzaf_6085270821676776180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/600x600bb.jpg
+- titulo: Apple
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/bf/cc/49bfccd3-9776-c2e3-59a7-a907a25bdbb8/mzaf_1987563113959627320.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/4e/63/884e6321-ad41-aab1-f6f0-20efcafcfd55/075679666130.jpg/600x600bb.jpg
+- titulo: Girl, so confusing featuring lorde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/62/76/33627676-0be9-e722-aa48-5f39ed72a15a/mzaf_12626152225439775463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/2b/5f/8d2b5f79-df89-eb5f-7a6c-c7e59e66cfc8/075679641427.jpg/600x600bb.jpg
+- titulo: Break the Rules
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/5e/ca/485ecaa3-1219-d14d-143e-97ff42f13458/mzaf_14702743545220450260.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/53/f1/7553f178-8d5c-d0da-5478-d4eb07a21dca/825646184910.jpg/600x600bb.jpg
+- titulo: Always Everywhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/9f/32/fb9f3226-fca1-cf78-46ad-fa8423431870/mzaf_13975840684383671925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/600x600bb.jpg
+- titulo: Track 10
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/ff/aa/12ffaa08-86d7-1a23-f6ef-b65e5a3c4ca7/mzaf_14059732344187185199.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/72/f1/2072f1f7-f3a0-6347-d64a-3472c369f3d7/190295690731.jpg/600x600bb.jpg
+- titulo: '1999'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/6d/78/7e6d786d-14af-9bb0-e3ca-4c5b2d67422d/mzaf_3005623392235518185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a3/74/c2/a374c2df-6e85-3137-c151-7abcb59eccb2/190295551469.jpg/600x600bb.jpg
+- titulo: Girl, so confusing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/d3/4f/a0d34f61-8537-697a-f50a-4eb8abd4ffa9/mzaf_12110071692228665820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/4e/63/884e6321-ad41-aab1-f6f0-20efcafcfd55/075679666130.jpg/600x600bb.jpg
+- titulo: Rock Music
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/d8/8f/c4d88fea-b85b-8d85-a084-ea80f437350d/mzaf_4068123841113580300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/aa/0c/16aa0c2c-77c3-db40-7309-901ef55e5f7d/075679578877.jpg/600x600bb.jpg
+- titulo: B2b
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/b1/9a/8bb19ad7-73d0-b523-5ce1-ad2f46569755/mzaf_10794985943880427274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/4e/63/884e6321-ad41-aab1-f6f0-20efcafcfd55/075679666130.jpg/600x600bb.jpg
+- titulo: Dying for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/7a/27/5d7a27bb-adda-53f6-9889-c30c17eaf048/mzaf_11674611563044684379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/600x600bb.jpg

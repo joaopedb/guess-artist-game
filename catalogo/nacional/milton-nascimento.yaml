@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Milton Nascimento
+revisado: true
+revisar: []
+estreia: 1967
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#5a322d'
+parecidos:
+- caetano-veloso
+- elis-regina
+- gilberto-gil
+- gal-costa
+- djavan
+- ney-matogrosso
+- maria-bethania
+- toquinho
+- adriana-calcanhotto
+- gonzaguinha
+- marisa-monte
+fontes:
+  musicbrainz: 1bfa27e3-0376-4206-a772-4586e25a64f5
+  deezer: 4720
+faixas:
+- titulo: Quem sabe isso quer dizer amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/95/c8/a995c8fe-247b-1881-0b46-117235b36c78/mzaf_2487241431119198753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/b5/8f/8fb58f84-a4da-9c5e-fcf6-21a9213ef9ba/00888072090361.rgb.jpg/600x600bb.jpg
+- titulo: Maria Maria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fb/03/2e/fb032e4b-3f82-7554-a4a9-bf812fae2bc7/mzaf_9379423590261670275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0b/59/ef/0b59ef5d-a254-cbd2-7628-537cb9fc1d27/18UMGIM13930.rgb.jpg/600x600bb.jpg
+- titulo: Cálice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/fd/71/c7fd7139-fc90-1f26-b388-bdf30221b1a9/mzaf_14822163314161866716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/c0/e2/51c0e240-a2a1-fc22-2b9f-d271277d37e4/06UMGIM27939.rgb.jpg/600x600bb.jpg
+- titulo: Mais Bonito Não Há
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/16/1a/18161ae7-8d5b-6c5f-98f4-ef19dc9e6cd4/mzaf_6439150246086687464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a7/5a/ca/a75acabb-6321-726f-d9f4-8dc455b0f5b3/7891430201975.jpg/600x600bb.jpg
+- titulo: Tudo O Que Você Podia Ser
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1f/60/e51f605c-d1dd-dd28-758e-5bf71ad81142/mzaf_6521905538127186372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/600x600bb.jpg
+- titulo: Caçador De Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/9b/09/d19b098e-844f-3b03-042c-7218f6465b07/mzaf_6980468415247393900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/94/c5/2894c586-17f7-afbc-b398-94238ca5107f/00602567779995.rgb.jpg/600x600bb.jpg
+- titulo: Travessia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/f5/cf/7cf5cf76-3009-d507-e96f-d85e752224fa/mzaf_3226780393288197313.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/32/ef/74/32ef7450-27fa-0f71-dd3e-489583d7be68/00724383043255.jpg/600x600bb.jpg
+- titulo: O Que Será (A Flor Da Terra)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/57/2b/33572bbc-607e-c25f-d387-a6af517495c4/mzaf_11344162197359086018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/1d/7e/7a1d7ec0-d1e7-df3e-c93a-45aeeb9dae30/06UMGIM46187.rgb.jpg/600x600bb.jpg
+- titulo: Clube Da Esquina Nº 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/b3/0a/07b30a2f-c7e8-8459-5adc-7a940becbcbe/mzaf_2681054730893306848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/600x600bb.jpg
+- titulo: Canção Da América
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/0a/2b/480a2bfd-6ce7-d3d2-d60c-24805494c49d/mzaf_14999049096379747688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a7/b8/d9/a7b8d912-3261-f6e9-7970-d80780096773/825646519385.jpg/600x600bb.jpg
+- titulo: Outro lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/47/83/2047830a-bc9f-7ba7-5966-a5b3a3af1626/mzaf_3371200508166973999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a7/b8/d9/a7b8d912-3261-f6e9-7970-d80780096773/825646519385.jpg/600x600bb.jpg
+- titulo: Nos Bailes Da Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/40/cd/a940cdbf-2802-afd1-efba-dbd75ee4374f/mzaf_16538513257577473104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e0/b2/d0/e0b2d092-1a9e-440e-5017-577ee1d7508f/00602567780526.rgb.jpg/600x600bb.jpg
+- titulo: Cais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/3f/ba/503fba70-8e27-aae4-7656-2106d6525a1b/mzaf_16804197125626818128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/600x600bb.jpg
+- titulo: Fé Cega, Faca Amolada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/8e/0c/028e0c2f-4dbc-5cda-2c40-1c952311f3d2/mzaf_1417697030492445374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/5b/30/565b30f3-5290-ebcf-4ccb-8c552109f0a2/7891430380328.jpg/600x600bb.jpg
+- titulo: Não Existe Amor em SP
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/fb/b1/f0/fbb1f0ab-dbbd-52a6-0478-b9efb4231ada/mzaf_2519702588228840489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/7e/92/7a7e9246-f4bc-6e43-d6fe-9f187f945ccb/8445162074483_Cover.jpg/600x600bb.jpg
+- titulo: Cravo E Canela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/7e/23/007e2386-8291-3ccd-27f5-caad0e00d22a/mzaf_4088575069345238562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/b7/73/02b77378-530d-2e73-df06-7c4abd07caed/00731454348522.rgb.jpg/600x600bb.jpg
+- titulo: Nada Será Como Antes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/69/5d/27695d7c-8155-f417-7298-54dab884b6cf/mzaf_10536696325313271638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/5b/30/565b30f3-5290-ebcf-4ccb-8c552109f0a2/7891430380328.jpg/600x600bb.jpg
+- titulo: Nuvem Cigana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/52/45/255245c7-647d-b1a4-a098-49d268c8fba1/mzaf_6451315526114648674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/16/fe/be/16febeb7-b081-c66c-a26b-1f7cd097bd45/19UMGIM66061.rgb.jpg/600x600bb.jpg

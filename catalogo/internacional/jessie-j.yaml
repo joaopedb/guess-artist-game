@@ -1,0 +1,91 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jessie J
+revisado: true
+revisar: []
+estreia: 2010
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#393139'
+parecidos:
+- christina-aguilera
+- demi-lovato
+- miley-cyrus
+- katy-perry
+- nicole-scherzinger
+- meghan-trainor
+- ellie-goulding
+- rita-ora
+- sam-smith
+- britney-spears
+- nick-jonas
+- leona-lewis
+- kelly-clarkson
+- rihanna
+- little-mix
+- anne-marie
+- lady-gaga
+fontes:
+  musicbrainz: d24fb461-dee8-41fc-bb15-2f13bb2644a6
+  deezer: 985109
+faixas:
+- titulo: Domino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/84/17/f88417a8-34e2-5d4d-a912-b544266c9005/mzaf_7511058879819814774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ac/6b/3bac6b92-0743-2356-edca-40aaf9b8cf38/11UMGIM35107.rgb.jpg/600x600bb.jpg
+- titulo: Flashlight (From "Pitch Perfect 2" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/32/46/8432466a-8265-2154-a4b2-0afc94588880/mzaf_8575812972120607037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/5d/a9/975da9c0-578e-acb8-d98f-ff304e08bfb1/15UMGIM40151.rgb.jpg/600x600bb.jpg
+- titulo: Nobody's Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/88/c7/2b/88c72bf6-2d3c-9ce5-3755-31d9dd892ca3/mzaf_14183850374407222049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9a/4c/da/9a4cda2b-310f-f263-6560-4c522cf15a03/11UMGIM11028.rgb.jpg/600x600bb.jpg
+- titulo: Do It Like A Dude
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/58/4b/ac/584bacac-5ff8-f8dd-e57d-5d9f5754f031/mzaf_15605935511091974349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/51/2d/fe/512dfe0f-12ba-8748-cc9e-ac30ae97eef5/00602537185153.rgb.jpg/600x600bb.jpg
+- titulo: Who's Laughing Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/fb/a6/2cfba679-da04-3986-26b3-515976b06ef2/mzaf_6408144376158689741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ac/6b/3bac6b92-0743-2356-edca-40aaf9b8cf38/11UMGIM35107.rgb.jpg/600x600bb.jpg
+- titulo: Masterpiece
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/25/99/942599da-abe6-42fb-c215-2335cfd3d995/mzaf_3755390042312705508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/1d/ef/c11defee-4f77-60f7-af57-e7a492bb5f7e/14UMGIM36178.rgb.jpg/600x600bb.jpg
+- titulo: Wild
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/2e/2f/d52e2f20-fe3b-a19f-b4de-cce18273f578/mzaf_14265644859266049189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/dd/a3/e8/dda3e885-8cfe-5879-781d-6349a47a34ed/13UAAIM09908.rgb.jpg/600x600bb.jpg
+- titulo: Burnin' Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/31/2c/0a312c93-962c-23ee-5ce4-53f7510b962e/mzaf_4722978255782562112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/1d/ef/c11defee-4f77-60f7-af57-e7a492bb5f7e/14UMGIM36178.rgb.jpg/600x600bb.jpg
+- titulo: Living My Best Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/c3/a4/b3c3a442-d8ae-26b1-a5d5-d2cd95f145f1/mzaf_814649568455548.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/4d/08/614d08af-7710-3895-7987-74c37fbf6550/198704557705_Cover.jpg/600x600bb.jpg
+- titulo: Mamma Knows Best
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/db/17/dbdb17f6-4e93-3218-518e-ec10d803917b/mzaf_15977978499536109790.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/ac/6b/3bac6b92-0743-2356-edca-40aaf9b8cf38/11UMGIM35107.rgb.jpg/600x600bb.jpg
+- titulo: LaserLight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/12/e4/4812e475-92a0-5162-cf0e-de3d1ba90be3/mzaf_2734582522510174071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/9b/19/a99b1934-f9f7-1dcf-7741-8aaa0b57c273/11UMGIM35107.rgb.jpg/600x600bb.jpg
+- titulo: I Want Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/2c/15/612c15a8-9dc5-7483-dc62-6cb2e4d42c4f/mzaf_374256425861218857.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/7d/fd/ab7dfd71-2bfd-a2d7-3765-f42b15f92e61/21UMGIM47665.rgb.jpg/600x600bb.jpg
+- titulo: Man With The Bag
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/34/ce/4c34ced2-1c5d-b4d7-4609-f19da0762922/mzaf_1151110231554669915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/cd/06/38cd0685-29e1-9b0a-c37c-ddbd4c363642/15UMGIM67973.rgb.jpg/600x600bb.jpg
+- titulo: H.A.P.P.Y
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/12/1b/de121b05-a1cb-a14e-c15f-9e2639e4abd8/mzaf_13853096483010580774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/f4/8c/7cf48cdb-d545-5831-da46-fe53d01b7c19/198704739132_Cover.jpg/600x600bb.jpg
+- titulo: Brave
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/70/66/60706635-a245-d1da-4980-b06a3e9b9dd2/mzaf_8199970962934388131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/86/27/7e862773-5ea7-d3ae-eb8e-aa4482682a4b/19UMGIM43875.rgb.jpg/600x600bb.jpg
+- titulo: Thunder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/95/1d/66951df3-34b9-0ed8-9f3f-2a6a2c84e913/mzaf_9084208955302214301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/fa/ae/10faae9f-d80e-49a4-f2cd-bda8d41cf03a/00602537527908.rgb.jpg/600x600bb.jpg
+- titulo: I'LL NEVER KNOW WHY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/9f/e3/969fe333-887b-bf24-3f82-59f05cef96e1/mzaf_5356986910449560740.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/76/1e/90761e51-8d80-4733-a375-bdb46ce8eae0/198704877858_Cover.jpg/600x600bb.jpg
+- titulo: It's My Party
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0e/ce/360ece6e-4c7a-e6b1-3f1c-b699362ebebb/mzaf_2976200034674743936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f3/d4/ac/f3d4acb7-c3a7-3441-704b-9d77bf8c5a31/00602537521777.rgb.jpg/600x600bb.jpg
+- titulo: Personal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/34/c4/a834c4da-2ae2-7a4b-d7a2-6942c7755f8d/mzaf_1880135280629826689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/1d/ef/c11defee-4f77-60f7-af57-e7a492bb5f7e/14UMGIM36178.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Talker
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/64/8e/8a648e83-2958-6d87-d964-8da92dffdae3/mzaf_8805642140386317995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/1d/ef/c11defee-4f77-60f7-af57-e7a492bb5f7e/14UMGIM36178.rgb.jpg/600x600bb.jpg

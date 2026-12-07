@@ -1,8 +1,12 @@
-"""Acesso ao D1 pelo Wrangler (rodado dentro de app/). Por enquanto só o banco local."""
+"""Acesso ao D1 pelo Wrangler (rodado dentro de app/).
+
+Banco local por padrão; com WHOSING_D1=remoto, o banco da Cloudflare (exige CLOUDFLARE_API_TOKEN e
+CLOUDFLARE_ACCOUNT_ID no ambiente, como nos workflows do GitHub Actions)."""
 
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import tempfile
 from pathlib import Path
@@ -13,7 +17,8 @@ BANCO = "whosing"
 
 
 def _wrangler(*args: str) -> str:
-    cmd = ["npx", "wrangler", "d1", *args, "--local"]
+    alvo = "--remote" if os.environ.get("WHOSING_D1") == "remoto" else "--local"
+    cmd = ["npx", "wrangler", "d1", *args, alvo]
     r = subprocess.run(cmd, cwd=APP, capture_output=True, text=True)
     if r.returncode != 0:
         raise RuntimeError(f"wrangler falhou ({' '.join(args[:2])}):\n{r.stderr or r.stdout}")

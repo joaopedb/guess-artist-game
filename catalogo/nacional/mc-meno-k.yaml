@@ -1,0 +1,36 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: MC Meno K
+revisado: true
+revisar: []
+estreia: 2021
+origem: RS
+formacao: solo
+genero: Funk
+cor: '#314850'
+parecidos:
+- mc-ryan-sp
+- mc-gp
+- mc-jvila
+- mc-ig
+fontes:
+  musicbrainz: 2a7cca2c-d462-4762-bff9-069047f2720a
+  deezer: 118232102
+faixas:
+- titulo: Gauchinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/c7/bf/5bc7bfb8-7da8-f9fa-33ab-12429d0b35ee/mzaf_14868991343996281632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/28/fc/4728fcdf-f2f0-5762-15f8-5fa766d434dc/199806683392.jpg/600x600bb.jpg
+- titulo: Bola Uma Vela (Trava Chip)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/f0/50/a2f0506f-ba67-4076-a6a5-51cbff130366/mzaf_15490259908581099690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/6d/9d/c96d9daa-6968-7789-f2a9-e8e88e3c5ca3/5026854774442.jpg/600x600bb.jpg
+- titulo: Contagem Regressiva 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/ba/aadfba74-4360-2151-18a1-4aa9301ca35b/mzaf_2608014162735311925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/9d/74/da9d744d-d6e5-c231-b60d-a3170681ea7b/1200214415242.jpg/600x600bb.jpg
+- titulo: Lembrei de Tu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/87/51/1a87516c-6bed-53f5-6a4c-142610cfaa93/mzaf_13118296925373366055.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/68/e5/2768e598-8931-fc6d-7665-84ee9eb524e6/5026854648156.jpg/600x600bb.jpg
+- titulo: CAVALINHO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/40/b8/7940b83b-226e-b8cf-a8f0-2cdf664a34d4/mzaf_709197194778631983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/e6/02/f2e6023d-d0dd-8006-d7d7-cddf753bc49f/5021732449290.jpg/600x600bb.jpg
+- titulo: Presentinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9a/c5/ff9ac5fe-e019-f7af-064e-9742dd03cd69/mzaf_10521709224981426044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/2a/40/ee2a40b8-c47b-d002-9bc1-7a411f62fad7/5026854776385.jpg/600x600bb.jpg

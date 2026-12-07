@@ -1,0 +1,46 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Phil Collins
+revisado: true
+revisar: []
+estreia: 1981
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#4d4e4c'
+parecidos:
+- genesis
+- elton-john
+- tina-turner
+- simply-red
+- sting
+- toto
+- george-michael
+- a-ha
+- rod-stewart
+- eurythmics
+- lionel-richie
+- cyndi-lauper
+- joe-cocker
+- tears-for-fears
+fontes:
+  musicbrainz: 401c3991-b76b-499d-8082-9f2df958ef78
+  deezer: 186
+faixas:
+- titulo: In the Air Tonight (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/3b/80/053b8034-f220-2952-6220-8f4117d6e126/mzaf_9473828645058223239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/d8/d6/d2d8d6ad-85d4-7024-9726-e1f312beb522/603497889754.jpg/600x600bb.jpg
+- titulo: Do You Remember
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/73/0f/42730f40-6e1b-e0fb-0d77-1bbb6050d6f7/mzaf_4207049620442074515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/c8/1e/85c81e9e-efa2-4299-cb82-05942817974f/603497879571.jpg/600x600bb.jpg
+- titulo: Everyday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/53/51/5e53514c-daf1-97f8-0a51-9bf9f4aac6b5/mzaf_8169523048084520848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/71/c1/6c71c1b9-fe4a-bc01-f210-cd47ecae331a/mzi.lotdcyoz.jpg/600x600bb.jpg
+- titulo: Can't Stop Loving You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3e/88/78/3e8878cb-a571-5c92-ac58-3f503508f14e/mzaf_2130816870539223896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2e/53/2b/mzi.cfncyzvu.jpg/600x600bb.jpg
+- titulo: Can't Turn Back the Years
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/d3/ae/25d3aefb-94f0-878c-b529-ddccd0cf4b91/mzaf_4842152843580767495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/51/23/ce512374-8379-4c0a-6c88-6260d2e716e8/603497880232.jpg/600x600bb.jpg
+- titulo: If Leaving Me Is Easy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/45/be/4645bef4-6ee8-d46f-0e5d-992d38a53144/mzaf_1851980422684503359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/83/f9/1c83f950-aa62-aeb7-f561-21d9541514ba/dj.wxggooob.jpg/600x600bb.jpg

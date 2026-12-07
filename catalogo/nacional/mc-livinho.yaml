@@ -1,0 +1,39 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mc Livinho
+revisado: true
+revisar: []
+estreia: 2015
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#333333'
+parecidos:
+- mc-don-juan
+fontes:
+  musicbrainz: ad105554-f70e-471d-b7cf-ba389b38c25c
+  deezer: 5918943
+faixas:
+- titulo: POR AÍ
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/01/ca/a201ca57-b781-c793-8858-2ea825d5d054/mzaf_13924200231134366678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/6c/8c/006c8cd9-7611-f673-bb88-00a882509dcb/196874360330.jpg/600x600bb.jpg
+- titulo: MTG NA IMAGINAÇÃO (TOPO SESSIONS VOL. 1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/80/4c/d5804c85-a01b-6deb-c97a-94a45c0defdd/mzaf_6511422024551144204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/21/00/e6210067-6e37-c76b-58f1-a0880ea343fb/109949.jpg/600x600bb.jpg
+- titulo: Fazer Falta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/1d/6a/ef1d6a87-92ea-a2d8-629a-c2103d1227f9/mzaf_9527745119712334130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/d8/fc/a7d8fcf3-57d5-c491-ae35-8ab33e0ee09f/00191773177003_Cover.jpg/600x600bb.jpg
+- titulo: Hoje Eu Vou Parar Na Gaiola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/a6/1e/2ba61e6b-afe3-fe55-d2e3-0aafd32aed5b/mzaf_8083222566437327267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/8a/9d/1d8a9dc8-270a-53ca-287d-4ef73d26f54b/00194491544652_Cover.jpg/600x600bb.jpg
+- titulo: Cheia de Marra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3b/b1/79/3bb17989-9b99-fb6c-31e0-1b9e8444d45f/mzaf_13737949716598583290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c5/b3/ee/c5b3ee77-70ca-3ceb-2b6d-fbb0067433a9/00700118891407_Cover.jpg/600x600bb.jpg
+- titulo: Vidrado Em Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/55/44/6e55449b-d798-4117-7baf-abc344658c6c/mzaf_18171535958932113658.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/ef/3d/a4ef3df9-6480-f516-6ff7-657a24842ca1/00193483952918_Cover.jpg/600x600bb.jpg
+- titulo: Minha Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/2f/30/db2f30f9-ee4b-94ee-99d5-3cc318c9530b/mzaf_10052992993838727943.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/c8/e1/49c8e1fc-7f75-660d-c646-87628f51b372/7891430292775.png/600x600bb.jpg
+- titulo: Sem Freio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/29/f1/ed29f161-1843-e513-9706-6293302f46d7/mzaf_15138693792096903547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/13/e9/5513e9a2-bc6b-23b8-43f2-ceeafed5f4b0/24UM1IM21749.rgb.jpg/600x600bb.jpg

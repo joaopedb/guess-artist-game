@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Miguel
+revisado: true
+revisar: []
+estreia: 2005
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#321c1d'
+parecidos:
+- jhene-aiko
+- sza
+- kehlani
+- h-e-r
+- khalid
+- summer-walker
+- jeremih
+fontes:
+  musicbrainz: 285e1285-aecc-478f-a8da-0c8cf69e1217
+  deezer: 365664
+faixas:
+- titulo: Sure Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/3c/ef/c43cef58-ab77-43b3-8840-337f29f97559/mzaf_8011635695086582296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/85/3f/4b853f59-1e43-5e93-54cf-5a799c04ed1d/884977670820.jpg/600x600bb.jpg
+- titulo: Girl With The Tattoo Enter.lewd
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/69/66/e169664e-a73d-ee18-0ea9-01a5e7c9dcb6/mzaf_4056527860178118481.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/fe/92/22fe9270-3a62-9de8-af45-76996916918e/196872172829.jpg/600x600bb.jpg
+- titulo: Don't Forget My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/79/8e/3e798e81-139e-e0ba-d315-d8a3a547707d/mzaf_11443866227658628476.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/ea/ce/f4eace1c-fc05-dca3-b9a4-584699346fc5/dj.atfecqzn.jpg/600x600bb.jpg
+- titulo: Remind Me to Forget
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/e9/c2/27e9c2a5-3f32-1ad4-c9dc-a8c84329f47e/mzaf_9444648203100487580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ff/7c/fb/ff7cfb7d-653f-2933-26f7-54b05e59c2d1/886447007105.jpg/600x600bb.jpg
+- titulo: damned
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/0e/d5/0a0ed55a-bf65-ad4f-f849-4df88156db1e/mzaf_5401938753003976098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/e8/ba/2ee8baac-f1a8-b82d-53be-ab2140d09d14/886445204278.jpg/600x600bb.jpg
+- titulo: Adorn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/4a/31/724a3129-90e2-a4d1-792d-7b1a1822f584/mzaf_11395860260091461882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/6a/bf/976abfcf-4688-477b-a6e8-25d3f88cd646/886449115907.jpg/600x600bb.jpg
+- titulo: Vixen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/56/42/4c56427a-8a5b-b1e1-27bf-079fe59a06a1/mzaf_16573703525290170710.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/85/3f/4b853f59-1e43-5e93-54cf-5a799c04ed1d/884977670820.jpg/600x600bb.jpg
+- titulo: Oásis
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/7a/00/9a7a0085-0b2b-90df-75a9-28b01c16e854/mzaf_892525687265403033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1e/82/8b/1e828b25-92b5-3a7e-f766-3dcf5505108c/886446739335.jpg/600x600bb.jpg
+- titulo: Perderme
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/38/7d/e0387d7a-fe60-be77-276e-eaef0540f6ce/mzaf_4188272631012355954.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/eb/be/20ebbe93-cdd5-72f0-5f80-4e5149dfe231/196871232944.jpg/600x600bb.jpg
+- titulo: Anointed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/0a/90/470a9034-03a9-5a4e-1e56-2c2fca44a1f5/mzaf_14548379597457005923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/b1/91/36b191ad-319e-729e-653a-6590248059e8/886446846248.jpg/600x600bb.jpg
+- titulo: Simple Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/fc/33/ecfc336a-ebce-5c35-1738-55f7ec8ebb7e/mzaf_13355123418420036771.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2e/e8/ba/2ee8baac-f1a8-b82d-53be-ab2140d09d14/886445204278.jpg/600x600bb.jpg
+- titulo: Quickie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/df/56/66df5636-c0e0-0247-459c-b93900bfd201/mzaf_11618429752837462220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/85/3f/4b853f59-1e43-5e93-54cf-5a799c04ed1d/884977670820.jpg/600x600bb.jpg
+- titulo: Told You So
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/1e/5f/611e5f51-562f-d5f0-d80f-c0e595d24000/mzaf_15672707227599987497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/b1/91/36b191ad-319e-729e-653a-6590248059e8/886446846248.jpg/600x600bb.jpg
+- titulo: Banana Clip
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/08/bd/5d08bde9-0b9f-9411-9ba5-1559907be081/mzaf_13500281123388967571.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/b1/91/36b191ad-319e-729e-653a-6590248059e8/886446846248.jpg/600x600bb.jpg
+- titulo: Do You...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/dc/45/b5dc452c-8372-6ada-2382-09612b052afa/mzaf_1517282076729745219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e8/7c/f2/e87cf260-bd74-c2ec-0d75-2aafc9f81016/886443642966.jpg/600x600bb.jpg
+- titulo: Teach Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/c3/db/7cc3dbe5-bf94-1643-0f68-7b93c3d0216e/mzaf_9127778344181503745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/85/3f/4b853f59-1e43-5e93-54cf-5a799c04ed1d/884977670820.jpg/600x600bb.jpg

@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Fray
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: banda
+genero: Rock
+cor: '#2e160b'
+parecidos:
+- the-script
+- snow-patrol
+- bastille
+- james-bay
+- train
+- lewis-capaldi
+- james-blunt
+- james-arthur
+fontes:
+  musicbrainz: 2ddd167f-5b8a-4372-b350-6ad50493bac0
+  deezer: 4527
+faixas:
+- titulo: How to Save a Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/ed/78/36ed78a9-7ae3-a643-bfb9-4050abab6f8b/mzaf_12808814059557812670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cf/89/16/cf891622-f572-1b42-6bb9-0e973e063e35/TheFray_HowToSaveALife_G010000754032B_F_001_RGB.jpeg/600x600bb.jpg
+- titulo: Over My Head (Cable Car)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/56/ed/c056ed49-e8b4-7588-bd22-9e51a2e461f6/mzaf_1584178635666733969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg
+- titulo: Look After You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/b1/0d/4bb10dd8-e23f-124e-bad4-5b7bc74693cd/mzaf_8687710178425401423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg
+- titulo: You Found Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/82/82/288282c6-8f86-fc71-750b-fb2a06791412/mzaf_164484163047415911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/9d/f8/9a/9df89a23-6d5b-8146-2c37-bef94bd06691/dj.cznngjrx.jpg/600x600bb.jpg
+- titulo: Never Say Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/f2/82/f9f282fc-88e1-b260-f105-c4982bb42ff7/mzaf_8360947300500039069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/9d/f8/9a/9df89a23-6d5b-8146-2c37-bef94bd06691/dj.cznngjrx.jpg/600x600bb.jpg
+- titulo: She Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/e9/65/92e965c5-bb1b-02e6-45b4-55c786379848/mzaf_13633179590225007473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg
+- titulo: Say When
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/02/8b/40028bfd-0b50-87c7-ea11-2aefe930d13b/mzaf_4581618896269424412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/9d/f8/9a/9df89a23-6d5b-8146-2c37-bef94bd06691/dj.cznngjrx.jpg/600x600bb.jpg
+- titulo: All at Once
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7a/ae/d47aae9a-898d-523a-d113-e3c22e20ff8e/mzaf_6650170128647546533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg
+- titulo: Heartless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/97/73/5d9773ba-e79f-a29f-7306-40843163d8ab/mzaf_16517983972330888014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4e/9d/7d/4e9d7de3-5e1c-8a45-ee7c-3bd6a150299d/886446077970.jpg/600x600bb.jpg
+- titulo: Be Still
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/0b/25/f60b25c7-6379-cdb2-d6d6-595ecd13f15d/mzaf_2723915490532544941.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ba/bd/5c/babd5c40-2a23-7eb8-dd6c-1d82cfc818dd/mzi.ljxcbuda.jpg/600x600bb.jpg
+- titulo: Love Don't Die
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b6/6a/e1b66ade-b621-2b8e-fd16-75cd53a07473/mzaf_4364339549490085635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/03/df/dd/03dfdd64-edf9-840c-6b46-dd99a17e3249/dj.rqtckolf.jpg/600x600bb.jpg
+- titulo: Vienna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/6d/91/a36d91c9-c5ce-0064-6ba8-73db88b1b88d/mzaf_2406132083365968093.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/26/e2/6c/26e26c91-2b5e-68ed-075e-8e26b6d2f6ed/dj.buahptbp.jpg/600x600bb.jpg
+- titulo: Trust Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/d2/9a/1fd29a47-b65a-9e66-d844-bdf471e0645e/mzaf_1092491180246205852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg
+- titulo: Absolute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/68/0e/c9680e22-36f3-ea5e-1259-c79a766a2ebd/mzaf_1544007473474195663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/48/aa/a448aa71-d528-c3ff-c57e-0fbe1ee2a0fe/TheFray_TheFray_G010001743546B_F_001_RGB.jpeg/600x600bb.jpg
+- titulo: Heartbeat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/12/43/0512433f-2d2c-c195-b365-520863cb48d3/mzaf_16265408781793352194.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/46/a2/a6/46a2a652-1707-47fd-7ec7-cccd4673b073/TheFray_ScarsStories_G0100027468753_F_001_RGB.jpeg/600x600bb.jpg
+- titulo: A Light That Waits
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/2e/a0/0a2ea0ae-8aab-fd87-5e80-2701c3dafaa9/mzaf_6055556088541988147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/fe/25/53fe25b7-d07d-c66a-6e3c-535f5350e318/199806739051.jpg/600x600bb.jpg
+- titulo: Ungodly Hour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/1a/07/071a072c-771d-9532-62af-adfe0ca64e45/mzaf_4328215252812234155.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/9d/f8/9a/9df89a23-6d5b-8146-2c37-bef94bd06691/dj.cznngjrx.jpg/600x600bb.jpg
+- titulo: Happiness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/c7/8a/11c78ad0-fa5c-b858-0b5a-476164593846/mzaf_8888579570459155583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/9d/f8/9a/9df89a23-6d5b-8146-2c37-bef94bd06691/dj.cznngjrx.jpg/600x600bb.jpg
+- titulo: Time Well Wasted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/df/36/54df3694-9ef5-fe45-7596-f0abfece3cdd/mzaf_3823577453804521539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/46/e5/52/46e55219-bff3-945e-cc94-1034f2999138/8721093428886.png/600x600bb.jpg
+- titulo: Heaven Forbid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/f8/e3/a0f8e3c0-4bed-afaf-4f1b-871785e7bd93/mzaf_1441376763545217163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/6c/0f/1a6c0f8b-0156-3428-93af-fae481fac7d9/dj.jmgcmbga.jpg/600x600bb.jpg

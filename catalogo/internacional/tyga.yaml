@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tyga
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#c67d4c'
+parecidos:
+- wiz-khalifa
+- meek-mill
+- big-sean
+- g-eazy
+- lil-wayne
+fontes:
+  musicbrainz: ce09ea31-3d4a-4487-a797-e315175457a0
+  deezer: 304545
+faixas:
+- titulo: Ayo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/c9/33/e4c93377-fe10-afa2-5bd5-b8221889edfa/mzaf_8633914726633791784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/90/c7/8d90c7f9-7a57-4cfe-1a73-9cbc7c8833fb/886445117165.jpg/600x600bb.jpg
+- titulo: Taste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/53/3e/f7533ee2-99ff-cecb-a220-cad53cf2b915/mzaf_14462228032459725569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a5/b9/74/a5b97478-4016-6266-9d1b-3bf72449b5b8/888915632321_cover.jpg/600x600bb.jpg
+- titulo: Desce Pro Play (PA PA PA)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/17/7f/6d177f52-41be-0af0-c614-483fe41dbf5e/mzaf_14193062815068737055.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d8/40/d5/d840d58f-6da8-ba5b-37d2-345e349b38b3/20UMGIM10687.rgb.jpg/600x600bb.jpg
+- titulo: Loco Contigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/d7/c6/ead7c682-b34d-20af-0fb3-e15589371d47/mzaf_3845636005306541754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/61/3e/f4/613ef44a-f0cd-832d-d1d8-889dc82ad358/19UMGIM71350.rgb.jpg/600x600bb.jpg
+- titulo: Like It Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/c8/f9/48c8f9c7-5db6-8ce8-2de8-d8cb03f4e036/mzaf_7979068304512680071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e7/2e/88/e72e88ee-7918-1c4c-c3dc-abfcc15a4ea4/886448329435.jpg/600x600bb.jpg
+- titulo: Rack City
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/a8/8e/f1a88ed7-7038-41ad-709b-cbff7678c847/mzaf_7084880055816671150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/94/c4/82/94c48246-9657-b3fa-c24b-98196381705c/12UMGIM06552.rgb.jpg/600x600bb.jpg
+- titulo: Ride Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/de/04/51de046c-8cb7-70ec-c151-d334d427b691/mzaf_12054668667608482991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/c9/86/71c98649-0636-4df1-7a63-f577268a042a/dj.ukfzigab.jpg/600x600bb.jpg
+- titulo: Hookah
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/a3/61/60a36129-5155-1369-5e9d-408c0d773042/mzaf_2506127594592582563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b4/73/d6/b473d69c-3800-9d29-d009-1163027205d3/00602537834747.rgb.jpg/600x600bb.jpg
+- titulo: SWISH
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/97/6f/78976f60-abc0-3783-2cec-e7c94a962d02/mzaf_1252353525174786691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/76/63/f8766309-8e44-8d63-523b-801c8b0df2f2/888915682906_cover.jpg/600x600bb.jpg
+- titulo: Sunshine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/18/97/bc189721-a21e-fb76-c763-a424bc9719b9/mzaf_14339262779552744650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/9b/05/129b0598-6d91-63f9-1562-9f15dc7bda19/194690919367_cover.jpg/600x600bb.jpg
+- titulo: Freaky Deaky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/dd/64/cfdd6409-1903-3db8-fadf-43bc222a91c1/mzaf_3634342313933167406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/4c/07/5b4c0714-bdb5-9b7e-a75f-b2e6fd2c06af/194690778391_cover.jpg/600x600bb.jpg
+- titulo: Haute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/cd/31/b4cd31fa-09d6-fa39-7200-ff3d43db011e/mzaf_3465589829867460205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/cf/7b/79/cf7b7955-7ff1-160e-efb9-8bdcc9976313/888915922590_cover.jpg/600x600bb.jpg
+- titulo: Goddamn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/65/20/0c652086-2eb3-10c9-4c33-117c0e00bf0b/mzaf_6781855062741867711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/40/77/b5/4077b5a0-e380-ff8f-8c35-914900df1256/888915880302_cover.jpg/600x600bb.jpg

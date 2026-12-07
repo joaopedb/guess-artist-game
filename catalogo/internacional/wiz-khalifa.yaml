@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Wiz Khalifa
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#31052b'
+parecidos:
+- tyga
+- big-sean
+- lil-wayne
+- meek-mill
+- g-eazy
+fontes:
+  musicbrainz: f5dfa020-ad69-41cd-b3d4-fd7af0414e94
+  deezer: 74804
+faixas:
+- titulo: Sucker for Pain (with Logic, Ty Dolla $ign & X Ambassadors)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/5b/3b/f75b3b87-dffa-7401-7cf2-7e599d232ae7/mzaf_3446054766661894606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/7b/3a/ea7b3a69-b589-603a-037c-b161f328afb1/075679910462.jpg/600x600bb.jpg
+- titulo: Black and Yellow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/dd/e9/52dde9d0-d93a-8c45-ffa3-3a5987188951/mzaf_5778739946408815207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/94/a5/f994a581-9a92-93b8-545c-bff0cfc8bb21/mzi.aaflurfx.jpg/600x600bb.jpg
+- titulo: We Own It (Fast & Furious)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/56/6c/1a566cbc-16ea-708b-5bad-e576598fd134/mzaf_6353919847010163362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/c2/28/12c228c9-b268-0432-b4a1-e475fba22c68/13UMGIM59022.rgb.jpg/600x600bb.jpg
+- titulo: Work Hard, Play Hard
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/fe/fe/7afefe7e-d0bf-cf93-3c83-f0ec6c1300b9/mzaf_5657541691213522339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/33/b7/fd/33b7fd73-0853-7509-a203-15c692a9f0a9/dj.gqyqydwy.jpg/600x600bb.jpg
+- titulo: Location
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/70/cb/7270cb2f-538a-5e43-d19b-4a2899e8d5e7/mzaf_12957878951259159422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/db/19/34db197c-bca2-f4d1-096d-2814dc93a579/8721253340126.png/600x600bb.jpg
+- titulo: The Thrill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/ae/d1/12aed10a-bf8a-e566-54d7-93372ef3ac04/mzaf_16024889980989322692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/0f/b8/160fb8a0-7724-8fa5-0dcd-900f4d75f20f/192641636165.jpg/600x600bb.jpg
+- titulo: Go Hard or Go Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/5e/9c/cd5e9c13-b422-29e3-d3c8-786dae5cabec/mzaf_17516656645981659258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/8a/68/e68a688e-129e-cb9d-938f-bc3ee37059ae/075679930910.jpg/600x600bb.jpg
+- titulo: We Dem Boyz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/13/3d/25133d0c-840e-83b6-67cf-2eae069014a8/mzaf_1838252206226081899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c3/96/15/c3961550-93a8-26a8-b6e8-36e53a24bb39/075679936288.jpg/600x600bb.jpg
+- titulo: No Sleep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/6d/7b/9a6d7b7b-17af-3b90-b534-a09ecda11bcd/mzaf_18086038359416729749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f3/ca/66/mzi.ukpsaoah.jpg/600x600bb.jpg
+- titulo: Roll Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/67/ff/7767ffae-9854-55d0-0671-2810065991d3/mzaf_16751438210025808733.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9c/dc/2f/mzi.jbbjckxp.jpg/600x600bb.jpg
+- titulo: Paperbond
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/09/96/a8099604-30c3-6768-bddb-dcf88b652789/mzaf_15048265049275773744.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/33/b7/fd/33b7fd73-0853-7509-a203-15c692a9f0a9/dj.gqyqydwy.jpg/600x600bb.jpg
+- titulo: The Calm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/e9/ae/c4e9aec5-7eac-0dab-9d1b-24cd4ed60bf2/mzaf_10026084907740349306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/d3/f5/cfd3f5bc-4353-88f8-bb65-75da11057d97/075679551733.jpg/600x600bb.jpg
+- titulo: Speed Me Up (From "Sonic the Hedgehog")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/ff/42/a0ff42d5-39e0-0b64-04d0-08a065dcc66f/mzaf_13148369714663398875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/f3/fd/c8f3fdfa-0816-b8fe-de15-02abd278d88c/075679826053.jpg/600x600bb.jpg
+- titulo: Mary 3x
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/41/4b/05414be3-d71d-d1e1-8d56-bd513c23f583/mzaf_5099731750855397913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/33/b7/fd/33b7fd73-0853-7509-a203-15c692a9f0a9/dj.gqyqydwy.jpg/600x600bb.jpg
+- titulo: The Race
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/85/9c/03859c50-2e33-6e63-bc3a-d5ff9e861b1e/mzaf_3921839622674942316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9c/dc/2f/mzi.jbbjckxp.jpg/600x600bb.jpg
+- titulo: Promises
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/d7/03/96d7030f-1a08-00ee-eeab-fd0924709e2e/mzaf_2842289889267702989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c3/96/15/c3961550-93a8-26a8-b6e8-36e53a24bb39/075679936288.jpg/600x600bb.jpg
+- titulo: Financial Advice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/79/0d/65790d9c-a9b9-2107-40f7-0590bc312de4/mzaf_3493746030760251989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/d7/e4/47d7e455-bfc5-d67f-7561-408c29f88cd0/075679549310.jpg/600x600bb.jpg
+- titulo: King of Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/3f/cb/593fcb69-858d-70f2-8bcb-7d720fdf900f/mzaf_16537855332691934927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/43/d8/52/43d85296-df51-8e31-903a-899656126357/075679916754.jpg/600x600bb.jpg
+- titulo: Roll Up and Smile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/d5/ea/50d5ea5c-8392-c199-658f-9ea03d377cd0/mzaf_2096580669019517040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/d7/e4/47d7e455-bfc5-d67f-7561-408c29f88cd0/075679549310.jpg/600x600bb.jpg

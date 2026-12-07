@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Script
+revisado: true
+revisar: []
+estreia: 2008
+origem: IE
+formacao: banda
+genero: Pop
+cor: '#9dc1da'
+parecidos:
+- onerepublic
+- the-fray
+- train
+- ed-sheeran
+- lewis-capaldi
+- james-blunt
+- james-bay
+- ellie-goulding
+- olly-murs
+fontes:
+  musicbrainz: 4c98aa1b-34eb-4336-987f-5e50aa059c00
+  deezer: 71569
+faixas:
+- titulo: The Man Who Can't Be Moved
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3e/ad/b73ead6e-a8ca-b356-c5cc-8b538c6921ef/mzaf_9877841116191731936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/2d/c6/72/2dc6728e-fe24-c7b3-970c-a24d8af1e4b6/dj.tjxgsvhv.jpg/600x600bb.jpg
+- titulo: Breakeven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/55/06/de55064a-669d-63b8-3c5d-7ba4e30413cb/mzaf_8064916443366317134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/25/d8/d9/25d8d9db-d7c8-8da6-0759-3c4c327d0db8/dj.pxpxxmzp.jpg/600x600bb.jpg
+- titulo: Superheroes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/99/48/39994850-4ca4-5840-48d4-04a96fa276d7/mzaf_146439488588794037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/09/bd/b309bd0e-2752-6fa9-a90d-cd7ca6053087/ticket.qsibdosd.jpg/600x600bb.jpg
+- titulo: The Crowd Was Singing Wonderwall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/fc/98/55fc9885-e0c4-2e9a-a30d-1689ae56c263/mzaf_17651819773693365391.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/39/a3/f239a3af-6ec2-53ea-6b7b-1626e4121cec/4099964267297.jpg/600x600bb.jpg
+- titulo: For the First Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/35/26/c33526cd-ab37-7be5-c4ba-ed371fee678a/mzaf_10274987412661821039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/c2/65/e9c26523-68b6-1a2d-c595-71060c723c02/886449106257.jpg/600x600bb.jpg
+- titulo: No Good in Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/df/dd/17dfdd5a-5c4f-4114-5bd0-73572467ed34/mzaf_15938654554631591707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/3e/f2/d33ef26f-a350-aa1f-ee21-218f095c9014/886444765046.jpg/600x600bb.jpg
+- titulo: Nothing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/c0/0a/b7c00aca-0cc0-f096-9bf1-49f3a433b43f/mzaf_9542329558095154060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/ab/54/96ab5470-5ff8-03ac-ff37-2792740233df/mzi.esrhpnsa.jpg/600x600bb.jpg
+- titulo: Flares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/a9/57/c1a9574b-f813-10e7-f373-7707c52403ac/mzaf_11641831335647057099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/3e/f2/d33ef26f-a350-aa1f-ee21-218f095c9014/886444765046.jpg/600x600bb.jpg
+- titulo: Before the Worst
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/05/f7/d405f785-8378-3e0e-81f4-4de415f199fa/mzaf_7277298492276522807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/55/bb/c5/mzi.qyjaksad.jpg/600x600bb.jpg
+- titulo: Never Seen Anything "Quite Like You"
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/c3/e7/5bc3e738-9acd-3543-1bfb-c28fd667a0fc/mzaf_7418775003226137687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/b5/37/a8b53787-9747-481c-a9d2-4b8aa176c25a/886447003398.jpg/600x600bb.jpg
+- titulo: We Cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/6c/fa/5f6cfa19-cff9-3051-ee5d-9ac0bb696c0f/mzaf_9580893353012709000.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/06/81/1706814a-d412-9c54-008f-36475e4785b5/mzm.zwddzkpt.jpg/600x600bb.jpg
+- titulo: I'm Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/be/c9/8bbec9a9-44f9-bd22-4a24-b9419d13cf37/mzaf_7760283007906775004.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/25/d8/d9/25d8d9db-d7c8-8da6-0759-3c4c327d0db8/dj.pxpxxmzp.jpg/600x600bb.jpg
+- titulo: Grow Old with Grace
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/ef/4f/96ef4f65-a1fd-ccb7-fcb3-07c17aece1f0/mzaf_11943262133171255786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/fc/61/12fc61d8-c9d5-346c-0180-011cfc78553b/4099964236408.jpg/600x600bb.jpg
+- titulo: Run Through Walls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/6c/54/866c5434-ca70-35c7-0bc8-1bea240fe740/mzaf_12224744046607096902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/6b/b4/9d6bb4d9-586a-4550-bc21-6088e74bb8e5/886447904671.jpg/600x600bb.jpg
+- titulo: Man on a Wire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/b6/53/04b65397-853a-dcf8-cc1a-092fb4bb2e08/mzaf_7461246499187033817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/3e/f2/d33ef26f-a350-aa1f-ee21-218f095c9014/886444765046.jpg/600x600bb.jpg
+- titulo: Good Ol' Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/65/89/8665894a-060f-9e3b-3f16-9b1b53b3edd8/mzaf_17814297342265762190.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/c9/c6/e7c9c605-114a-0b53-42ea-dafdc4767b49/886443554177.jpg/600x600bb.jpg

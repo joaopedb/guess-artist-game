@@ -1,4 +1,5 @@
 import type { EstadoDesafio, FaixaCompleta } from "../shared/api";
+import { numerosDaRevelacao, type Resumo } from "../shared/numeros";
 import { faixasLiberadas, novaPartida, type Partida } from "../shared/partida";
 import type { Artista, Modo } from "../shared/tipos";
 
@@ -17,7 +18,9 @@ export interface DesafioCompleto {
 
 /** Fronteira do segredo ([ADR 0001](../../docs/adr/0001-segredo-no-servidor-com-cloudflare.md)):
  *  tudo o que sai para o navegador sobre um Desafio passa por aqui. */
-export function estadoPublico(desafio: DesafioCompleto, partida: Partida | null): EstadoDesafio {
+const SEM_RESUMO: Resumo = { jogaram: 0, acertaram: 0, somaTentativas: 0 };
+
+export function estadoPublico(desafio: DesafioCompleto, partida: Partida | null, resumo: Resumo = SEM_RESUMO): EstadoDesafio {
   const p = partida ?? novaPartida();
   const estado: EstadoDesafio = {
     numero: desafio.numero,
@@ -31,6 +34,7 @@ export function estadoPublico(desafio: DesafioCompleto, partida: Partida | null)
       faixas: desafio.faixas,
       capa: desafio.faixas[desafio.faixas.length - 1]?.capa ?? "",
       cor: desafio.cor,
+      numeros: numerosDaRevelacao(resumo),
     };
   }
   return estado;

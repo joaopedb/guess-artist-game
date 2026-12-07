@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: 2Pac
+revisado: true
+revisar: []
+estreia: 1991
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#3a2826'
+parecidos:
+- snoop-dogg
+- the-notorious-b-i-g
+- dr-dre
+- 50-cent
+fontes:
+  musicbrainz: 382f1005-e9ab-4684-afd4-0bdae4ee37f2
+  deezer: 167095
+faixas:
+- titulo: Ambitionz Az A Ridah
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/9b/6b/ab9b6bb6-131a-600f-afa4-f6f86c1f10fc/mzaf_4361110318809234711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg
+- titulo: Changes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/f3/2e/fff32e23-565f-1185-335d-d6dd9a9b849e/mzaf_14969939782666896913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Hit 'Em Up (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/d5/7b/2bd57b22-f7c7-aa74-f09d-03691390b8ff/mzaf_16067229147945979824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: California Love (Original Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/70/83/62708320-c29a-05c1-444e-f54a4dc11b78/mzaf_180909787822676774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Dear Mama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/51/7e/0a517e4a-8106-400f-f4a0-050d79b30293/mzaf_1121910821221536917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Hail Mary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/27/aa/b427aa00-9bad-6fe7-7683-1e576b48e0c3/mzaf_5404417223813696452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: 2 Of Amerikaz Most Wanted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/ef/c1/aeefc1f1-92f1-a19f-ecc9-b57286f56490/mzaf_10531122805826550295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg
+- titulo: Ghetto Gospel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/bf/77/d2bf776b-ecbb-9430-8fc6-8c92bfffaba4/mzaf_15370260929561119535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/57/ce/1357ceee-70f8-8562-6000-3fb15d22086f/00602547433527.rgb.jpg/600x600bb.jpg
+- titulo: Keep Ya Head Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/23/72/b723722a-57ed-8543-61b1-66ad28942b3a/mzaf_5078570779089291363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Only God Can Judge Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/e2/e4/06e2e4a0-f8df-2a11-3e2f-0a61e8679d32/mzaf_11247756250362918748.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg
+- titulo: Can't C Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/6c/a0/426ca090-f244-e05b-4404-12ab26414bbc/mzaf_7689504980523316414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg
+- titulo: How Do U Want It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/b5/90/a8b590f0-2312-091e-9d06-8bb8c26cb08c/mzaf_1879500989856640854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: All About U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/44/39/5544391a-68b5-af39-d37b-1cef517c92ac/mzaf_13387574848102276639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: I Ain't Mad At Cha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/b3/47/7bb3472c-8359-99ee-e6d6-391c8bb8e5cd/mzaf_9728955698021743452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Lil' Homies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/b8/55/5cb85542-27e3-08db-7382-2fb7b30870d4/mzaf_9621807757006912814.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/fb/d5/b1fbd58e-ce9d-fd36-931d-83554924c915/00606949083724.rgb.jpg/600x600bb.jpg
+- titulo: Life Goes On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/20/59/48205979-811e-0456-9c6e-bdf1bc58b8ad/mzaf_17631184733098081303.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg
+- titulo: Me Against The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/b9/2e/64b92ea3-8659-51d3-1f5c-f43a7fc09e1d/mzaf_7888227406317502160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/00/89/720089d8-c063-a323-e0cc-de921e50b968/00602527051789.rgb.jpg/600x600bb.jpg
+- titulo: Picture Me Rollin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/83/f1/6483f1d3-da1e-ba4b-5061-d48a630c7d6c/mzaf_887137400605835305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/e5/7c/55e57cf2-8325-a088-7d54-3aeedad1143f/21UM1IM16263.rgb.jpg/600x600bb.jpg

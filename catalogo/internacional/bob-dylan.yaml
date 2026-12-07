@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bob Dylan
+revisado: true
+revisar: []
+estreia: 1962
+origem: US
+formacao: solo
+genero: Rock
+cor: '#3a3932'
+parecidos:
+- neil-young
+- the-rolling-stones
+- simon-garfunkel
+- bruce-springsteen
+- eric-clapton
+- paul-mccartney
+fontes:
+  musicbrainz: 72c536dc-7137-4477-a521-567eeb840fa8
+  deezer: 808
+faixas:
+- titulo: Knockin' On Heaven's Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/98/9a/a5989a67-426b-5fad-7234-339fd2d08488/mzaf_11743263021663924501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/06/12/7e06123a-c3af-75cf-c611-94334cb0bf20/886444247238.jpg/600x600bb.jpg
+- titulo: Like a Rolling Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/68/b1/a568b1af-ff36-c4c4-f8b4-f1ffe5484c3a/mzaf_7213634674974695928.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/ff/c0/f8ffc056-55b4-2033-657d-32492d1eea25/827969239926.jpg/600x600bb.jpg
+- titulo: Hurricane
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/b6/af/a2b6afc8-9677-cfb0-755c-f061fd2a26eb/mzaf_9949974244295068494.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/b4/5b/4db45b06-7525-2de8-a52f-d7ab98124c8f/888880385703.jpg/600x600bb.jpg
+- titulo: Blowin' in the Wind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/c4/33/98c433b9-46f7-e554-6089-14558c7d8175/mzaf_16805051007550467902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/3c/98/633c98ab-b4f3-3f40-798b-bdb49d923468/074640878626.jpg/600x600bb.jpg
+- titulo: Lay, Lady, Lay
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/3d/27/4b3d2788-9aa5-2cd5-adef-ceed5d4beca5/mzaf_12644657800882680151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/3f/1a/ad/3f1aad23-1f92-4d66-0ca7-d835c3f79b6b/dj.mtxlnrdd.jpg/600x600bb.jpg
+- titulo: Girl from the North Country
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/95/d0/9b95d0dc-f521-97b5-0a5b-ef2d9061dea9/mzaf_17554021081344363110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/3c/98/633c98ab-b4f3-3f40-798b-bdb49d923468/074640878626.jpg/600x600bb.jpg
+- titulo: Must Be Santa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/3a/86/113a86bd-9148-cde4-5541-337d7a8662d8/mzaf_11273798928117040840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/a7/45/c5a74586-c39b-74a3-539b-990457e9a657/884977351545.jpg/600x600bb.jpg
+- titulo: The Times They Are A-Changin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/31/36/c231361e-c1dd-0ab4-12e4-924a987edef0/mzaf_17662030631269339357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/2b/3e/e02b3e8a-5852-bc33-33e3-3d9e419e1711/mzi.vdaqwtvn.jpg/600x600bb.jpg
+- titulo: I Want You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/a3/c1/eaa3c125-ba80-e536-b8d8-9ddb1b9bc4da/mzaf_9087819120145989582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/9d/bf/209dbf58-f698-7181-33de-0c29480beba0/074640084126.jpg/600x600bb.jpg
+- titulo: Jokerman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/64/62/906462bc-4198-c356-c97a-349417f55e4b/mzaf_10906327561238578859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/ca/f3/17caf345-4455-4602-39bf-e767a012acd8/827969239223.jpg/600x600bb.jpg
+- titulo: One More Cup of Coffee
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/3a/d0/dd3ad040-ed35-fe39-47cb-7942382478c3/mzaf_8499022325594332933.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/b4/5b/4db45b06-7525-2de8-a52f-d7ab98124c8f/888880385703.jpg/600x600bb.jpg
+- titulo: All Along the Watchtower
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/0c/29/ed0c2941-c306-72b1-e8a2-bc3ffa59298b/mzaf_2794906234000147630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/f9/da/a0/f9daa055-1814-87eb-1a2b-c900ced64911/dj.crljxnlx.jpg/600x600bb.jpg
+- titulo: Just Like a Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/a6/c7/c3a6c73e-640a-e4ff-8371-2024fc463994/mzaf_14034882114355169858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/b4/5b/4db45b06-7525-2de8-a52f-d7ab98124c8f/888880385703.jpg/600x600bb.jpg
+- titulo: The Man in Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/14/10/33141072-1d5a-9d84-842e-164a6765c242/mzaf_14817429384829877560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/4f/fd/ea4ffd57-f99b-8d5d-2bd6-ed2413a9bad3/886443535404.jpg/600x600bb.jpg
+- titulo: It Ain't Me Babe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/32/45/9c32458d-9a98-a34b-e1a5-cbbb4cddccf7/mzaf_16754290346298455712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0a/67/9f/mzi.siweleie.jpg/600x600bb.jpg
+- titulo: Main Title Theme (Billy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/c5/c0/37c5c067-ea13-b4fc-a54a-bace92299a78/mzaf_9960635936972273220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/06/12/7e06123a-c3af-75cf-c611-94334cb0bf20/886444247238.jpg/600x600bb.jpg
+- titulo: Tangled up in Blue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/8e/ec/708eec4c-079e-fac8-5210-28257ce306b1/mzaf_1200789325963087621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/6e/4d/346e4d1c-c9ef-cf7f-96d9-aad97286febb/074643323529.jpg/600x600bb.jpg
+- titulo: Things Have Changed (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/0c/bc/620cbc75-8c14-6e07-498c-9e021161193a/mzaf_8590996840886940738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/94/1c/fe941cba-b959-c8e7-9dd6-ffe273807638/886449190485.jpg/600x600bb.jpg
+- titulo: Don't Think Twice, It's All Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/26/5d/d5265d5b-e38a-3771-8597-719408fc4b09/mzaf_6666886231747282211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/3c/98/633c98ab-b4f3-3f40-798b-bdb49d923468/074640878626.jpg/600x600bb.jpg

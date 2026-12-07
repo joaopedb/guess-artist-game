@@ -1,0 +1,56 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Hungria
+revisado: true
+revisar: []
+estreia: 2008
+origem: DF
+formacao: solo
+genero: Rap
+cor: '#5b2417'
+parecidos:
+- projota
+- mc-hariel
+- xama
+fontes:
+  musicbrainz: a9d64667-7926-4950-9261-ce6ad68651ff
+  deezer: 5454687
+faixas:
+- titulo: Ninguém é de Ferro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/1a/4e/721a4e2e-19ec-8134-a3d1-1e6a4fb4c25e/mzaf_4503344794601948266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/81/fa/8981fa9d-c803-5fc2-09fc-918953680342/711641066736.jpg/600x600bb.jpg
+- titulo: Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/00/02/99000295-3177-9fe0-03b0-9a5e6d1201d2/mzaf_10983864979374552676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/48/48/c14848af-ef9a-3ed7-3ef0-54da1ff18dbd/8721056665624.png/600x600bb.jpg
+- titulo: Temporal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/a9/db/29a9db80-420a-5e43-f716-a75476ea043b/mzaf_1798601587556674697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/37/4b/a4374b5b-75b0-30e2-fa79-df9e8f574e8d/0.jpg/600x600bb.jpg
+- titulo: Lembranças
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/92/3a/ba923ae3-3a08-c63b-5a0a-b09d5376bec0/mzaf_14087633969429915842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8e/4c/ef/8e4cefec-df1b-01de-109a-1f077c969021/0.jpg/600x600bb.jpg
+- titulo: Depois do Baile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/c2/07/a5c2076d-389e-8bac-23fd-21599b5144cd/mzaf_8356316561917258918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/0c/65/ec0c65f5-5c45-748f-ffd0-7bb9c9f829e3/196872289510.jpg/600x600bb.jpg
+- titulo: Rompendo na Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/ba/8b/12ba8bde-76e1-87f6-5f9a-df7a5a6901a2/mzaf_12385533774608292528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/40/84/25408476-63b1-2f6d-cebb-62e82a261109/711641311867.jpg/600x600bb.jpg
+- titulo: Zorro do Asfalto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c4/84/6e/c4846e9d-5b4b-957b-5f3e-a41ed96c162d/mzaf_14852991266253921201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/1d/4c/71/1d4c71ac-504a-6961-75a8-a3f917b8e70f/0.jpg/600x600bb.jpg
+- titulo: Coração de Aço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6a/ff/7d/6aff7d5c-3186-e45c-81c3-db280f24782e/mzaf_13176526235772631111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ee/27/4c/ee274c24-49ff-885f-1c94-25b9dd31e5e0/0.jpg/600x600bb.jpg
+- titulo: Preta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/8f/b3/0c8fb3d2-9646-8c62-de0e-b8806bee57f8/mzaf_4247885134873656697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/75/33/7c7533fc-f009-200a-858f-77b532fa279a/0.jpg/600x600bb.jpg
+- titulo: 'Zóio De Lula / Citação: Hoje Eu Só Procuro A Minha Paz'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/98/14/75981446-b29d-32fe-85ce-a65dbec5dc77/mzaf_13677536196099813958.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/be/7e/45/be7e45e0-2054-2d6b-ecfd-f08cc7f80e37/19UMGIM15853.rgb.jpg/600x600bb.jpg
+- titulo: Quem É o Boss
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/ea/fb/c9eafbf2-a17c-1c83-580b-97cf5a4ab06a/mzaf_10701010548437746287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/44/09/07440913-7443-d897-bc52-ae7e121a3411/0.jpg/600x600bb.jpg
+- titulo: Dubai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/c3/2b/9dc32b24-5209-6450-0ece-288ad86dbf5d/mzaf_12407887101516401090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8e/4c/ef/8e4cefec-df1b-01de-109a-1f077c969021/0.jpg/600x600bb.jpg
+- titulo: Não Troco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/9e/1a/6e9e1a74-ee7f-29c0-2e8a-d3c78da18bde/mzaf_3515955546225316161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7c/da/34/7cda3467-2b4d-a09d-c247-e12a622b5c38/0.jpg/600x600bb.jpg

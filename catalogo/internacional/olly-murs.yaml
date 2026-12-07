@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Olly Murs
+revisado: true
+revisar: []
+estreia: 2010
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#3c3e99'
+parecidos:
+- ellie-goulding
+- anne-marie
+- meghan-trainor
+- onerepublic
+- rita-ora
+- kelly-clarkson
+- the-script
+- charlie-puth
+- clean-bandit
+- nick-jonas
+- jessie-j
+- paloma-faith
+fontes:
+  musicbrainz: 0b108024-ccb5-468f-b2e9-77ed4f5615c6
+  deezer: 399881
+faixas:
+- titulo: That Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/ef/2d/7bef2d42-e71d-f9ae-9c1e-9e9837405daa/mzaf_9168730276845261858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/a1/cd/44a1cd7d-680a-b553-03ed-1a4dc8e9b4d1/886446139517.jpg/600x600bb.jpg
+- titulo: Grow Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/c5/b2/50c5b25c-6dda-6967-98cd-9c36d2a162f4/mzaf_14961400469890595827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/ee/a3/fd/eea3fdee-e61a-260f-2063-78e37024f236/886446141916.jpg/600x600bb.jpg
+- titulo: You Don't Know Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/7e/62/9e7e627b-c6e9-1cf1-8a74-9e3240e6aee8/mzaf_17158243294971452405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/22/e7/e6/22e7e68a-183d-2998-f563-e7bc0ec491f6/dj.gssrrefu.jpg/600x600bb.jpg
+- titulo: Dear Darlin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/a7/f7/41a7f720-8099-4fc9-7989-1b9ec248c127/mzaf_2930212954898818045.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/99/00/26/990026ce-1136-088d-0b80-46da2d27f275/886443985438.jpg/600x600bb.jpg
+- titulo: Unpredictable
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/88/15/93881593-0ec6-d74a-6834-fb863809b546/mzaf_1882458630337927792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/94/b2/2994b2cd-5936-9081-4311-88dfc4d08e96/dj.sxjwuycl.jpg/600x600bb.jpg
+- titulo: Kiss Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/fb/63/19fb6383-0f32-85a6-8160-498a632a0f5a/mzaf_7956305370762946203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/39/80/a83980de-c00f-696d-8c5e-bbd7058e1726/dj.kcdakmtv.jpg/600x600bb.jpg
+- titulo: Excuses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/23/67/9b236764-3598-4943-a504-ec8da68adbb9/mzaf_13753597663816598891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/73/03/197303d5-f20e-d828-2a00-0f4914b10cea/886447325896.jpg/600x600bb.jpg
+- titulo: Seasons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/c8/04/1fc804cc-d3d2-79aa-29f2-079319bfa42b/mzaf_8308555889178151717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/d6/0d/92/d60d928c-5291-fc1d-0c48-551afff2636a/886445095333.jpg/600x600bb.jpg
+- titulo: Die Of A Broken Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/7e/a8/f7/7ea8f78f-55f8-cbd8-d2d7-6b26bc5a492d/mzaf_10540802869363490223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c7/6d/5b/c76d5b08-1123-86cb-45f9-d506d743756a/22UM1IM20153.rgb.jpg/600x600bb.jpg
+- titulo: Save Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/0e/76/fd0e7624-1512-55fb-9a03-0e843e3a2ca6/mzaf_13407916437390212425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/b0/88/8fb088e7-1b6c-89ce-db75-a7e350187497/4099964167788.jpg/600x600bb.jpg
+- titulo: This Song Is About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/29/ca/8829cada-38c9-5a0f-c506-bc9aa8c7a7ea/mzaf_4060687861554561545.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/5f/80/975f80aa-a1e1-adaf-99f8-6500d1fd6340/mzi.imuxiltf.jpg/600x600bb.jpg
+- titulo: Please Don't Let Me Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/ca/3c/21ca3c2b-b6df-ffb4-4159-0e0cd8782254/mzaf_840495772052901297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f0/52/80/mzi.hixltmhx.jpg/600x600bb.jpg
+- titulo: Guilty
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/37/ac/7b37ac1e-83f8-4429-cb3d-23508f79c314/mzaf_1184924625279262006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/b0/88/8fb088e7-1b6c-89ce-db75-a7e350187497/4099964167788.jpg/600x600bb.jpg
+- titulo: Oh My Goodness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/59/67/df5967e6-6e69-073a-106f-d79c0c53c6b9/mzaf_5186412052654562250.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/5f/80/975f80aa-a1e1-adaf-99f8-6500d1fd6340/mzi.imuxiltf.jpg/600x600bb.jpg
+- titulo: Better Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/a9/79/a9a979a1-1c5d-8908-c6d7-8f2dae82e01c/mzaf_9206203102754800798.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/94/b2/2994b2cd-5936-9081-4311-88dfc4d08e96/dj.sxjwuycl.jpg/600x600bb.jpg
+- titulo: Honest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/59/0d/97590d66-d931-e610-9d2f-b0edcbee6da8/mzaf_14662945286678963752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/b0/88/8fb088e7-1b6c-89ce-db75-a7e350187497/4099964167788.jpg/600x600bb.jpg
+- titulo: Still Getting Used (To The Ring)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a0/1c/fea01cda-38e0-90d5-c145-2658ffabe0ce/mzaf_10359916055535720608.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/b0/88/8fb088e7-1b6c-89ce-db75-a7e350187497/4099964167788.jpg/600x600bb.jpg
+- titulo: Hey You Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/81/8c/22818c7b-b180-a16e-39d4-098e18739e4a/mzaf_4372313939322241516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/7b/8b/7d7b8bfd-b296-8189-7b8b-d0ebf0f95701/886444221849.jpg/600x600bb.jpg

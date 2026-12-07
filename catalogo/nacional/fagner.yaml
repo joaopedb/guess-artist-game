@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fagner
+revisado: true
+revisar: []
+estreia: 1972
+origem: CE
+formacao: solo
+genero: MPB
+cor: '#206185'
+parecidos:
+- geraldo-azevedo
+- ze-ramalho
+- elba-ramalho
+- belchior
+- alceu-valenca
+- zeca-baleiro
+- ney-matogrosso
+- gonzaguinha
+- erasmo-carlos
+- gilberto-gil
+fontes:
+  musicbrainz: d3d08827-5446-48c3-b795-a897ae6fe77f
+  deezer: 72034
+faixas:
+- titulo: Borbulhas de Amor (Tenho um Coração) [Borbujas de Amor]
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/1d/83/1c1d8362-53c9-1f4d-6626-a9531993d95e/mzaf_17334284917249797261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b0/71/f0/b071f076-89df-b44d-4b04-416db4d4dd44/mzi.hmskqbmx.jpg/600x600bb.jpg
+- titulo: Deslizes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/64/b8/6764b88f-c9b8-3606-e13e-c45407b1bd1a/mzaf_14446965208758404253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/cb/f6/87/mzi.lctuxref.jpg/600x600bb.jpg
+- titulo: Romance no Deserto (Romance in Durango)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/b4/a3/23b4a344-6024-16c2-4eb3-47063f97a31e/mzaf_17546047404166347469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/c5/f9/bcc5f91a-5514-0710-6576-bf416005dff0/886444771030.jpg/600x600bb.jpg
+- titulo: A Palo Seco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/9b/95/399b95ac-c89a-5ce8-b862-b2104b46b012/mzaf_7959315789262524738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d5/9b/4c/d59b4c81-5134-9e70-9119-d6b1df7b0811/22UMGIM91059.rgb.jpg/600x600bb.jpg
+- titulo: Reizado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/8f/74/d08f74ca-0e99-7b36-5a38-a9b5a18f35b7/mzaf_6493174361793208001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/82/62/56826216-6849-9a73-0f6e-9849be7c3893/885288243888.jpg/600x600bb.jpg
+- titulo: Retrovisor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/ef/66/b8ef66c3-bdc0-17c2-dc3b-0c6a46ef00a3/mzaf_17691294735885680772.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/53/b5/c253b570-dbe8-3c86-b8e9-8985ad6103d9/884977531152.jpg/600x600bb.jpg
+- titulo: Espumas ao Vento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/5a/d2/545ad2c6-6a85-d349-9280-8fda5e3d5ba8/mzaf_2910017281543168493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/93/cf/15/mzi.dskvjafk.jpg/600x600bb.jpg
+- titulo: Revelação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/94/fb/fc94fb59-1431-2f95-9e03-7effcc508620/mzaf_454028628548878712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f7/4c/3c/f74c3cf7-bedb-b734-d655-0645ed2e6da3/886447139905.jpg/600x600bb.jpg
+- titulo: Dezembros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/89/13/63891326-fa57-da2c-e6fa-9cf2903fa575/mzaf_9843387544259226673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bf/c9/d3/bfc9d3e2-3e96-7ea7-c2d8-e0785de7dcd8/7898420120643.jpg/600x600bb.jpg
+- titulo: Canteiros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/67/db/2c67dba9-3e69-96b5-d309-d956b7d56bf5/mzaf_936366023791370122.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/3e/e1/103ee17a-6ada-f268-c5de-e2164322b10c/cover.jpg/600x600bb.jpg
+- titulo: Cartaz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bb/6d/9f/bb6d9fcc-6945-8863-3e31-12190a1cfc88/mzaf_2824334131851020218.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/7f/cf/337fcf9c-2f83-7fde-1d94-94b8c0ce8fe7/886443687714.jpg/600x600bb.jpg
+- titulo: Tu Podes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/3e/8c/9c3e8c7a-3825-8612-a638-f93ece4c9365/mzaf_2570157920726782904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/c7/48/d4c74845-085f-92b3-9c0b-64fee5da1b06/54799.jpg/600x600bb.jpg
+- titulo: Noturno (Coração Alado)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/ca/13/96ca133a-7608-f98c-9b4d-9cc7fb15042b/mzaf_7444575464819911483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/d4/ca/04d4ca95-4a07-08a9-35bb-ed936110bda9/886447128176.jpg/600x600bb.jpg
+- titulo: Amor Escondido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/5a/7c/0b5a7c51-4351-9534-af9c-5964b8f6f74a/mzaf_16660585320593350317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/53/b5/c253b570-dbe8-3c86-b8e9-8985ad6103d9/884977531152.jpg/600x600bb.jpg
+- titulo: Pedras Que Cantam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/cc/e5/eecce518-8481-741c-62f5-cc8e9b11a558/mzaf_6181128185349368966.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b0/71/f0/b071f076-89df-b44d-4b04-416db4d4dd44/mzi.hmskqbmx.jpg/600x600bb.jpg
+- titulo: Súplica Cearense
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/36/c0/e636c043-ff69-7a45-2378-0eb4c0cab87c/mzaf_13843202949955074256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/49/f7/0b/49f70be0-0fe2-79f8-fb1e-5966ac6023c1/886447229859.jpg/600x600bb.jpg
+- titulo: Você Endoideceu Meu Coraçao
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/e4/e4/2fe4e4da-aede-a8a8-a20f-b5e0113173ae/mzaf_6634216713768603254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/b9/e5/d0b9e514-fe02-98d9-1c1b-da9aad61a123/886446257082.jpg/600x600bb.jpg
+- titulo: Jura Secreta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ff/c0/e1/ffc0e1e3-64e8-4c6f-a8a4-8a4cd51476fb/mzaf_447638909588810282.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/49/f7/0b/49f70be0-0fe2-79f8-fb1e-5966ac6023c1/886447229859.jpg/600x600bb.jpg

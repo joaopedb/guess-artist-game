@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Disturbed
+revisado: true
+revisar: []
+estreia: 1995
+origem: US
+formacao: banda
+genero: Rock
+cor: '#996742'
+parecidos:
+- five-finger-death-punch
+- stone-sour
+- avenged-sevenfold
+- papa-roach
+- nickelback
+fontes:
+  musicbrainz: 4bb4e4e4-5f66-4509-98af-62dbb90c45c5
+  deezer: 2127
+faixas:
+- titulo: Down with the Sickness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/56/8a/7e568a69-7fb1-c1c9-d539-712255254935/mzaf_1376202895156859006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/74/1d/5c/mzi.rtrkwibe.jpg/600x600bb.jpg
+- titulo: Stricken
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/c3/20/74c32081-46f5-bb31-40ea-741c4ff9926c/mzaf_689114204433080187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/71/92/4a7192ec-cb5e-6dc4-919c-4fea69641e9c/093624924661.jpg/600x600bb.jpg
+- titulo: The Sound of Silence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/1f/41/091f4197-87c7-dc19-b59c-0a8e96b4c579/mzaf_9271023788616973015.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/2b/12/322b1228-a133-3317-8d05-742669b700ec/093624926245.jpg/600x600bb.jpg
+- titulo: Decadence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/c2/98/9dc2987f-2f81-b10a-852c-91cc3adbdc1a/mzaf_9271432588619554607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/71/92/4a7192ec-cb5e-6dc4-919c-4fea69641e9c/093624924661.jpg/600x600bb.jpg
+- titulo: Indestructible
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/31/46/5c314658-d174-ee22-6f2a-c3f025db6e0d/mzaf_7703632889918769363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/9c/a0/cf9ca0a6-8c74-dbd6-bbb9-af1b1175bd2a/mzm.pmqvqauv.jpg/600x600bb.jpg
+- titulo: Stupify
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/73/8e/74738e95-3caa-6b11-f15b-b56a5aade529/mzaf_11605575922626581555.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/74/1d/5c/mzi.rtrkwibe.jpg/600x600bb.jpg
+- titulo: The Light
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/6c/e4/ac6ce420-e6fa-75bf-7dd3-847c3d1704f5/mzaf_7545090963241338297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/2b/12/322b1228-a133-3317-8d05-742669b700ec/093624926245.jpg/600x600bb.jpg
+- titulo: The Vengeful One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e1/88/dae1884c-ea45-4263-4324-4f5734a48a85/mzaf_3250104677306135871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/2b/12/322b1228-a133-3317-8d05-742669b700ec/093624926245.jpg/600x600bb.jpg
+- titulo: Immortalized
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/79/b3/1f79b3e5-a7b2-deab-f4b4-36faae90a9ed/mzaf_17720455162581185111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/2b/12/322b1228-a133-3317-8d05-742669b700ec/093624926245.jpg/600x600bb.jpg
+- titulo: Inside the Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/1a/4a/271a4ab2-ed3c-c1c8-5129-7107fb14d166/mzaf_2052101944180327163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/9c/a0/cf9ca0a6-8c74-dbd6-bbb9-af1b1175bd2a/mzm.pmqvqauv.jpg/600x600bb.jpg
+- titulo: The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/39/cd/af39cd0d-757c-1422-b9fd-9e2662493d4c/mzaf_2886947852041786810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/9c/a0/cf9ca0a6-8c74-dbd6-bbb9-af1b1175bd2a/mzm.pmqvqauv.jpg/600x600bb.jpg
+- titulo: Land of Confusion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/62/1f/0e621fe7-11e4-d2b2-e09b-72cb5b1e3859/mzaf_8434394995564039076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/71/92/4a7192ec-cb5e-6dc4-919c-4fea69641e9c/093624924661.jpg/600x600bb.jpg
+- titulo: I Will Not Break
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/0d/e6/7f0de6fd-aaaf-a05d-9a6c-e49c8497a869/mzaf_11797443089877193606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/1d/65/a61d654a-f53b-f753-57e0-47d7a4edd6e5/810183320082.jpg/600x600bb.jpg
+- titulo: Ten Thousand Fists
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/2f/e4/4d2fe449-0cf6-b5aa-c369-b7868292bb61/mzaf_2436286427383588725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4a/71/92/4a7192ec-cb5e-6dc4-919c-4fea69641e9c/093624924661.jpg/600x600bb.jpg
+- titulo: A Reason to Fight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/5c/9d/d85c9d58-1b15-de61-bac7-c99a0b17af00/mzaf_15405240939676250964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/7b/4b/197b4be0-97ef-1039-f337-f664a0874a72/093624904809.jpg/600x600bb.jpg
+- titulo: Hold on to Memories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/93/52/e093527c-d21a-3989-7d76-ddaa85b3a9b9/mzaf_3737788269464916579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b5/29/1c/b5291c62-c867-b099-f877-d12d968d9f5e/054391938589.jpg/600x600bb.jpg
+- titulo: Prayer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/b5/f9/5bb5f94e-6371-647b-4d2d-fd99cb4c870d/mzaf_4565649594216076825.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ab/d1/c6/abd1c64d-2a31-ea12-e12c-861decf9b63a/093624950790.jpg/600x600bb.jpg
+- titulo: Shout 2000
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/ae/81/a4ae81e1-b132-975f-dac9-42684e7d4daa/mzaf_13633348214348849556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/41/b4/6441b43f-6aad-4ac6-e262-1522459f9a4e/mzm.hmsfpetk.jpg/600x600bb.jpg
+- titulo: The Game
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/e0/9f/9ae09f1f-b969-b01d-1d12-19ebec494570/mzaf_3853323139505587265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/74/1d/5c/mzi.rtrkwibe.jpg/600x600bb.jpg

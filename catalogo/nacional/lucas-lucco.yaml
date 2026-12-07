@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lucas Lucco
+revisado: true
+revisar: []
+estreia: 2013
+origem: MG
+formacao: solo
+genero: Sertanejo
+cor: '#614441'
+parecidos:
+- bruninho-davi
+- marcos-belutti
+- naiara-azevedo
+- gustavo-mioto
+- paula-mattos
+- maiara-maraisa
+- thiago-brava
+- felipe-araujo
+- luan-santana
+- matheus-kauan
+- thaeme-thiago
+- lauana-prado
+- henrique-diego
+- yasmin-santos
+- israel-rodolffo
+- ze-felipe
+- diego-victor-hugo
+fontes:
+  musicbrainz: 75a2a620-51a3-4bf5-853e-44759dde1415
+  deezer: 4244787
+faixas:
+- titulo: Pra Te Fazer Lembrar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/9c/4e/f49c4ed1-938f-f8f6-2b4c-fe471ee25df1/mzaf_11970347788537825637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/2b/e8/f12be87a-7a65-397f-a13a-14a4eb42a64c/886444343954.jpg/600x600bb.jpg
+- titulo: 11 Vidas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/41/8f/11418fdb-2c9f-fbcd-332e-5d669147f359/mzaf_16864655089427858111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/59/23/76592385-87e3-6454-46a1-5e43c8e4287e/886444560948.jpg/600x600bb.jpg
+- titulo: Carta pra Quem Vem Depois de Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/6b/64/d06b649f-9565-d5f9-f9e5-c3622d2fd3f3/mzaf_9288498673647885203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/8e/4b/5c8e4b4a-745d-c7b6-136b-2c20c0d5d788/0.jpg/600x600bb.jpg
+- titulo: Paraíso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/64/f9/3b64f9f2-1aa6-dec8-4d75-18c3ce8a7997/mzaf_11763835969599594514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fb/c8/31/fbc831f7-bdf9-fdb3-a2e3-41ee1c34f133/886446899107.jpg/600x600bb.jpg
+- titulo: Tudo Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/87/84/37878493-7e1e-0be2-d30e-4833febdf9f8/mzaf_13646055104856594601.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/89/53/e6/8953e6fc-386d-7851-5700-2ea6d566a50c/0.jpg/600x600bb.jpg
+- titulo: Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a7/6d/48a76dc6-15bf-6394-2d97-36459a428d03/mzaf_2621576763104879071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/0f/93/b00f930b-2a6b-3686-a481-0f0f735de7d7/886448675570.jpg/600x600bb.jpg
+- titulo: Mozão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/16/8d/dd168d90-f263-d36a-5e35-e94c7272a204/mzaf_10079331436399550841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f1/2b/e8/f12be87a-7a65-397f-a13a-14a4eb42a64c/886444343954.jpg/600x600bb.jpg
+- titulo: Vish, Aff, Putz, Nossa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/7c/61/437c6190-159a-e16a-4409-e84937e543e7/mzaf_185248683055537895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/57/37/9e573795-417e-b149-1721-fb608c9bed8d/cover.jpg/600x600bb.jpg
+- titulo: Lembra Que Aqui Não Tem Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/85/32/1185323a-91f4-834c-96da-a7e054e282ac/mzaf_7376797984060217073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/34/1a/dc341a13-3bcd-438f-e184-92b580cf2aa4/0.jpg/600x600bb.jpg
+- titulo: Entre Nós
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/bc/d7/dcbcd785-7b76-3dcf-e827-15d1503c95a6/mzaf_11279620469174593232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/9b/81/9f9b8193-3187-42e4-e831-7e294c6b4cc9/0.jpg/600x600bb.jpg
+- titulo: Continua, Acredita e Confia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/3a/6c/193a6c3d-e5bc-0fce-5386-27916d5d8b70/mzaf_10186013819698955580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/3d/3e/df3d3efe-e71a-1e96-c526-b1abac71c7fd/0.jpg/600x600bb.jpg
+- titulo: Batom Vermelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/03/7b/26037ba6-530c-7fbd-dc8b-790626f3476f/mzaf_3665519410560120362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/29/81/37/29813793-5af5-dd3d-76ef-0a33a37ad6f9/886445044218.jpg/600x600bb.jpg
+- titulo: O Amor Ta Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/08/c6/80/08c6805a-359f-88eb-d635-f4f22ab0ca10/mzaf_12265327626897889101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/7c/18/7c/7c187c59-6e4d-4aff-4864-a837061d54d7/886445662498.jpg/600x600bb.jpg
+- titulo: Plano B
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/db/c5/ab/dbc5ab37-c62b-8536-603e-25dcb3edd275/mzaf_16622797405677040955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c8/6b/f7/c86bf7ca-2657-7fc5-86b1-8447ee24599c/886448201212.jpg/600x600bb.jpg

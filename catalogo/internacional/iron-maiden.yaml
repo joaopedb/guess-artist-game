@@ -1,0 +1,54 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Iron Maiden
+revisado: true
+revisar: []
+estreia: 1979
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#83654d'
+parecidos:
+- ozzy-osbourne
+- black-sabbath
+- metallica
+- motley-crue
+fontes:
+  musicbrainz: ca891d65-d9b0-4258-89f7-e6ba29d83767
+  deezer: 931
+faixas:
+- titulo: Fear of the Dark (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/70/bf/7d70bfb0-1148-ebb8-06af-17aa6bf4fcc1/mzaf_12351687888663775805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: Wasting Love (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bb/58/99/bb5899c1-0346-9908-7406-af67e54f5f37/mzaf_436575521971239973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: The Trooper (1998 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/8a/a2/3c8aa2c3-1e85-6d03-f3d7-635ad7eac9b9/mzaf_17086965452980825697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: Wasted Years (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/28/60/fe28601d-ed23-28b3-2152-1ac2386bc20a/mzaf_14859249967330533735.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/b3/08/fdb308fb-8ebf-aba1-82c3-75a0f8ae3ae1/dj.swguirhu.jpg/600x600bb.jpg
+- titulo: Hallowed Be Thy Name (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/d6/ba/b3d6ba8f-e443-6d2d-db30-82a6cd72aaa6/mzaf_9058983355313023503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: Run to the Hills (1998 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/2c/28/ea2c28e5-c976-7641-cc45-17d99874a952/mzaf_1776419850802357363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: Aces High (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/06/bd/6406bd87-aa83-5f20-1a48-362afa441adb/mzaf_11643249117176476612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/b3/08/fdb308fb-8ebf-aba1-82c3-75a0f8ae3ae1/dj.swguirhu.jpg/600x600bb.jpg
+- titulo: The Number of the Beast (1998 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/f0/d1/60f0d1a2-4c32-49b5-a53a-4d9e0f2d8698/mzaf_6700381746499063556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/b3/08/fdb308fb-8ebf-aba1-82c3-75a0f8ae3ae1/dj.swguirhu.jpg/600x600bb.jpg
+- titulo: 2 Minutes to Midnight (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/63/0a/ef630a78-cfb5-0da0-bd8e-49ad3233dc48/mzaf_5781920403595472474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/b3/08/fdb308fb-8ebf-aba1-82c3-75a0f8ae3ae1/dj.swguirhu.jpg/600x600bb.jpg
+- titulo: Phantom of the Opera (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/c2/fa/99c2facb-e5ef-459e-c908-a68aaa5f05be/mzaf_5431593767101364748.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/fd/b3/08/fdb308fb-8ebf-aba1-82c3-75a0f8ae3ae1/dj.swguirhu.jpg/600x600bb.jpg
+- titulo: The Evil That Men Do (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/83/51/60835133-ba83-6d7e-c341-c30a12791df4/mzaf_5544918719940457851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/5b/0a/01/5b0a0166-7a76-4c45-0951-17d41c830a2d/724349692954.jpg/600x600bb.jpg
+- titulo: The Writing on the Wall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/02/1d/b9021de7-1d0d-9127-d5dc-372a09511322/mzaf_9726460812887149483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/55/af/0155afbd-402b-7d10-a66c-8dde1ad3121e/190296531538.jpg/600x600bb.jpg

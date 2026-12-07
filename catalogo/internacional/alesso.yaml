@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alesso
+revisado: true
+revisar: []
+estreia: 2010
+origem: SE
+formacao: solo
+genero: Eletrônica
+cor: '#cccccc'
+parecidos:
+- tiesto
+- david-guetta
+- afrojack
+- martin-garrix
+- steve-aoki
+- r3hab
+- calvin-harris
+- avicii
+- robin-schulz
+- lost-frequencies
+- galantis
+fontes:
+  musicbrainz: addb00fd-733c-4223-8fdf-f78be2488acd
+  deezer: 1188009
+faixas:
+- titulo: Heroes (we could be)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/d6/50/30d650ce-78e0-7f76-09f7-6be6ff779bff/mzaf_16065973631995678939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/40/34/e5/4034e53a-3f02-ca92-122c-f7193337ca90/00602547167095.rgb.jpg/600x600bb.jpg
+- titulo: If I Lose Myself (Alesso vs OneRepublic)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/b9/64/a9b964e7-3567-19f4-c75b-ae0776ea804a/mzaf_7464749153000269732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ec/f6/b6/ecf6b67a-c8f0-4f1c-faa4-83667013eb0d/15UMGIM17353.rgb.jpg/600x600bb.jpg
+- titulo: When I'm Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/d8/76/bed87684-4de6-b379-d331-45a681a87021/mzaf_11724827176087098896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6e/dc/f4/6edcf458-2366-8f48-24d9-3f81f5974342/21UM1IM48639.rgb.jpg/600x600bb.jpg
+- titulo: Calling (Lose My Mind) (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/13/47/19134758-3eff-7ae2-fb33-6a33c68ea7ac/mzaf_34976948213816095.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/4c/69/c94c6996-112e-4a6f-951e-f671536a06a8/00602527992457.rgb.jpg/600x600bb.jpg
+- titulo: I Wanna Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/f7/1c/fbf71c89-d71f-7098-5d35-f53af273d87a/mzaf_1607250754811426125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/72/7c/b9727c68-7a50-3f6b-f503-2799e3ce8f9c/00602547887283.rgb.jpg/600x600bb.jpg
+- titulo: Years (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/19/ab/8a19aba3-dc08-d400-a2b7-eb4c44e8d5cd/mzaf_12324118465084238042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/22/0f/a6220fab-19af-8442-80d1-767a806f9e8d/00602537183333.rgb.jpg/600x600bb.jpg
+- titulo: Words
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/00/87/b2008769-524e-7404-b9e4-224516b2fb61/mzaf_12814378057283656225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/a7/e1/2ba7e112-ae02-2bcf-a93e-62165ae70994/22UMGIM39538.rgb.jpg/600x600bb.jpg
+- titulo: Is That For Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/0d/2b/980d2b6d-c7f3-914d-8f69-6397bcf107df/mzaf_18434653774670501684.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4a/b3/81/4ab38106-0a7f-4f30-1f35-06ab11ca6879/190296938740.jpg/600x600bb.jpg
+- titulo: Fight For Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/e6/7b/dee67b6b-7ba8-2284-0c34-d2511da4c4e1/mzaf_7972403396909683051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/2f/88/a42f8854-73a9-5d17-205c-864e820995c3/26UM1IM14362.rgb.jpg/600x600bb.jpg
+- titulo: Let Me Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/64/0c/49640c5c-af57-60a0-1e34-45b257f39c2f/mzaf_1021822633845206576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e9/92/98/e992981c-60cc-7b2b-301f-c37186a5079f/17UM1IM25255.rgb.jpg/600x600bb.jpg
+- titulo: REMEDY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c0/08/22c00839-b980-c73d-a4ed-799e46c7c8bb/mzaf_8283648000660323883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/b2/56/67b2562e-f656-fdfc-dd0e-3d222f4b46cd/18UMGIM54671.rgb.jpg/600x600bb.jpg
+- titulo: In Your Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/94/5c/24945c7b-6c79-6135-4335-3dfbe9a896ac/mzaf_417422239703669690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/25/aa/be25aa7a-ebe3-25ea-cb93-31c4e8cc2fe6/26UMGIM56989.rgb.jpg/600x600bb.jpg
+- titulo: Destiny
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/75/92/fb759244-ab6d-d88e-35cf-368495361362/mzaf_14638952881636671612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/5b/b8/635bb8ac-993d-fe51-184e-84e906322b82/25UM1IM42519.rgb.jpg/600x600bb.jpg
+- titulo: Going Dumb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/01/97/d3019724-93c6-e872-0277-0d955e3c5d4f/mzaf_5110490485561956698.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/27/42/4c274225-09f6-29be-d9bb-db56dc678d19/196006201838.jpg/600x600bb.jpg
+- titulo: City Of Dreams (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/07/62/f10762b5-1fb4-1c46-c93e-44c5e02282e3/mzaf_6140984013790910299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/3f/43/973f43af-843e-ceda-0f66-aff3318101bd/00602537444991.rgb.jpg/600x600bb.jpg
+- titulo: Cool
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/2a/32/e32a32cf-68bb-0873-1b56-22c1028697a3/mzaf_13547381770550756071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ec/f6/b6/ecf6b67a-c8f0-4f1c-faa4-83667013eb0d/15UMGIM17353.rgb.jpg/600x600bb.jpg
+- titulo: Falling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/d3/5f/06d35f36-ca8e-5837-8b11-c05eba5319e7/mzaf_6696116376203786488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/5e/56/fa5e5640-b9bd-488d-30e7-ed953f18f3d3/00602557474114.rgb.jpg/600x600bb.jpg
+- titulo: FADE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/c3/0c/0ac30cf1-461f-7060-a77f-560b1a7dedb0/mzaf_12419006755943145510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/52/4b/cf524bc5-03a7-d151-213e-72d10813452f/26UMGIM00733.rgb.jpg/600x600bb.jpg
+- titulo: Surrender
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/5e/c3/555ec39c-837d-7212-3ec2-79b3a74f174f/mzaf_8693833390522450957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/e5/29/77e52952-5075-c43a-546b-c185443fc906/25UMGIM43513.rgb.jpg/600x600bb.jpg

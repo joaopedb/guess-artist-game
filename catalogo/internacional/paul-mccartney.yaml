@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Paul McCartney
+revisado: true
+revisar: []
+estreia: 1967
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#6c6c6c'
+parecidos:
+- john-lennon
+- elton-john
+- rod-stewart
+- billy-joel
+- the-beach-boys
+- the-rolling-stones
+- bob-dylan
+- fleetwood-mac
+- david-bowie
+- bruce-springsteen
+- queen
+fontes:
+  musicbrainz: ba550d0e-adac-4864-b88b-407cab5e76af
+  deezer: 1446
+faixas:
+- titulo: FourFiveSeconds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/c1/2a/afc12aaa-d0de-1f7e-7df4-69919c0cdebc/mzaf_12312350436246759333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/f2/24/b1f224ad-40fb-ae22-b632-de330c70b540/00602547235398.rgb.jpg/600x600bb.jpg
+- titulo: No More Lonely Nights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/ab/80/1fab80e3-b7ac-a6a3-d015-3f786a55a06b/mzaf_10679739479279596135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/f3/80/7df38065-3b9a-c2ae-3614-44d86c6b65a8/00888072386938.rgb.jpg/600x600bb.jpg
+- titulo: Say Say Say
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/6c/32/346c32a8-0797-5756-6d05-2ebc8dcfdb2f/mzaf_10139173394344870488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8b/3b/7a/8b3b7a74-ee3e-a6b2-729e-d5de5322387c/00888072376540.rgb.jpg/600x600bb.jpg
+- titulo: Wonderful Christmastime (Edited Version / Remastered 2011)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/4f/45/af4f4510-6682-6298-6e09-2cd767c0fde6/mzaf_1622436570205166349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a7/41/9f/a7419f37-5846-ed1a-8451-79a73ed3bd6b/21UM1IM45741.rgb.jpg/600x600bb.jpg
+- titulo: Ebony And Ivory
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/31/bb/c131bbab-fdaa-2eef-c6d9-80be950b351c/mzaf_15607633093936489287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/86/52/a7865278-db79-e643-1db6-bcc458c55639/25UMGIM72997.rgb.jpg/600x600bb.jpg
+- titulo: Hope Of Deliverance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/a8/99/99a899f5-80bf-0f9a-4095-49df85ebcb02/mzaf_5309431964923866717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e6/2f/2b/e62f2b9d-bc9e-9802-6d9e-067aca87f092/00888072321687.rgb.jpg/600x600bb.jpg
+- titulo: Band On The Run (2010 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/ed/b6/d2edb6f6-d001-a876-f830-9479c87760ba/mzaf_7083824220737382139.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/fe/a3/f5fea3f7-a858-b5ae-2c2e-b134c8b640b1/14CMGIM01182.rgb.jpg/600x600bb.jpg
+- titulo: My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d5/ca/b6d5caba-4dda-16f5-b29d-dc96de1d386c/mzaf_10773253941864270739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/27/f0/b127f06a-9e92-fb7d-d739-e09ee5970432/10CMGIM00087.rgb.jpg/600x600bb.jpg
+- titulo: Let Me Roll It (2010 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/9b/7d/2b9b7d73-224d-9d27-8a6c-0ff6e66c642b/mzaf_738809509679383654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/fe/a3/f5fea3f7-a858-b5ae-2c2e-b134c8b640b1/14CMGIM01182.rgb.jpg/600x600bb.jpg
+- titulo: Another Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/03/38/ea0338c9-cff7-3291-9010-1e3ce7b1c005/mzaf_2058050574048620342.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e6/b9/fc/e6b9fc88-e19d-5553-af38-a3564a5ac28f/00888072321625.rgb.jpg/600x600bb.jpg
+- titulo: Silly Love Songs
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/a4/b2/15a4b2fa-e6f4-5b64-0674-6e651d6e4ae8/mzaf_17968542686646165232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d3/34/17/d33417c9-9ec9-82c6-b5aa-f6cdcc58c5ab/dj.uqrpvwva.jpg/600x600bb.jpg
+- titulo: Once Upon A Long Ago
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/8d/c8/a08dc868-75d3-92e3-dd65-b735038b80fd/mzaf_4995125359391342111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e6/b9/fc/e6b9fc88-e19d-5553-af38-a3564a5ac28f/00888072321625.rgb.jpg/600x600bb.jpg
+- titulo: Monkberry Moon Delight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/ed/27/5ded2717-1cb5-25ae-b509-8d4163bb9ba7/mzaf_10645795762257730947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/78/89/9278892f-ef18-130b-5cb1-87ce94524328/25UMGIM86655.rgb.jpg/600x600bb.jpg
+- titulo: Uncle Albert / Admiral Halsey (Medley)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/75/6e/35756e18-dd2d-d3b3-4dec-e4881ae2fb03/mzaf_14834894232594926638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/f3/80/7df38065-3b9a-c2ae-3614-44d86c6b65a8/00888072386938.rgb.jpg/600x600bb.jpg
+- titulo: Mrs. Vandebilt (2010 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/48/dc/6d48dc65-2b24-7056-5237-020eff15981d/mzaf_1155193189338859645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/eb/a2/d0eba251-1ed7-03f1-6544-4a81179917aa/25UMGIM58042.rgb.jpg/600x600bb.jpg
+- titulo: Days We Left Behind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/56/cb/9b56cbdc-0595-9b2e-c27a-5bceaf462e30/mzaf_7655351397738038839.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/f4/de/e2f4de72-31a9-59ad-27bf-66c4a86fac61/26UM1IM13715.rgb.jpg/600x600bb.jpg
+- titulo: Nineteen Hundred And Eighty Five (2010 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/53/ea/eb53ea41-48b1-8382-02b9-929a624fa3c2/mzaf_1039744908331091070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/fe/a3/f5fea3f7-a858-b5ae-2c2e-b134c8b640b1/14CMGIM01182.rgb.jpg/600x600bb.jpg

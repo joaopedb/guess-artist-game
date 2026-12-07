@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Twenty One Pilots
+revisado: true
+revisar: []
+estreia: 2009
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#695f5e'
+parecidos:
+- bastille
+- imagine-dragons
+- panic-at-the-disco
+- onerepublic
+- weezer
+- paramore
+fontes:
+  musicbrainz: a6c6897a-7415-4f8d-b5a5-3a5e05f3be67
+  deezer: 647650
+faixas:
+- titulo: Stressed Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/74/e8/a974e8f2-0693-9371-bb6c-87047a486254/mzaf_1898989387861959316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/600x600bb.jpg
+- titulo: Ride
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/2b/92/b82b92df-f303-6635-9ee9-3b0318c6ee40/mzaf_13043898190361988671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/18/7f/02187fb6-d513-e035-f7cf-2384051b8cfc/075679587718.jpg/600x600bb.jpg
+- titulo: Heathens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/05/07/1a050720-2822-5687-2eba-5a498c22aafa/mzaf_6337342120445526087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5c/c3/80/5cc380f1-9a13-0381-05d4-d37d221b89be/075679908285.jpg/600x600bb.jpg
+- titulo: Drag Path
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/e1/8d/5ce18dc7-92e0-c437-1c4c-3eb133a7dad3/mzaf_16869785547693954708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/d0/6d/b7d06d2d-2083-f417-b18d-f8ac862547b0/075679588968.jpg/600x600bb.jpg
+- titulo: Doubt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/a3/dc/1ba3dc4b-21cb-120d-4418-d1c5d83476f3/mzaf_2270765151625846533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/f3/75/14f375a1-ea85-a054-4ea7-b9f9f5bb099e/075679611666.jpg/600x600bb.jpg
+- titulo: Chlorine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/40/8b/e1408bb3-4c7f-1548-7c9d-b905f98801f2/mzaf_15459784161882310369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/600x600bb.jpg
+- titulo: RAWFEAR
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/f2/2c/9ff22c05-37e9-e682-80f9-7a1cfdf2c229/mzaf_18227273331185292719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/600x600bb.jpg
+- titulo: The Line (from the series Arcane League of Legends)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/a1/2c/c1a12c47-959a-f029-9c30-1dcb28c4d20a/mzaf_4658936142781528223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/3a/dc/f13adc0b-2cf5-51ef-cee5-12efc83e6604/00823375145394_Cover.jpg/600x600bb.jpg
+- titulo: Heavydirtysoul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/29/2a/54292a4f-a2e4-a1fe-a5a2-4ff1b7b4e1ca/mzaf_3786874339030210375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/600x600bb.jpg
+- titulo: City Walls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a5/50/cda55065-df08-bab7-cf6d-60832b63d7b7/mzaf_14271043443031038993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/600x600bb.jpg
+- titulo: Routines In The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/98/ab/4498ab0f-0837-5d07-4062-38fcef78d2be/mzaf_2510383945900102202.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/600x600bb.jpg
+- titulo: Hometown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/eb/e6/e0ebe6cb-6661-bd8d-569c-fbdf1764bb31/mzaf_6810368382397180620.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/600x600bb.jpg
+- titulo: Overcompensate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/71/0c/ff710c94-a055-59b5-6181-d7cf05248fb6/mzaf_4879672754594416882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/39/c6/8b39c655-00fd-1b52-52ea-a98de686f3ae/075679659729.jpg/600x600bb.jpg
+- titulo: One Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/98/b4/dc98b437-f352-5bed-202d-de249041c657/mzaf_5609764297806832870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/600x600bb.jpg
+- titulo: Center Mass
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/4f/74/e84f740b-5869-1fcd-b1b9-a4420ec69cc6/mzaf_4271551968992578457.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/13/dc/1a13dc15-b07d-c302-4f04-080b67591628/075679609908.jpg/600x600bb.jpg
+- titulo: Level of Concern
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/84/82/fa848285-d126-9135-0212-e37e5861b0dd/mzaf_8907703081609999420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/b2/ac/cdb2ac23-6806-3840-aa2f-c637ee0cba44/075679817556.jpg/600x600bb.jpg
+- titulo: Car Radio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/3a/38/153a384e-f784-82c3-59ce-028f2f65ecaa/mzaf_2613530958360325626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a7/23/73a7230c-19df-02a4-ff4e-53944024f63d/075679957924.jpg/600x600bb.jpg
+- titulo: Tear in My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/e6/b2/90e6b254-100e-8baa-7c47-adbc9d56a2d9/mzaf_11897498429240967213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/600x600bb.jpg
+- titulo: Jumpsuit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/90/b1/b390b182-ff3c-0eff-3907-cf36dcedf690/mzaf_3252300811541997375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/600x600bb.jpg
+- titulo: My Blood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/7f/ad/4e7fad31-c2e5-8744-ee20-6e2cbd05746b/mzaf_11197098631272659611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c0/2b/a3c02b76-baa1-e575-dcba-247509200424/075679864789.jpg/600x600bb.jpg

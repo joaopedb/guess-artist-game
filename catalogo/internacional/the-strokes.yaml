@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Strokes
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#463a39'
+parecidos:
+- arctic-monkeys
+- tame-impala
+- gorillaz
+- queens-of-the-stone-age
+- franz-ferdinand
+- kasabian
+- blur
+fontes:
+  musicbrainz: f181961b-20f7-459e-89de-920ef03c7ed0
+  deezer: 569
+faixas:
+- titulo: Last Nite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/44/71/54447120-b23c-5e9b-197b-9a7fe39441bf/mzaf_7501543230215004927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/18/7b/cf187bcd-029d-5167-bab6-87219f32d95a/078636804521.jpg/600x600bb.jpg
+- titulo: Reptilia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/1c/f2/821cf232-955e-ace3-b24e-9e944f0d000b/mzaf_13672834633152538860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/e9/2a/f7e92a48-0e20-8286-bbbf-80bd85fbb1af/mzi.gcledsjj.jpg/600x600bb.jpg
+- titulo: The Adults Are Talking
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/16/58/a71658f6-5a7b-4283-582a-43d8a4ee823c/mzaf_8156273841444436305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: Someday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/8c/9e/2c8c9e0b-ed03-3757-cf43-cb8805213c9f/mzaf_13266202213445254207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/18/7b/cf187bcd-029d-5167-bab6-87219f32d95a/078636804521.jpg/600x600bb.jpg
+- titulo: Selfless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/07/fb/7007fbc4-dc38-6c7d-52fa-b3dba27b505e/mzaf_14938667947174905001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: Under Cover of Darkness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/11/e2/1911e2a1-561f-6817-a5d9-cb6705bb54df/mzaf_9184031657495437904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/90/df/8a90dff0-73c6-c483-ab79-6810308414a2/884977195552.jpg/600x600bb.jpg
+- titulo: Dine N'Dash
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/74/ad/fa74ad23-683a-92ef-8342-6c7108e1d07b/mzaf_17652323848665200726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/b5/73/8cb573b1-f77f-6962-a5fd-6d714440498a/196874161005.jpg/600x600bb.jpg
+- titulo: Hard To Explain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/17/be/5817be73-02d9-4be1-a96f-bd6ac4b7fa0c/mzaf_720142020181108555.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/18/7b/cf187bcd-029d-5167-bab6-87219f32d95a/078636804521.jpg/600x600bb.jpg
+- titulo: Going to Babble On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/09/50/260950eb-980c-099b-ea7a-e581625cc188/mzaf_11926562131095524106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/b5/73/8cb573b1-f77f-6962-a5fd-6d714440498a/196874161005.jpg/600x600bb.jpg
+- titulo: Going Shopping
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/55/d3/1355d3df-622c-cf64-80d3-f53893567717/mzaf_10358119177503302652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/b5/73/8cb573b1-f77f-6962-a5fd-6d714440498a/196874161005.jpg/600x600bb.jpg
+- titulo: Why Are Sundays So Depressing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/94/8b/da948b9e-11b3-aac4-8676-670dce7a4a39/mzaf_4653156140606542352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: Bad Decisions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/a3/d1/a5a3d150-0fb1-4973-d024-1c6ff29f38b8/mzaf_5727051376636934183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: Brooklyn Bridge To Chorus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/56/75/9f5675a8-c19e-1a9a-83a3-b1a3b24e1f92/mzaf_8513775954963459622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: At The Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/13/86/7913865d-9a39-4b93-bd6a-fb9d1a8daba9/mzaf_6987763500133026282.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/a6/ff/62a6ff2a-95c9-5302-31f4-2dcca9e40323/886448281085.jpg/600x600bb.jpg
+- titulo: '12:51'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/df/a7/29dfa72d-ceb1-2970-4eb0-93049cf9ff90/mzaf_16404879922879573942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/7b/cb/2d/7bcb2d6a-dd12-39e7-4dce-2038995d2ff8/828765661027.jpg/600x600bb.jpg
+- titulo: Juicebox
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/8c/a4/988ca403-b25b-39aa-9dc1-1c2e72af3d28/mzaf_10931019927169994192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/c4/25/f4c42532-a348-27f5-1521-4783fdc52a55/888880789709.jpg/600x600bb.jpg

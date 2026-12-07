@@ -1,0 +1,48 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tory Lanez
+revisado: true
+revisar: []
+estreia: 2010
+origem: CA
+formacao: solo
+genero: Hip-hop
+cor: '#2a130a'
+parecidos:
+- partynextdoor
+- drake
+- tyga
+- jeremih
+fontes:
+  musicbrainz: 5b8ec72b-9e39-4a06-a2bf-964166b92a71
+  deezer: 5575105
+faixas:
+- titulo: The Color Violet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/47/14/2f47141a-2239-3bbc-e085-1208ea964caf/mzaf_6243444704919447336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/16/c8/eb/16c8eb6d-fe23-fa03-5e43-9827972763d3/cover.jpg/600x600bb.jpg
+- titulo: The Take
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/6b/c5/d86bc565-0cce-1413-fcd9-d166b174d4dc/mzaf_8981988498768594806.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c4/d3/2d/c4d32d1f-40ae-3a45-4055-77c0889a01d7/19UMGIM98547.rgb.jpg/600x600bb.jpg
+- titulo: Hurts Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/b9/9b/e0b99b9b-51a1-1313-37be-89af62790ac6/mzaf_6589417020283237479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/b3/49/5ab3490e-e838-2849-57da-a0c49fa68846/cover.jpg/600x600bb.jpg
+- titulo: Broke In A Minute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/d5/08/16d508ee-e137-a2f7-57d8-ce5ebcdf33b1/mzaf_4175318906501703969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/a9/f8/09a9f8e6-5f17-7ce6-92b2-72efabe1816a/20UMGIM22469.rgb.jpg/600x600bb.jpg
+- titulo: Jerry Sprunger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/34/01/26340137-5534-be36-5203-71b3e50b799f/mzaf_10631224644026653559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c4/d3/2d/c4d32d1f-40ae-3a45-4055-77c0889a01d7/19UMGIM98547.rgb.jpg/600x600bb.jpg
+- titulo: Wish I Never Met You (Prison Tapes)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/f5/8f/39f58f11-78c8-9242-4900-e93fc1c14b03/mzaf_12419561432519489604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/78/92/e2789261-b187-e558-cb37-c4289cd61958/810129975192.jpg/600x600bb.jpg
+- titulo: Lavender Sunflower
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/da/b7/84dab704-eb52-606c-323a-5a2e0d655693/mzaf_3368521804527755637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/42/4c/51424cbb-568e-4088-d30c-49b7e38dc245/24.jpg/600x600bb.jpg
+- titulo: Dancers Remorse (Sin City)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/c8/52/fdc852e6-d12f-bfba-d791-e76b6775b589/mzaf_11146410627129312645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/8d/99/348d99ea-548b-80d4-30ba-7046b5739ff5/075679565983.jpg/600x600bb.jpg
+- titulo: Enchanted Waterfall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/06/6a/ff066a19-46c2-f2c5-d2d4-54191417fba6/mzaf_9239999401113482770.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/42/4c/51424cbb-568e-4088-d30c-49b7e38dc245/24.jpg/600x600bb.jpg
+- titulo: Temperature Rising
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/5c/76/175c76dd-b409-af72-ea23-79de71187c40/mzaf_5355983425952357647.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/d3/98/08d39877-f2c9-5c29-ce83-064a358bad2c/193436214506_01_img001.jpg/600x600bb.jpg

@@ -1,0 +1,33 @@
+name: Limpeza das partidas antigas
+
+# Dia 1 de cada mês às 04:00 de Brasília: apaga partidas com mais de 90 dias (os resumos ficam).
+on:
+  schedule:
+    - cron: "0 7 1 * *"
+  workflow_dispatch:
+
+env:
+  # Com os secrets da Cloudflare (fase 9), roda no banco de produção; sem eles, em modo ensaio.
+  WHOSING_D1: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && 'remoto' || 'ensaio' }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+jobs:
+  limpar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e curadoria
+      - run: .github/scripts/preparar-d1.sh
+      - run: python -m whosing_curadoria limpar --dias 90
+        working-directory: curadoria

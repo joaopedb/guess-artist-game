@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Gabi Luthai
+revisado: true
+revisar: []
+estreia: 2014
+origem: MG
+formacao: solo
+genero: MPB
+cor: '#744c37'
+parecidos:
+- melim
+- vitor-kley
+- ana-vilela
+fontes:
+  musicbrainz: 6480c3c6-aecf-409b-a62f-0ca182940534
+  deezer: 5482652
+faixas:
+- titulo: Ela Tá Voando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/10/90/08/10900861-d93d-543f-861f-02f0706da660/mzaf_17529286611632062280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/97/05/c2970532-1bcb-b212-acab-50e70ffb2a00/0.jpg/600x600bb.jpg
+- titulo: Respire Fundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2c/5b/91/2c5b91e5-bf23-2513-aac6-e999e951ad40/mzaf_13229305955799751648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/b3/b3/0ab3b37f-84d2-e3d4-f458-93c0d509aedc/19UMGIM77509.rgb.jpg/600x600bb.jpg
+- titulo: Ela É Só Dela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/97/4e/fc/974efc1b-2ff8-9a89-37cf-b86a698c1ddc/mzaf_4484157927658402641.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/18/df/cb18dfb8-ff4d-6171-b110-5862ea79cf43/0.jpg/600x600bb.jpg
+- titulo: Medo Bobo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/34/2f/ad/342fad6a-be6b-61e2-bdea-823866c7fe24/mzaf_290551299913153766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/10/07/851007c7-0462-b225-f64c-bc8df674b181/0.jpg/600x600bb.jpg
+- titulo: Sem Ar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/8c/b7/098cb7b8-8c90-3158-5ca9-65d3849ecdc2/mzaf_14353652507239693153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: A Lua Que Eu Te Dei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f4/74/11/f4741112-dd4c-d2bf-9c55-e89a8078608c/mzaf_10423766701916672667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/10/07/851007c7-0462-b225-f64c-bc8df674b181/0.jpg/600x600bb.jpg
+- titulo: Ao Único
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b7/0d/5f/b70d5fb7-291a-307c-d255-9d7c3e38f3fc/mzaf_2499316836156223977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8a/f5/91/8af59190-8875-57b0-0495-f53bd01761e6/5059580601065_cover.jpg/600x600bb.jpg
+- titulo: De Tanto Te Querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/25/dc/f025dcfa-418d-29ba-ded1-52de0f3e385f/mzaf_806865172748269836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Chora Me Liga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/74/62/f87462cd-4205-77ad-5f19-aa0c5c58b2e3/mzaf_18132615785962950111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Corre (Corre)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e1/dd/eb/e1ddebeb-cdee-db60-e2ab-c309a142a3e5/mzaf_9352662590984323397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Ainda Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/24/79/2c/24792c58-b1b4-3dec-e4e4-68c25c19768b/mzaf_18178208842697980860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/10/07/851007c7-0462-b225-f64c-bc8df674b181/0.jpg/600x600bb.jpg
+- titulo: Várias Queixas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/40/a1/1c/40a11cc2-8dfb-97e9-d93f-076441de3e79/mzaf_14353559792534516231.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/85/10/07/851007c7-0462-b225-f64c-bc8df674b181/0.jpg/600x600bb.jpg
+- titulo: Não Tem Só Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/cf/a9/16/cfa916b1-8f16-cb30-5325-e5e2f19051f6/mzaf_6148018124871462995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b6/6c/4b/b66c4bcd-8f93-f269-cfcf-b72940e4a978/0.jpg/600x600bb.jpg
+- titulo: Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/4a/ef/ea4aef59-f717-fa0a-6862-b380955f194a/mzaf_16419312472017838602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Você Não Sabe o Que é Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/91/0b/cd/910bcde8-7e9a-347a-d99b-4c6b631fe6a5/mzaf_4219904375585467541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Créditos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8e/9d/c6/8e9dc6de-96ae-db71-ecf0-9137856668ae/mzaf_3283634107392795050.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e0/51/3e/e0513e93-797b-d3fa-871c-7557409bb985/0.jpg/600x600bb.jpg
+- titulo: Anjos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/23/78/5b2378b0-c24e-dc8b-c466-fa364fe69d6d/mzaf_2288226614619197236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Eu Gosto Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d4/71/66/d47166d5-796a-1f75-424a-37ef30d9dbca/mzaf_4767123577020995237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/46/ab/6646ab34-1f5e-c613-a5ae-6b76b3c1945f/0.jpg/600x600bb.jpg
+- titulo: Abraços
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/ba/2e/7cba2e36-b00e-8fc6-a848-9984c1dc11d7/mzaf_4365809101652134439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/96/6f/75966f28-8d38-b10e-c9d9-afdfdd46f8d1/886444250887.jpg/600x600bb.jpg
+- titulo: Feito Boba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/12/40/82/124082e0-dcad-5d57-35a6-59af42ad490a/mzaf_6752105565787121434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/d6/88/05/d68805d1-916f-0f99-6af6-8ff6daa125de/0.jpg/600x600bb.jpg

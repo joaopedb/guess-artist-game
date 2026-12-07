@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Chainsmokers
+revisado: true
+revisar: []
+estreia: 2012
+origem: US
+formacao: dupla
+genero: Eletrônica
+cor: '#254040'
+parecidos:
+- galantis
+- r3hab
+- martin-garrix
+- david-guetta
+- steve-aoki
+- avicii
+- kygo
+- marshmello
+- clean-bandit
+- alesso
+- tiesto
+- robin-schulz
+fontes:
+  musicbrainz: 91a81925-92f9-4fc9-b897-93cf01226282
+  deezer: 4104927
+faixas:
+- titulo: Something Just Like This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/75/a1/cb75a1f5-cb2d-b2ba-0f86-14f29ce111c5/mzaf_1015667705080787333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/54/59/b1545929-5654-4360-78db-c49680b968ec/886446461090.jpg/600x600bb.jpg
+- titulo: Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/02/1b/4e021bcf-1f05-413f-d6ea-683822843284/mzaf_11449101934209494893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/cc/82/22/cc82226c-bbc3-05fd-681f-a3b3a9c4001e/886446218915.jpg/600x600bb.jpg
+- titulo: Don't Let Me Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/c8/79/49c87989-7c1a-77bf-084a-fc881d61859d/mzaf_13612258431701578753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/f8/38/41f8380b-9b56-d5d4-31f7-a6411c0c9aaa/886446102054.jpg/600x600bb.jpg
+- titulo: Jungle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/71/c2/5671c2f1-5f99-2c16-6f87-6d6ae2149b70/mzaf_10098748891747308626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e9/7a/24/e97a24c4-35ea-a207-4540-b30eea34a56c/196871417242.jpg/600x600bb.jpg
+- titulo: Echo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/7b/3b/bd7b3b32-d36f-e588-e262-0b3cb979f805/mzaf_11089618586460420373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/bb/d4/c7bbd4aa-5e7a-96e9-5851-c846515cd783/196874255605.jpg/600x600bb.jpg
+- titulo: Paris
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/da/a7/1fdaa7c3-9af3-bd5f-9048-406a31e21c1d/mzaf_14744732617925969794.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/56/6f/9d566f55-5253-bed6-5c31-df952dae649d/886446379289.jpg/600x600bb.jpg
+- titulo: The Cure
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/48/5e/2d485ef0-3964-4cce-58b3-4b9bcc8bcb15/mzaf_12322077087769172077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/43/9b/aa439b32-9c9f-8598-b925-46241dbebe35/196873582542.jpg/600x600bb.jpg
+- titulo: Spaces
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/4f/f2/634ff2ae-3dea-f2c1-1fb6-62408e684b94/mzaf_12689810365300684111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/43/9b/aa439b32-9c9f-8598-b925-46241dbebe35/196873582542.jpg/600x600bb.jpg
+- titulo: ALL THE TIME
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f1/1e/e5f11e1c-5706-5c2b-d9fd-0f71ce77cc02/mzaf_7280423829216042594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/a9/67/f0a96735-554c-b217-3a71-7e0d7097bdc9/823375072324_Cover.jpg/600x600bb.jpg
+- titulo: '#SELFIE'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/4d/b4/d64db410-92e0-6eea-2a4b-48a6a6030205/mzaf_8499167783862616032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/a3/21/02a32104-d17a-e429-423a-1ae81647dd6d/14UMGIM08237.rgb.jpg/600x600bb.jpg
+- titulo: Helium
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/8d/67/bf8d67e0-bffa-6e1e-40a0-e6277f453068/mzaf_3451677904813485950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/5e/b7/c05eb7b1-39ec-69f5-d2c8-60d3fc9f26f5/196873213460.jpg/600x600bb.jpg
+- titulo: Don't Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/9a/ef/1e9aefcf-513b-35ee-bbae-ffd2b3c2a723/mzaf_12200570739486097009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/db/a0/22dba04e-4ba7-354f-87fd-0d694a2d5f6b/196872324600.jpg/600x600bb.jpg
+- titulo: Sick Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/dd/ca/abddca62-9057-16cf-7118-fec3d82d6283/mzaf_16577166620021834126.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/24/e1/6324e131-0034-4753-9cc6-ade1da39a4a8/886447471074.jpg/600x600bb.jpg
+- titulo: Family
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/be/37/02be37fb-38d6-1023-a800-d40084bda85f/mzaf_18244819513471710058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/7c/54/aa7c54ad-35b0-fc35-caf5-07eaf30baca6/886448164586.jpg/600x600bb.jpg
+- titulo: Take What You Need
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/21/d4/3a21d486-25c1-1257-2490-055c4a8bdc45/mzaf_2729955056890168625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/52/3f/29523f76-7bde-2d6d-9386-45e0ecbd9070/075679548139.jpg/600x600bb.jpg
+- titulo: Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/c7/24/c0c724de-6a55-f169-68fb-80f41ab92f2f/mzaf_8995583989307297624.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/56/6f/9d566f55-5253-bed6-5c31-df952dae649d/886446379289.jpg/600x600bb.jpg
+- titulo: Love Is Kind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/dd/2b/5fdd2b9b-1c56-f1b8-d059-3c4aaf245c63/mzaf_3817178360082170838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/5c/2e/8e5c2ef4-34c1-7993-018c-6ae46c5682f0/196874319826.jpg/600x600bb.jpg
+- titulo: White Wine & Adderall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/c8/f9/76c8f94c-4c63-3a20-d580-6d1d51e82cda/mzaf_7713821131716761159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/33/ba/4b33ba21-0888-d0ac-e736-4cdb2ef5f354/196873358185.jpg/600x600bb.jpg

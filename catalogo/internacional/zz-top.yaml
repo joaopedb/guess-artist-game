@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: ZZ Top
+revisado: true
+revisar: []
+estreia: 1969
+origem: US
+formacao: banda
+genero: Rock
+cor: '#7c722a'
+parecidos:
+- deep-purple
+- lynyrd-skynyrd
+- ac-dc
+- the-rolling-stones
+- aerosmith
+- eric-clapton
+- led-zeppelin
+- jimi-hendrix
+fontes:
+  musicbrainz: a81259a0-a2f5-464b-866e-71220f2739f1
+  deezer: 2703
+faixas:
+- titulo: La Grange (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/c0/5f/8fc05f3e-ef36-c418-9d54-ea8cb70ac95a/mzaf_17307433725820471395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: Gimme All Your Lovin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f0/03/04f003a5-6e8a-ea5c-997f-a189e9be07af/mzaf_6001355902690673913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/1b/df/2d1bdf1c-e8bc-8361-a800-0f13ba944ad3/0603497921461.jpg/600x600bb.jpg
+- titulo: Sharp Dressed Man (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/d2/4d/13d24d2b-0fa3-fa9e-ac97-1993929e7f01/mzaf_8274407779776181241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: Rough Boy (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/a7/23/91a72345-9140-1839-44ac-d4f5fdda01a3/mzaf_17769442708394971501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: Tush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/a7/2c/60a72c43-30b1-bfaf-b7a1-f49e2b6d297d/mzaf_11537280540322384976.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4a/07/8a/4a078a57-62a9-836b-1c86-e3c2bbf59741/0603497921416.jpg/600x600bb.jpg
+- titulo: Legs (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/52/54/bf525467-12a1-c3bf-fbc7-39f8e92cfc97/mzaf_3882083162496660366.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: I Need You Tonight (Remastered 2008)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/c0/30/1ec03079-b924-45d3-a106-743aca143e9e/mzaf_854113575425591068.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/1b/df/2d1bdf1c-e8bc-8361-a800-0f13ba944ad3/0603497921461.jpg/600x600bb.jpg
+- titulo: I Gotsta Get Paid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/ed/14/09ed14aa-8632-cafb-a951-b1eb45343f3c/mzaf_15682915237004307051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/26/e1/ac/26e1ac3f-7a7c-fad6-e731-52364c95410a/12UMGIM45757.rgb.jpg/600x600bb.jpg
+- titulo: Doubleback (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/2a/e8/452ae847-eb66-8a0d-131c-514e9173f842/mzaf_6991237848131082244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: Just Got Paid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/58/23/925823af-2707-3448-8af4-88c4f0b048a8/mzaf_8852317456512026355.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e6/dd/16/e6dd1639-f58f-1b1f-1215-9834b417a837/00670211021530.rgb.jpg/600x600bb.jpg
+- titulo: Jesus Just Left Chicago (Remastered 2008)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/38/86/223886b7-f92d-af26-aedd-d72cfe3670a5/mzaf_10155259031945932749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d4/d2/de/d4d2de6f-6668-8c26-1a85-39eca77e436f/cover_4050215145658.jpg/600x600bb.jpg
+- titulo: Cheap Sunglasses (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/ce/1c/a7ce1cca-dad5-1131-b199-38ad227a4c6f/mzaf_3355985294623579131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: She's Just Killing Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/54/f8/8654f809-4c40-f5e9-6a0a-f18abf883707/mzaf_11176686093550128979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/88/51/a2/mzi.xqzejhvj.jpg/600x600bb.jpg
+- titulo: Sleeping Bag (2019 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c6/8a/a4c68a83-328e-b899-d1ac-04298fe35919/mzaf_7176112045466962058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2d/8c/ed/2d8ceda7-7fe8-f041-3b5a-3ec86921fe5c/0603497851591.jpg/600x600bb.jpg
+- titulo: A Fool for Your Stockings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/8a/3a/678a3a49-3dc2-f872-5b16-b9eb72f3b2c0/mzaf_15364739418878023490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/24/ea/37/24ea372d-fbd1-b887-3633-93497753777c/0603497921409.jpg/600x600bb.jpg
+- titulo: Waitin' for the Bus (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7f/d9/a6/7fd9a607-8be6-b6e7-967f-e7b51aad0ded/mzaf_13221479683994720779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d4/d2/de/d4d2de6f-6668-8c26-1a85-39eca77e436f/cover_4050215145658.jpg/600x600bb.jpg
+- titulo: Viva Las Vegas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/e5/61/cfe561c2-3673-ebb6-78b4-18207cfeedda/mzaf_5152187042659558414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2c/27/c7/2c27c7be-0863-9b01-2a05-14cc0b7dd39c/0603497901067.jpg/600x600bb.jpg

@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: blink-182
+revisado: true
+revisar: []
+estreia: 1988
+origem: US
+formacao: banda
+genero: Rock
+cor: '#58bad2'
+parecidos:
+- good-charlotte
+- green-day
+- simple-plan
+fontes:
+  musicbrainz: 0743b15a-3c32-48c8-ad58-cb325350befa
+  deezer: 409
+faixas:
+- titulo: All The Small Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/76/90/8d769061-a65b-6031-6236-d1ed857bfb23/mzaf_15213586158754899777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/54/b8/d054b82b-981e-6834-6d47-09d00faad533/16UMGIM35659.rgb.jpg/600x600bb.jpg
+- titulo: I Miss You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/c6/17/87c6173e-05a4-909a-808a-514246d67638/mzaf_16524416540343663914.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/be/19/57be194f-7b85-86ed-f59b-afc86806b6e5/16UMGIM35664.rgb.jpg/600x600bb.jpg
+- titulo: What's My Age Again?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/47/05/fa4705d6-c6cd-e8af-c2de-3658ebcfc93f/mzaf_11023782226348954802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/54/b8/d054b82b-981e-6834-6d47-09d00faad533/16UMGIM35659.rgb.jpg/600x600bb.jpg
+- titulo: First Date
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/10/6e/ee106e3c-cfc8-1be8-e728-ed2f69f906a1/mzaf_4797327804421291034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/21/9e/14219e31-3ef9-2311-7691-082bd52bc2a7/16UMGIM35660.rgb.jpg/600x600bb.jpg
+- titulo: Adam's Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/18/32/7b1832d9-82b1-f17e-71f9-86a264641c46/mzaf_14630271465184938324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/54/b8/d054b82b-981e-6834-6d47-09d00faad533/16UMGIM35659.rgb.jpg/600x600bb.jpg
+- titulo: Stay Together For The Kids
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/c1/78/d8c178eb-b833-5d5e-75db-d3eabde010f3/mzaf_11114604159186498685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/21/9e/14219e31-3ef9-2311-7691-082bd52bc2a7/16UMGIM35660.rgb.jpg/600x600bb.jpg
+- titulo: Always
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/b0/be/7cb0be44-a5fa-cab6-c34b-bd8abbed40d0/mzaf_10303208588631532973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/be/19/57be194f-7b85-86ed-f59b-afc86806b6e5/16UMGIM35664.rgb.jpg/600x600bb.jpg
+- titulo: Feeling This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/b0/93/8cb09313-b2f0-3366-3d61-2ca94fc55859/mzaf_6048340176224749181.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/9d/c5/e39dc58d-faa8-e707-8f94-42840aaa7a0c/16UMGIM35665.rgb.jpg/600x600bb.jpg
+- titulo: Dammit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/01/95/d10195aa-3c3c-a0c9-3b18-c5092ca6b0d9/mzaf_10392903982853381536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/c4/52/7ac452a0-7d32-1d91-4058-489a45ac3d83/20UMGIM78120.rgb.jpg/600x600bb.jpg
+- titulo: The Rock Show
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/94/cc/d494ccf4-69e5-cae7-e824-8d30a45ffa70/mzaf_6623736018771938938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/41/5f/cb415fc9-d324-e3cb-7a54-2a5302be973e/06UMGIM70337.rgb.jpg/600x600bb.jpg
+- titulo: ONE MORE TIME
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/a3/77/d4a377a0-4ac0-9ef8-581a-a8a65fae1e94/mzaf_3576962777548290205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/44/57/0b4457d2-b908-6eb6-0a17-a622d0913200/dj.rbgfyxfg.jpg/600x600bb.jpg
+- titulo: Aliens Exist
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/6c/f7/dd6cf763-8133-cbcd-05a9-8de0b6441c7c/mzaf_213422753996583696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/3d/86/c13d8619-0794-ceee-6b1b-d0709119a9cf/16UMGIM35657.rgb.jpg/600x600bb.jpg
+- titulo: Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/9a/5e/d19a5e01-0dc9-0463-373d-aeb500042252/mzaf_9778978896444223056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/be/19/57be194f-7b85-86ed-f59b-afc86806b6e5/16UMGIM35664.rgb.jpg/600x600bb.jpg
+- titulo: Bored to Death
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/f4/49/8df4499a-173b-03f0-5bbc-9fe0b18a89e4/mzaf_15872285703669906572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/29/01/852901eb-132d-a8f8-9f91-1d842bb253d0/4050538215700.jpg/600x600bb.jpg
+- titulo: Darkside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/c7/dc/56c7dcf8-4cbe-8d1e-792a-8ca7238728ce/mzaf_13061628273141125696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/af/48/67af480a-0702-2fcf-6ff8-8639feab9b6a/886447823101.jpg/600x600bb.jpg
+- titulo: Not Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/4d/77/a34d77b6-72f1-4e45-182d-7e1a8f06888a/mzaf_17831973745339978341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/c4/52/7ac452a0-7d32-1d91-4058-489a45ac3d83/20UMGIM78120.rgb.jpg/600x600bb.jpg
+- titulo: Every Time I Look For You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/40/29/504029f5-28d0-d86e-abbb-049e9b47b69c/mzaf_17148919887204320361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/2e/e5/252ee584-c324-aca4-5dff-8ffbf5a6911c/06UMGIM24528.rgb.jpg/600x600bb.jpg
+- titulo: Dumpweed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/b1/3b/9ab13bef-057a-6f9e-2f9d-1f4021340ba8/mzaf_7647369604880686502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/54/b8/d054b82b-981e-6834-6d47-09d00faad533/16UMGIM35659.rgb.jpg/600x600bb.jpg
+- titulo: Mutt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/81/fd/0d81fdb6-d69e-1e97-edd0-92eeffefc294/mzaf_1238168433033387066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/54/b8/d054b82b-981e-6834-6d47-09d00faad533/16UMGIM35659.rgb.jpg/600x600bb.jpg

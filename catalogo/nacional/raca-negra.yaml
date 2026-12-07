@@ -1,0 +1,68 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Raça Negra
+revisado: true
+revisar: []
+estreia: 1991
+origem: SP
+formacao: banda
+genero: Pagode/Samba
+cor: '#1950d0'
+parecidos:
+- so-pra-contrariar
+- alexandre-pires
+- molejo
+- exaltasamba
+- pericles
+- os-travessos
+fontes:
+  musicbrainz: 1bc73091-5d48-45ba-a929-56b852dbd1ae
+  deezer: 315082
+faixas:
+- titulo: Cheia de Manias
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/df/ad/2fdfad95-e7a9-1df0-1fe2-6828fed8f41e/mzaf_16634732778891756118.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8e/38/94/8e389476-2709-9360-aecc-07476c4b1c7d/7891430389475.jpg/600x600bb.jpg
+- titulo: Vida Cigana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/59/d2/5159d296-4eca-3ef5-b3a3-a6932027eca9/mzaf_17082508628671190354.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/36/a5/eb36a562-d93a-b4b9-9395-3d6254204d44/06UMGIM34940.rgb.jpg/600x600bb.jpg
+- titulo: É Tarde Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/d7/46/89d746e7-796d-7c66-7a71-4f2670b2659f/mzaf_6842702231906320025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/68/f8/mzi.emiparsb.jpg/600x600bb.jpg
+- titulo: Doce Paixão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/16/62/9c166207-cd9c-2bde-f713-c1ad64e04b39/mzaf_1419240838953166838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/c2/62/3a/c2623a14-390a-dc0d-f0ab-cd7fc4e51f15/7891430073978.jpg/600x600bb.jpg
+- titulo: Ciúme de Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/f5/3e/acf53e3d-3097-9a09-e864-6e1405c47c03/mzaf_13795246854955448419.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/65/92/fa659268-e025-61b2-8a0a-6ea27a2f9ddf/7891430074272.jpg/600x600bb.jpg
+- titulo: Cigana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/4e/11/894e1163-1baf-3293-3368-2f1088170e98/mzaf_16968378023008359623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/e5/ab/2ae5ab7a-faaa-cd68-933a-cf07a16c8bb6/7891430074173.jpg/600x600bb.jpg
+- titulo: Perdôa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/53/07/36530781-8751-8778-98a4-a822693b57ec/mzaf_10830163165929353238.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/a0/f8/23a0f8a0-6650-0b0a-caf2-73cbd26ed852/06UMGIM46781.rgb.jpg/600x600bb.jpg
+- titulo: Jeito Felino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/78/29/267829fd-5b67-1901-c437-10c3a31090cf/mzaf_4914592105121388058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3d/3a/18/3d3a18e9-d341-f9f5-230d-df98274fe858/7891430071875.jpg/600x600bb.jpg
+- titulo: Tão Seu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/10/af/2e10af8c-742d-0aaf-8432-d3194d5cc68e/mzaf_5946520642779793569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/be/fa/24/befa241c-bda4-a18b-4aa2-50304bc6203f/mzm.rqtectov.jpg/600x600bb.jpg
+- titulo: E Não Vou Mais Deixar Você Tão Só
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/21/99/6a/21996a7d-7844-4320-3477-33ac6bfd39f2/mzaf_8359146419553864827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/64/6b/ee646be6-a6e5-9ee0-1bcc-29482f61d581/17UM1IM04281.rgb.jpg/600x600bb.jpg
+- titulo: Quando Te Encontrei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/b4/1d/52b41d19-6935-8859-878f-fd865218a6a1/mzaf_13909622068395877209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bd/a2/f6/bda2f696-9f07-a5a7-4fbf-b40fc8d67001/06UMGIM57555.rgb.jpg/600x600bb.jpg
+- titulo: Raiva De Voce
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/ff/2e/e2ff2e89-fc71-b543-7a57-f0f97ace634c/mzaf_5796663903492895462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/36/a5/eb36a562-d93a-b4b9-9395-3d6254204d44/06UMGIM34940.rgb.jpg/600x600bb.jpg
+- titulo: Sozinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/78/8c/54788c9b-523f-b472-1600-d4ce9ba94cbf/mzaf_9210419615410625578.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/e3/b3/29/e3b329c5-6744-fcae-3409-6658b2f4b5fd/7891430071172.jpg/600x600bb.jpg
+- titulo: Você Não Sabe De Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/32/0c/24/320c2472-76bd-4f16-0a8a-825358bde9d2/mzaf_4711275001060629581.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/a0/f8/23a0f8a0-6650-0b0a-caf2-73cbd26ed852/06UMGIM46781.rgb.jpg/600x600bb.jpg
+- titulo: Anjo Dourado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/b3/5c/0ab35c01-d821-de6a-c726-28367a240844/mzaf_9840572820707430459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/13/b2/69/13b2698d-fac5-bf24-0ab2-b6b3b3cad340/7891430092177.jpg/600x600bb.jpg
+- titulo: Preciso Desse Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8d/de/16/8dde1601-468f-d034-1dc2-9001b4e7e00e/mzaf_771306060577249527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/e7/36/f7/e736f7d3-6555-3710-d6ef-b2e7bec4e9fd/7891430071578.jpg/600x600bb.jpg

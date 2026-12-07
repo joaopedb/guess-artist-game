@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pearl Jam
+revisado: true
+revisar: []
+estreia: 1991
+origem: US
+formacao: banda
+genero: Rock
+cor: '#922946'
+parecidos:
+- foo-fighters
+- red-hot-chili-peppers
+- aerosmith
+- guns-n-roses
+- oasis
+fontes:
+  musicbrainz: 83b9cbe7-9857-49e2-ab8e-b57b01038103
+  deezer: 1319
+faixas:
+- titulo: Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/98/a4/a798a4a2-dc88-1dcc-8afa-c14998734b1c/mzaf_8383293445281438560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/e1/7c/e0e17cf0-62e5-6312-f3df-2462960cc8f1/884977724745.jpg/600x600bb.jpg
+- titulo: Even Flow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/f3/7f/4cf37f15-3b0c-c054-9bb9-62673bf3b709/mzaf_329066394431092188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/c2/7c/ffc27c70-91db-a95d-7e3d-aec7e6763b31/859750973313_cover.jpg/600x600bb.jpg
+- titulo: Alive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/7f/14/377f14d3-61d3-471f-d21b-2f11f49467cc/mzaf_6667861949058372764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/e1/7c/e0e17cf0-62e5-6312-f3df-2462960cc8f1/884977724745.jpg/600x600bb.jpg
+- titulo: Last Kiss
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/ad/a0/55ada024-3b5c-6991-f385-be8b35b31aa7/mzaf_8817296511765437705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/a1/9d/a5/a19da50d-558d-3637-5f39-801841170f89/dj.epqarube.jpg/600x600bb.jpg
+- titulo: Jeremy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/c7/68/dec76845-8b6b-d041-b6ff-842d8dd178c1/mzaf_10353702374827031372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/76/af/5d/76af5df5-8f03-6ed7-5207-440ae2b80e94/dj.pxyseetm.jpg/600x600bb.jpg
+- titulo: Sirens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/a9/d4/1fa9d44d-d1ac-0730-4c8d-17f1c88d1f7a/mzaf_4644587272776395904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/9c/08/609c08bd-42b4-f344-465d-5cf49cbf9d75/13UAAIM09823.rgb.jpg/600x600bb.jpg
+- titulo: Yellow Ledbetter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/5b/e3/565be39d-0515-e9a7-9077-28dd68f6dd7c/mzaf_17830694377753495509.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/76/af/5d/76af5df5-8f03-6ed7-5207-440ae2b80e94/dj.pxyseetm.jpg/600x600bb.jpg
+- titulo: Daughter (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/93/e8/7093e886-d2e0-b87d-38e7-9cd41dc6e440/mzaf_10135859842921467404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/a1/f7/60a1f7ee-72d8-0096-ac20-fe9c453211c7/dj.nyndmalc.jpg/600x600bb.jpg
+- titulo: I Am Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b4/fd/c8b4fd12-f497-9263-0f67-339cf553f9d1/mzaf_4191591195615319751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/13/37/e4/mzi.jojevjqg.jpg/600x600bb.jpg
+- titulo: Soldier of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/f6/ac/8ff6ac57-1eec-748c-b997-4bc0a1fe2302/mzaf_17171082224110102202.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/17/85/23/17852321-8723-5c0c-85b7-a7bdf51fa11c/dj.rfwbjcxj.jpg/600x600bb.jpg
+- titulo: Given to Fly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/b6/f3/34b6f389-f499-1b8b-dbad-3a4a967ad7bb/mzaf_7111185361896460678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/32/78/21/mzi.wrqtdygt.jpg/600x600bb.jpg
+- titulo: Just Breathe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/95/ba/e595bac2-3494-c878-0347-fcdeeed4d37a/mzaf_13411093408455130160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/e3/6f/8ee36fd7-f9a9-7ede-e173-b1e001e5e5aa/00602527189802.rgb.jpg/600x600bb.jpg
+- titulo: Better Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/c9/c4/adc9c4af-f4bd-a75d-06c3-f8a2fe45f5e3/mzaf_14010432126061261188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/8c/6d/5c8c6d72-ff93-5182-be87-f224db0a41e3/dj.gxlpyxpu.jpg/600x600bb.jpg
+- titulo: Do the Evolution
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/4a/40/ca4a40c9-716a-849a-6b3d-81813d461941/mzaf_9566059838278022503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/c6/38/a9c63889-8c3a-e58e-d4fc-c89dc2ac1a60/dj.gredyxzz.jpg/600x600bb.jpg
+- titulo: Once
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/80/a4/6f80a418-58ca-d7ce-53d9-61e1635f915f/mzaf_4818234375939409405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/31/2b/2b/312b2b48-b634-329b-3ced-552dd997050e/dj.dyrqkvux.jpg/600x600bb.jpg
+- titulo: Animal (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/08/fe/7808fec5-2fcc-51b6-253d-3bfcb2d38bb0/mzaf_13774525366365981999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/a1/f7/60a1f7ee-72d8-0096-ac20-fe9c453211c7/dj.nyndmalc.jpg/600x600bb.jpg
+- titulo: Garden
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/3b/79/2a3b79b6-b362-ab22-0271-e42d33e28489/mzaf_9052647388687548603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/c2/7c/ffc27c70-91db-a95d-7e3d-aec7e6763b31/859750973313_cover.jpg/600x600bb.jpg
+- titulo: Oceans
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/b1/3f/63b13f5c-057f-ba87-976a-b57820d1f9da/mzaf_2990610983458712192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/c2/7c/ffc27c70-91db-a95d-7e3d-aec7e6763b31/859750973313_cover.jpg/600x600bb.jpg
+- titulo: Why Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/cb/a0/4dcba0cb-b4d8-ae4a-4ef1-724c9952ed30/mzaf_7756410678041983210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/c2/7c/ffc27c70-91db-a95d-7e3d-aec7e6763b31/859750973313_cover.jpg/600x600bb.jpg
+- titulo: Wishlist
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/2f/12/642f1296-2ee1-bf55-b0b0-ccf09a1467fe/mzaf_18342839769666737099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/c6/38/a9c63889-8c3a-e58e-d4fc-c89dc2ac1a60/dj.gredyxzz.jpg/600x600bb.jpg

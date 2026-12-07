@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mötley Crüe
+revisado: true
+revisar: []
+estreia: 1981
+origem: US
+formacao: banda
+genero: Rock
+cor: '#8bc395'
+parecidos:
+- kiss
+- ozzy-osbourne
+- van-halen
+- scorpions
+fontes:
+  musicbrainz: 26f07661-e115-471d-a930-206f5c89d17c
+  deezer: 531
+faixas:
+- titulo: Kickstart My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/13/e1/a013e1f0-f723-c8bf-b56d-99613bb92277/mzaf_4127770635862937821.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/600x600bb.jpg
+- titulo: Girls, Girls, Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/8e/01/4a8e01ef-71f4-63fe-dc95-7b0633568935/mzaf_2586631373780183427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/07/14/bf07145f-1042-4664-58b9-c9cf8509da63/4050538778700.jpg/600x600bb.jpg
+- titulo: Dr. Feelgood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/bb/73/78bb7373-1b3a-5c8e-8a22-c2565832604f/mzaf_4189700458828704641.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/600x600bb.jpg
+- titulo: Shout at the Devil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/dc/7d/69dc7d20-9c2a-d497-4a4e-7dfc1b205114/mzaf_15619321324940733819.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/80/11/0a8011c7-c1ea-cd65-9d5f-fabe2b6a0449/4050538778755.jpg/600x600bb.jpg
+- titulo: Home Sweet Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/d5/6b/89d56b74-f7e4-126c-fb92-366ce28a051c/mzaf_13527674943374655863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/9c/20/5b9c20d8-30a6-ce0c-95fc-178d7aff4afc/4050538779066.jpg/600x600bb.jpg
+- titulo: Looks That Kill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/d0/3d/70d03d04-f2d7-dbe1-3dc8-02d4f337e628/mzaf_13998236437255705090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/80/11/0a8011c7-c1ea-cd65-9d5f-fabe2b6a0449/4050538778755.jpg/600x600bb.jpg
+- titulo: Wild Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/38/9e/de389e14-cadb-c16d-732e-9e95f5e0a611/mzaf_15634271861911433547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/07/14/bf07145f-1042-4664-58b9-c9cf8509da63/4050538778700.jpg/600x600bb.jpg
+- titulo: Too Young to Fall in Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/ec/8c/acec8c8d-fbc0-d865-0024-20a00c2e53f6/mzaf_5272169785758571882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/02/e0/6602e067-cb36-f6bb-e23f-8a83b1c523c5/4050538952773.jpg/600x600bb.jpg
+- titulo: Same Ol' Situation (S.O.S.)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/43/e9/7843e9b0-982a-5b83-2a57-84eb673d315d/mzaf_12513688436973121547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/600x600bb.jpg
+- titulo: Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/ec/57/d2ec5729-fc06-28ad-faae-35965db2480c/mzaf_3710714993889073079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/600x600bb.jpg
+- titulo: Dogs Of War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/d4/e1/80d4e19a-f9ef-d029-1667-31d818b8510a/mzaf_2693624945044456097.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/3d/67/0d3d676a-21c6-2071-572f-2119aa7f376e/24BMR0005038.rgb.jpg/600x600bb.jpg
+- titulo: Helter Skelter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/06/ba/1f06baf0-4a29-3b24-fc6f-48865ccd8add/mzaf_452200902673958487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/02/e0/6602e067-cb36-f6bb-e23f-8a83b1c523c5/4050538952773.jpg/600x600bb.jpg
+- titulo: You're All I Need
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/45/3c/03453c04-7481-7544-a18e-1b7c72d3812b/mzaf_7333014259678625120.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/fd/0a/52fd0a08-959b-3b2f-9e56-8a882baf1dc5/4099964124415.jpg/600x600bb.jpg
+- titulo: Smokin' In The Boys Room (Remastered -2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d0/3c/40d03cc1-0d68-aea4-21d6-030d3a674910/mzaf_18082140956873133349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/bb/c0/d4bbc09c-0df0-cb4b-bb13-5405862d3f36/4099964124385.jpg/600x600bb.jpg
+- titulo: Don't Go Away Mad (Just Go Away) (Remastered 2024) (Remastered 2024)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/79/e8/7b79e842-ea8a-3a37-9287-5619aea6423a/mzaf_9472728432640860967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/50/bf/0250bf84-234b-861b-5a36-fa23662b1088/4099964124477.jpg/600x600bb.jpg
+- titulo: Too Fast For Love (Leathür Records Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/f4/12/aff412ec-bd49-9bd7-71ad-34a5bddd95c5/mzaf_9773497716804680528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/66/d3/2e66d37b-33c9-d247-7e57-8e710c24b70c/4099964289381.jpg/600x600bb.jpg
+- titulo: Take Me To The Top (Leathür Records Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/3e/e6/063ee612-32b1-c849-0593-398648381aaa/mzaf_12942355268507274743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/66/d3/2e66d37b-33c9-d247-7e57-8e710c24b70c/4099964289381.jpg/600x600bb.jpg

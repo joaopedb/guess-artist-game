@@ -4,11 +4,27 @@ revisar: []
 estreia: 2005
 origem: GB
 formacao: solo
+genero: Pop
 cor: '#1aba4e'
 parecidos:
+- lewis-capaldi
+- sam-smith
+- p-nk
 - coldplay
 - maroon-5
+- george-ezra
+- onerepublic
+- ellie-goulding
+- charlie-puth
+- anne-marie
 - dua-lipa
+- ava-max
+- clean-bandit
+- james-arthur
+- sia
+- shawn-mendes
+- rita-ora
+- miley-cyrus
 fontes:
   musicbrainz: b8a7c51f-362c-4dcb-a259-bc6e0095f0a6
   deezer: 384236

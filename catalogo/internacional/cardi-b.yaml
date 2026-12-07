@@ -1,0 +1,57 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cardi B
+revisado: true
+revisar: []
+estreia: 2015
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#0d172a'
+parecidos:
+- nicki-minaj
+- lil-wayne
+- rae-sremmurd
+- tyga
+fontes:
+  musicbrainz: 2f3c4d70-0462-40da-bba3-0aec5772c556
+  deezer: 9064930
+faixas:
+- titulo: Please Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/38/1d/56381d1c-e3e0-631e-baf6-c2b45c646f1c/mzaf_18272091278319378003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/f8/1b/81f81b47-6068-3fdb-29ae-ae032c519ef7/075679852168.jpg/600x600bb.jpg
+- titulo: Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/5d/3b/be5d3b87-c31c-f735-0f1c-2cb9b7ad04f5/mzaf_1356661564188917624.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/60/bb/7060bb2c-7d9e-a889-6cd2-71c9c1f70c0b/075679597632.jpg/600x600bb.jpg
+- titulo: MotorSport
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/e4/93/63e493a3-76ec-a56c-56af-b76990787de7/mzaf_16828562657110498656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ef/3a/a7/ef3aa7ad-cd69-2bb4-ce18-6c4de937a5e3/17UM1IM64709.rgb.jpg/600x600bb.jpg
+- titulo: AH HA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/a1/d8/55a1d80b-db00-2de4-b62b-036898edaf73/mzaf_4398440572803498383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/e4/56/2ee45633-7fbf-9970-18e1-d3c6f9eefc6e/075679562951.jpg/600x600bb.jpg
+- titulo: No Love (Extended Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/69/0f/bf690fb2-cfaa-497b-db30-119dcae94c2f/mzaf_16051097232378199438.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/cf/0a/58cf0af2-25fe-740d-a869-574e55f3a504/22UMGIM27510.rgb.jpg/600x600bb.jpg
+- titulo: Hello
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/86/76/b286766e-e2fc-0b35-77ba-21c51edb9199/mzaf_17995790265472360025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/ff/2a/59ff2a82-085d-07f2-e146-01fadd7d6888/075679604835.jpg/600x600bb.jpg
+- titulo: Press
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/c3/3c/c0c33cdf-9d00-6283-3ddb-b41ac444a319/mzaf_4779633080368697911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/a1/50/99a15085-a573-8ed9-935a-3f78fc7432b9/075679844613.jpg/600x600bb.jpg
+- titulo: Outside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/6a/c1/c16ac1ea-51d7-113e-9ffb-dfae9ddc0451/mzaf_4434660513041259240.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/9a/a0/a09aa091-e7e1-5e2b-5791-42134a84bf4a/075679604422.jpg/600x600bb.jpg
+- titulo: Tomorrow 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/61/c4/b061c42a-6a8b-a472-5bb3-13cf1ee8508c/mzaf_16354029373260580871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7a/f7/a0/7af7a0da-ec1d-028c-bebf-12767392f0a5/23UMGIM21609.rgb.jpg/600x600bb.jpg
+- titulo: JEALOUSY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/fb/0f/5efb0f88-2033-aadf-ba5d-f469207e26de/mzaf_10756231104926837014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e8/f7/53/e8f753e6-b116-c892-cea0-20792c78f60c/23UMGIM79022.rgb.jpg/600x600bb.jpg
+- titulo: Enough (Miami)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/64/10/e7641064-3a38-a6c3-ac4d-8e809fc018ea/mzaf_14974219146943650267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/0a/0f/ca0a0f85-98cb-e34f-4d27-8cb70c0cc9e8/075679651402.jpg/600x600bb.jpg
+- titulo: Bodega Baddie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/b5/4a/9fb54afc-cb7a-31d2-6ab5-b95c877089e2/mzaf_649650232870618953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/ff/2a/59ff2a82-085d-07f2-e146-01fadd7d6888/075679604835.jpg/600x600bb.jpg
+- titulo: Magnet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/46/08/204608e4-6347-29ad-3f15-e90e17474e0a/mzaf_4152639285491776593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/ff/2a/59ff2a82-085d-07f2-e146-01fadd7d6888/075679604835.jpg/600x600bb.jpg

@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nicki Minaj
+revisado: true
+revisar: []
+estreia: 2007
+origem: TT
+formacao: solo
+genero: Hip-hop
+cor: '#30153a'
+parecidos:
+- cardi-b
+- rihanna
+- tyga
+- ciara
+- chris-brown
+- beyonce
+fontes:
+  musicbrainz: 1036b808-f58c-4a3e-b461-a2c4492ecf1b
+  deezer: 382937
+faixas:
+- titulo: Starships
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/34/ba/fe34ba01-01d2-feb1-39ef-80e94b058ae1/mzaf_10727443436405512015.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/600x600bb.jpg
+- titulo: Fly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/df/a3/f1dfa341-504c-591b-2bcc-2c5f1e73f65f/mzaf_11105817117733106469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/80/7a/ce807a0c-aa3e-5650-206c-34cfd88b672f/10UMGIM30438.rgb.jpg/600x600bb.jpg
+- titulo: Super Bass
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/31/80/b03180ac-be20-9366-b4b5-e078bf791737/mzaf_3970609514950194332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/6a/dc/3f6adcfb-4d27-303e-b964-3710c56800e3/11UMGIM13385.rgb.jpg/600x600bb.jpg
+- titulo: Pound The Alarm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/e6/d5/fae6d554-6c8e-9ad1-b6ba-eb5bc912afdb/mzaf_18237314187650251147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/600x600bb.jpg
+- titulo: Va Va Voom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/b1/cb/65b1cb2d-a03f-f0bb-13e5-b21f54745a50/mzaf_8546610228717863017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/2e/c0/972ec005-8b58-1642-64aa-cde44cacc80c/12UMGIM12516.rgb.jpg/600x600bb.jpg
+- titulo: Anaconda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/3e/93/963e9363-b0b7-04eb-65b7-3ee341e53217/mzaf_6001430441480080452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/39/5c/5a395c85-41e7-6cda-779b-9249a1cbee51/24UM1IM31480.rgb.jpg/600x600bb.jpg
+- titulo: The Night Is Still Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/e0/dd/d2e0dd4a-7033-d8e7-9145-4550fce2551c/mzaf_925445334043706880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/39/5c/5a395c85-41e7-6cda-779b-9249a1cbee51/24UM1IM31480.rgb.jpg/600x600bb.jpg
+- titulo: Moment 4 Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/c1/bd/85c1bd28-1990-21b7-b969-dec01ade973f/mzaf_11861110181216743114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/80/7a/ce807a0c-aa3e-5650-206c-34cfd88b672f/10UMGIM30438.rgb.jpg/600x600bb.jpg
+- titulo: MotorSport
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/e4/93/63e493a3-76ec-a56c-56af-b76990787de7/mzaf_16828562657110498656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ef/3a/a7/ef3aa7ad-cd69-2bb4-ce18-6c4de937a5e3/17UM1IM64709.rgb.jpg/600x600bb.jpg
+- titulo: High School
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/32/c1/c332c144-cf62-90ba-6bd7-c6cf86902c4a/mzaf_4893612905958609148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/600x600bb.jpg
+- titulo: Feeling Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/82/b9/2482b974-5cba-62ed-72a2-b27d6cac94d3/mzaf_10018104557625414626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/39/5c/5a395c85-41e7-6cda-779b-9249a1cbee51/24UM1IM31480.rgb.jpg/600x600bb.jpg
+- titulo: Beez In The Trap
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/91/1e/56911ea3-73b7-d2c2-e150-65535643c3bf/mzaf_11793601478781900135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/600x600bb.jpg
+- titulo: Bed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/88/e3/a288e337-32f7-400e-8e85-25eb694ca85a/mzaf_12358136989286435206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/2b/8e/b42b8e21-a15a-48e5-37e6-e8f1ef6740d6/22UMGIM91742.rgb.jpg/600x600bb.jpg
+- titulo: Super Freaky Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/6d/e3/196de344-4b7c-7b0d-a2e9-a128169daa9f/mzaf_2415078520335092188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2f/23/21/2f2321fd-7c62-7d08-f433-ed4c4b4f3106/22UMGIM92483.rgb.jpg/600x600bb.jpg
+- titulo: Only
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/35/44/a93544a3-26fe-79c8-9672-7b9d91569452/mzaf_642181856548848050.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/39/5c/5a395c85-41e7-6cda-779b-9249a1cbee51/24UM1IM31480.rgb.jpg/600x600bb.jpg
+- titulo: Chun-Li
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/7d/41/567d41c1-2c03-0ef4-281e-4e8f9698cef6/mzaf_7237419380547816610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/2b/8e/b42b8e21-a15a-48e5-37e6-e8f1ef6740d6/22UMGIM91742.rgb.jpg/600x600bb.jpg
+- titulo: Pills N Potions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/21/a3/4a21a3e4-a07a-97af-129b-e52620f266a8/mzaf_662934765686837004.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/39/5c/5a395c85-41e7-6cda-779b-9249a1cbee51/24UM1IM31480.rgb.jpg/600x600bb.jpg
+- titulo: Right By My Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/0c/c9/750cc9b5-cd69-9fad-e24c-e219d845c1bc/mzaf_8558659146763649499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/600x600bb.jpg

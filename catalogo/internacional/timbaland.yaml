@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Timbaland
+revisado: true
+revisar: []
+estreia: 1998
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#403831'
+parecidos:
+- snoop-dogg
+- usher
+- flo-rida
+- justin-timberlake
+fontes:
+  musicbrainz: daa09819-5da5-4c7a-8bef-eb372bb27ff1
+  deezer: 9662
+faixas:
+- titulo: The Way I Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/f3/d2/65f3d218-4dcf-a68a-2781-945eaf1fa7ec/mzaf_2439232998689726420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/2e/03/d22e03c6-914c-ab55-ebe1-46e0abb7fdb6/07UMGIM03776.rgb.jpg/600x600bb.jpg
+- titulo: Give It To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/36/0c/df360c91-85f5-5f1c-7f5b-12801de4f7f7/mzaf_4294512423522290175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2e/27/2e2e2781-9cba-7fa4-df33-1c5eb66e607e/07UMGIM02822.rgb.jpg/600x600bb.jpg
+- titulo: Carry Out (Featuring Justin Timberlake)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/77/e3/ce77e330-e8dd-cca6-f148-dedad47e81ba/mzaf_7923770567533277594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/53/79/03537955-de0a-a3e9-078b-359733f5b94c/00602527273969.rgb.jpg/600x600bb.jpg
+- titulo: Morning After Dark (Featuring Nelly Furtado & SoShy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/e2/3d/2ae23d30-ba99-86c8-b688-c32465e8bb98/mzaf_15475458522089665681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/53/79/03537955-de0a-a3e9-078b-359733f5b94c/00602527273969.rgb.jpg/600x600bb.jpg
+- titulo: Give It To Me 2025
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/a6/bc/97a6bc05-9b5f-ae53-d4b6-fa2695e9fa50/mzaf_11076779231230085233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/3e/2a/213e2a23-ff79-f034-3734-278b7d4961aa/25UMGIM83928.rgb.jpg/600x600bb.jpg
+- titulo: If We Ever Meet Again (Featuring Katy Perry)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/a1/3a/52a13a6f-01e0-1f7d-1892-4fe185776f56/mzaf_1223211006052026296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d4/53/10/d453105c-9ac0-098d-1eb6-cfd91f73d70a/00602527336664.rgb.jpg/600x600bb.jpg
+- titulo: Talking Dirty
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/e1/32/4de1325e-5b67-ad45-6fc5-e35461b6c14d/mzaf_6181514996774202050.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/03/e5/f003e553-1640-72ba-3833-28cdbf9883d6/196874503188.jpg/600x600bb.jpg
+- titulo: Bounce (Album Version Edited)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/ce/74/91ce74dd-fa43-fd94-6947-f240350fc4c6/mzaf_11172483456958944859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2e/27/2e2e2781-9cba-7fa4-df33-1c5eb66e607e/07UMGIM02822.rgb.jpg/600x600bb.jpg
+- titulo: Road
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4c/72/f9/4c72f973-71f1-0e19-f00e-f18c92fff42a/mzaf_3040805599865641666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/dc/32/f9dc3287-d3f3-7994-0690-818966bf798f/17UM1IM21095.rgb.jpg/600x600bb.jpg
+- titulo: Bend The Knee
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/e9/b8/f6e9b8be-e2ec-093c-6d61-5985d58b5cc6/mzaf_18395774861739574781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/7c/94/947c94c3-06ec-aa40-7898-f26557721843/20UMGIM41903.rgb.jpg/600x600bb.jpg
+- titulo: Scream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/ab/73/e8ab739e-784b-9511-6645-371b31648aac/mzaf_13379829026712731480.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2e/27/2e2e2781-9cba-7fa4-df33-1c5eb66e607e/07UMGIM02822.rgb.jpg/600x600bb.jpg
+- titulo: Lose Control (Featuring JoJo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/37/f6/1c37f676-9050-c49e-e44e-8be008f89a71/mzaf_7102119326032077757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/53/79/03537955-de0a-a3e9-078b-359733f5b94c/00602527273969.rgb.jpg/600x600bb.jpg
+- titulo: Keep Going Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/24/a5/d124a558-31e4-5197-cd26-6758d86cf0dd/mzaf_679070565953481288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/f0/2f/78f02ffe-1e62-9f2a-6a64-3f51b15d5280/23UMGIM99205.rgb.jpg/600x600bb.jpg
+- titulo: Meet In Tha Middle (Featuring Bran' Nu)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/70/48/92704817-aa7b-dc9e-493f-71578b36393f/mzaf_12303930476075182136.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/53/79/03537955-de0a-a3e9-078b-359733f5b94c/00602527273969.rgb.jpg/600x600bb.jpg
+- titulo: Kill Yourself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/04/c3/b504c3a4-8493-5598-3481-cf6ef0ebafad/mzaf_6697903423835642690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/2e/27/2e2e2781-9cba-7fa4-df33-1c5eb66e607e/07UMGIM02822.rgb.jpg/600x600bb.jpg
+- titulo: World On Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/76/79/197679ca-4b66-5529-ec7b-ed9941aae90d/mzaf_11075083800871740872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/03/e5/f003e553-1640-72ba-3833-28cdbf9883d6/196874503188.jpg/600x600bb.jpg
+- titulo: Caught
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/96/66/70966698-0fe9-29f8-e2fc-1aa2b067cd85/mzaf_13251078885909296047.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/03/e5/f003e553-1640-72ba-3833-28cdbf9883d6/196874503188.jpg/600x600bb.jpg
+- titulo: Priorities
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/00/32/5c0032cd-56d6-0d84-559a-add8c8f78c2a/mzaf_16226824957442304049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/03/e5/f003e553-1640-72ba-3833-28cdbf9883d6/196874503188.jpg/600x600bb.jpg

@@ -2,7 +2,7 @@ import { diaDoJogo } from "../../shared/dia";
 import { aplicar, novaPartida, type Acao } from "../../shared/partida";
 import { estadoPublico } from "../../server/estado";
 import { ehModo, erro, json } from "../../server/http";
-import { buscarArtista, buscarDesafios, buscarPartidas, distancia, salvarPartida } from "../../server/repositorio";
+import { buscarArtista, buscarDesafios, buscarPartidas, buscarResumos, distancia, salvarPartida } from "../../server/repositorio";
 import { sessaoDa } from "../../server/sessao";
 import type { Env } from "../env";
 
@@ -42,6 +42,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
 
   const r = aplicar(existente ?? novaPartida(), acao, desafio.secreto, modo);
   if (!r.ok) return falha(409, r.erro);
-  await salvarPartida(env.DB, sessao.id, data, modo, numero, r.partida);
-  return json(estadoPublico(desafio, r.partida), 200, sessao.setCookie);
+  // aplicar() recusa jogada em partida terminada, então só chega aqui terminando quem ainda jogava: conta uma vez.
+  const terminouAgora = r.partida.status !== "jogando";
+  await salvarPartida(env.DB, sessao.id, data, modo, numero, r.partida, terminouAgora);
+  const resumo = terminouAgora ? (await buscarResumos(env.DB, data, modo)).get(numero) : undefined;
+  return json(estadoPublico(desafio, r.partida, resumo), 200, sessao.setCookie);
 };

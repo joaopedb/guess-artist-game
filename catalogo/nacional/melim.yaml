@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Melim
+revisado: true
+revisar: []
+estreia: 2018
+origem: RJ
+formacao: banda
+genero: Pop
+cor: '#783359'
+parecidos:
+- tiago-iorc
+- vitor-kley
+- anavitoria
+- ana-vilela
+- maria-gadu
+fontes:
+  musicbrainz: 32c3479f-da76-4771-9bc7-841d9645454d
+  deezer: 9708982
+faixas:
+- titulo: Meu Abrigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/1c/e4/3d1ce4ec-8d92-4360-3d16-75587e98d6f3/mzaf_683942690765729454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/4d/e6/5b/4de65b6a-96cd-dc68-c5fe-8c4f788c0f3e/23860.jpg/600x600bb.jpg
+- titulo: Ouvi Dizer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/45/09/a2450987-a99e-fc53-0757-64c212965aec/mzaf_9492681947788436539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/77/28/9b7728ac-58a3-33dc-92f6-be34c77e20ef/18UMGIM21943.rgb.jpg/600x600bb.jpg
+- titulo: Dois Corações
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/10/8b/ff108b45-9b6e-c5bc-97e7-f9666571db8e/mzaf_1666369100837500915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/77/28/9b7728ac-58a3-33dc-92f6-be34c77e20ef/18UMGIM21943.rgb.jpg/600x600bb.jpg
+- titulo: Peça Felicidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/d1/58/cbd15890-8405-0bbd-14d6-f3abf19055b7/mzaf_11239199646540663971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/77/28/9b7728ac-58a3-33dc-92f6-be34c77e20ef/18UMGIM21943.rgb.jpg/600x600bb.jpg
+- titulo: Onde Você Mora?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/f0/87/f0f08732-70c3-b5bf-8ea9-aedc6ea22be0/mzaf_4020406806623505331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/50/1b/66/501b6603-8fb9-ee54-0c72-23aa5db00ff1/0.jpg/600x600bb.jpg
+- titulo: Gelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/06/45/33064524-c868-7475-ab1b-2895a4cfb06a/mzaf_13857490796397751113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/f8/a6/d6f8a65a-7eac-0930-8909-a2e307973903/19UMGIM67561.rgb.jpg/600x600bb.jpg
+- titulo: Um Mundo Ideal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/0a/1b/7a0a1bcc-afab-adef-0243-ed591cb64d8c/mzaf_12487225588125841808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/70/6c/b9706c25-a9db-74f9-37e8-43af17c91ec7/19UMGIM43482.rgb.jpg/600x600bb.jpg
+- titulo: Não Te Largo, Não Te Troco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/df/32/33df3291-289c-3036-5e8f-700d79a322f6/mzaf_13412126132965644261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/5c/6c/e55c6cf8-f9c2-018c-48fc-6a7a62d2a3c7/7898324320323.jpg/600x600bb.jpg
+- titulo: Cabelo De Anjo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/46/e5/1946e538-f14b-6f5f-266e-e45891ac8a69/mzaf_11540874502999531311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/f6/6f/4cf66fa9-3e5f-4cee-5fcd-87f0843adad0/20UMGIM20230.rgb.jpg/600x600bb.jpg
+- titulo: Somos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/85/2a/43852a73-1a9f-a49e-60cb-c7529ea20fb6/mzaf_4357012358465586946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/01/9b/ad019bed-e3a7-31a4-d618-a9ff15f8131e/8445162458795.jpg/600x600bb.jpg
+- titulo: Um Sinal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/fc/10/fbfc1066-ac21-bf2d-d05d-e07e119b18ed/mzaf_266893311033270625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/22/a5/93/22a59313-e216-7359-c29f-f9879e2c036b/18UMGIM44203.rgb.jpg/600x600bb.jpg
+- titulo: Hipnotizou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/d3/d4/35d3d457-aab0-087c-1065-6dda528af9f2/mzaf_911804751132225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/8a/8f/6c8a8f5c-b16f-9424-1072-cb385dfa34d4/00602577573514.rgb.jpg/600x600bb.jpg
+- titulo: Quintal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d7/2f/c6d72fbf-bd73-26cd-064c-7412fe88c149/mzaf_18164264661543536622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/41/b3/8f41b3c3-4d48-08a2-aecf-d556fe71a4ca/22UMGIM30054.rgb.jpg/600x600bb.jpg
+- titulo: Transmissão De Pensamento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/ee/91/6eee91c3-cb61-1c58-dadc-29f56f66cd7a/mzaf_9183888892869095726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fd/7d/41/fd7d410c-4272-fd22-8a1b-157935dfb82b/00602567245285.rgb.jpg/600x600bb.jpg
+- titulo: Amores E Flores
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/63/c6/ec63c699-76bb-f423-c0ae-28b5ec8d4a3e/mzaf_4455693775114165623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/69/d5/c269d527-9ced-d35b-64cf-2e2581c0fc63/20UMGIM86468.rgb.jpg/600x600bb.jpg
+- titulo: Outono
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/84/a3/0a84a38d-bf07-39e4-6abd-52de815a031d/mzaf_5114110913683160587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/4e/a8/e84ea867-b8f1-17bd-f25e-16aebce38453/21UMGIM50643.rgb.jpg/600x600bb.jpg
+- titulo: Eu Pra Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/8b/5b/668b5b9f-fcfc-23e4-5e39-888ebfe2cff8/mzaf_11885159329184828538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e4/25/3d/e4253d60-b880-634e-f77a-691bad738fe3/18UMGIM42235.rgb.jpg/600x600bb.jpg
+- titulo: Eu Te Devoro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cf/38/8f/cf388f42-5350-9772-cc29-1fe0dfa12892/mzaf_1096358025694370720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/4e/a8/e84ea867-b8f1-17bd-f25e-16aebce38453/21UMGIM50643.rgb.jpg/600x600bb.jpg
+- titulo: Só Quero Viajar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/be/3c/d9be3c43-530c-cd96-7a3c-84b8d0ecbb0d/mzaf_9634334472616301010.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/b3/3d/dfb33d9c-b15c-1474-b712-88ecc089edb1/0.jpg/600x600bb.jpg

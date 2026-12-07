@@ -1,0 +1,46 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Xamã
+revisado: true
+revisar: []
+estreia: 2017
+origem: RJ
+formacao: solo
+genero: Rap
+cor: '#4e92ac'
+parecidos:
+- l7nnon
+- filipe-ret
+- djonga
+- bk
+- baco-exu-do-blues
+fontes:
+  musicbrainz: dcf784c5-b238-4aa1-8722-dcf1ba20197f
+  deezer: 4545763
+faixas:
+- titulo: Só Rock 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/15/f9/d315f977-2f5a-8a04-138f-c40a9f03d3ee/mzaf_4974951277101589703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/1b/6c/e91b6c74-910f-7cad-7b12-527141b5bf66/196872525694.jpg/600x600bb.jpg
+- titulo: 'Refém - Papasessions #3'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/3a/44/7b3a44e7-dd08-4061-c5f4-c701026336f7/mzaf_3578359844904084497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/3e/e5/7a3ee51a-54ef-ef03-e113-56b6f707d61c/989a6f58-4cb3-4f56-8d38-1d2259322a0c.jpg/600x600bb.jpg
+- titulo: Luxúria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/b6/c3/0eb6c381-4a0f-7cd7-13a4-5e3f8e554acf/mzaf_18439640201669767026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/53/11/57531104-a501-c631-e623-28cec781ed96/0.jpg/600x600bb.jpg
+- titulo: AEROMOÇA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/b7/c0/cbb7c0ab-99e0-5fd8-56c8-1c6f19180b3e/mzaf_5601395233280019347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/cc/14/facc145d-864f-6a1a-39fe-0e51abec624a/26UMGIM32782.rgb.jpg/600x600bb.jpg
+- titulo: Você Não Ama Ninguém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/85/33/f9853307-d5c9-cf64-3879-52ee2882eb16/mzaf_730341624132115415.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/bf/2e/3abf2e84-62ac-2c8b-2ea5-34be68d47d48/198588235027.jpg/600x600bb.jpg
+- titulo: MAMA.CITA (hasta la vista)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/e0/ff/47e0ffb0-320c-d404-99d6-95e2d6c45cb3/mzaf_12237473119335025587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/10/75/0e/10750eeb-db08-8640-a922-bdc33eec2bd9/196589631800.jpg/600x600bb.jpg
+- titulo: Deixa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/a3/f7/c4a3f7fd-6ce3-11be-a3ef-cb85d91514be/mzaf_13089955126281725223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3a/3e/a8/3a3ea860-392f-0112-0f05-acadde668372/0.jpg/600x600bb.jpg
+- titulo: Gato Siamês
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/7f/e5/f77fe576-6dd8-c968-16a0-f9f4ec7b7e74/mzaf_13269948553892888772.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/64/d9/43/64d943da-3cde-5080-28e9-001b187ef567/190296810275.jpg/600x600bb.jpg
+- titulo: Cida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/85/c1/ee85c12c-9896-2be5-9c44-85564ffdc2b5/mzaf_7076306848863200238.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ff/13/e9/ff13e98e-e271-e881-524e-cc0ea68cf310/19UMGIM51782.rgb.jpg/600x600bb.jpg

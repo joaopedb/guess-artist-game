@@ -24,6 +24,7 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
         <span>Estreia</span>
         <span>{modo === "nacional" ? "Estado" : "País"}</span>
         <span>Formação</span>
+        <span>Gênero</span>
         <span>Parecidos</span>
       </div>
       {linhas.map((l, i) => {

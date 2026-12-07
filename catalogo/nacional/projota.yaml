@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Projota
+revisado: true
+revisar: []
+estreia: 2010
+origem: SP
+formacao: solo
+genero: Rap
+cor: '#afafaf'
+parecidos:
+- emicida
+- vitao
+- um44k
+- xama
+fontes:
+  musicbrainz: e5e03fa4-7899-4296-baec-4400a11f2bab
+  deezer: 469683
+faixas:
+- titulo: Ela Só Quer Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/1b/ca/451bca20-dd5e-5bb4-ef63-9d4bb603f759/mzaf_16468573748225012585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/5a/0b/e25a0b57-394f-73b3-075c-c5e3caceb3e0/16UMGIM00516.rgb.jpg/600x600bb.jpg
+- titulo: OURO, MIRRA E INCENSO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/85/06/e185064d-58ba-bb13-ae6c-a17fdb028035/mzaf_13017951819174197677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/88/f7/9588f74d-2226-a656-a859-cd6037b16455/885288152036.jpg/600x600bb.jpg
+- titulo: Linda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/83/a0/c883a063-574e-8c0c-c5d6-b9d0227896d6/mzaf_14090800814561993286.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/a8/19/94a819bc-d81a-6f7d-9f78-f8ce1de644a1/17UM1IM15292.rgb.jpg/600x600bb.jpg
+- titulo: Muleque De Vila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/5a/01/f95a014f-d4b4-8927-e26e-ca3a42c80924/mzaf_5082648096631861018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/a8/19/94a819bc-d81a-6f7d-9f78-f8ce1de644a1/17UM1IM15292.rgb.jpg/600x600bb.jpg
+- titulo: Oh Meu Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/04/b7/5604b704-44d4-611f-c635-1283265d71be/mzaf_13390809849512722297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/a8/19/94a819bc-d81a-6f7d-9f78-f8ce1de644a1/17UM1IM15292.rgb.jpg/600x600bb.jpg
+- titulo: Sei Lá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/36/0b/23360b61-ecd0-81b8-1d84-37f064bc5d95/mzaf_12986759291833750583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/eb/f1/38ebf160-b6c4-91e3-e126-12c3cfac51a2/00602577806278.rgb.jpg/600x600bb.jpg
+- titulo: O Homem Que Não Tinha Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/f0/7a/f2f07a34-b496-abd7-6239-112c65e1cd13/mzaf_15761777331241198842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/56/8e/69568e0d-2edd-5ff8-5ce4-a33231dce591/16UMGIM30144.rgb.jpg/600x600bb.jpg
+- titulo: A Rezadeira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/0e/37/5e0e3735-ef51-6481-b6f4-72c3dac9982b/mzaf_14786297456981818647.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/0d/03/a70d03b1-9426-c2a8-bfe1-3c76421fc684/14UMGIM55546.rgb.jpg/600x600bb.jpg
+- titulo: Pra Te Convencer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/1e/99/191e9936-5e07-9de1-f86b-22e1c99627ea/mzaf_2921182110946430176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b0/e0/53/b0e05311-9240-bb85-d318-8f436e2f7ee4/7891430417277.jpg/600x600bb.jpg
+- titulo: Foco, Força E Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/36/3b/35/363b35fc-aa42-2283-1c6a-21938ded8168/mzaf_217266630479442990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/0d/03/a70d03b1-9426-c2a8-bfe1-3c76421fc684/14UMGIM55546.rgb.jpg/600x600bb.jpg
+- titulo: Elas Gostam Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/8a/07/b48a0794-17ad-2a78-fdfa-ccdfe1452c1b/mzaf_5417131282218425634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/0d/03/a70d03b1-9426-c2a8-bfe1-3c76421fc684/14UMGIM55546.rgb.jpg/600x600bb.jpg
+- titulo: O Astronauta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/b5/76/b3b57655-0d1c-18a9-5d08-b2c02ae107c5/mzaf_8992456949926565088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/0d/03/a70d03b1-9426-c2a8-bfe1-3c76421fc684/14UMGIM55546.rgb.jpg/600x600bb.jpg
+- titulo: Mulher Feita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/7c/5d/fa7c5d18-df9d-e525-64dd-7c9c2a6558da/mzaf_2268771489962887716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/a8/19/94a819bc-d81a-6f7d-9f78-f8ce1de644a1/17UM1IM15292.rgb.jpg/600x600bb.jpg
+- titulo: A Voz E O Violão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2f/78/f6/2f78f6d7-2c2d-7191-c6a5-e16c998279d8/mzaf_6931438958857584834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/03/2e/e9/032ee961-a7a4-0b96-5103-7dceac804020/18UMGIM67593.rgb.jpg/600x600bb.jpg
+- titulo: Mulher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/89/89/b38989dc-0dbe-8d21-732c-0161d042da20/mzaf_8167854261856612636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/56/8e/69568e0d-2edd-5ff8-5ce4-a33231dce591/16UMGIM30144.rgb.jpg/600x600bb.jpg
+- titulo: Canção Pro Tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/08/3e/94083e7f-6397-aae1-455f-dc8307059790/mzaf_11922935035005710435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/94/a8/19/94a819bc-d81a-6f7d-9f78-f8ce1de644a1/17UM1IM15292.rgb.jpg/600x600bb.jpg
+- titulo: Enquanto Você Dormia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/cd/4c/97cd4c6d-5082-1d50-4209-1ed4a14d2735/mzaf_13396486178721500741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/85/c1/e885c19f-b743-a0ad-84ae-739af7e4a0a6/14UMGIM38735.rgb.jpg/600x600bb.jpg
+- titulo: Celta Vermelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/cb/ff/3acbff0a-98c8-912f-b960-a87387a7e51c/mzaf_1576078756639470606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/20/fb/6620fbd3-94fa-11b4-2b42-cc304ed74490/00602577821028.rgb.jpg/600x600bb.jpg
+- titulo: 'Carta Aos Meus / Incidental: Tempo Perdido'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/7a/62/b67a626e-4b25-291b-ce26-5f4f9bb46f8d/mzaf_487216218520966195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/0d/03/a70d03b1-9426-c2a8-bfe1-3c76421fc684/14UMGIM55546.rgb.jpg/600x600bb.jpg

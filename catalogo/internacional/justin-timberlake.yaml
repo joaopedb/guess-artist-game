@@ -1,0 +1,91 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Justin Timberlake
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: solo
+genero: Pop
+cor: '#a69b83'
+parecidos:
+- usher
+- rihanna
+- beyonce
+- ciara
+- alicia-keys
+- destiny-s-child
+- jennifer-lopez
+- ne-yo
+- kelly-rowland
+- robin-thicke
+- mary-j-blige
+- timbaland
+- janet-jackson
+- mariah-carey
+- fergie
+- nelly-furtado
+- christina-aguilera
+fontes:
+  musicbrainz: 596ffa74-3d08-44ef-b113-765d43d12738
+  deezer: 1147
+faixas:
+- titulo: Mirrors
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/47/cc/0747ccec-20fe-0617-3639-4381c4910e44/mzaf_16058569210401542525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/74/c9/5374c99e-cff1-61a6-ca0f-fa1219d050a0/886443854406.jpg/600x600bb.jpg
+- titulo: What Goes Around.../...Comes Around (Interlude)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/e1/a2/07e1a210-52da-0a10-ed26-4e885ccaebdc/mzaf_3460180998281086974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/44/30/4c4430dd-150b-d393-ec70-4894975f4b16/888880422095.jpg/600x600bb.jpg
+- titulo: Summer Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/40/13/a4401346-5bbc-cc8f-04e7-e099a7ed57a7/mzaf_10532290561161905461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/7a/a5/d57aa570-6a18-5f37-e80f-152a5e8ff1e0/888880017444.jpg/600x600bb.jpg
+- titulo: Love Never Felt So Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/16/0e/9f160ede-3710-f87d-4fad-3e41ae637bab/mzaf_10685899540565310745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/15/cc/8315ccdd-5a8d-8344-fa15-72e4cb64145e/886444533171.jpg/600x600bb.jpg
+- titulo: Cry Me a River
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/2f/13/f92f132d-8336-b7af-cbd6-aa62a78d0fbc/mzaf_13014445371283907307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/76/d2/f976d242-4e68-1919-6576-ef4c869c077a/dj.umvqrvup.jpg/600x600bb.jpg
+- titulo: Rock Your Body
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/8d/97/f88d979d-f6ed-462e-2788-8dd2af566588/mzaf_5208863001571320759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/76/d2/f976d242-4e68-1919-6576-ef4c869c077a/dj.umvqrvup.jpg/600x600bb.jpg
+- titulo: Stay With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/43/d6/4b43d6d4-c348-c23f-2ff5-b45221e6cf81/mzaf_1058972697384827327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/15/00/e31500be-a7e3-99e7-dea9-a350c784a636/196589073754.jpg/600x600bb.jpg
+- titulo: TKO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/07/86/4907866a-82a8-95e5-8db1-05e9231311a9/mzaf_3893693294087762588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2f/81/fd/2f81fdd5-5e7f-098b-cce8-28c5481f727b/886444262149.jpg/600x600bb.jpg
+- titulo: Selfish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/af/51/4daf514e-4de9-ea75-3e1f-8a280cd03ca8/mzaf_7947444927273181518.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/dc/dd/e4dcdd8c-1adb-fee4-d5cf-a1faba79b1b0/196871753425.jpg/600x600bb.jpg
+- titulo: Like I Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/cb/76/dfcb76a4-794f-f974-e870-b6ce0ab1c9aa/mzaf_2169736425632195540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/76/d2/f976d242-4e68-1919-6576-ef4c869c077a/dj.umvqrvup.jpg/600x600bb.jpg
+- titulo: The Other Side (from Trolls World Tour)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/b5/d5/60b5d517-ec4b-574a-3a14-cbbf8fe22154/mzaf_8539647170304002773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/16/27/bc162730-4772-2240-3cba-d62e2e471f9a/886448251521.jpg/600x600bb.jpg
+- titulo: LoveStoned / I Think She Knows Interlude
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/c5/85/72c5855b-f5ff-9589-a8fc-4ec1a28534f4/mzaf_9197481364133755835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/44/30/4c4430dd-150b-d393-ec70-4894975f4b16/888880422095.jpg/600x600bb.jpg
+- titulo: Señorita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/ca/d5/66cad514-76d8-d0b8-36a1-1a3481697e75/mzaf_4552364977018667810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/76/d2/f976d242-4e68-1919-6576-ef4c869c077a/dj.umvqrvup.jpg/600x600bb.jpg
+- titulo: Better Place (From TROLLS Band Together)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/93/6a/fa936a62-1003-cdd5-bfc3-c1bb7ddfc819/mzaf_16408075147853513698.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/48/37/5448378f-7944-5d21-4c8f-fd369b0ba6fa/196871241830.jpg/600x600bb.jpg
+- titulo: Tunnel Vision
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/ea/7e/d1ea7e37-3567-e255-681b-5f15e26501b5/mzaf_13611209322918922013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/74/c9/5374c99e-cff1-61a6-ca0f-fa1219d050a0/886443854406.jpg/600x600bb.jpg
+- titulo: Bounce (Album Version Edited)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/2e/48/5e2e4805-d627-f337-ffbb-05b246e2d8af/mzaf_5715557441571703207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4c/b3/2e/4cb32ec3-6359-07ac-d968-098b168dd974/00602517446809.rgb.jpg/600x600bb.jpg
+- titulo: Drown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/5c/54/b35c5490-2d40-c39d-e93d-8fa274e7e02b/mzaf_3430559686710791692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/dc/dd/e4dcdd8c-1adb-fee4-d5cf-a1faba79b1b0/196871753425.jpg/600x600bb.jpg
+- titulo: 'Medley: Summer Love / Set the Mood (Prelude)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/b2/b5/e1b2b52e-fedf-4f55-ccd1-a3a0160b2ffe/mzaf_3135181451956288111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/44/30/4c4430dd-150b-d393-ec70-4894975f4b16/888880422095.jpg/600x600bb.jpg
+- titulo: Losing My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/30/ba/f330ba5f-67f8-d121-be80-7f7d8ce07e8a/mzaf_18028030913465582249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/7a/a5/d57aa570-6a18-5f37-e80f-152a5e8ff1e0/888880017444.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/5d/78/695d7807-43a2-5ddc-44f2-b4135d287a83/mzaf_4872297416293730707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/48/37/5448378f-7944-5d21-4c8f-fd369b0ba6fa/196871241830.jpg/600x600bb.jpg

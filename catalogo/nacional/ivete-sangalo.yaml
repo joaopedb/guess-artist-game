@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ivete Sangalo
+revisado: true
+revisar: []
+estreia: 1999
+origem: BA
+formacao: solo
+genero: Axé
+cor: '#171e28'
+parecidos:
+- claudia-leitte
+- daniela-mercury
+- carlinhos-brown
+- timbalada
+- preta-gil
+- chiclete-com-banana
+- ana-carolina
+fontes:
+  musicbrainz: d553e89c-3c2a-4f10-9ce1-9eaa74de0129
+  deezer: 8647
+faixas:
+- titulo: Verdade / Uma Prova De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/08/50/0f0850e8-dce8-4b10-b090-e1b50fd56477/mzaf_7670871608986960626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/d1/87/53d187ca-7e68-cefa-9e43-110d7035962e/00602537106936.rgb.jpg/600x600bb.jpg
+- titulo: Energia de Gostosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/b4/0b/58b40baa-1a89-75a0-6526-673fc0675f7b/mzaf_7387834911545184515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/77/bc/d877bc35-2946-1902-4ccf-f83d16cbaf1f/8447053265468.jpg/600x600bb.jpg
+- titulo: Macetando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/3a/9a/033a9a3e-f327-862f-af37-0e7886140fa0/mzaf_495116992535623175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/e0/90/b1e09027-688e-2b6a-70fc-18df1c0d2405/8447053041390.jpg/600x600bb.jpg
+- titulo: Quando A Chuva Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/65/9c/0f659ca3-41b6-0b6b-248a-f26440d5b7c6/mzaf_8878754372051349328.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/d5/ac/6dd5ac7e-407e-45f2-0333-a3530e79a18d/06UMGIM56706.rgb.jpg/600x600bb.jpg
+- titulo: Um Sinal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/fc/10/fbfc1066-ac21-bf2d-d05d-e07e119b18ed/mzaf_266893311033270625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/22/a5/93/22a59313-e216-7359-c29f-f9879e2c036b/18UMGIM44203.rgb.jpg/600x600bb.jpg
+- titulo: Amar Se Aprende Amando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/93/45/b693453e-c1ac-076c-1230-8ef9a7c2cefb/mzaf_16325077406898671027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/e8/39/96e839c7-17cd-7af2-0071-58c82afc85b7/196874637401.jpg/600x600bb.jpg
+- titulo: Se Eu Não Te Amasse Tanto Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0e/c6/cf/0ec6cfbb-435c-b53b-171d-5fff34b5c536/mzaf_673266445489124343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/28/22/1c282222-7d10-5c0d-eff8-b2ec865507d6/06UMGIM27773.rgb.jpg/600x600bb.jpg
+- titulo: Tempo De Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/20/81/472081ca-6285-5c80-668f-4fe3e01de609/mzaf_16520083737283390751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/0d/a2/060da246-1c0f-4d8e-a176-e77362ef10f0/15UMGIM71768.rgb.jpg/600x600bb.jpg
+- titulo: O Mundo Vai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/ce/44/dbce44c6-19cf-e246-6a54-17d0e41dd5ab/mzaf_17896559971288711113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/b8/a2/5ab8a272-8584-6509-b498-011ec18a37c7/20UMGIM00756.rgb.jpg/600x600bb.jpg
+- titulo: A Lua Q Eu T Dei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/d8/20/96d8209f-e36c-2c6f-02e7-750e8ea71147/mzaf_6771506265900034755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/09/4e/ec094ece-8190-24c8-f81e-e025c5e0fbe6/16UMGIM54311.rgb.jpg/600x600bb.jpg
+- titulo: Sangrando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/fb/2d/86fb2d69-1cc3-ea45-24e7-006bc158af46/mzaf_7011490504205069549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cf/7c/fb/cf7cfb99-629e-d562-7ae8-3a930097951d/00602547555397.rgb.jpg/600x600bb.jpg
+- titulo: Festa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/a2/11/67a2114f-5f38-1e9e-0074-1be4664b6536/mzaf_10592642841905810836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/cb/63/e5cb63cc-e8bd-625b-d3cb-2e79a8f23157/18UMGIM36504.rgb.jpg/600x600bb.jpg
+- titulo: Lábios De Mel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/8c/3a/338c3ab8-57f3-39a3-7827-a43fe08ba72c/mzaf_12030481676236528690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a8/9a/3f/a89a3f5b-0673-7efe-3ebd-9b902c7c6244/00602547489258.rgb.jpg/600x600bb.jpg
+- titulo: Lugar Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/67/05/206705c4-5480-fb91-dada-afcae0aa848c/mzaf_15735139441057256140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/13/e9/5513e9a2-bc6b-23b8-43f2-ceeafed5f4b0/24UM1IM21749.rgb.jpg/600x600bb.jpg
+- titulo: Um Dia De Domingo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/80/66/af806660-e5b0-7249-78bb-339629849e8f/mzaf_5008818332433300466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a8/9a/3f/a89a3f5b-0673-7efe-3ebd-9b902c7c6244/00602547489258.rgb.jpg/600x600bb.jpg
+- titulo: Meu Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/a2/1c/bda21c7a-6b4b-e375-89d4-dc95a73daf04/mzaf_2140353277520300886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/58/dd/9f58dd04-f446-2078-a70b-d5cc216c02d9/198704785573_Cover.jpg/600x600bb.jpg
+- titulo: Agora Eu Já Sei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/91/e4/5391e451-5aad-73e4-f6ec-f878905e639d/mzaf_1858416820484881930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3c/e2/4e/3ce24e92-5243-0228-4640-c6801a82b963/8023353028363.png/600x600bb.jpg
+- titulo: Muito Obrigado Axé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/91/19/e6911940-d0ce-dcd7-c791-81be79b53c1e/mzaf_6102049108833101332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4e/f5/5c/4ef55c4a-f46a-86c4-4c2d-37de6783e8ae/14UMGIM57294.rgb.jpg/600x600bb.jpg
+- titulo: Azul Da Cor Do Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/42/a5/9f42a5a8-5a1d-9a77-3485-26e61ba6330a/mzaf_10977120462585500188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a8/9a/3f/a89a3f5b-0673-7efe-3ebd-9b902c7c6244/00602547489258.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nickelback
+revisado: true
+revisar: []
+estreia: 1996
+origem: CA
+formacao: banda
+genero: Rock
+cor: '#373538'
+parecidos:
+- 3-doors-down
+- papa-roach
+- linkin-park
+- stone-sour
+- evanescence
+fontes:
+  musicbrainz: bc710bcf-8815-42cf-bad2-3f1d12246aeb
+  deezer: 338
+faixas:
+- titulo: How You Remind Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/78/c0/d678c02d-d360-84e1-dd74-8adee10e78d1/mzaf_4813496942571838721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: Far Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/29/7b/3e297b78-2917-7f37-9624-c3ec0776c745/mzaf_4428752012268292786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/87/ff/5f87ffe1-987c-b416-de3e-2232fba181c2/mzi.rbybzqwf.jpg/600x600bb.jpg
+- titulo: Photograph
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/15/c3/a215c3ca-44d9-ba87-667d-29d647f5614a/mzaf_2399523904982957992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f8/e0/db/f8e0db52-f6e5-5d85-6e0a-ae73e5caab11/mzi.qohxegpg.jpg/600x600bb.jpg
+- titulo: Savin' Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/6f/c1/dc6fc1a7-64b0-44a4-9e1e-1c93cb80c062/mzaf_3068199722881506017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: Someday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/7d/d5/7b7dd5bf-db3e-52a8-72c4-89b4bdbb15a0/mzaf_2012394842719705347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: Never Gonna Be Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/1e/ef/931eefb1-d24a-887d-77ee-195f8d413713/mzaf_8054207402318438586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/10/81/a61081e7-86aa-689e-8944-92812622d844/mzi.ljduqqyx.jpg/600x600bb.jpg
+- titulo: Rockstar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/dd/bd/7dddbd46-0d42-f474-09ab-904982b91675/mzaf_17814082589555756486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: Burn It to the Ground
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/f4/13/7bf413be-57ee-43a1-5787-13e37b28f2a4/mzaf_13100311933705555861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/ab/83/f5ab839a-2b56-3373-3d3e-84bb5acce44c/mzi.ovtosuzo.jpg/600x600bb.jpg
+- titulo: Too Bad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/d8/1d/0ad81d37-2db4-a579-0626-ad99807484d2/mzaf_9859582127146453247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/16/b7/ad16b7c9-2779-d2e5-0fca-83aeff09f4b6/mzi.exqcjkkz.jpg/600x600bb.jpg
+- titulo: Animals
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/50/00/a750001b-320f-87ec-ec13-e4868f96dc93/mzaf_8790189569286979142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: Trying Not to Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/23/e0/0623e08e-d304-65f7-7d2e-041b1f56676b/mzaf_12371557684357996965.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/5c/60/fe5c60b4-f8d6-ec96-cdc9-1e3f3ec0b39e/mzi.udsrxxro.jpg/600x600bb.jpg
+- titulo: If Everyone Cared
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/28/83/262883a2-09fd-023d-987d-dde65ed9072c/mzaf_9132494951188014682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f8/e0/db/f8e0db52-f6e5-5d85-6e0a-ae73e5caab11/mzi.qohxegpg.jpg/600x600bb.jpg
+- titulo: Lullaby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/6f/b5/a46fb553-7227-0be1-c8b3-9d38a88f7987/mzaf_11692759833345907727.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/df/5d/6d/df5d6d99-4614-c384-b1a8-d02d43f511e7/016861759209.jpg/600x600bb.jpg
+- titulo: If Today Was Your Last Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/96/31/f29631f1-bb8e-7e56-b55c-e2882f2418c0/mzaf_5432953041388057054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/ab/83/f5ab839a-2b56-3373-3d3e-84bb5acce44c/mzi.ovtosuzo.jpg/600x600bb.jpg
+- titulo: I'd Come for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/21/36/1b213665-2f04-2d0c-0c62-80ab1f120fd1/mzaf_13652563746389628197.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/10/81/a61081e7-86aa-689e-8944-92812622d844/mzi.ljduqqyx.jpg/600x600bb.jpg
+- titulo: Make Me Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/60/b8/0c60b8f1-8925-2f38-b66e-02145ff8a1c4/mzaf_11262224206029884975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/bb/84/07bb846c-eaea-b26a-aebd-ba911351a35b/00823375244738_Cover.jpg/600x600bb.jpg
+- titulo: When We Stand Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/ad/54/bfad54df-e4cc-d2c5-f024-0276558aba26/mzaf_11165661871819644713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fe/5c/60/fe5c60b4-f8d6-ec96-cdc9-1e3f3ec0b39e/mzi.udsrxxro.jpg/600x600bb.jpg
+- titulo: Something in Your Mouth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/96/e8/ec96e833-ea1d-e458-65a8-59656602849f/mzaf_16436918306526331295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/98/02/7d98027f-364a-b803-f392-64d166a8f4cd/196006494230.jpg/600x600bb.jpg
+- titulo: Rattle The Cage
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/37/28/7137286b-9183-0905-980e-92195cb5505f/mzaf_4259519753399079185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/bb/84/07bb846c-eaea-b26a-aebd-ba911351a35b/00823375244738_Cover.jpg/600x600bb.jpg

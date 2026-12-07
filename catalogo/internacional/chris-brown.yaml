@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Chris Brown
+revisado: true
+revisar: []
+estreia: 2005
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#090d32'
+parecidos:
+- trey-songz
+- usher
+- jeremih
+- ne-yo
+- tyga
+- ciara
+- tory-lanez
+fontes:
+  musicbrainz: c234fa42-e6a6-443e-937e-2f4b073538a3
+  deezer: 102
+faixas:
+- titulo: Under The Influence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/54/66/b7546682-84c1-0bc8-ac68-8a19236c33d4/mzaf_10117396265292486794.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/62/7c/ac/627cac79-3693-dd16-6466-48950746f527/886447924471.jpg/600x600bb.jpg
+- titulo: Gimme That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/62/58/e8625865-b7bf-534e-6869-b1fde3bc4503/mzaf_6119577841389090177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/2f/a7/a62fa746-9e76-0789-76b6-919019807d8a/828768451052.jpg/600x600bb.jpg
+- titulo: With You (Main Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/82/e2/ae82e29b-fb00-2b49-d778-bab5068e6930/mzaf_13748288363250833670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/7d/49/bd7d4941-57ba-6ae2-741a-b852217a70d7/888880440235.jpg/600x600bb.jpg
+- titulo: Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/e7/20/bfe72013-bca3-245c-60d8-b474b1ed8916/mzaf_174829474918937873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/50/06/f350068c-43f2-4510-a3b0-86458da63606/888880600059.jpg/600x600bb.jpg
+- titulo: Run It! (Featuring Juelz Santana)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/88/65/c58865cd-580e-3670-c1fa-81d7eae0aa69/mzaf_5150714021624500815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/2f/a7/a62fa746-9e76-0789-76b6-919019807d8a/828768451052.jpg/600x600bb.jpg
+- titulo: Wall To Wall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/ff/b0/09ffb00d-52aa-12dd-d830-f3eb08badd10/mzaf_16729741457094241239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2f/ec/dd/2fecdd59-1ca1-47c1-a945-2969eb0d347b/888880280336.jpg/600x600bb.jpg
+- titulo: Angel Numbers / Ten Toes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/88/9a/86889af6-1a72-08d6-2fc2-13a4880c109f/mzaf_11410432323313752507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/f2/29/f3f229e1-573b-0efa-a43f-cb82a0e9c253/196871463027.jpg/600x600bb.jpg
+- titulo: Yo (Excuse Me Miss)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/5c/b4/9f5cb46f-cb5d-7fc9-4123-595c4f2c5217/mzaf_3008420345524030514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/2f/a7/a62fa746-9e76-0789-76b6-919019807d8a/828768451052.jpg/600x600bb.jpg
+- titulo: Say Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/d1/58/a3d1588d-450b-fbd1-44f2-60e79396d57d/mzaf_1850190787960782359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/2f/a7/a62fa746-9e76-0789-76b6-919019807d8a/828768451052.jpg/600x600bb.jpg
+- titulo: Five More Hours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/8b/c3/608bc388-d8b2-5d73-4a99-ad48c0303433/mzaf_5079791496643216575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/9f/9b/88/9f9b88ac-4245-150f-ba30-8752be077b97/dj.xounzqnc.jpg/600x600bb.jpg
+- titulo: Ayo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/c9/33/e4c93377-fe10-afa2-5bd5-b8221889edfa/mzaf_8633914726633791784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/90/c7/8d90c7f9-7a57-4cfe-1a73-9cbc7c8833fb/886445117165.jpg/600x600bb.jpg
+- titulo: Go Crazy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/9d/44/8a9d4478-aa75-0e76-afea-ed982a9ac6b5/mzaf_14902501877225699176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3d/96/bb/3d96bb5d-202f-6e47-a46e-ea54e5b6587a/886448471851.jpg/600x600bb.jpg
+- titulo: Residuals
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/9f/58/609f58bb-9cdd-a8da-3ac4-407ef32dd249/mzaf_13556484881010107681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/51/61/8b516199-8162-5866-5541-fd39f189c69b/196871957274.jpg/600x600bb.jpg
+- titulo: Yeah 3x
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/73/87/28738778-25e5-0518-a31f-e1e19276980e/mzaf_17648430763058325070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2b/8b/9e/2b8b9e9f-b3d6-056d-4dd5-a792d7169c57/cover.jpg/600x600bb.jpg
+- titulo: No Signal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/0b/fd/4d0bfd9a-0d7b-88a2-b3f6-38c0ddee772e/mzaf_8627263612941084119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/21/fd/8221fd58-b1bc-6469-a619-5091fe45b9c0/196874484470.jpg/600x600bb.jpg
+- titulo: Superhero (Heroes & Villains)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/ae/6a/f9ae6a68-7565-dc7b-185e-a0ce43a9311e/mzaf_12054312603935333621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/f7/2b/82f72ba4-524c-fc9d-cb8c-5a96d2ddf536/22UM1IM35267.rgb.jpg/600x600bb.jpg
+- titulo: Don't Wake Me Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/a5/b7/d7a5b7bf-0232-920c-a275-dc5bd052f29d/mzaf_15107921036584493300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/c5/29/87c529c5-3da4-0c53-ff67-1dae41da5194/886443538733.jpg/600x600bb.jpg
+- titulo: Turn Up the Music
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/c6/c9/3cc6c99a-0f09-3e92-484d-d9a36db152ec/mzaf_11867424884396456921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/87/c5/29/87c529c5-3da4-0c53-ff67-1dae41da5194/886443538733.jpg/600x600bb.jpg
+- titulo: It's Not You It's Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/f2/ed/def2ed7e-af49-af2c-6de4-378a93fd9ec9/mzaf_2578325921945890495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/2c/95/492c9561-9df1-bdfc-ad24-00e9f2403db2/196874328361.jpg/600x600bb.jpg

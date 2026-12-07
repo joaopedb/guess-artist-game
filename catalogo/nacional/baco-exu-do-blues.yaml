@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Baco Exu do Blues
+revisado: true
+revisar: []
+estreia: 2016
+origem: BA
+formacao: solo
+genero: Rap
+cor: '#d41610'
+parecidos:
+- xama
+- djonga
+- bk
+- l7nnon
+fontes:
+  musicbrainz: d316f174-4056-4d7c-b551-99da9925932f
+  deezer: 11136556
+faixas:
+- titulo: Mon Amour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/a0/d0/caa0d0d8-b1bc-dc6b-a9d9-8327348153f5/mzaf_3050331451776149851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/b6/0f/87b60f8e-33cb-011a-07ba-f516ac83096c/196874896808.jpg/600x600bb.jpg
+- titulo: Melhor Só
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/98/63/f1986304-c59f-1e37-6f9f-0785b0d41023/mzaf_12376700076008028110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/da/22/33/da22330b-2e2a-ee07-5d0e-84129d885c55/5054197632860.jpg/600x600bb.jpg
+- titulo: Me Desculpa Jay Z
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/34/7f/ac347ff8-11b6-1210-e3b5-ef174aa91287/mzaf_16853592955729335796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5f/32/84/5f32842a-25e1-74fd-2383-fd8641c45d44/8429006313549.jpg/600x600bb.jpg
+- titulo: 20 Ligações
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/58/c2/f158c2f2-c621-3120-f2c3-9d924e522611/mzaf_8627328421023155766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/8b/11/5d8b1169-b480-2866-3ced-59f141a58689/8445162576185.jpg/600x600bb.jpg
+- titulo: Hotel Caro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/03/6a/72036ad8-f6a1-05be-f719-6c67ac88ada6/mzaf_17104944842640998461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/48/11/dd481181-b46d-4621-6341-54141c567fb9/8445162683500.jpg/600x600bb.jpg
+- titulo: Surreal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/c8/27/6ec827cb-0137-d912-9779-80cb1cff6181/mzaf_1947789282027530413.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/33/5c/64335cda-ff96-cf5e-f4d0-d50fb826ae16/196871415392.jpg/600x600bb.jpg
+- titulo: Flamingos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/27/60/a0276073-51b4-9f51-e7c5-91fb80252036/mzaf_2608323984863998133.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5f/32/84/5f32842a-25e1-74fd-2383-fd8641c45d44/8429006313549.jpg/600x600bb.jpg
+- titulo: Samba in Paris
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/85/27/d08527a7-20b5-832b-2843-bb042ed1470b/mzaf_10011394672976337159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/8b/11/5d8b1169-b480-2866-3ced-59f141a58689/8445162576185.jpg/600x600bb.jpg
+- titulo: Um Pouco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/43/5e/ae435ecd-ebbd-a6d4-18bd-858468585dbc/mzaf_14935528967789414369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/a3/85/19a385b7-78b0-b132-59fb-3be438cc5275/196873796864.jpg/600x600bb.jpg
+- titulo: ligações de alma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/91/2e/30912e3e-3d2e-10dc-f063-7936824ae473/mzaf_10010613518691035066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/ac/49/3dac49c3-fba8-8dc3-a675-018bca171810/23UMGIM68161.rgb.jpg/600x600bb.jpg
+- titulo: Girassóis de Van Gogh
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/b8/0d/77b80db9-3c83-ffdc-38e4-08033e12c69f/mzaf_12335866976452912262.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5f/32/84/5f32842a-25e1-74fd-2383-fd8641c45d44/8429006313549.jpg/600x600bb.jpg
+- titulo: piscina vazia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ea/42/bcea42d6-2c06-b4fe-fecd-971f0d847b99/mzaf_11534149563847376999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/e0/f1/75e0f1b7-34af-9390-2b28-09d7412a2c13/196872217698.jpg/600x600bb.jpg
+- titulo: pausa da sua tristeza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/be/f1/b2bef193-eecb-b889-2925-fe514fd8b49d/mzaf_9048429641426812026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/e0/f1/75e0f1b7-34af-9390-2b28-09d7412a2c13/196872217698.jpg/600x600bb.jpg
+- titulo: Sei Partir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/fe/76/05fe762e-69d9-72d7-36fd-51b827df53c5/mzaf_9789703758674441917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/8b/11/5d8b1169-b480-2866-3ced-59f141a58689/8445162576185.jpg/600x600bb.jpg
+- titulo: Tardes Que Nunca Acabam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/f2/f4/13f2f475-9fb1-d60f-a7c2-19d1b7b8efe7/mzaf_14492967156224001417.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2f/14/aa/2f14aa06-fb30-232c-80dd-ed19ad69e3a1/8429006320271.jpg/600x600bb.jpg
+- titulo: Assassinos de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/81/13/48811314-639c-7c74-0449-62352bcbf124/mzaf_2581439122132469584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/a3/85/19a385b7-78b0-b132-59fb-3be438cc5275/196873796864.jpg/600x600bb.jpg
+- titulo: fetiche
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/97/65/5c97658b-6721-bd2b-be0a-0e39ea7c3401/mzaf_13728566798027239114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/e0/f1/75e0f1b7-34af-9390-2b28-09d7412a2c13/196872217698.jpg/600x600bb.jpg

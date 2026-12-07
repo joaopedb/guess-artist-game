@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Zé Felipe
+revisado: true
+revisar: []
+estreia: 2014
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#2c0203'
+parecidos:
+- naiara-azevedo
+- yasmin-santos
+- lucas-lucco
+- felipe-araujo
+- gustavo-mioto
+- lauana-prado
+- maiara-maraisa
+- gusttavo-lima
+- luan-santana
+- matheus-kauan
+- henrique-juliano
+- thiago-brava
+- jorge-mateus
+- diego-victor-hugo
+- ze-neto-cristiano
+- guilherme-benuto
+- marilia-mendonca
+- israel-rodolffo
+- marcos-belutti
+fontes:
+  musicbrainz: 8f8a2b80-9a2b-4254-8c8a-e40e4fa12bc6
+  deezer: 5576810
+faixas:
+- titulo: Ai Bebê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/59/82/d9598222-a1d6-7c3e-65d1-2d7d9558a4dc/mzaf_17739494574555721391.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/9c/56/c49c569d-d635-3ad6-6d45-6f6429b38547/196874958339.jpg/600x600bb.jpg
+- titulo: Sua Boca Mente (You're Still The One)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/5c/0f/005c0fd4-7c15-f9b4-acdb-d3eee5374853/mzaf_10501988349647992315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ac/ea/aeaceae3-1c9e-273c-ccbc-e323d62392c8/196873650159.jpg/600x600bb.jpg
+- titulo: Homem É Homem, Moleque É Moleque
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/9b/1e/949b1e3c-086e-7bd1-b733-976e8043eedf/mzaf_7185599367137937475.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/b9/28/8fb92848-56d4-62dd-4b3d-c99935979761/cover.jpg/600x600bb.jpg
+- titulo: Roça Em Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/45/36/ed453699-fe46-410c-238b-9436cb53ef18/mzaf_5466282110544167778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/59/8c/e2598cc9-1259-be2b-1319-6a9ad4789a05/7891430735975.jpg/600x600bb.jpg
+- titulo: Ruim de Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/30/57/3e3057e3-e06a-a75c-60be-1326e1c5d417/mzaf_15106432346715801096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/70/f8/5170f86f-937b-2afb-3501-822a3816c862/196874260999.jpg/600x600bb.jpg
+- titulo: Meu Grito de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/a2/39/13a2392d-7959-e3de-eb20-4d0f86fa1379/mzaf_13308706987800737797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/99/71/a29971ef-eff3-07b1-5d2a-6ec0ec13c1dc/196872631876.jpg/600x600bb.jpg
+- titulo: Senta Danada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c1/e1/12c1e199-64b4-c023-9d0c-853ef84def0d/mzaf_13118580822737864226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c0/df/e0/c0dfe0bf-5b89-d250-3117-a28bdfa2d459/7891430581978.jpg/600x600bb.jpg
+- titulo: Dentro da Minha Evoque
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/d3/2b/d6d32b60-729d-e241-0c47-9d69ed948b2c/mzaf_5718137756490754886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/3d/42/553d42f9-8811-f419-9bc3-c589fc703a2f/7901055900358.jpg/600x600bb.jpg
+- titulo: Eu Só Quero Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/f5/ed/f8f5ed3d-11de-3bdf-b89c-fa8f0d4d8b9c/mzaf_12908698098945268672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/8f/2d/168f2d1c-0524-7c40-c02a-136e22a63aa2/7901055900327.jpg/600x600bb.jpg
+- titulo: Porsche Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/16/fb/5b16fb75-f6f0-ec5e-cb65-5aa54a3fece8/mzaf_5366302274068166044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/49/b8/ed49b8a1-60e5-4db8-8e77-2547191772b9/0.jpg/600x600bb.jpg
+- titulo: Revoada No Colchão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/a5/00/3ca500d1-fffe-7ae3-ff31-e5893ca56674/mzaf_7111759945897292272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/1f/ad/c51fadba-a895-b15e-d662-d6b1098590dd/7891430601577.jpg/600x600bb.jpg
+- titulo: Mentes Tão Bem (Mientes Tan Bien)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/35/e8/7f35e8c7-d4bd-7c6c-a77e-855b238eb0e4/mzaf_10419814195372105165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/2c/49/9e2c49b7-ca73-1859-f6f2-e0d711eb6453/196873783765.jpg/600x600bb.jpg
+- titulo: Só Tem Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/72/e8/6772e8e7-5f62-0b0b-a402-e9e40cdb8665/mzaf_7178671291572939538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/d0/04/dad0043d-349e-f3ea-466e-5d2b66f84608/7891430511876.jpg/600x600bb.jpg
+- titulo: Bailão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/90/8f/86908f18-e492-e1b7-d839-0476633d4581/mzaf_8240274491310128146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/a3/bf/84a3bfa7-0688-1fd0-39d2-63a8880baa86/196873451473.jpg/600x600bb.jpg
+- titulo: Toma Toma Vapo Vapo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/98/19/0698198d-f8e8-b62e-da4c-95eab4d6a5bd/mzaf_6011241755726576874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/9a/d5/529ad59b-f4bb-8d71-b1b8-76b066852647/7891430575977.jpg/600x600bb.jpg
+- titulo: Malvada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6a/79/226a79c9-1f47-d2d4-519a-b8b1c8db0367/mzaf_10803218269895655839.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/d9/d1/bdd9d15d-690d-12ba-f622-212af390a314/7891430630270.jpg/600x600bb.jpg

@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Daddy Yankee
+revisado: true
+revisar: []
+estreia: 1995
+origem: PR
+formacao: solo
+genero: Hip-hop
+cor: '#223a51'
+parecidos:
+- j-balvin
+- maluma
+fontes:
+  musicbrainz: 2f522f5c-111c-4ce8-8bd0-d82e97c227ad
+  deezer: 3839
+faixas:
+- titulo: Gasolina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/e1/f2/49e1f2dc-a0fb-065e-a843-903e27835a73/mzaf_12796829314844566290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/1f/7f/6c1f7fa8-6e71-b373-11f2-91e228f16b9f/26CRGIM55515.rgb.jpg/600x600bb.jpg
+- titulo: China
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f2/f3/84/f2f38492-cbe2-308b-ad0e-2c72fdddc48a/mzaf_321474852832963035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/09/ed/61/09ed6173-63b2-7b8d-2ac4-9552ebe411c9/192641624643_Cover.jpg/600x600bb.jpg
+- titulo: Con Calma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/a7/2f/afa72fb6-95dc-2da3-27c3-67279e463a46/mzaf_14450408858283120883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/89/4e/ad/894eade7-f1d8-37bf-72f9-88c496eedfdd/19UMGIM00637.rgb.jpg/600x600bb.jpg
+- titulo: No Me Dejes Solo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/d2/31/5bd23122-867f-96f2-0b76-dde2a407582f/mzaf_557220413138223447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/66/f0/2f66f0f1-c3c2-9dc0-8391-04804cabc8cf/24CRGIM46808.rgb.jpg/600x600bb.jpg
+- titulo: Lo Que Pasó, Pasó
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/54/cd/3c54cd4c-eb88-2d17-5a0a-2d7ebec746c8/mzaf_6217224293470003520.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/66/f0/2f66f0f1-c3c2-9dc0-8391-04804cabc8cf/24CRGIM46808.rgb.jpg/600x600bb.jpg
+- titulo: Limbo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/79/0b/be790ba9-81dc-0bac-a5fe-f0822deb026c/mzaf_683248434109593508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/3b/d9/e83bd970-d922-f0cf-bada-4aba5044c0ee/13UACIM73677.rgb.jpg/600x600bb.jpg
+- titulo: Bella y Sensual
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/a4/74/99a4740e-08f3-6708-8993-74eca7fb4309/mzaf_3829284648046422818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ad/a7/dc/ada7dc95-4333-f6df-ce0f-f0eeccbac7f4/886446557991.jpg/600x600bb.jpg
+- titulo: Rompe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/97/85/1a97855c-8d29-8eb5-0304-3b1442f41ee6/mzaf_920250733380489110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/e7/18/04e718ea-3dfd-d2f8-746c-ba990f4e2ebb/192641605390_Cover.jpg/600x600bb.jpg
+- titulo: Muévelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/7a/99/3d7a99dc-f422-64be-0890-0045fab86809/mzaf_10913576154002792900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4c/1e/75/4c1e75de-f585-a065-c146-e37cb03c451a/886448225928.jpg/600x600bb.jpg
+- titulo: Salgo Pa' la Calle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/57/12/815712cb-3102-81f3-52e9-c6f18cf956cc/mzaf_2203735195011297098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/95/52/f99552d9-b212-a3a0-cea4-fe0c5dc26243/24CRGIM46809.rgb.jpg/600x600bb.jpg
+- titulo: BAILAR CONTIGO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/11/27/fa112716-6e19-774c-5d3c-f3a4adfcc751/mzaf_10813808691557693222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ee/70/a9/ee70a9d0-8ef7-5aa7-e10c-28a68343b874/196589185846.jpg/600x600bb.jpg
+- titulo: No Lo Trates
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/be/12/2bbe12ab-2015-2011-f304-f7ac93bff813/mzaf_16857990637604639150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/65/1e/63651edf-6f48-ae85-e91a-c6da6e792cb7/193483675503.jpg/600x600bb.jpg
+- titulo: Tu Príncipe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/77/dc/8677dcc6-d6ad-1067-4207-3b562b0fd0cb/mzaf_16646936311046825504.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/10/b0/bc10b00d-e6e4-1c58-651e-8aad78a15437/00602498894958.rgb.jpg/600x600bb.jpg
+- titulo: Llamado de Emergencia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/8a/7a/058a7a60-0420-07e2-287d-f7e37b1df0e2/mzaf_16991339635885485498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/95/52/f99552d9-b212-a3a0-cea4-fe0c5dc26243/24CRGIM46809.rgb.jpg/600x600bb.jpg
+- titulo: Ella Me Levantó
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/01/c4/d001c4ed-9c38-18b9-f6bd-605d1715421a/mzaf_7978114254074443782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/cc/7f/37cc7f25-4c31-4ef6-dceb-62a7f3b9d8da/24CRGIM46814.rgb.jpg/600x600bb.jpg
+- titulo: Dura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/0a/af/db0aaf75-f2d5-0c34-fa2b-e7efe03db330/mzaf_10966187590644903319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3a/20/6b/3a206b82-f34b-dfa0-3576-8694563f8a1a/18UMGIM00921.rgb.jpg/600x600bb.jpg
+- titulo: POKITO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/51/0a/42510ae4-97bb-e7c2-716b-d51a4a26ba07/mzaf_6647161232748581410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/2a/a4/242aa4a9-808f-419f-289c-e7e6a1517c08/4593106.jpg/600x600bb.jpg
+- titulo: La Rompe Corazones
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/51/18/dc51184e-e1d5-753d-b562-49434f79a672/mzaf_15509209970609796609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fa/a8/90/faa890eb-b25e-2b0e-0a4f-cb6bd3861bbc/17UMGIM01564.rgb.jpg/600x600bb.jpg

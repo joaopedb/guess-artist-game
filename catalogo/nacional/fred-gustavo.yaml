@@ -1,0 +1,37 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fred & Gustavo
+revisado: true
+revisar: []
+estreia: 2015
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#0a1b3f'
+parecidos:
+- henrique-diego
+- fernando-sorocaba
+- george-henrique-rodrigo
+- marcos-belutti
+- humberto-ronaldo
+- bruninho-davi
+- munhoz-mariano
+- cleber-cauan
+- thaeme-thiago
+- maria-cecilia-rodolfo
+- joao-bosco-vinicius
+fontes:
+  musicbrainz: f38d5496-0163-4c2c-9009-e02c1fcee01b
+  deezer: 1424540
+faixas:
+- titulo: Minha Vontade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/d9/f1/bad9f183-4b4d-c000-0ad0-bd6670cf7d27/mzaf_7938499218217277315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/f9/bf/faf9bf9a-efcd-b3bc-d36c-af1fa90d18ec/820200278517.jpg/600x600bb.jpg
+- titulo: Vagabundo Chora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/9b/ba/229bbac6-2809-1f0f-665e-b602724fdf83/mzaf_7212623322090660877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/40/0f/c8400fb4-1088-7206-0603-2846725e7501/820200203427.jpg/600x600bb.jpg
+- titulo: Fake News
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/b2/83/27b283ce-6ae6-8d14-6ce6-0a46da7d888d/mzaf_12835511994581524930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/ba/3b/f6ba3b62-ca06-2d48-5d89-3186a37ab107/820200231062.jpg/600x600bb.jpg
+- titulo: Velocidade do Esquecimento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/8c/e2/928ce2d7-f758-dd6f-ac86-5a1683537861/mzaf_12446553760171012035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/0a/12/020a121d-4484-6c04-fcb8-4973ea8cf3b4/820200204325.jpg/600x600bb.jpg

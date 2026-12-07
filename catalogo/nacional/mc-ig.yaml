@@ -1,0 +1,35 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mc IG
+revisado: true
+revisar: []
+estreia: 2023
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#301313'
+parecidos:
+- mc-gp
+- mc-ryan-sp
+- mc-hariel
+fontes:
+  musicbrainz: 83e3d3ec-c22b-488d-b80b-b98483f32f63
+  deezer: 7548856
+faixas:
+- titulo: Nada Pra Fazer (Casa das P*)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/60/c9/bb60c99a-aa11-112f-ad4e-afb05c2eeb1c/mzaf_13886884924924107408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c7/df/cfc7df80-cd15-5755-1d26-b23cbd73eeae/1200214882686.jpg/600x600bb.jpg
+- titulo: Contagem Regressiva 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/df/ba/aadfba74-4360-2151-18a1-4aa9301ca35b/mzaf_2608014162735311925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/9d/74/da9d744d-d6e5-c231-b60d-a3170681ea7b/1200214415242.jpg/600x600bb.jpg
+- titulo: Ninguém tá puro, imagina eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/04/a9/c104a9c9-61c6-6ce3-57e5-b0736212f735/mzaf_9911034265702039268.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/d4/e5/18d4e505-f93a-f18b-d972-636b87eb1cd7/712132279529_cover.jpg/600x600bb.jpg
+- titulo: Bigodin Finin ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/0e/3a/120e3a71-ef80-fd60-7b29-8b87ebfa33c2/mzaf_13907940178527904659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/7a/31/f47a31c2-c021-abd4-16f7-52873259a4c5/5021732801074.jpg/600x600bb.jpg
+- titulo: Concentrado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/59/21/65592156-787c-ae93-249d-71183c6f079f/mzaf_12237646626690787566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/c6/4f/46c64fac-1e34-7570-c36c-80c33811827a/5021732876294.jpg/600x600bb.jpg
+- titulo: 3 Dias Virados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/61/af/9661af1c-c398-9cd9-5780-b4e9a7554ac3/mzaf_7166882280871529296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/59/f2/67/59f26713-9bb7-c3f7-8d62-ac1f17f2c696/00192562853658_Cover.jpg/600x600bb.jpg

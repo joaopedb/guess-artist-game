@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kid Abelha
+revisado: true
+revisar: []
+estreia: 1984
+origem: RJ
+formacao: banda
+genero: Rock
+cor: '#c0c0a2'
+parecidos:
+- lulu-santos
+- biquini-cavadao
+- titas
+- os-paralamas-do-sucesso
+- nando-reis
+- lobao
+- rpm
+- nenhum-de-nos
+- jota-quest
+- rita-lee
+- barao-vermelho
+- cassia-eller
+fontes:
+  musicbrainz: e3e90633-b6f1-4376-b15b-2492c94b4cf7
+  deezer: 17283
+faixas:
+- titulo: Como eu quero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/cc/23/9a/cc239a24-2099-4753-32a9-75aa64d98473/mzaf_14276289807256064704.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1e/33/a3/1e33a3c3-024f-7c48-7f60-42c198618164/dj.xlqhmelv.jpg/600x600bb.jpg
+- titulo: Fixação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/ae/72/d3ae721d-fdba-ee05-e701-0ccceee25ba3/mzaf_15167466765944191463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c5/cc/fe/c5ccfe4e-2865-e887-2f34-39a44ece5319/706301869369.jpg/600x600bb.jpg
+- titulo: Pintura íntima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/15/0a/bf150af4-310a-2947-9bb9-5d96d726da86/mzaf_17429507556419934104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/9c/ca/0a9ccaef-9524-f80f-22b8-55107d39046f/706301689561.jpg/600x600bb.jpg
+- titulo: A fórmula do amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/a1/1a/83a11a1b-6044-d93d-6353-f20ee8069fdb/mzaf_14119589334308155963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/fb/f5/4a/fbf54a30-4962-f783-299a-eaf44783684c/022925444868.jpg/600x600bb.jpg
+- titulo: Lágrimas e chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/e0/a1/04e0a169-735c-8779-f35c-5327fec86fce/mzaf_5746795892865683220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/48/66/854866ae-6fc0-944e-a628-acb5697da050/15UMGIM38229.rgb.jpg/600x600bb.jpg
+- titulo: Na rua, na chuva, na fazenda (Casinha de sapé)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/da/85/57da851a-a601-bd2b-b450-184235ffef2a/mzaf_4430674705938592749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/48/66/854866ae-6fc0-944e-a628-acb5697da050/15UMGIM38229.rgb.jpg/600x600bb.jpg
+- titulo: Educação sentimental II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/61/8f/e3618f7e-0532-1d9b-11da-042dc5028f18/mzaf_2693194988661239600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/4e/6d/854e6d55-c254-6d31-243a-c715dfd44601/cover.jpg/600x600bb.jpg
+- titulo: Os outros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/62/ff/4b62ff33-3ed4-8182-5160-91b292bdd709/mzaf_11110619744544916371.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/48/66/854866ae-6fc0-944e-a628-acb5697da050/15UMGIM38229.rgb.jpg/600x600bb.jpg
+- titulo: As curvas da estrada de Santos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/24/a7/a724a7f9-89cf-a07f-131d-3422786798d0/mzaf_9422915160795935206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/01/a7/cb/01a7cb34-888e-42af-1857-b3a7c2ee40be/5059460075795.jpg/600x600bb.jpg
+- titulo: Garotos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/e2/11/30e2119e-96f2-b52d-f9a0-adc5c6cf2ca1/mzaf_8272205448246309345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/fb/f5/4a/fbf54a30-4962-f783-299a-eaf44783684c/022925444868.jpg/600x600bb.jpg
+- titulo: Peito Aberto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6a/7c/fd/6a7cfd72-4e47-d39b-fc17-2a9db1a8dec8/mzaf_10783162749356473224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9e/38/78/9e38782f-6987-e8d8-fedb-8489d6862d81/00602498815397.rgb.jpg/600x600bb.jpg
+- titulo: No seu lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/36/7a/02367a4f-c7a7-c116-d0f3-c4e0587037c7/mzaf_1712683314649217258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1e/4b/2c/1e4b2c01-e0fa-c932-86ec-932473c94f90/825646014712.jpg/600x600bb.jpg
+- titulo: No meio da rua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/34/78/dd347882-6d45-bf27-601d-088e7521964f/mzaf_1446858358885841400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/02/63/230263a2-6aab-cebf-0b68-ad12d90b24b5/022925512062.jpg/600x600bb.jpg
+- titulo: Grand' hotel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/7e/5ebf7e67-a873-62b5-ba2f-337e851ef106/mzaf_3300917948365883356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/48/66/854866ae-6fc0-944e-a628-acb5697da050/15UMGIM38229.rgb.jpg/600x600bb.jpg
+- titulo: Educação sentimental
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/c5/03/4cc5033e-bdc9-a0d5-d173-0a682d6d7cb0/mzaf_634858938290603440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/9c/ca/0a9ccaef-9524-f80f-22b8-55107d39046f/706301689561.jpg/600x600bb.jpg
+- titulo: Eu tive um sonho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/32/0d/b1320d65-3098-06d8-3c7c-bcd10d4464d8/mzaf_4262922043342924030.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/48/66/854866ae-6fc0-944e-a628-acb5697da050/15UMGIM38229.rgb.jpg/600x600bb.jpg
+- titulo: Pingos de amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/2b/61/c22b6171-c78c-5bcc-104d-e450248be064/mzaf_11348775194068536472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1e/4b/2c/1e4b2c01-e0fa-c932-86ec-932473c94f90/825646014712.jpg/600x600bb.jpg

@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Elvis Presley
+revisado: true
+revisar: []
+estreia: 1956
+origem: US
+formacao: solo
+genero: Rock
+cor: '#c0ab72'
+parecidos:
+- the-beach-boys
+- rod-stewart
+fontes:
+  musicbrainz: 01809552-4f87-45b0-afff-2c6f0730a3be
+  deezer: 1125
+faixas:
+- titulo: Suspicious Minds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/80/35/69803593-60c5-51c3-572f-b7c3f0f0dc77/mzaf_9945991278826753290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/53/1d/10531d93-d6d2-996d-516f-5ea58bc4dbfa/884977724691.jpg/600x600bb.jpg
+- titulo: Always On My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/3b/1f/063b1f46-5340-f37e-c933-db85bc4bf7ac/mzaf_5903923610528470372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/0c/c8/870cc80c-75cc-e9af-6585-aa33ebe87650/886445928006.jpg/600x600bb.jpg
+- titulo: Burning Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/e8/30/dee83014-ffe1-769f-3500-22d7cb04778e/mzaf_16248123195259759493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/53/1d/10531d93-d6d2-996d-516f-5ea58bc4dbfa/884977724691.jpg/600x600bb.jpg
+- titulo: Can't Help Falling In Love (with The Royal Philharmonic Orchestra)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/43/54/2043548a-0f37-613c-f149-cfb94d37ef87/mzaf_14150740475339120149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/97/14/30971457-4314-38c5-1fc1-63220dd6d0d6/886445411850.jpg/600x600bb.jpg
+- titulo: A Little Less Conversation
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/cb/4b/70cb4b6a-f046-e9e8-bd0f-3ba16062c4e2/mzaf_4669178147215119489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/53/1d/10531d93-d6d2-996d-516f-5ea58bc4dbfa/884977724691.jpg/600x600bb.jpg
+- titulo: Silent Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/f7/9a/c9f79a86-36cd-f126-0458-c87b90038dc1/mzaf_5842175880269884509.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/04/02/e0040287-bd23-a030-693b-c48d146de930/886444095303.jpg/600x600bb.jpg
+- titulo: My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/29/ab/6d29ab0f-b7a9-74c2-8cc2-a826a2904bd8/mzaf_12015527103742956747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/42/9d/31/429d3107-2106-efa0-6c6b-d7c406c8dd2d/contsched.ekegmkjv.jpg/600x600bb.jpg
+- titulo: Sweet Caroline (Opening Night)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/f1/9a/77f19a48-e82b-cc5c-7b38-657e6c33582d/mzaf_14814996842917079378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9a/72/07/9a72072a-7f03-251d-4c08-caf908aede85/886444718868.jpg/600x600bb.jpg
+- titulo: If I Can Dream (Stereo Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/e4/03/1be403a0-3ba1-cb4d-b3ff-47d3335943ed/mzaf_10447106276978552953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/63/93/3e6393fb-5fe2-1ef4-1c0d-6452919a351c/828768904824.jpg/600x600bb.jpg
+- titulo: The Wonder of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/ec/ee/77eceeae-3d26-d237-a0d3-5cd7f35b1bc6/mzaf_16325937903881542629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/ad/90/c3ad9091-cc16-a4d3-adef-4de81e159795/886445540468.jpg/600x600bb.jpg
+- titulo: Love Me Tender (with The Royal Philharmonic Orchestra)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/8a/99/338a99a1-c638-7573-3d5d-0e480437df58/mzaf_15999299850682661354.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/97/14/30971457-4314-38c5-1fc1-63220dd6d0d6/886445411850.jpg/600x600bb.jpg
+- titulo: Amazing Grace
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/87/f3/8087f3aa-a0e9-16ba-5c59-5c32e28e7c18/mzaf_8519096508835682423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/49/ab/de49ab81-b668-9956-5e9f-61e1e9aa6152/886445540611.jpg/600x600bb.jpg
+- titulo: You Don't Have to Say You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/48/e6/09/48e60926-376a-3639-ccb8-04f4dcd3506e/mzaf_4690491417061962899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/09/b9/4e09b98e-eb10-1994-7f3e-7dfb5b94fc73/886444114219.jpg/600x600bb.jpg
+- titulo: Sylvia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/eb/fe/f6ebfe65-4953-6d73-bff8-6206a7fc7301/mzaf_2512038558167296462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e4/ce/be/e4cebeb8-cf5a-338f-07f5-9ddeb81edd3b/886445927993.jpg/600x600bb.jpg
+- titulo: Kiss Me Quick
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/ed/3e/98ed3e4a-2d9c-6e2d-6e73-061af22bd984/mzaf_3133994632314446572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/02/43/b7/0243b71e-dc9a-081f-4359-2d9a86a465e2/dj.mfzdyzrh.jpg/600x600bb.jpg
+- titulo: It's Now or Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/12/23/2e1223ce-554f-dce2-b463-813215bc8fca/mzaf_7544303406808744481.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/94/6d/c8946d44-19ef-d662-9a76-2373c03d19ba/886445009880.jpg/600x600bb.jpg
+- titulo: In The Ghetto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/23/16/7223166e-cfbf-2ef8-93b8-2fc0ab5a5ef1/mzaf_6125617395663237360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/18/b2/4e18b2ba-476d-d157-ab7e-9eed7a578e57/886445944754.jpg/600x600bb.jpg
+- titulo: Blue Suede Shoes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/20/8d/00208db7-4f5b-0350-1051-5f84e839b1df/mzaf_14439384654385760245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/83/f0/c583f039-b1b2-cad8-c3e6-1c40026bb4d8/886444095242.jpg/600x600bb.jpg

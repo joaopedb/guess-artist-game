@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Drake
+revisado: true
+revisar: []
+estreia: 2006
+origem: CA
+formacao: solo
+genero: Hip-hop
+cor: '#1d252e'
+parecidos:
+- travis-scott
+- tory-lanez
+- partynextdoor
+- big-sean
+- lil-wayne
+- meek-mill
+- rae-sremmurd
+- kanye-west
+fontes:
+  musicbrainz: 9fff2f8a-21e6-47de-a2b8-7f449929d43f
+  deezer: 246791
+faixas:
+- titulo: One Dance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/c9/02/99c90261-eee2-f9a5-f143-7496dca1583b/mzaf_3576977620384404770.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/0d/8b/f20d8bff-a927-ae98-6784-20a1f51cb23e/16UMGIM27642.rgb.jpg/600x600bb.jpg
+- titulo: God's Plan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/4a/be/c64abe74-adb4-cff5-005d-0fab3d72a806/mzaf_10276154697254415719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/6d/8f/bb6d8f67-6d04-10b5-dd62-eb5809ac54fc/00602567879152.rgb.jpg/600x600bb.jpg
+- titulo: Hotline Bling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/3f/1d/5b3f1dd5-4efd-b021-49b0-9d14cb08250b/mzaf_12591303768428106622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/0d/8b/f20d8bff-a927-ae98-6784-20a1f51cb23e/16UMGIM27642.rgb.jpg/600x600bb.jpg
+- titulo: Janice STFU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d7/d1/c6d7d1ec-84e6-ef8a-e02a-70d0ebb556be/mzaf_12941739828801829931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/39/61/7f396123-be56-bc11-eaab-976441808e58/26UMGIM63622.rgb.jpg/600x600bb.jpg
+- titulo: Forever (Explicit Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/90/ba/1590ba4e-4ece-ce55-8112-67e037a41a00/mzaf_12505302275485919893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b2/eb/92/b2eb92ce-84f7-9ccd-709f-063c30de71c3/00602527307749.rgb.jpg/600x600bb.jpg
+- titulo: Toosie Slide
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/53/dc/f553dcad-d5ed-f9cd-5b8a-223821f4437c/mzaf_10558365578108480351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/70/0b/00700b6f-2b06-c986-c7ec-445d95b28e74/20UMGIM34467.rgb.jpg/600x600bb.jpg
+- titulo: In My Feelings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/e8/e2/dfe8e281-f90d-a00e-141e-aab9f5b0b0b1/mzaf_8379698669799841165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/6d/8f/bb6d8f67-6d04-10b5-dd62-eb5809ac54fc/00602567879152.rgb.jpg/600x600bb.jpg
+- titulo: Laugh Now Cry Later
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/02/9b/f7029bd5-5e2a-c6b5-57d3-b63a1120f227/mzaf_9982180398549200905.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/46/05/c9/4605c970-fb01-689f-893f-5c35209d00ed/20UMGIM71042.rgb.jpg/600x600bb.jpg
+- titulo: Nonstop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/de/72/e9de72f8-5ddf-4dc7-314b-b075f84c089a/mzaf_1959293355792944364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/6d/8f/bb6d8f67-6d04-10b5-dd62-eb5809ac54fc/00602567879152.rgb.jpg/600x600bb.jpg
+- titulo: Passionfruit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/b7/73/3db773ac-bade-82c1-c570-4a699945d1f6/mzaf_13103071700695768982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/9d/b8/189db80b-bfa8-89d1-1514-5fcb7e5cf8f4/00602557611526.rgb.jpg/600x600bb.jpg
+- titulo: National Treasures
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/04/63/160463ef-20fb-2e17-3b7b-1d916ea40fd2/mzaf_3195755801559110536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/39/61/7f396123-be56-bc11-eaab-976441808e58/26UMGIM63622.rgb.jpg/600x600bb.jpg
+- titulo: Fair Trade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/68/12/916812d4-eed9-7b9c-4fed-0bf7e717e4c0/mzaf_4929194385323738667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/6b/5f/cb6b5fc3-8d35-908a-18e6-6f8eda46ce11/21UM1IM07521.rgb.jpg/600x600bb.jpg
+- titulo: Don’t Matter To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/d4/5e/a9d45ec8-ac03-abdf-82c5-427a61cee095/mzaf_17544503711171979786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/37/43/1f374304-2e04-2be3-53ea-41dd6f0b6fb8/00602567892410.rgb.jpg/600x600bb.jpg
+- titulo: Hold On, We're Going Home (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ab/6b/07ab6bb7-f274-72a1-b232-f774aa36fe68/mzaf_1144694497644610938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/df/2c/14df2ca7-0056-3c7f-724d-75ee42345728/13UAAIM79861.rgb.jpg/600x600bb.jpg
+- titulo: Not You Too
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/04/12/45041271-8302-1678-4f6e-b92c30b5d5bd/mzaf_3684939901265141572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/00/70/0b/00700b6f-2b06-c986-c7ec-445d95b28e74/20UMGIM34467.rgb.jpg/600x600bb.jpg
+- titulo: Yebba’s Heartbreak
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/eb/66/f1eb660c-8335-4761-dbe0-fac994f6b385/mzaf_8031817006696158671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/6b/5f/cb6b5fc3-8d35-908a-18e6-6f8eda46ce11/21UM1IM07521.rgb.jpg/600x600bb.jpg
+- titulo: Trust Issues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/f2/32/5bf232d1-00ba-f254-213f-3073e0dcd2dd/mzaf_2521671169537775980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/34/e5/46/34e546b6-94c9-960e-cd35-4f35ffcd6860/19UMGIM71794.rgb.jpg/600x600bb.jpg
+- titulo: Whisper My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/b9/19/bfb919e7-71ce-7dcc-5153-f1d0a55393c7/mzaf_12434464070158687599.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/39/61/7f396123-be56-bc11-eaab-976441808e58/26UMGIM63622.rgb.jpg/600x600bb.jpg
+- titulo: Teenage Fever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/a3/2f/83a32f43-5987-b58c-a92f-bd1e209a6e9c/mzaf_16425272575780815137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/9d/b8/189db80b-bfa8-89d1-1514-5fcb7e5cf8f4/00602557611526.rgb.jpg/600x600bb.jpg
+- titulo: Headlines (Explicit Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/7c/5e/787c5e86-d2cc-0337-24cc-ad8c74b705de/mzaf_15113647107450785426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7c/1a/ba/7c1abaf2-d111-6771-0677-b1e2f9c775e3/00602527816050.rgb.jpg/600x600bb.jpg

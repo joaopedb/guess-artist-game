@@ -57,5 +57,5 @@ A Pista que diz a quantos passos, na Rede de semelhança, o Palpite está do Art
 _Evitar_: Similaridade, temperatura (como nome da coluna)
 
 **Pista**:
-O resultado de um campo ao comparar o Palpite com o Artista secreto: exato, próximo ou incorreto (mais seta quando houver), ou Quente, Morno ou Frio na coluna Parecidos.
+O resultado de um campo ao comparar o Palpite com o Artista secreto (Estreia, Origem, Formação, Gênero e Parecidos): exato, próximo ou incorreto (mais seta quando houver), ou Quente, Morno ou Frio na coluna Parecidos. Formação e Gênero são só exato ou incorreto.
 _Evitar_: Dica, enigma

@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: John Lennon
+revisado: true
+revisar: []
+estreia: 1968
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#848484'
+parecidos:
+- paul-mccartney
+- the-rolling-stones
+- bob-dylan
+- elton-john
+- the-beach-boys
+- simon-garfunkel
+- david-bowie
+- fleetwood-mac
+- rod-stewart
+- billy-joel
+fontes:
+  musicbrainz: 4d5447d7-c61c-4120-ba1b-d7f471d385b9
+  deezer: 226
+faixas:
+- titulo: Imagine (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/bf/1e/bcbf1ee4-c53b-b849-ead3-949fc4e6fbad/mzaf_1537370638253131139.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f6/4a/0e/f64a0e58-f695-dd19-65b6-bc7f2a58869e/21UMGIM42879.rgb.jpg/600x600bb.jpg
+- titulo: Woman (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/c9/fd/eac9fdaf-6c60-6ffd-3aa9-f61a43b89298/mzaf_4162135939468253610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/f1/4d/67f14daa-7b2d-814c-d301-8b4c928e633e/16UMGIM17510.rgb.jpg/600x600bb.jpg
+- titulo: Happy Xmas (War Is Over) (Ultimate Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/fd/f2/fffdf230-eeaa-319c-528a-23142bc62bdf/mzaf_6841986013908932075.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/da/25/10da25df-53fb-ccaa-9e5d-e150daab47b6/25UM1IM65377.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful Boy (Darling Boy) (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/df/1b/ffdf1b8b-46bf-9bd8-1e08-db21bd096594/mzaf_16588396052526994532.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e3/8b/f3/e38bf311-298e-c867-4e00-4047e5788612/093624902737.jpg/600x600bb.jpg
+- titulo: Stand By Me (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/71/b8/5871b855-ad17-58f3-cf57-21ce5ceaf410/mzaf_8766866145183954547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/8f/8e/868f8e9f-4041-c674-98f8-4e444fc113b3/00602537988723.rgb.jpg/600x600bb.jpg
+- titulo: Jealous Guy (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/ca/8c/cbca8c8d-f8c4-b725-71f4-377385def856/mzaf_1708858031344574527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Watching The Wheels (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/cf/22/c8cf2236-ed71-3c52-8659-7dc053291c4f/mzaf_10199650761605709362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Mind Games (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/4d/97/b54d97fe-979b-f8f8-f598-dd78443ea4cb/mzaf_17645335727942410008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/4a/30/744a30da-8630-e59f-2390-8d2a850ce72d/00602537944972.rgb.jpg/600x600bb.jpg
+- titulo: Mother (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b4/a2/08b4a2cc-22d4-a1e6-a4d5-1263cb2575a7/mzaf_16104469206420549421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Instant Karma! (We All Shine On) (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/a4/2d/5da42ddd-4ec1-6100-1841-7667520d80fa/mzaf_12501845511112317580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Oh My Love (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/51/24/69512403-ebac-a03d-4083-e38bd185a145/mzaf_14830830518929762880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: How Do You Sleep? (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/13/99/551399da-ef56-9129-9b13-3ae165c67817/mzaf_2791611030646997439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: '#9 Dream (Remastered 2010)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/3c/2c/223c2c99-d655-f427-53de-8a6fdb6c2bc6/mzaf_7666837138962558623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Oh Yoko! (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/76/b3/2c76b3ff-870a-1ebb-9fe6-ea28b92e4d3d/mzaf_5381913801209002348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Hold On (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/22/3d/9b223de5-aae2-0162-ab70-004158fa026a/mzaf_5730467430962241274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/ba/ad/f1baadd5-df47-406e-f4be-603eff9d9e3c/13UABIM11969.rgb.jpg/600x600bb.jpg
+- titulo: God (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/a0/81/37a081cb-e22d-e2cb-781e-caeb2bdce391/mzaf_15194877502549216100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg
+- titulo: Crippled Inside (Remastered 2010)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/82/5b/d8825b29-9a7a-dcbc-9dc1-9a7c2cf134b7/mzaf_2472534994020635896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/48/7f/87/487f871a-bf7b-31eb-5b6b-52931e061b79/13UABIM49243.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,40 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Henrique & Diego
+revisado: true
+revisar: []
+estreia: 2010
+origem: MT
+formacao: dupla
+genero: Sertanejo
+cor: '#9d3c29'
+parecidos:
+- bruninho-davi
+- marcos-belutti
+- israel-rodolffo
+- fernando-sorocaba
+- cleber-cauan
+- ze-neto-cristiano
+- humberto-ronaldo
+- george-henrique-rodrigo
+- diego-victor-hugo
+- jefferson-moraes
+- thaeme-thiago
+- fred-gustavo
+- maiara-maraisa
+- matheus-kauan
+- munhoz-mariano
+- felipe-araujo
+- joao-bosco-vinicius
+fontes:
+  musicbrainz: 5900600e-9614-44fa-b481-ce01177d4b2d
+  deezer: 3029951
+faixas:
+- titulo: Por você eu bebo o mar de canudinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/71/14/2c/71142cf7-7bcc-074b-5a26-57c7bddce8ee/mzaf_2103294244362817575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/db/e2/91/dbe2912c-a389-034b-8e9d-92aac182f17f/4050538928242.jpg/600x600bb.jpg
+- titulo: Tchau Tchau
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/8b/1b/0b8b1ba7-a4da-6fd2-9cac-313008b374bd/mzaf_14984903568501507078.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/94/22/d1/9422d1bc-b63e-c773-21ed-0c1b4a9bc158/886447927281.jpg/600x600bb.jpg
+- titulo: Das 9 às 6
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/1b/7f/c11b7f87-c218-172c-6cea-4c634691f514/mzaf_2547153470635407753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/78/c7/4b/78c74b55-77a1-a265-4583-be811b5a75ea/886446912080.jpg/600x600bb.jpg

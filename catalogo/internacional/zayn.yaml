@@ -1,0 +1,92 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: ZAYN
+revisado: true
+revisar: []
+estreia: 2016
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#f7a517'
+parecidos:
+- selena-gomez
+- charlie-puth
+- alessia-cara
+- shawn-mendes
+- madison-beer
+- nick-jonas
+- justin-bieber
+- zara-larsson
+- anne-marie
+- liam-payne
+- bebe-rexha
+- camila-cabello
+- demi-lovato
+- ariana-grande
+- khalid
+- dua-lipa
+- halsey
+- ellie-goulding
+fontes:
+  musicbrainz: 985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7
+  deezer: 9761322
+faixas:
+- titulo: PILLOWTALK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d9/b5/61d9b53c-d4c6-8a50-2ea7-a1b033dee296/mzaf_2222971082426430576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/0d/5a/42/0d5a428a-2ca6-06c4-e52e-652d6a1edd47/886445986037.jpg/600x600bb.jpg
+- titulo: Trampoline
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/17/90/49179093-67c8-2e25-2521-234a8a0139d0/mzaf_3291954748564815121.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/a1/38/fea138e4-2edf-9cca-3634-589226a28b22/00842812119590_Cover.jpg/600x600bb.jpg
+- titulo: Die For Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/7d/0c/727d0cac-28d5-67af-0251-f61e08e2f80e/mzaf_14174462820298293226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/9d/da/8a9ddace-b124-1269-d6d2-2fa957bba39f/26UMGIM08006.rgb.jpg/600x600bb.jpg
+- titulo: Let Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/48/d8/9548d8fb-ab71-ccd3-14a8-88ea7c08f97c/mzaf_2761693660776601036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fe/dc/03fedc98-83cf-8e0c-76c8-1a97799b7b63/886448747352.jpg/600x600bb.jpg
+- titulo: dRuNk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/eb/36/c8eb365f-3704-7a7f-c0db-ee6eb31bf7ff/mzaf_1693439519455987106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/40/c4/1740c467-3fc5-d1b9-6a94-b45b445da794/886445750775.jpg/600x600bb.jpg
+- titulo: EYES CLOSED
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/f0/71/2ff07107-3aed-0e40-45d8-2ef01145bec8/mzaf_12214698452060802222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/0f/50/e50f5026-6fb6-24c3-9907-0f358cb6a76f/054391226037.jpg/600x600bb.jpg
+- titulo: Side Effects
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/70/d4/6070d4cb-8f73-61f9-b497-3486855f0326/mzaf_17876867058099510745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/ea/e7/83eae790-c063-0982-db22-52a3b947cda8/26UMGIM07948.rgb.jpg/600x600bb.jpg
+- titulo: Sweat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/7f/a3/f97fa313-a485-9d28-dec0-87f11fa14bf0/mzaf_6000928105340121067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/ec/ad/6eecad65-b231-83a4-ae7f-dd8e8ceb2e92/886448777052.jpg/600x600bb.jpg
+- titulo: Entertainer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/f8/fb/9df8fb4f-ebc8-161b-1008-d2478ed7661d/mzaf_8837829058640366939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/44/ed/9c44edc1-d9f6-c029-a38c-841842490a1d/886448747369.jpg/600x600bb.jpg
+- titulo: Lied To
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/4e/9f/da4e9f8d-9e23-9f14-07cc-a6df48c98c1a/mzaf_4132577025665187492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/2f/52/762f5210-15a9-a151-2462-9d608b425df7/24UMGIM54698.rgb.jpg/600x600bb.jpg
+- titulo: Sideways
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/fa/ec/a0faec9e-9b6a-f339-3faa-fbf5988c39f6/mzaf_1860664915850670546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/ea/e7/83eae790-c063-0982-db22-52a3b947cda8/26UMGIM07948.rgb.jpg/600x600bb.jpg
+- titulo: A Whole New World (End Title) (From "Aladdin")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/21/c8/2b21c875-8a42-28b8-2241-f5ba809a5fc3/mzaf_10948736259157834408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/70/6c/b9706c25-a9db-74f9-37e8-43af17c91ec7/19UMGIM43482.rgb.jpg/600x600bb.jpg
+- titulo: TiO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/b4/87/57b4871a-bc6b-33b3-b2ce-a43c5eea33a1/mzaf_10244790108244064872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/40/c4/1740c467-3fc5-d1b9-6a94-b45b445da794/886445750775.jpg/600x600bb.jpg
+- titulo: Vibez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/0e/a4/370ea4ac-77fd-b0b3-6b53-5ded814caa86/mzaf_14419945434756872602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/ec/ad/6eecad65-b231-83a4-ae7f-dd8e8ceb2e92/886448777052.jpg/600x600bb.jpg
+- titulo: There You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/20/10/90201004-fb87-8b24-8a3b-d64eb3f2a724/mzaf_13152307233101484284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/fe/dc/03fedc98-83cf-8e0c-76c8-1a97799b7b63/886448747352.jpg/600x600bb.jpg
+- titulo: LIKE I WOULD
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/11/c6/0e11c62c-578a-58c6-a44d-e8a677a1bc93/mzaf_7521664636637032107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/40/c4/1740c467-3fc5-d1b9-6a94-b45b445da794/886445750775.jpg/600x600bb.jpg
+- titulo: Met Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/bd/c2/44bdc277-917a-6bb5-f041-575b8011cd0b/mzaf_6947250659852475926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/39/5e/a2395edf-957d-9a23-ed16-f00fef999da5/26UMGIM47559.rgb.jpg/600x600bb.jpg
+- titulo: Used to the Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/d3/ca/17d3ca4a-b3ad-8818-45c6-981718a5d038/mzaf_13302008114906965089.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/3e/9e/1d3e9e83-7cca-d44a-5a8c-45b1875341df/26UMGIM46841.rgb.jpg/600x600bb.jpg
+- titulo: Take Turns
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/0e/9e/5f0e9e3d-70c6-b078-00bb-7d5cec4b7221/mzaf_10906091666613848443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/3e/9e/1d3e9e83-7cca-d44a-5a8c-45b1875341df/26UMGIM46841.rgb.jpg/600x600bb.jpg
+- titulo: Nusrat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/52/87/9d528778-60d3-717c-5225-f21f4eeb0af8/mzaf_3117750592322792226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/39/5e/a2395edf-957d-9a23-ed16-f00fef999da5/26UMGIM47559.rgb.jpg/600x600bb.jpg

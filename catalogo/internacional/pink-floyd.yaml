@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pink Floyd
+revisado: true
+revisar: []
+estreia: 1967
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#b6bfd5'
+parecidos:
+- the-doors
+- dire-straits
+- the-rolling-stones
+- the-who
+- led-zeppelin
+- david-bowie
+- queen
+- deep-purple
+- fleetwood-mac
+- eric-clapton
+- u2
+- bruce-springsteen
+- genesis
+fontes:
+  musicbrainz: 83d91898-7763-47d7-b03b-b92132375c47
+  deezer: 860
+faixas:
+- titulo: Wish You Were Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/73/b0/ca73b075-9f43-5ba2-4a9c-494d2e2b1d6e/mzaf_16835053037302358726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/600x600bb.jpg
+- titulo: Another Brick in the Wall, Pt. 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/b6/a2/8cb6a226-21e5-df5b-03fa-9dde4bba99ac/mzaf_9951390547454299125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/12/0e/3f120eeb-f199-e4e0-e54e-95eb95961e50/886445636093.jpg/600x600bb.jpg
+- titulo: Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/73/36/a27336b7-07c8-207a-74fd-9926910f9903/mzaf_10065953245083721782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/600x600bb.jpg
+- titulo: Comfortably Numb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/d6/4d/d2d64de1-0371-bd6a-b91e-fd125a4131ac/mzaf_1110134463722957269.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/12/0e/3f120eeb-f199-e4e0-e54e-95eb95961e50/886445636093.jpg/600x600bb.jpg
+- titulo: Money
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/18/c5/2218c578-aea9-d49a-31b4-d99009498d74/mzaf_17384082991764325654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/f0/3d/97f03dd5-d61b-56a4-bfca-bb9ab5ae3b2e/886449594634.jpg/600x600bb.jpg
+- titulo: Hey You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8b/07/de8b0756-b9be-79d0-cd73-60ee3fd12973/mzaf_17754900632443928998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/600x600bb.jpg
+- titulo: Shine On You Crazy Diamond (Pts. 1-5)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/a2/cc/e2a2ccfd-44c8-dc96-df08-ab7c5e363c24/mzaf_16079943239509655769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/ed/66/89ed66a2-3212-00cc-98b4-dfa00c5a66ee/196873561073.jpg/600x600bb.jpg
+- titulo: Breathe (In the Air)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/89/f1/8189f16a-9181-0900-9d73-29bfc3551a6c/mzaf_5153718388939194858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/600x600bb.jpg
+- titulo: The Great Gig in the Sky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/f9/48/d2f94857-4c9e-8b5c-f217-1d1545190a23/mzaf_6255469880857885400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/600x600bb.jpg
+- titulo: High Hopes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/7e/9a/137e9a0b-3143-127b-206f-9b785a4f70f1/mzaf_10401000737640341623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/47/bf/f747bf4c-6a88-c26f-9545-f0ffed0b8992/886445627572.jpg/600x600bb.jpg
+- titulo: Learning to Fly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/de/00/e5de00c6-9aad-cf0b-e469-525f9be666d0/mzaf_10762487610763516731.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/4f/4a/3e4f4a75-28f2-93e1-33c8-a0918258f048/886445635935.jpg/600x600bb.jpg
+- titulo: Another Brick in the Wall, Pt. 1
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/67/63/a46763de-89bb-f19c-c505-0e86f78f302a/mzaf_18424597729040339680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/600x600bb.jpg
+- titulo: Us and Them
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/44/34/15443442-d2d6-bf9a-d98d-f4872d04a16d/mzaf_10707973549145377888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/600x600bb.jpg
+- titulo: Have a Cigar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/83/78/1d837818-ce05-2fc9-76be-3b9050e61d5d/mzaf_10807137204805942680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/600x600bb.jpg
+- titulo: Mother
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/d1/50/17d15057-532b-07f7-86e7-2994212fb1d0/mzaf_1892162169393826551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/600x600bb.jpg
+- titulo: Take It Back
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/17/dc/6f17dc0d-3467-c52c-70e3-910829df819e/mzaf_983691995026924640.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/47/bf/f747bf4c-6a88-c26f-9545-f0ffed0b8992/886445627572.jpg/600x600bb.jpg
+- titulo: Pigs (Three Different Ones)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/9d/03/a79d03f5-27ab-4be2-e404-c7606aa4e050/mzaf_6955674078931339781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/45/3f/02/453f02ee-4014-7fba-e4e1-90ed93ccf7e1/Cover.jpg/600x600bb.jpg
+- titulo: Coming Back to Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/b6/6c/9ab66c89-97ad-afab-b734-0145bd1cb7af/mzaf_6315117933932647853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/47/bf/f747bf4c-6a88-c26f-9545-f0ffed0b8992/886445627572.jpg/600x600bb.jpg
+- titulo: Brain Damage
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/1b/10/fa1b10d4-45f9-542a-85c1-b32727f2a6b4/mzaf_15184777506201061632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/76/b0/3e76b0e3-762b-2286-a019-8afb19cee541/886445635829.jpg/600x600bb.jpg
+- titulo: Welcome to the Machine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/cb/91/4dcb9171-f211-9cdf-c702-0fb68853c6aa/mzaf_10653579218533401657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/600x600bb.jpg

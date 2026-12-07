@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Melody
+revisado: true
+revisar: []
+estreia: 2016
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#f18c5b'
+parecidos:
+- dennis
+- pedro-sampaio
+- lexa
+- leo-santana
+fontes:
+  musicbrainz: b2860113-55e0-4c72-90d0-2d9268605835
+  deezer: 123505
+faixas:
+- titulo: Desliza ("Ólhinho" No Corpinho)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/ed/c7/92edc71e-1b3a-74e6-ebe4-c9884e109192/mzaf_16777404368289525207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/dc/da/04dcda4d-6dc5-a6fd-7028-f8f9f6c76ecf/25UMGIM61081.rgb.jpg/600x600bb.jpg
+- titulo: Mangueira (Me Molha)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/8b/7b/138b7be0-8321-e986-1996-b6a22145e625/mzaf_3727256803093311950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/0a/b7/1e0ab752-8b96-f254-5298-a765c00f5832/196874869222.jpg/600x600bb.jpg
+- titulo: Pipoco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/b1/fb/edb1fbeb-7ba6-214a-ab81-a77b013b7111/mzaf_780722811146233787.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6d/ca/0d/6dca0db7-b0a2-1ff3-cf46-a57c3636c476/0.jpg/600x600bb.jpg
+- titulo: Princesinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a9/c8/c9/a9c8c9aa-1e46-b0fb-c9b9-81402846f0cb/mzaf_10368106779102174323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/f3/3f/65f33f4f-4afa-268b-0b8c-1f9032578db6/23UM1IM59675.rgb.jpg/600x600bb.jpg
+- titulo: Surtada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/a3/0e/bda30e5d-0332-3345-19f0-9e44ec359deb/mzaf_16721956263620303617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/ad/bc/40adbc2b-e1a6-0c62-f64a-847822f57616/316428.jpg/600x600bb.jpg
+- titulo: Dois Apaixonados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/ce/fe/74cefe1e-d61c-7426-7f4c-0a1a30a41d73/mzaf_8177417283529246526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/62/6f/3d626f70-e202-9a29-3003-8d053600c602/1267098.jpg/600x600bb.jpg
+- titulo: Tudo no Sigilo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/1b/8a/621b8a71-f1cc-6f30-4db6-cbb8ac75584b/mzaf_11090167804061008421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/e0/50/d3e05026-df7e-836f-0a60-5600f953415a/0.jpg/600x600bb.jpg
+- titulo: Virou Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f8/fc/89/f8fc894a-dc8b-8e0d-b7f3-87b2d3d2600a/mzaf_14301926716560848025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/a8/59/f5a85995-7f9f-5e84-4c8c-b0f5a864d0ae/0.jpg/600x600bb.jpg
+- titulo: De Biquíni
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/12/28/f2122813-1e9b-bf4e-69f3-3aea3824622e/mzaf_13757470305790872796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/de/24/27de2441-f3b6-c06a-762b-00ec1d8c957d/196873895758.jpg/600x600bb.jpg
+- titulo: SOLINHO QUE VICIA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/41/1e/25411e41-1345-5d81-e15b-903928d636b3/mzaf_6649761514272665334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/8b/35/788b352f-4773-14f7-5a31-3eae2927086b/cover.jpg/600x600bb.jpg
+- titulo: Ao Contrário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/c9/49/acc949b2-23b6-5698-753d-4c0d11017bf8/mzaf_3507917781550655230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/35/8e/9c358eb3-b7a4-c77f-a69b-d1d7e10be3ec/5021732480361.jpg/600x600bb.jpg
+- titulo: Fake Amor 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2d/48/e7/2d48e713-6f9f-778f-4ee4-a34819f90aa2/mzaf_14214098118194459751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/2f/5e/072f5eaf-bef2-2b65-3a9c-0ad9004b1f2c/0.jpg/600x600bb.jpg
+- titulo: Mexidinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fc/ad/76/fcad761a-163a-6611-8d4c-ec6f1e54a185/mzaf_14534825938643993564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/1b/d8/4d1bd8ac-9d79-f79d-230b-343c97611839/0.jpg/600x600bb.jpg
+- titulo: Na Rebolada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/31/28/a9/3128a96a-2d8a-1502-5810-6c66cb5f08d8/mzaf_8958996253648068549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/68/73/15/68731579-002e-1843-d9da-91684df58c91/196871017909.jpg/600x600bb.jpg
+- titulo: Atual Idiota
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/49/cc/0c49cc2a-62c1-45ad-59a3-4cfcd6e36d8c/mzaf_11515761458766963912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/c7/66/adc76695-7636-7dd9-e014-2e53fdc07ace/61129.jpg/600x600bb.jpg
+- titulo: Cara de Anjo (Meiga e Abusada)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/39/2b/95/392b958d-e607-00f6-94f3-64a00061932a/mzaf_13969079472602892134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/9d/e4/919de44e-53c5-3ee2-0aab-55bb2d95b16c/0.jpg/600x600bb.jpg
+- titulo: PRANCHA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/f6/e1/21f6e1f3-5579-e38d-8c1a-8fe07c4f924b/mzaf_3240607640240735330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/7e/ad/687ead9c-e662-2bbb-a836-6880e028492f/4881489.jpg/600x600bb.jpg

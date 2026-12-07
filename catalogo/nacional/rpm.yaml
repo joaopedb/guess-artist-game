@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: RPM
+revisado: true
+revisar: []
+estreia: 1985
+origem: SP
+formacao: banda
+genero: Rock
+cor: '#fccb06'
+parecidos:
+- biquini-cavadao
+- nenhum-de-nos
+- ira
+- capital-inicial
+- titas
+- os-paralamas-do-sucesso
+- lobao
+- ultraje-a-rigor
+- engenheiros-do-hawaii
+- kid-abelha
+- legiao-urbana
+- barao-vermelho
+- jota-quest
+- skank
+fontes:
+  musicbrainz: d8530921-e972-4263-9f52-9992d1ff4b28
+  deezer: 61883
+faixas:
+- titulo: Olhar 43
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a2/4d/2ca24df8-85c5-4dff-897e-778f2d7b5cde/mzaf_1808387405389427866.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/b7/21/76/dj.vdlldroq.jpg/600x600bb.jpg
+- titulo: Louras Geladas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/35/d7/bb35d778-ffc6-98af-74b7-9412b365a390/mzaf_16816696967452742929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/b7/21/76/dj.vdlldroq.jpg/600x600bb.jpg
+- titulo: A Cruz e a Espada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/0c/f6/eb0cf610-b3fb-b996-bf46-31172aaa7f5f/mzaf_13272534708135425117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/83/f4/dd/dj.tgxmorev.jpg/600x600bb.jpg
+- titulo: Estação do Inferno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/3c/4a/a03c4a58-eae5-340a-7e1b-9bad8cb3a6c8/mzaf_2618977065389338168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/11/1b/b6111b10-9648-d4da-e17a-ee74b97b867f/886444771184.jpg/600x600bb.jpg
+- titulo: Juvenilia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/01/47/800147bb-10c0-485f-c9ea-0f8730dc254a/mzaf_13253233623664435851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/76/ae/6876aee1-cb66-147a-2220-f4cca3b167ca/16UMGIM53403.rgb.jpg/600x600bb.jpg
+- titulo: Gita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/b9/ad/79b9ade7-e527-3e41-9071-e8c96e1c00be/mzaf_13345034792402979454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/1a/97/6c/mzi.cjtsirxz.jpg/600x600bb.jpg
+- titulo: Sob a Luz do Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/70/cc/7770cc85-a355-8861-aef2-2b9d2959c2ac/mzaf_12204224832536323290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ad/7a/32/ad7a32d4-0fc8-806d-d6e2-1ca92b6d12f2/V4HttpAssetRepositoryClient-ticket.seyojwqz.jpg-3625576332290320970.jpg/600x600bb.jpg
+- titulo: Homo Sapiens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/70/53/ae/7053ae30-3cd3-7b95-befc-6ba965ac2cc3/mzaf_5257093777370650874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/55/16/5a551696-3011-d7fb-a7cb-23b071de67c4/886447943373.jpg/600x600bb.jpg
+- titulo: Sete Mares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/4a/67/ed4a675b-a0ca-07cb-e814-a12dabd8d6af/mzaf_3833602338146530974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/87/b9/4a/mzi.akeeajim.jpg/600x600bb.jpg
+- titulo: A Fúria do Sexo Frágil Contra o Dragão da Maldade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/33/e3/3133e398-4c63-2e58-aca3-4395c3a11dfe/mzaf_18285856521897084309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/b7/21/76/dj.vdlldroq.jpg/600x600bb.jpg
+- titulo: Liberdade / Guerra Fria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/bf/01/e0bf016c-1aa2-fc1b-4929-0f71a75eb5ff/mzaf_6444779565654139944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/b7/21/76/dj.vdlldroq.jpg/600x600bb.jpg
+- titulo: Feito nós
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/49/80/4a/49804a8b-0f84-dca4-2d04-1126cd9b637e/mzaf_2849691041156692067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5a/55/16/5a551696-3011-d7fb-a7cb-23b071de67c4/886447943373.jpg/600x600bb.jpg
+- titulo: Pr' Esse Vício
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/e0/8b/80e08b24-f5c7-4b6a-558f-c5e8bb917436/mzaf_16355147699622241963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/b7/21/76/dj.vdlldroq.jpg/600x600bb.jpg
+- titulo: Partners
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/2c/f6/fb2cf6df-bc82-d5dd-588e-bff527482af4/mzaf_10233959252062090982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/87/b9/4a/mzi.akeeajim.jpg/600x600bb.jpg

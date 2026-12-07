@@ -62,7 +62,7 @@
 │                          [Desafio 1] [Desafio 2] [Desafio 3] │
 ├───────────────────────┬──────────────────────────────────────┤
 │ TRECHOS        4 DE 8 │ PALPITES                             │
-│ [1] [2] [3] [4]       │ Artista  ESTREIA ESTADO FORMAÇÃO PAR.│
+│ [1] [2] [3] [4]       │ Artista ESTREIA ESTADO FORM. GÊN. PAR│
 │ [5] [6] [7] [8]       │ Titãs    ↓1984   ✕SP    ✓Banda  Morno│
 │ [Digite um artista…]  │ Capital  ✓1986   ✓DF    ✓Banda  Quente│
 │ [   Chutar   ] [Pular]│                                      │
@@ -73,7 +73,7 @@
 - **Palco** (esquerda, fixo ao rolar): 8 pads em 4×2, campo de palpite, Chutar e Pular. Sem texto de tentativas restantes nem de Modo/dia: o contador "N de 8" no topo dos pads já mostra o progresso.
 - **Grid** (direita): só acumula os palpites, **sem linhas vazias**. Pular não gera linha.
 
-**Celular**: uma coluna, palco em cima e grid embaixo. Cada palpite vira um bloco: nome do artista numa linha e as 4 Pistas lado a lado logo abaixo.
+**Celular**: uma coluna, palco em cima e grid embaixo. Cada palpite vira um bloco: nome do artista numa linha e as 5 Pistas lado a lado logo abaixo (fonte menor e quebra de linha em nomes longos, como "Pagode/Samba").
 
 ## Componentes
 

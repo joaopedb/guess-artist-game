@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Luíza & Maurílio
+revisado: true
+revisar: []
+estreia: 2019
+origem: MA
+formacao: dupla
+genero: Sertanejo
+cor: '#31190c'
+parecidos:
+- yasmin-santos
+- felipe-araujo
+- lauana-prado
+- matheus-kauan
+- maiara-maraisa
+- israel-rodolffo
+- naiara-azevedo
+- diego-victor-hugo
+- cleber-cauan
+- jefferson-moraes
+- gustavo-mioto
+- ze-neto-cristiano
+- paula-mattos
+- guilherme-benuto
+- george-henrique-rodrigo
+- marcos-belutti
+fontes:
+  musicbrainz: 3893297f-392e-4ee2-81fc-fa8c1b1107df
+  deezer: 11848371
+faixas:
+- titulo: S de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/26/26/b92626c1-d06f-6304-9366-530513502728/mzaf_4902080547979442473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f3/38/35/f338353a-389f-8edc-fcfa-7f4996751750/7891430436179.jpg/600x600bb.jpg
+- titulo: Pode Sumir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/c4/cf/80c4cf4f-278d-b158-0a18-1c7121c9b1b7/mzaf_12798376086447103775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b9/b9/37/b9b93738-dc2f-7f63-7c47-d6c02bdf92bc/7891430472771.jpg/600x600bb.jpg
+- titulo: Razão das Minhas Biritas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/cd/28/97cd2861-2b43-07c1-3888-1231c92c685b/mzaf_15249971530892591434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/60/ad/ed/60aded07-d7d5-65d4-56be-855cd8bf9db6/7891430513870.jpg/600x600bb.jpg
+- titulo: Cuida Bem de Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/92/8e/bd928e91-b51f-92a8-7405-3c9ee860055b/mzaf_8777843109398103903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/60/ad/ed/60aded07-d7d5-65d4-56be-855cd8bf9db6/7891430513870.jpg/600x600bb.jpg
+- titulo: Inamorável
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/a5/52/4aa552a3-4bb6-b8ed-7a5f-bfb354588559/mzaf_10163615039276813501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/60/ad/ed/60aded07-d7d5-65d4-56be-855cd8bf9db6/7891430513870.jpg/600x600bb.jpg
+- titulo: Furando o Sinal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/f9/ac/cef9acec-0f3b-625b-1d94-9d554806f0e3/mzaf_17465385998798838745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/d6/18/38d6183b-4d45-29f4-5a75-c79fc1868d42/7891430334574.jpg/600x600bb.jpg
+- titulo: Para Em Mim de Novo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fe/42/79/fe4279cb-0aa0-5878-8d4f-ab7cd0686847/mzaf_3999502793222189322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6a/20/9c/6a209cbd-369b-fa0d-2d54-bbe68f429a03/7891430559175.jpg/600x600bb.jpg
+- titulo: Licença Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/36/88/f636889b-03b8-b183-6745-bcd6f3837d9a/mzaf_13725061866928103244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/d6/18/38d6183b-4d45-29f4-5a75-c79fc1868d42/7891430334574.jpg/600x600bb.jpg
+- titulo: Parabéns por Me Perder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/0f/7b/760f7bd6-a37d-2e2f-0998-35b4120cb279/mzaf_10398590953619530774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8b/f7/33/8bf73371-3094-1e82-fbb7-41b548d0dfdb/7891430519179.jpg/600x600bb.jpg
+- titulo: Nêga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/5e/34/c25e3494-bfac-4cea-7f8c-dd2293561636/mzaf_10654594075400191186.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/6d/26/806d2660-da64-f4a4-b370-e5ee171c0bf5/7891430480875.jpg/600x600bb.jpg
+- titulo: Vai Desapegando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/5f/ec/5a5fecd1-db2e-feb6-d2be-91cc1cb76221/mzaf_5576766786334000352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7b/8d/43/7b8d4316-5507-8368-c616-71fa801023de/7891430364175.jpg/600x600bb.jpg
+- titulo: Deixa a Menina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/5c/02/0a5c0265-9fe3-a592-c3ba-72afa45010bc/mzaf_6050795705649100746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a3/38/a2/a338a22d-9d6e-02c5-1b86-c69b09d6b1da/0.jpg/600x600bb.jpg
+- titulo: Traumas Recentes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/02/6b/38026b05-d5b4-7d88-2bda-504e3b871bb3/mzaf_8074947472090072628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/60/ad/ed/60aded07-d7d5-65d4-56be-855cd8bf9db6/7891430513870.jpg/600x600bb.jpg
+- titulo: Dorme Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/cc/1f/21cc1f82-a8fb-84cf-c5db-ffc2f5bf6ebd/mzaf_17553195233611260075.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7b/8d/43/7b8d4316-5507-8368-c616-71fa801023de/7891430364175.jpg/600x600bb.jpg
+- titulo: Última Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/9d/69/fc9d690c-2686-9750-d922-59546652f570/mzaf_4422767733966922910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/60/ad/ed/60aded07-d7d5-65d4-56be-855cd8bf9db6/7891430513870.jpg/600x600bb.jpg
+- titulo: Tô Prestando Menos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/e4/a7/a0e4a7ae-32b4-fea6-a6e1-9e10fade19ed/mzaf_3321753039919307602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/ba/42/75ba4278-db77-c72f-794a-4e9916d82bb7/7891430354275.jpg/600x600bb.jpg
+- titulo: Mentiras Ensaiadas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/1f/fa/181ffa5e-9274-0d8b-6f55-0002f85c6d0a/mzaf_11233770353213225008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/c4/e6/6dc4e6a5-85d6-d2eb-3d14-305d9dd9f2c3/5e12e122-622c-4b02-bfcd-3d2dacd91a52.jpg/600x600bb.jpg
+- titulo: Vai Ser Bom Pra Lá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/41/dc/9441dcb2-8110-2e4b-1492-1e914a00c063/mzaf_17200410377720324569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7b/8d/43/7b8d4316-5507-8368-c616-71fa801023de/7891430364175.jpg/600x600bb.jpg
+- titulo: 10 Cascos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/55/f5/f955f520-a692-d25a-4b84-da9c814fbe11/mzaf_10285389622351105236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/64/9a/87/649a8799-dd34-06d1-95ef-3fee0f518396/7891430332273.jpg/600x600bb.jpg
+- titulo: Mérito (O Mérito É Todo Seu)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/90/94/4490945c-ad3a-3f00-a020-41ec87d05dba/mzaf_5092797151979221534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7b/8d/43/7b8d4316-5507-8368-c616-71fa801023de/7891430364175.jpg/600x600bb.jpg

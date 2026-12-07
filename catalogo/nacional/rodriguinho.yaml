@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rodriguinho
+revisado: true
+revisar: []
+estreia: 2009
+origem: SP
+formacao: solo
+genero: Pagode/Samba
+cor: '#3f7699'
+parecidos:
+- imaginasamba
+- thiaguinho
+- sorriso-maroto
+- jeito-moleque
+- ferrugem
+- doce-encontro
+- os-travessos
+- suel
+- marvvila
+- pericles
+- dilsinho
+- pixote
+- di-proposito
+- mumuzinho
+fontes:
+  musicbrainz: d4ceac5d-8156-4557-b6cd-df0668e84a4a
+  deezer: 256270
+faixas:
+- titulo: Sonhos e Planos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/ba/fb/4dbafbb8-edc9-453d-b463-4e4570bdb299/mzaf_7958148036581127906.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6d/97/2b/6d972b08-b71e-9bae-6b36-9d917aadfadb/193483650906.jpg/600x600bb.jpg
+- titulo: Fatalmente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/88/fb/b688fbbe-95be-c0d9-33d8-f5d4057075ef/mzaf_15963493629947393485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0d/17/00/0d1700d3-cac1-b0a9-3c1c-b26df327a8ad/0.jpg/600x600bb.jpg
+- titulo: Virei Freguês
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/91/16/e591161f-f672-62fe-91e4-5826d89f4638/mzaf_9026833824887775572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7d/ef/98/7def98cd-71e3-650b-5120-a64527b50a90/cover.jpg/600x600bb.jpg
+- titulo: Palavras de Amigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/bc/1e/27bc1e42-8fe3-8c6d-0022-f6eaca486b21/mzaf_1819864249930991639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/9a/7a/ee/9a7aeeb2-3c6a-6659-6d8f-571ac69495ad/0.jpg/600x600bb.jpg
+- titulo: Nem Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/13/98/a41398f9-50e3-19f0-70f1-b4daac06a120/mzaf_7301025886375677228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/6d/b4/ca6db4dc-6c3a-53dc-6fc5-973693d65b10/820200563590.jpg/600x600bb.jpg
+- titulo: Não Tem Hora e Nem Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/ef/b7/07efb75a-dc3b-b645-6c10-c3bd59e7e1d5/mzaf_5136987826732563670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0d/17/00/0d1700d3-cac1-b0a9-3c1c-b26df327a8ad/0.jpg/600x600bb.jpg
+- titulo: Ponto Final
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/84/23/4d84232b-aab8-fb30-3248-94a9a931444b/mzaf_8083928612824338102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ec/3f/3c/ec3f3c75-ed37-e51a-1d7d-6464f4538f6b/7899340740461.png/600x600bb.jpg
+- titulo: Igual à Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/de/ee/c1deeec1-30b8-159d-d416-5dbcc75ba1b3/mzaf_9846153607034525681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/33/4a/b5334ad9-38ae-2aaa-2907-07f2f1805677/193483427461.jpg/600x600bb.jpg
+- titulo: Não É Sempre
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/3f/14/4b3f1413-070c-325c-b319-2bddbd4874b2/mzaf_1147912126289663922.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/6e/09/ee/6e09ee03-fc9c-ad6b-29e3-bb0fe22b373b/0.jpg/600x600bb.jpg
+- titulo: Jogo Duro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/2d/f9/792df928-9abe-6e21-a083-ca5fa9974544/mzaf_1410119189905181451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0d/17/00/0d1700d3-cac1-b0a9-3c1c-b26df327a8ad/0.jpg/600x600bb.jpg

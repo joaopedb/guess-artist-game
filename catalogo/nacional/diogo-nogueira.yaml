@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Diogo Nogueira
+revisado: true
+revisar: []
+estreia: 2007
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#ae5e29'
+parecidos:
+- zeca-pagodinho
+- arlindo-cruz
+- alcione
+- beth-carvalho
+- martinho-da-vila
+fontes:
+  musicbrainz: fe4e7dc9-adf8-4436-a1b0-79f6465928d8
+  deezer: 242126
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: Sonho Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/27/de/7727de16-2b04-b83f-d480-2f800a12191a/mzaf_16428210506606716171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/03/f2/5903f2a0-91ab-83d8-9230-ec1dce0b1283/0.jpg/600x600bb.jpg
+- titulo: Canta, Canta Minha Gente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/90/cd/fa90cd1b-0fb7-f7da-b32e-4968f7ce4248/mzaf_9279859681036696227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/9f/35/619f3508-f018-a287-0872-82c023079d27/0.jpg/600x600bb.jpg
+- titulo: Pé Na Areia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/1c/4f/011c4f53-5b1a-57f6-f110-a3b6b20f079f/mzaf_16524961175514850628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/fb/42/65fb42cf-6e90-ce49-a5ce-1ba1d273c88c/16UMGIM60916.rgb.jpg/600x600bb.jpg
+- titulo: Poder da Criação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/a7/0b/26a70bff-03f0-7fb6-f52d-85569da3f424/mzaf_7324185625098644691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e5/fc/95/e5fc95ed-96e5-c80e-a841-608d2ec68959/00602537723737.rgb.jpg/600x600bb.jpg
+- titulo: Eu e Você Sempre
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/34/5e/77345e4f-daef-c22a-9716-482ac94b55f2/mzaf_10983096886058317746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/1c/86/7e/1c867e5e-0806-76c4-3498-3d93bb7355b8/dj.gvsebkwj.jpg/600x600bb.jpg
+- titulo: Clareou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/f4/4a/87f44a62-bf00-b1cd-2006-f7aed98ca30b/mzaf_6459140892235078918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/8c/9e/b18c9e99-72ad-39b7-064b-01787ef41a8f/16UMGIM64265.rgb.jpg/600x600bb.jpg
+- titulo: Espelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9e/2d/79/9e2d796f-fc6f-a084-25b3-366542ebdf36/mzaf_4305054722701109137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/d7/00/88d7008a-f57b-6856-5301-d3471decbd49/8445162029810.jpg/600x600bb.jpg
+- titulo: Coragem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/85/1d/e6851d19-0b37-b00f-e790-81a5b7646a6f/mzaf_2907381601796645474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/af/25/ed/af25ed05-66c6-55fb-4114-3c7b65b858c9/00602557984187.rgb.jpg/600x600bb.jpg
+- titulo: Todo Apaixonado Tem Um Plano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/85/0d/99850d67-c4af-da7a-823d-cbf7b938012a/mzaf_6382559285607769077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/e3/85/6be38519-c19e-cb81-2fbb-827d0db244c4/711641120568.jpg/600x600bb.jpg
+- titulo: Andança
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/26/ee/c826eed3-ad00-4384-b97a-754d1eb57cf7/mzaf_9189077223349893157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/38/69/6d3869d7-9e62-9b71-ff89-46bf4c802673/8445162940948.jpg/600x600bb.jpg
+- titulo: Tô Fazendo A Minha Parte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/33/1c/43331c43-70de-d128-632d-93dad12f4ace/mzaf_8852908707254792400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/89/e8/65/89e865a6-7029-e40d-34e8-fb41b1f39eb3/05099968501952.jpg/600x600bb.jpg
+- titulo: Quem Vai Chorar Sou Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/79/d6/6b79d6b7-a01b-1f94-f109-ecad4846e402/mzaf_13067226746707028282.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/b1/d9/68b1d9e8-8c21-b98d-bf1a-fd82850cb407/05099943109951.jpg/600x600bb.jpg
+- titulo: Aquele Abraço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/20/22/5e2022db-e963-737b-1e5d-c76e744bf91a/mzaf_7721991808739299381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/38/69/6d3869d7-9e62-9b71-ff89-46bf4c802673/8445162940948.jpg/600x600bb.jpg
+- titulo: Ninguém Segura O Nosso Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/d4/8c/14d48c18-fdf0-1c7d-1b35-b6d9cb2bb8ab/mzaf_7854675288316600896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/db/5d/05db5d9d-6b39-9ec9-6111-c6364dab417d/199350647376.jpg/600x600bb.jpg
+- titulo: À Moda Antiga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8b/85/c4/8b85c4c9-5e50-1942-2a81-a80b9f07f5c2/mzaf_7003188914859222724.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/b4/a5/63b4a5c4-7b1b-6ae6-bfda-48da46618266/8447053025468.jpg/600x600bb.jpg
+- titulo: Bota Pra Tocar Tim Maia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fc/30/a6/fc30a6cf-d227-0113-64c8-6346dee39dc0/mzaf_9768423022010041520.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/fd/41/78fd41c3-4b43-4184-e06c-5d8eff8f8350/8445162274005.jpg/600x600bb.jpg
+- titulo: Tenta A Sorte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/ce/7e/23ce7e8e-cbac-41b6-e16d-9621325df7e1/mzaf_1553654076881105119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/51/68/2c/51682c42-6961-8b11-4a40-33b2ba37d4b1/00602547385277.rgb.jpg/600x600bb.jpg

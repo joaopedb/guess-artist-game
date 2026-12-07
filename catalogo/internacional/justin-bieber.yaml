@@ -1,0 +1,94 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Justin Bieber
+revisado: true
+revisar: []
+estreia: 2009
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#a7945e'
+parecidos:
+- shawn-mendes
+- zara-larsson
+- rihanna
+- zayn
+- camila-cabello
+- demi-lovato
+- katy-perry
+- jason-derulo
+- fifth-harmony
+- sam-smith
+- ariana-grande
+- jessie-j
+- james-arthur
+- nick-jonas
+- alessia-cara
+- charlie-puth
+- ellie-goulding
+- ed-sheeran
+- chris-brown
+- anne-marie
+fontes:
+  musicbrainz: e0140a67-e4d1-4f13-8a01-364355bee46e
+  deezer: 288166
+faixas:
+- titulo: Beauty And A Beat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/1c/89/de1c8933-76c3-ab04-2823-613095558263/mzaf_8803063399809023167.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bd/89/97/bd89971c-fc5a-47dd-5e90-a433d1b9e11f/12UMGIM31898.rgb.jpg/600x600bb.jpg
+- titulo: STAY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/9a/1c/259a1c5d-c59b-ce1f-8279-c0e644dc2b9e/mzaf_3677842867275398060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/3a/22/a83a22f7-af18-7ef6-a7de-74816c532a44/886449475421.jpg/600x600bb.jpg
+- titulo: Love Yourself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/be/0b/01be0b26-ef2b-cfd9-510b-4be06a505dfa/mzaf_13398995414907758170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/a4/dc/81a4dc50-8d7e-6ae5-71d3-f83393348248/15UMGIM59807.rgb.jpg/600x600bb.jpg
+- titulo: Never Say Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/2c/a9/bd2ca93a-cc2d-ad58-15bb-54309d082236/mzaf_5717486548087746743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/f8/54/ecf85453-3ead-1ba0-f95d-68941f4a172e/11UMGIM02508.rgb.jpg/600x600bb.jpg
+- titulo: Peaches
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/6d/b1/c96db138-df15-d3d1-ef9d-98ef9d350960/mzaf_9411021956242812289.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/92/da/e092da2d-9f6d-11dc-7843-2021e95a2b61/21UMGIM17518.rgb.jpg/600x600bb.jpg
+- titulo: Confident
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/4e/b6/884eb66b-afbf-2daf-fb59-5b9eee8e620a/mzaf_37313510895594416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/74/2f/41742f85-6c76-0918-3153-e725e2ab05c4/13UAEIM36000.rgb.jpg/600x600bb.jpg
+- titulo: What Do You Mean?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/cf/21/06cf2152-070a-0ff6-9e1b-47356188411e/mzaf_4585109618303849355.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/a4/dc/81a4dc50-8d7e-6ae5-71d3-f83393348248/15UMGIM59807.rgb.jpg/600x600bb.jpg
+- titulo: One Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/c8/f1/7cc8f163-5aa3-72bf-eba5-cc658ee0790a/mzaf_7592478559485706288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/3b/d8/583bd8f8-d1d6-f7a0-aac7-8669c3bb2977/10UMGIM30054.rgb.jpg/600x600bb.jpg
+- titulo: DAISIES
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/99/19/3a99192d-6846-4326-36e8-8587d8f4c396/mzaf_6123658807273518464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/09/36/f9093663-c05f-7f95-0a60-4e95d52fbb22/25UMGIM93915.rgb.jpg/600x600bb.jpg
+- titulo: Favorite Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/e8/23/38e82367-0843-4648-0368-d84a1cb7f78f/mzaf_16968329617877172953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/79/76/c7/7976c73b-ba8e-c97f-2c49-0a7534b8c580/10UMGIM06203.rgb.jpg/600x600bb.jpg
+- titulo: I Don't Care
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b7/a1/60/b7a16037-8498-e6ab-5002-5e78d14cbbe7/mzaf_9342426047550821210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/93/81/20/93812029-ace3-b550-112c-7b412cccf7a7/190295391829.jpg/600x600bb.jpg
+- titulo: Boyfriend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/bc/13/04bc1303-8bb8-8f20-d92a-d359ef554068/mzaf_14402578973860795369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/600x600bb.jpg
+- titulo: Stuck with U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/fd/79/ccfd79fc-5a33-094a-4022-7b7a08f97395/mzaf_16948304895316565766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/ee/ec/56eeecfb-a5f3-ced0-fa69-4eda0e474aec/20UMGIM34924.rgb.jpg/600x600bb.jpg
+- titulo: Company
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/e2/d1/44e2d17a-206a-ecf2-4473-78a0999d3042/mzaf_5149205845585520875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/a4/dc/81a4dc50-8d7e-6ae5-71d3-f83393348248/15UMGIM59807.rgb.jpg/600x600bb.jpg
+- titulo: Ghost
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/5e/56/265e5608-89e3-57bb-1a75-76cd713c6c9e/mzaf_6189811643293728539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f5/7a/9e/f57a9e6a-31c8-0784-dfbd-4a0120bfd4af/21UMGIM17517.rgb.jpg/600x600bb.jpg
+- titulo: Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/ca/2f/f3ca2f06-1589-6cbf-bb8e-7e55eaf42154/mzaf_15825524975554278217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/3b/d8/583bd8f8-d1d6-f7a0-aac7-8669c3bb2977/10UMGIM30054.rgb.jpg/600x600bb.jpg
+- titulo: YUKON
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/db/ad/c8dbadf9-75f3-bb0d-c3c8-d28bf09b72c4/mzaf_10680180036194273500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/09/36/f9093663-c05f-7f95-0a60-4e95d52fbb22/25UMGIM93915.rgb.jpg/600x600bb.jpg
+- titulo: That Should Be Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/7b/70/b77b708e-a39a-8f6d-2454-94bdcb59c912/mzaf_4864713969361597686.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/79/76/c7/7976c73b-ba8e-c97f-2c49-0a7534b8c580/10UMGIM06203.rgb.jpg/600x600bb.jpg
+- titulo: One Less Lonely Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/d3/5d/d5d35d88-4ad0-fdc2-4fbe-564481ffeb62/mzaf_2789341400711811896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/48/1d/ec481d95-0547-d0d2-aaf7-4d1f80d66ae2/09UMGIM38755.rgb.jpg/600x600bb.jpg
+- titulo: Monster
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/04/a0/7904a09a-df83-8a26-201d-0f6d2ff81bbd/mzaf_12164264187541584175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d5/f0/d2/d5f0d270-fc16-5691-d83e-917c067a6561/20UMGIM83351.rgb.jpg/600x600bb.jpg

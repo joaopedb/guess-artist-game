@@ -1,0 +1,40 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tiee
+revisado: true
+revisar: []
+estreia: 2016
+origem: SP
+formacao: solo
+genero: Pagode/Samba
+cor: '#5b1720'
+parecidos:
+- grupo-clareou
+- pericles
+- mumuzinho
+- bom-gosto
+- turma-do-pagode
+- doce-encontro
+- pique-novo
+- pixote
+fontes:
+  musicbrainz: f42b35a4-9a43-461e-8802-931ebcb5fe3a
+  deezer: 9803116
+faixas:
+- titulo: Eu e Você Sempre / Sinais / Reinventar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/13/f9/a7/13f9a724-0e65-3f8c-ea07-0cde53119faf/mzaf_17284682795160016607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/4d/54/fe4d5466-ff5c-6c57-29d3-20ec21970263/0.jpg/600x600bb.jpg
+- titulo: Andança / Papel Machê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/48/57/e14857d3-b590-ceb6-24fd-47201f7cf00e/mzaf_11912246971510314820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/7c/66/e57c6683-a3f4-45f4-201a-fc256960738b/7891430536671.jpg/600x600bb.jpg
+- titulo: Oa Oa (Canção do Amor) / Porradão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/ba/9a/a9ba9a55-c099-b0c0-409a-81d124bfaafb/mzaf_2235140764067066856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/72/9b/77729b2d-b674-4b2e-1f00-866ba31bb892/886447828175.jpg/600x600bb.jpg
+- titulo: Reverberou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/cd/aa/d3cdaa67-dcc9-3e92-1057-1ef280470882/mzaf_10750037347983472917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/30/1e/86/301e864c-a8ca-e5a7-f3b3-b54ce7af800f/7898324313271.jpg/600x600bb.jpg
+- titulo: Sozinho / Codinome Beija-Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/c3/1f/81c31f57-b036-acb5-283e-29a9330488aa/mzaf_7911164791345761094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/7c/66/e57c6683-a3f4-45f4-201a-fc256960738b/7891430536671.jpg/600x600bb.jpg
+- titulo: Homem Aranha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2d/12/3b/2d123b81-b807-8a74-baae-f0aa41ce2fe0/mzaf_3585526451810505521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b2/2c/81/b22c81f1-0eb4-b3b6-88be-db5bf70d992a/7891430879679.jpg/600x600bb.jpg

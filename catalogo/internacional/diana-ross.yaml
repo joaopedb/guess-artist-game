@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Diana Ross
+revisado: true
+revisar: []
+estreia: 1970
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#b0a8a7'
+parecidos:
+- stevie-wonder
+- aretha-franklin
+- donna-summer
+- barry-white
+- marvin-gaye
+- earth-wind-fire
+- kool-the-gang
+- the-temptations
+fontes:
+  musicbrainz: 60d41417-feda-4734-bbbf-7dcc30e08a83
+  deezer: 4699
+faixas:
+- titulo: Endless Love (From "The Endless Love" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/dc/71/3edc71ec-3a98-4f75-9e57-71d9a2f22930/mzaf_10627763760497738820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/53/ed/ab53ed58-4b6b-8cff-2168-8bd8489f29c2/15UMGIM15317.rgb.jpg/600x600bb.jpg
+- titulo: I'm Coming Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/58/14/7d581448-d991-5135-bee7-efd9fa12078e/mzaf_14944824030219185576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/aa/87/1c/aa871c20-95be-38bd-97e3-ecfeb8ec404b/15UMGIM06551.rgb.jpg/600x600bb.jpg
+- titulo: Missing You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/78/b8/2e78b8a1-bd6b-ee52-4e6f-97a29b450257/mzaf_9323969952694954748.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e1/b7/d4/e1b7d4d5-741f-fab7-f913-ca96e10788a9/5099968897758_1460x1460_300dpi.jpg/600x600bb.jpg
+- titulo: You Are Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/e4/ca/90e4ca2f-1a22-c647-68ab-de25312d7a00/mzaf_160667357065387849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/90/81/a4/9081a4d8-9d6a-5703-6770-d8f2bb71b26a/00602567826934.rgb.jpg/600x600bb.jpg
+- titulo: Stop, Look, Listen (To Your Heart)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/e8/ed/79e8ed4d-4d86-17c2-9711-93e02f7cf33a/mzaf_17486569902202148784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/eb/86/14eb86be-88da-9cb4-c37b-d12f4c0e68b5/00602547135575.rgb.jpg/600x600bb.jpg
+- titulo: Theme From Mahogany (Do You Know Where You're Going To) (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/7a/15/ce7a15a1-7940-43df-0b34-5e1244936606/mzaf_16974093402475227990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/8d/99/058d99fd-36e9-6445-d402-4104d5148985/15UMGIM14572.rgb.jpg/600x600bb.jpg
+- titulo: It's My Turn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/02/f9/2a02f961-dff0-d8a3-09c4-86f80b133557/mzaf_3889415697837762552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9a/f5/da/9af5da61-734a-c9ef-9420-af547ad0925d/06UMGIM13264.rgb.jpg/600x600bb.jpg
+- titulo: Upside Down (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/58/e0/9d58e0d8-bfd7-9c4b-4ff3-1d187726702f/mzaf_16280998199072391533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/cb/24/fbcb2480-4004-14bd-5107-e12e1db83bf8/07UMGIM03164.rgb.jpg/600x600bb.jpg
+- titulo: Chain Reaction
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/b8/25/a1b82593-7bfd-60b7-b998-ad47f2466850/mzaf_12189019475295339312.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/b4/77/2fb47738-9415-4a1a-7924-d18ad37bcc70/077774618458.jpg/600x600bb.jpg
+- titulo: Ain't No Mountain High Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/2b/10/482b1040-cd58-3c7a-8650-e3d0713e3c6f/mzaf_13038396046789037779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/2c/0b/482c0bda-7092-ba01-2f84-7fe1a2ec23f5/00602547223579.rgb.jpg/600x600bb.jpg
+- titulo: The Boss (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/ed/6b/1bed6b1d-3508-4a3a-6ec0-ff4e69984067/mzaf_7601590866487092882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9e/0c/3a/9e0c3a54-5d47-cb4d-5649-6ddc7d986449/00602577633935.rgb.jpg/600x600bb.jpg
+- titulo: 'Turn Up The Sunshine (From ''Minions: The Rise of Gru'' Soundtrack)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/c6/0b/13c60b8a-bd76-3f07-707c-d5f08985d649/mzaf_8422028977046300827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/19/bf/13/19bf1349-0af8-1cab-51f8-6727cf683af3/22UMGIM67397.rgb.jpg/600x600bb.jpg
+- titulo: Love Hangover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/6e/8c/966e8c32-5fd0-5461-c745-228c6ed7086f/mzaf_6650146886606843179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ab/c0/13/abc01397-9a17-3964-3be3-7d9c4d96f04f/12UMGIM00393.rgb.jpg/600x600bb.jpg
+- titulo: My Mistake (Was To Love You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/34/6c/db346c7f-7082-4145-5a7d-a8a1938020b2/mzaf_7551879655802767681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/eb/86/14eb86be-88da-9cb4-c37b-d12f4c0e68b5/00602547135575.rgb.jpg/600x600bb.jpg
+- titulo: My Old Piano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/44/27/99442777-835b-e323-7460-6cc3f0422f56/mzaf_16160301484413149933.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/68/94/4b68944b-e875-5729-e97f-c781fc9e0c1e/06UMGIM11291.rgb.jpg/600x600bb.jpg
+- titulo: Thank You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/ba/d9/94bad9a6-57a8-b51d-9a65-e3832a158c3e/mzaf_16781154038484257180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/66/5c/44665ca9-c015-a34b-9601-6f2a1364b6ca/21UMGIM42882.rgb.jpg/600x600bb.jpg
+- titulo: Experience
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/ff/f8/cdfff8ca-e21e-3fe1-457b-dc7657a62580/mzaf_3177051181575940439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/b4/77/2fb47738-9415-4a1a-7924-d18ad37bcc70/077774618458.jpg/600x600bb.jpg
+- titulo: I Will Survive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/7a/80/9e7a800d-58ab-dc10-98b3-5b20eb037857/mzaf_8991042171506610323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2e/59/62/2e596250-6dde-ecc7-f8ba-b5686e43aef2/0724383537655_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: When You Tell Me That You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/e5/2d/45e52d46-e6d0-0d42-a126-a31fdd897259/mzaf_18010529088069726727.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/8a/f6/c78af6d0-3436-dfce-1000-b85e6c7834d7/886443166707.jpg/600x600bb.jpg

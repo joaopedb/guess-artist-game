@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: G-Eazy
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#645652'
+parecidos:
+- wiz-khalifa
+- big-sean
+- tyga
+- lil-wayne
+- meek-mill
+fontes:
+  musicbrainz: db48610c-6d8f-4d10-90ca-c4d14bb1a8b1
+  deezer: 810507
+faixas:
+- titulo: Him & I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/2d/1d/042d1d6a-237f-bd01-3a78-0a09fadf5642/mzaf_64293819865683491.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/31/af/c931af71-5406-8302-b412-aba9f48a3b3f/886446765860.jpg/600x600bb.jpg
+- titulo: Me, Myself & I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/3d/84/b63d84df-f5af-8f8e-97f8-a901cba1d88d/mzaf_15091381815322684363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/0d/5a/42/0d5a428a-2ca6-06c4-e52e-652d6a1edd47/886445986037.jpg/600x600bb.jpg
+- titulo: Good Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/fc/0b/ccfc0b1f-086c-7c1d-7acf-5c605eb53928/mzaf_14451013443664555643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f7/92/51/f792519b-33de-f19b-4d91-f19910b65ea7/075679898647.jpg/600x600bb.jpg
+- titulo: Moana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/1d/12/7f1d1207-b4c2-82eb-f353-0001a2081bff/mzaf_2178244577524900117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b5/18/b6/b518b657-b56d-84f4-8390-68ee273c2628/886448435907.jpg/600x600bb.jpg
+- titulo: Been On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/93/df/4193df72-f222-8a37-d2f0-53e2e45a9830/mzaf_3835107176861621711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/1e/40/191e40e3-4356-949e-e328-359ce389d5b4/886444603799.jpg/600x600bb.jpg
+- titulo: Lady Killers III
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/b8/86/21b8860f-2da9-63f6-68be-16b08c0eaee3/mzaf_18042910822561396995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/27/25/032725fe-bd2c-2d8b-035f-50a4914981d3/196872077612.jpg/600x600bb.jpg
+- titulo: The Plan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/cc/e3/32cce365-f8a2-749b-fa6d-992b127496d1/mzaf_2301105496675868458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/31/af/c931af71-5406-8302-b412-aba9f48a3b3f/886446765860.jpg/600x600bb.jpg
+- titulo: No Less
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/f1/01/4af101e7-19d9-5458-00c3-0fa5b44cca7d/mzaf_3371770272737780672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/31/af/c931af71-5406-8302-b412-aba9f48a3b3f/886446765860.jpg/600x600bb.jpg
+- titulo: GRWM
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/95/a3/0495a3ed-0632-be93-686f-ce17ac5fe348/mzaf_756599420193883461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/57/57/1557572d-017e-a0d5-8c87-623423a958a7/196872738353.jpg/600x600bb.jpg
+- titulo: Wait For Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/4b/d0/334bd037-c7f6-474d-e5e1-a7f39d4c3e27/mzaf_1918544361802188755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/8b/0d/3f/8b0d3fd9-7d18-99a6-5123-715f19fe57cb/dj.cziqaejb.jpg/600x600bb.jpg
+- titulo: Almost Famous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/9c/16/9a9c1622-4fee-ad25-b90a-38ec05b2c500/mzaf_16456287173392901734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/1e/40/191e40e3-4356-949e-e328-359ce389d5b4/886444603799.jpg/600x600bb.jpg
+- titulo: Legend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/94/4e/18944e3f-5acd-7c73-3307-8ebe2013d71e/mzaf_5328597159111734409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/31/af/c931af71-5406-8302-b412-aba9f48a3b3f/886446765860.jpg/600x600bb.jpg
+- titulo: Kiss The Sky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/90/5a/be905ac2-8075-a7df-b1c0-f3fdcbffdc20/mzaf_5348031422312702571.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/37/97/1d379773-b47b-b729-e7a9-80a006f3a1a8/196872840940.jpg/600x600bb.jpg

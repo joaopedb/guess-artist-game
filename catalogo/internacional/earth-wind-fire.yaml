@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Earth, Wind & Fire
+revisado: true
+revisar: []
+estreia: 1971
+origem: US
+formacao: dupla
+genero: R&B/Soul
+cor: '#a16e46'
+parecidos:
+- kool-the-gang
+- barry-white
+- stevie-wonder
+- marvin-gaye
+- diana-ross
+fontes:
+  musicbrainz: 535afeda-2538-435d-9dd1-5e10be586774
+  deezer: 248
+faixas:
+- titulo: September
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/93/c4/7793c4f4-a834-97f0-ec38-685e2d3d95d3/mzaf_4969122594945994096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/66/3b/5d663b1f-dcc9-030d-0cf1-fc5d344d391d/886447618448.jpg/600x600bb.jpg
+- titulo: Let's Groove
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/f3/94/99f3947c-5c7f-d4c8-d974-369fdc72be77/mzaf_7880397302369465444.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/66/3b/5d663b1f-dcc9-030d-0cf1-fc5d344d391d/886447618448.jpg/600x600bb.jpg
+- titulo: Boogie Wonderland (with The Emotions)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/0b/98/b70b9825-ae86-85b0-3ed0-b8cefb9fe7e8/mzaf_3286029532135755043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/99/d8/1a99d83b-8949-029b-302b-ec6b62689b4e/886443461536.jpg/600x600bb.jpg
+- titulo: Fantasy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/f2/08/baf208f8-5488-0550-6066-c548ec039419/mzaf_4349085687285119096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/6c/25/a46c25bb-6f2c-9e06-eaea-4f04ec3fbdcc/5055373552828_cover.jpg/600x600bb.jpg
+- titulo: After the Love Has Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/72/77/3d7277c0-a4ec-8fe6-fdcd-1503a16b2801/mzaf_2231744054265929448.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/99/d8/1a99d83b-8949-029b-302b-ec6b62689b4e/886443461536.jpg/600x600bb.jpg
+- titulo: Reasons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/22/9f/04229fd8-2759-5444-3202-3c0ec8ce97ef/mzaf_11660527259610794802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/39/dd/b439dd26-4030-3cf1-38f2-7413254b7187/886443461444.jpg/600x600bb.jpg
+- titulo: Could It Be Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/fd/76/36fd7610-58dc-fbc1-7811-8475a38253cc/mzaf_13474156698766238590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/cc/f6/c3/ccf6c34d-0571-8332-a992-9aca89694518/886445480689.jpg/600x600bb.jpg
+- titulo: Devotion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/52/10/ef521024-7dab-0637-0821-b3978955d283/mzaf_3991573260781565638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/6c/25/a46c25bb-6f2c-9e06-eaea-4f04ec3fbdcc/5055373552828_cover.jpg/600x600bb.jpg
+- titulo: In the Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/a9/b3/5ea9b346-7262-4b20-cef1-a1d1055ee531/mzaf_4902091025195932833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/99/d8/1a99d83b-8949-029b-302b-ec6b62689b4e/886443461536.jpg/600x600bb.jpg
+- titulo: That's the Way of the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/b8/70/33b870f6-b19a-fed5-ffbf-443825178110/mzaf_8203739678540691541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1d/86/bc/1d86bc2d-1007-3b47-2652-f4a58fb0eaa0/dj.amgioild.jpg/600x600bb.jpg
+- titulo: Shining Star
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/e3/a5/fee3a59e-84a1-74b4-1370-b57b41670d1f/mzaf_176989037408320573.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1d/86/bc/1d86bc2d-1007-3b47-2652-f4a58fb0eaa0/dj.amgioild.jpg/600x600bb.jpg
+- titulo: Can't Let Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/5d/01/645d019b-84d6-9eec-3952-64f3503d5dfd/mzaf_8676563785128220338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/43/90/e34390e9-6063-acf9-2f07-7bbeefaef9f2/886444485722.jpg/600x600bb.jpg
+- titulo: Can't Hide Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/ed/8b/57ed8bd4-26a5-f09a-648b-6144e2dcf76b/mzaf_5386810889243150315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/31/40/ab314083-718f-b292-2c3e-982c166257e0/mzi.ioethdgk.jpg/600x600bb.jpg
+- titulo: Sing a Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/34/d7/3834d76a-5d81-31d4-d3c0-05fae9844b82/mzaf_2362719635411971334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/43/90/e34390e9-6063-acf9-2f07-7bbeefaef9f2/886444485722.jpg/600x600bb.jpg
+- titulo: Evolution Orange
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/0a/68/700a68f3-10e1-6281-569f-1ea09b19aa0c/mzaf_16143866709028559053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ca/f8/29/caf82937-caba-e739-79b1-fe53a673dd53/dj.vikfvxxi.jpg/600x600bb.jpg
+- titulo: Got to Get You Into My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/cd/0b/fecd0b55-664c-5f45-49f0-ccc9e5b2eae2/mzaf_15619515656924322077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/66/3b/5d663b1f-dcc9-030d-0cf1-fc5d344d391d/886447618448.jpg/600x600bb.jpg
+- titulo: Getaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/32/b0/0732b0d7-585d-91ab-cf27-ed3c9189c4b1/mzaf_5532063670205502961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5a/43/e2/5a43e229-6089-8e7b-8969-7f94edb9c7e3/886443461482.jpg/600x600bb.jpg
+- titulo: Love's Holiday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/b2/2f/95b22f2c-ad99-8741-5f10-f7a6efdf68fc/mzaf_4122550695453743470.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/e7/e5/48e7e5be-c322-26ed-1b77-feb2f56eb06b/dj.hzoxakii.jpg/600x600bb.jpg
+- titulo: I've Had Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6c/78/b46c7848-c85b-b632-0364-fb0401324637/mzaf_1132233467694825893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ca/f8/29/caf82937-caba-e739-79b1-fe53a673dd53/dj.vikfvxxi.jpg/600x600bb.jpg
+- titulo: December (Based on "September")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5a/50/3a/5a503a44-0d10-b3cc-8b7f-b9acd8623626/mzaf_15587722778676320354.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/62/d2/7062d2d4-ae11-b9da-0f71-13be242d7aaa/886444825160.jpg/600x600bb.jpg

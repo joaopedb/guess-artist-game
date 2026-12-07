@@ -1,0 +1,46 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Big Sean
+revisado: true
+revisar: []
+estreia: 2007
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#6c6c6c'
+parecidos:
+- wiz-khalifa
+- lil-wayne
+- tyga
+- meek-mill
+- g-eazy
+fontes:
+  musicbrainz: 942a9807-9c1a-4a0e-a285-1fde2c5be9d1
+  deezer: 15427
+faixas:
+- titulo: I Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/fc/b0/f2fcb051-ce59-55c8-45d8-ec028aa54b51/mzaf_10233251662597012588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/86/a5/4586a5db-18ad-4142-543b-9191c6b39023/15UMGIM05600.rgb.jpg/600x600bb.jpg
+- titulo: Miracles (Someone Special)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/89/f3/3389f3d0-cc92-44c8-3d71-6ba75663ebfa/mzaf_2629215333539926667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f9/0a/43/f90a43c2-fae6-02ba-2505-563c6d3879c9/190295771454.jpg/600x600bb.jpg
+- titulo: Tobey
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/36/bf/5536bf59-281a-fdac-bb8f-f93159633879/mzaf_12332443014442809929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/ae/23/d5ae23ed-c989-c297-c860-e07f51723001/24UMGIM99176.rgb.jpg/600x600bb.jpg
+- titulo: Beware
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/6f/f9/966ff976-69ee-73f3-ba60-7fc5fdf22d09/mzaf_962207664320312265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/b2/ac/0fb2ac78-847e-b73d-d1e9-8ceefbf5e01e/13UAAIM68292.rgb.jpg/600x600bb.jpg
+- titulo: Wolves
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/4b/87/574b87f0-a717-5546-35cd-673f4b427229/mzaf_13649011944734117140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e0/ea/ee/e0eaeedd-e765-d1a7-fe1d-9772cacd4995/20UMGIM72129.rgb.jpg/600x600bb.jpg
+- titulo: Blessings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/07/cf/8607cfbb-3dca-0706-ad57-37ddcb881d6b/mzaf_17403294753922757096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/86/a5/4586a5db-18ad-4142-543b-9191c6b39023/15UMGIM05600.rgb.jpg/600x600bb.jpg
+- titulo: Hate Our Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/20/d5/b120d532-c6a1-c87b-4131-04c1a8918c30/mzaf_10363075566663647930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/94/7d/29947dbf-8967-21d1-e7eb-4dca44bd8f1e/21UM1IM36309.rgb.jpg/600x600bb.jpg
+- titulo: Anthem (Soundtrack Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/cc/0e/bccc0e66-878b-6fe9-ced4-ba2c81f12720/mzaf_9895212589826316446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4a/dd/a5/4adda589-bc00-741a-3413-466e42a20c93/23UMGIM12363.rgb.jpg/600x600bb.jpg
+- titulo: Precision
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/34/d2/8634d20c-4f60-dbc7-1fea-4ee00f85abfb/mzaf_625138838083975662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/9b/3e369b57-69c9-d48b-d80c-b201b04c3a12/24UMGIM07270.rgb.jpg/600x600bb.jpg

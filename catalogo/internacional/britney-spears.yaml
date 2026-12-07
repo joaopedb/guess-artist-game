@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Britney Spears
+revisado: true
+revisar: []
+estreia: 1998
+origem: US
+formacao: solo
+genero: Pop
+cor: '#277ca0'
+parecidos:
+- christina-aguilera
+- lady-gaga
+- katy-perry
+- rihanna
+- the-pussycat-dolls
+- madonna
+- jennifer-lopez
+- nicole-scherzinger
+- beyonce
+- kylie-minogue
+- kesha
+- miley-cyrus
+- demi-lovato
+- jessie-j
+- little-mix
+- selena-gomez
+fontes:
+  musicbrainz: 45a663b5-b1cb-4a91-bff6-2bef7bbfdd76
+  deezer: 483
+faixas:
+- titulo: '...Baby One More Time'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/42/7d/2a427d59-1e02-1c5b-bacf-a0f759b97c1f/mzaf_5386408114627697088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8c/64/55/8c645545-fb91-7133-2cd8-a62b909c7f4b/dj.ktfmmnjq.jpg/600x600bb.jpg
+- titulo: Criminal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/e9/ad/bbe9ad70-3141-951d-49f3-d7d2045f855c/mzaf_2723233998202938723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f6/b5/e1/f6b5e110-5ae3-1db4-ae81-e8d59d0e1c92/884977898842.jpg/600x600bb.jpg
+- titulo: Oops!...I Did It Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/fa/77/d8fa770b-a342-c0e9-9af2-8807c8e236b8/mzaf_16428789446546576226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/600x600bb.jpg
+- titulo: Womanizer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/97/18/c297183d-ba98-fb37-f294-dd9795952176/mzaf_11516860194132644939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/bb/3f/23/bb3f234d-10c9-e2dc-a6ec-6b6999f31886/888880913975.jpg/600x600bb.jpg
+- titulo: Circus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/89/fe/0e89fe58-262c-2474-6830-65bec665fd04/mzaf_1090451664971003081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/bb/3f/23/bb3f234d-10c9-e2dc-a6ec-6b6999f31886/888880913975.jpg/600x600bb.jpg
+- titulo: Piece of Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/9c/93/b79c93b1-cfdb-48d2-97a6-80e8b3faadd5/mzaf_3486581769859563106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/48/eb/0548eb35-348c-a4c9-d245-8003d81214a6/884977724936.jpg/600x600bb.jpg
+- titulo: I Wanna Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/c2/12/3ac21248-ac45-a387-4419-62f3eb5169e0/mzaf_14461495068086156261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f6/b5/e1/f6b5e110-5ae3-1db4-ae81-e8d59d0e1c92/884977898842.jpg/600x600bb.jpg
+- titulo: Hold Me Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f2/68/bcf2685e-40a0-79e3-3ecb-cb1bc5bf7258/mzaf_10552679888358902679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/79/8d/44798d46-1503-f69a-03a0-050762fd0e8b/22UMGIM92163.rgb.jpg/600x600bb.jpg
+- titulo: I'm A Slave 4 U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/88/bf/fe88bf24-5e46-997f-4a90-19be838b87b1/mzaf_15503501772600270554.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/6a/22/a36a227f-584e-b951-d494-2576b6eab2db/888880447609.jpg/600x600bb.jpg
+- titulo: Overprotected (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/2a/ce/902ace8d-74fe-ce62-bbeb-c7068874df06/mzaf_14744394320694899880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/5d/71/8a5d714c-9ce6-bea1-9aa3-5f16a24a6d04/196874612798.jpg/600x600bb.jpg
+- titulo: Till the World Ends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/3a/da/c83ada37-ab89-abce-4c15-e156964baf75/mzaf_15131037703581377654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/06/6c/f0/mzi.wrpwecrg.jpg/600x600bb.jpg
+- titulo: If U Seek Amy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/9c/72/2d9c72c4-353a-a8ff-0d50-11227ffc4819/mzaf_3452762162180800678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/bb/3f/23/bb3f234d-10c9-e2dc-a6ec-6b6999f31886/888880913975.jpg/600x600bb.jpg
+- titulo: Sometimes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/22/c9/3322c91d-d979-9c8b-0d30-8a68091253e8/mzaf_9711420074544491480.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/73/28/5173280b-9b5e-c5e4-d3f8-a2612d044543/888880423368.jpg/600x600bb.jpg
+- titulo: Break the Ice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/d3/73/d8d37356-b180-f01a-9c94-b97aebda3550/mzaf_2060544316426923849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/48/eb/0548eb35-348c-a4c9-d245-8003d81214a6/884977724936.jpg/600x600bb.jpg
+- titulo: Stronger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/39/f1/6739f184-89d9-4594-513e-62b15c2ca63c/mzaf_3223653369358724164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/600x600bb.jpg
+- titulo: Radar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/a9/87/54a9877e-50e9-28e2-1544-5e8b96253dbe/mzaf_17970610672264455896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/48/eb/0548eb35-348c-a4c9-d245-8003d81214a6/884977724936.jpg/600x600bb.jpg
+- titulo: Everytime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/24/91/f2249140-6ba1-9933-d276-59302f67ca5e/mzaf_6124348992790889245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/38/8b/7a/388b7a8f-10ff-a4e0-7624-65e29ac6a793/828765374828.jpg/600x600bb.jpg
+- titulo: Lucky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0b/d6/a50bd60b-7295-1351-9f52-230bf4f8638c/mzaf_15075916858908336688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/600x600bb.jpg

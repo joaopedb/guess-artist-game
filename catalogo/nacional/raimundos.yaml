@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Raimundos
+revisado: true
+revisar: []
+estreia: 1994
+origem: DF
+formacao: banda
+genero: Rock
+cor: '#b29629'
+parecidos:
+- cpm-22
+- detonautas
+- charlie-brown-jr
+- ultraje-a-rigor
+- capital-inicial
+- o-rappa
+- pitty
+- mamonas-assassinas
+- legiao-urbana
+- biquini-cavadao
+- engenheiros-do-hawaii
+fontes:
+  musicbrainz: 1c80f885-e832-4b84-864b-5deeda6a1248
+  deezer: 66479
+faixas:
+- titulo: Mulher de fases
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/0d/05/360d058e-7051-5ba3-0a5b-b4f5adbd15d7/mzaf_4699397043288883374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/31/8b/68318b72-55f0-21ca-5ae8-87e1c796ab4d/s05.dytuwggv.jpg/600x600bb.jpg
+- titulo: I Saw You Saying (That You Say That You Saw)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/b9/08/aeb9089f-a2ce-b575-51e1-bcd01c1ab56e/mzaf_915330225061932298.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Eu quero ver o oco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/0f/5d/940f5d1f-c236-65a8-42fb-98f54a98cd23/mzaf_7488246320173054998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Me lambe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/52/49/ac52492a-96ce-41c9-94c8-fe191e156278/mzaf_2757898600470607359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/31/8b/68318b72-55f0-21ca-5ae8-87e1c796ab4d/s05.dytuwggv.jpg/600x600bb.jpg
+- titulo: Tora Tora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/b3/d0/66b3d0a2-42dd-d900-23fa-73bb447e9be6/mzaf_5505468386190762292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/dc/c3/08/dcc30889-a17b-f93d-ddbe-34fc7307ae60/825646646265.jpg/600x600bb.jpg
+- titulo: Puteiro em João Pessoa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/d7/d9/c4d7d919-0f2c-2bcd-1f17-c669d5f5945c/mzaf_793225409522028759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/8b/a0/dc8ba0ba-702d-314c-cf6b-18454d7e6a26/745099607869.jpg/600x600bb.jpg
+- titulo: Andar na pedra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/18/83/48188365-cfbb-4d87-c271-612ed1fd2ba0/mzaf_17893175410401646892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/76/ce/14/mzi.mrowksef.jpg/600x600bb.jpg
+- titulo: Esporrei na manivela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/89/de/7489de1a-954b-d827-f020-8e22d2e2ff74/mzaf_2389513691379173861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Aquela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/6a/bf/596abf8e-323e-47d1-a5ba-74d22980bd4b/mzaf_15077566767320920559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/31/8b/68318b72-55f0-21ca-5ae8-87e1c796ab4d/s05.dytuwggv.jpg/600x600bb.jpg
+- titulo: O pão da minha prima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/fb/23/75fb2332-14b6-1b69-80d2-9d10d96626f9/mzaf_5592115831801986387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Deixa eu falar...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/4d/4f/7f4d4f93-4771-1202-0b2e-3f4dc7a9ade4/mzaf_10397066603563304518.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/31/8b/68318b72-55f0-21ca-5ae8-87e1c796ab4d/s05.dytuwggv.jpg/600x600bb.jpg
+- titulo: 20 e poucos anos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/8b/5c/018b5c06-a4a8-c1be-776e-815d4cd40425/mzaf_3282645362040559370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/eb/3e/98eb3e05-c88e-490a-83ba-056f5c5087d9/825646610211.jpg/600x600bb.jpg
+- titulo: Opa! Peraí, Caceta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/b3/b7/29b3b712-8a75-2f70-5226-027232ee632c/mzaf_6943364432994345660.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Bestinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/9e/c2/569ec2a0-6247-626b-d9d6-eeba724ccb47/mzaf_9907970450298009482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Pitando no Kombão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/38/3a/1e383a31-c55a-05f3-fa1b-ca710f475221/mzaf_15540403772242951588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Sereia da pedreira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/9a/37/659a37f5-eefe-f582-bf84-9cc79c42c191/mzaf_17241713349223593556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Reggae do manêro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/a9/f4/84a9f4ab-3a97-431d-0d8b-3e51d419eed2/mzaf_13344887471739353556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/eb/3e/98eb3e05-c88e-490a-83ba-056f5c5087d9/825646610211.jpg/600x600bb.jpg
+- titulo: Selim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/fd/64/1efd64be-2e60-d36e-1e18-bacf7a7ccd0e/mzaf_18396014781907365779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/8b/a0/dc8ba0ba-702d-314c-cf6b-18454d7e6a26/745099607869.jpg/600x600bb.jpg
+- titulo: Herbocinética
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/e7/7e/0ae77e76-ae73-0dcc-5e8f-9e51e0c7e08d/mzaf_13892649498536662479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d7/b7/2c/d7b72c03-9360-a482-310f-caef4ce823eb/dj.reqplqlv.jpg/600x600bb.jpg
+- titulo: Pompem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/33/bd/8333bdb9-a781-130b-6efe-f379da4e2811/mzaf_13866076213597150693.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/31/8b/68318b72-55f0-21ca-5ae8-87e1c796ab4d/s05.dytuwggv.jpg/600x600bb.jpg

@@ -1,0 +1,66 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Planet Hemp
+revisado: true
+revisar: []
+estreia: 1995
+origem: RJ
+formacao: banda
+genero: Rap
+cor: '#b0303a'
+parecidos:
+- marcelo-d2
+- charlie-brown-jr
+- gabriel-o-pensador
+- o-rappa
+- raimundos
+- nacao-zumbi
+- detonautas
+fontes:
+  musicbrainz: c42caf47-70e0-4c82-a262-3c9aa8e2b475
+  deezer: 461124
+faixas:
+- titulo: Mantenha o Respeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/fa/35/f1fa35b5-6008-91ac-fcb1-b4fdc0ac600b/mzaf_14736773252102718355.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/36/43/8f/36438f3b-e524-47db-95da-9f092550a701/5099750253625.jpg/600x600bb.jpg
+- titulo: Contexto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/ca/a9/25caa963-e5ac-ee6e-0283-1865e6321bfc/mzaf_13260473940109602537.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/b0/1d/48b01dae-71f9-d810-e4d7-a8058e126cf4/886446419749.jpg/600x600bb.jpg
+- titulo: Queimando Tudo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/68/94/1568940e-8099-b863-c218-532e506369fb/mzaf_7670217207398391614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/ff/3f/52ff3f3d-afe9-41cd-6023-43acbb7dba33/886446356372.jpg/600x600bb.jpg
+- titulo: Dig Dig Dig (Hempa)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/a0/a9/34a0a927-d576-c888-f151-c34cb09f57b4/mzaf_8542742114494457235.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/06/f4/0e06f4fd-c9f3-120f-d3ae-98ddd4f40e14/886446316840.jpg/600x600bb.jpg
+- titulo: Fazendo a Cabeça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/9b/1f/f89b1fba-71bb-5f01-4879-0ddd172354eb/mzaf_9772586837974968683.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/36/43/8f/36438f3b-e524-47db-95da-9f092550a701/5099750253625.jpg/600x600bb.jpg
+- titulo: Ex-Quadrilha da Fumaça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/70/5c/88705c02-a5ff-4c62-a448-ce1456b7c235/mzaf_14700525291625382722.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/b0/1d/48b01dae-71f9-d810-e4d7-a8058e126cf4/886446419749.jpg/600x600bb.jpg
+- titulo: Stab
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/39/cc/ff39cc21-57a3-035e-b013-510da09328eb/mzaf_11750175649882104050.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/36/43/8f/36438f3b-e524-47db-95da-9f092550a701/5099750253625.jpg/600x600bb.jpg
+- titulo: Adoled / The Ocean
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/29/6e/0c296ecd-3449-e506-eb85-18d49ae0b94b/mzaf_1706113130124272170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/ff/3f/52ff3f3d-afe9-41cd-6023-43acbb7dba33/886446356372.jpg/600x600bb.jpg
+- titulo: Phunky Buddha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/6c/1f/726c1f25-e08d-1a84-cefd-75c7de0d3408/mzaf_2580247065058387696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/06/f4/0e06f4fd-c9f3-120f-d3ae-98ddd4f40e14/886446316840.jpg/600x600bb.jpg
+- titulo: Nega do Cabelo Duro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/0f/77/e40f7796-9b02-84b1-3851-97ed0c2c4911/mzaf_8006658608580563675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/ff/3f/52ff3f3d-afe9-41cd-6023-43acbb7dba33/886446356372.jpg/600x600bb.jpg
+- titulo: Não Compre, Plante!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/df/80/badf806d-c8ee-1dbf-a40f-ac25e47added/mzaf_18374301989194948200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0e/06/f4/0e06f4fd-c9f3-120f-d3ae-98ddd4f40e14/886446316840.jpg/600x600bb.jpg
+- titulo: O Sagaz Homem Fumaça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b0/a7/22b0a7c9-5aed-c74c-2e1b-44f741a68a22/mzaf_8498052284884008596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/b0/1d/48b01dae-71f9-d810-e4d7-a8058e126cf4/886446419749.jpg/600x600bb.jpg
+- titulo: O Bicho Tá Pegando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/51/20/6c5120ed-9cbe-60da-fbc6-5296afcd7ad8/mzaf_9210738365875560462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/ff/3f/52ff3f3d-afe9-41cd-6023-43acbb7dba33/886446356372.jpg/600x600bb.jpg
+- titulo: Mary Jane
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/3a/57/903a57be-8e5f-7e29-4e2b-a12c52fdf198/mzaf_865524404709100573.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ab/f1/29/abf129a7-835b-f5f9-f49d-15ee5fc90a13/886443624696.jpg/600x600bb.jpg
+- titulo: NÃO VAMOS DESISTIR
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/79/e6/b1/79e6b153-9a47-4239-d02e-771991915371/mzaf_1811143021391952925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/23/39/83/23398352-2ba5-4b20-5724-58aaa87dc979/7891430722579.jpg/600x600bb.jpg

@@ -4,10 +4,23 @@ revisar: []
 estreia: 1975
 origem: AL
 formacao: solo
+genero: MPB
 cor: '#565c5a'
 parecidos:
+- gal-costa
 - caetano-veloso
+- marisa-monte
 - gilberto-gil
+- elis-regina
+- adriana-calcanhotto
+- milton-nascimento
+- ney-matogrosso
+- maria-bethania
+- jorge-vercillo
+- vanessa-da-mata
+- gonzaguinha
+- toquinho
+- zeca-baleiro
 fontes:
   musicbrainz: 751e517d-9663-4692-8c20-942e16d484c5
   deezer: 14687

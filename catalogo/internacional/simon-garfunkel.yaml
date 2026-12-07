@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Simon & Garfunkel
+revisado: true
+revisar: []
+estreia: 1964
+origem: US
+formacao: dupla
+genero: Rock
+cor: '#a9b392'
+parecidos:
+- bob-dylan
+- rod-stewart
+- john-lennon
+- elvis-presley
+- the-beach-boys
+- elton-john
+fontes:
+  musicbrainz: 5d02f264-e225-41ff-83f7-d9b1f0b1874a
+  deezer: 2707
+faixas:
+- titulo: The Sound Of Silence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/cf/2e/69cf2e60-9b83-7273-e40a-011ef7d43b19/mzaf_6567197042111663365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/8c/fa/f98cfa9e-282b-8a4f-33bd-ff3de9269963/074640926921.jpg/600x600bb.jpg
+- titulo: Mrs. Robinson
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/34/a1/dc34a184-84c0-fc47-712a-bb1ac83dec72/mzaf_4775604353249705315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/3c/09/1c3c0934-8ae5-fc87-2647-e104057d41f4/074640952920.jpg/600x600bb.jpg
+- titulo: The Boxer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/9d/22/c89d2235-9eb3-f645-b12c-de9b6c19a98a/mzaf_18183859400959118213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg
+- titulo: Bridge Over Troubled Water
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/9b/60/e79b60c4-4971-aed9-92aa-db57d453cd42/mzaf_12057489393656620288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg
+- titulo: El Condor Pasa (If I Could)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/1b/9c/041b9c62-b17c-dfd1-3b97-666d533ba66f/mzaf_934595463760409087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg
+- titulo: Cecilia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/c0/04/61c00444-bc11-6674-c635-1700e4eec719/mzaf_5734950849220102647.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg
+- titulo: Scarborough Fair / Canticle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/5d/fa/3a5dfaa2-be8e-1d72-e2ff-e593535ef9ba/mzaf_3643141782510956865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/f4/d2/06f4d208-642e-75c0-d905-1ac98e7d441c/886447797075.jpg/600x600bb.jpg
+- titulo: I Am a Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/0c/b5/f50cb5d8-1fb8-a434-fdd6-24b7d5832c59/mzaf_8705580338849452805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/8c/fa/f98cfa9e-282b-8a4f-33bd-ff3de9269963/074640926921.jpg/600x600bb.jpg
+- titulo: America (Single Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/c0/7b/0ec07bab-ff4e-264e-07e5-88f0dae52d78/mzaf_2809740111228591226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/18/e9/ed18e9dc-ce45-344f-1313-172a628b5e34/886447698655.jpg/600x600bb.jpg
+- titulo: Homeward Bound
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/96/e8/b696e83a-15c6-3002-4b6e-39b80d8fb20a/mzaf_17810876552098848613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/f4/d2/06f4d208-642e-75c0-d905-1ac98e7d441c/886447797075.jpg/600x600bb.jpg
+- titulo: The Only Living Boy in New York
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/ab/fe/21abfe40-c5dd-ec30-5a61-9e13149dc26c/mzaf_16653949862477003469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/03/30/2f/03302f7a-3bba-084a-3ed9-c9ac018fadfd/886447698341.jpg/600x600bb.jpg
+- titulo: Baby Driver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9b/3d/4e9b3dbd-32f8-a8d2-5a63-c830d82f0dcf/mzaf_1482374984426533852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/18/e9/ed18e9dc-ce45-344f-1313-172a628b5e34/886447698655.jpg/600x600bb.jpg
+- titulo: April Come She Will
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/19/d7/0319d72d-6bec-cc74-b1ed-e9e2d0ea9238/mzaf_16909235373760242346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/4b/c8/384bc80c-0617-cf55-b6f4-34cf4e30c11e/886447698648.jpg/600x600bb.jpg
+- titulo: The 59th Street Bridge Song (Feelin' Groovy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/5f/fc/ec5ffce4-8b9b-f54e-a4d6-c02b6585c220/mzaf_16332807932569043544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/03/30/2f/03302f7a-3bba-084a-3ed9-c9ac018fadfd/886447698341.jpg/600x600bb.jpg
+- titulo: Keep the Customer Satisfied
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/31/66/e53166bf-9b08-308e-c993-eff4ddfe36ad/mzaf_13739512136887804300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a3/84/0a/a3840a6d-44e8-0afe-fc3e-316c517dddfe/5099749521421.jpg/600x600bb.jpg
+- titulo: My Little Town
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/11/87/781187fc-57c9-0403-2f65-082f21c10d04/mzaf_18208825521416130054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/03/30/2f/03302f7a-3bba-084a-3ed9-c9ac018fadfd/886447698341.jpg/600x600bb.jpg
+- titulo: So Long, Frank Lloyd Wright
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/f3/4b/e2f34b11-2341-fc3e-39a7-90c3eec137a3/mzaf_17199181247714491254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0a/96/2b/0a962b3e-f9b9-e887-b1c5-664ae762d5ae/886447677476.jpg/600x600bb.jpg
+- titulo: Why Don't You Write Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/be/ec/d1beec95-4540-f39f-4a87-bb881fd328c1/mzaf_2841257645312751498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/03/3a/1c/033a1c76-45ab-0f34-bedb-cca975ddf975/dj.eurtapqf.jpg/600x600bb.jpg
+- titulo: Blues Run The Game
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/8f/88/578f884f-0a46-0614-1b46-8a112334c0c9/mzaf_7561049814989066237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0a/96/2b/0a962b3e-f9b9-e887-b1c5-664ae762d5ae/886447677476.jpg/600x600bb.jpg
+- titulo: Wednesday Morning, 3 A.M.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/fd/da/adfdda2b-5ccd-809d-e710-d51c7f8306ab/mzaf_9362972256313316938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/ef/18/03ef1813-a39e-965c-0a1b-18df7254d1ed/074640904929.jpg/600x600bb.jpg

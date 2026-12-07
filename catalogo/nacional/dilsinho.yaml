@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Dilsinho
+revisado: true
+revisar: []
+estreia: 2014
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#e63702'
+parecidos:
+- sorriso-maroto
+- kamisa-10
+- thiaguinho
+- ferrugem
+- di-proposito
+- turma-do-pagode
+- rodriguinho
+- grupo-menos-e-mais
+- suel
+- imaginasamba
+- marvvila
+- jeito-moleque
+- atitude-67
+fontes:
+  musicbrainz: 704fb9ee-9262-4eb9-b562-c30fed197b35
+  deezer: 5417614
+faixas:
+- titulo: O Que Eu Faço Agora?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/df/14/f0df14aa-8b14-7e37-5195-f7bbdc687e9d/mzaf_4388755550070023745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/95/42/89954297-7ebb-7738-ae0f-7a06c1143686/dj.qmzlqmlg.jpg/600x600bb.jpg
+- titulo: Some
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/d4/b1/78d4b1eb-637f-6ed7-b0ee-a7b05c8e8738/mzaf_5845347306712076860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/35/57/d235578b-3cf9-67ba-0814-f570fcba2ebd/196874249246.jpg/600x600bb.jpg
+- titulo: Mensagem Apagada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0f/e2/07/0fe20786-2a5d-ccb6-5454-5e7ec47ebf52/mzaf_16007470509144856249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/18/e2/ad/18e2ad89-f3f8-6164-6105-53c9454c3681/196589016249.jpg/600x600bb.jpg
+- titulo: Refém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/c8/87/37c88740-7062-30b9-9561-6b841d8213b7/mzaf_13993767751710683331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1f/d1/a6/1fd1a6e0-da4d-2df7-1ca1-f7da8b42a0d1/886445820355.jpg/600x600bb.jpg
+- titulo: Minha Gata
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/52/c6/ea52c6c7-509c-9349-f903-de0480ab1a78/mzaf_2853159875799089992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/a3/12/4ba31238-51ec-d2b4-644d-74aec5c7b4e8/196874028209.jpg/600x600bb.jpg
+- titulo: Baby Me Atende
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/87/45/74874520-6fd5-6a11-1dad-8ee3964ba41a/mzaf_7914309157475997966.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e7/89/64/e789645b-df61-739b-7bd5-9dbc5120dec4/196871273824.jpg/600x600bb.jpg
+- titulo: Papo Torto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/c8/a4/96c8a408-190c-6689-2e8b-1278c2526e4b/mzaf_2696906716656740296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/13/bb/5813bb9f-1963-8beb-40d1-9b4145bd0949/dj.livbglir.jpg/600x600bb.jpg
+- titulo: Mesmo Sem Estar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ed/6d/09ed6d3e-4272-d707-8505-a517e69649ec/mzaf_7119562340084562580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/2c/9d/542c9d52-2086-eca1-2fe5-a2591bf34ca3/1200220496075.jpg/600x600bb.jpg
+- titulo: Inverteu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/c7/37/e8c737ab-9fc5-0a15-692b-4da0216188e4/mzaf_3150730171648811461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/a1/de/97a1de82-6564-f66f-6c63-afae8803239e/196873950938.jpg/600x600bb.jpg
+- titulo: Trovão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/e3/ce/abe3ce50-02cb-1154-9b48-601961984535/mzaf_2854690039896476896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/ef/b6/6defb6f9-fa4e-2535-e955-fdc2508a8ed3/886447223888.jpg/600x600bb.jpg
+- titulo: 12 Horas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/e3/33/07e3330e-5b30-0c1e-3785-71be9db675c8/mzaf_16234380913642296372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/ef/b6/6defb6f9-fa4e-2535-e955-fdc2508a8ed3/886447223888.jpg/600x600bb.jpg
+- titulo: Infinitamente Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e6/f9/16/e6f9166c-7c61-fa38-6465-45da7019807e/mzaf_6322014173082182658.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/c5/8c/44c58c3d-d88e-ad70-041d-22a6083282b8/7891430552671.jpg/600x600bb.jpg
+- titulo: Tira Ela de Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/fa/7f/b1fa7fec-8b17-7969-4b50-369540100885/mzaf_9264165707280623821.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/7d/2b/5c7d2b45-3508-da41-2fee-5868b973f374/196873408637.jpg/600x600bb.jpg
+- titulo: Vítima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/08/3b/e0083b98-9c62-c182-01a8-387e9e0f9ab9/mzaf_17674831433886041504.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/bb/d5/febbd5c2-4d93-f301-0a09-e08fa3905365/196873950914.jpg/600x600bb.jpg
+- titulo: Não Vai Embora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/fa/a6/20faa618-320a-1841-614c-88a1f9f95bfb/mzaf_5929890767618041296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a8/a6/e3/a8a6e372-0739-d0ab-76b4-1219cde622e7/0.jpg/600x600bb.jpg
+- titulo: Onze e Pouquinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/68/34/c468348c-be64-7e2b-c5a0-1bc9442cc154/mzaf_10425386073607424717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ac/aa/d3/acaad3a5-aa83-11b6-5bc2-4966c2012234/886448029922.jpg/600x600bb.jpg
+- titulo: Coração Chorando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0c/ba/f70cbad9-2068-5782-ff37-818deace5e26/mzaf_11199141070898463929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/64/51/07645103-fd72-8c88-b232-190ff5d89792/7891430547073.jpg/600x600bb.jpg
+- titulo: 3 Em 3 Horas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/c8/2f/17c82f10-8538-bda9-7ae4-bdb7fd0682b1/mzaf_2530124000416831989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/d8/78/fdd87881-ef71-1867-2514-fbb95463bae1/196873807140.jpg/600x600bb.jpg

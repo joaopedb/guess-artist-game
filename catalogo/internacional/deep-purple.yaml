@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Deep Purple
+revisado: true
+revisar: []
+estreia: 1968
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#92a5b0'
+parecidos:
+- ac-dc
+- aerosmith
+- scorpions
+- the-who
+- lynyrd-skynyrd
+- zz-top
+- kiss
+- van-halen
+- the-rolling-stones
+- led-zeppelin
+fontes:
+  musicbrainz: 79491354-3d83-40e3-9d8e-7592d58d790a
+  deezer: 864
+faixas:
+- titulo: Smoke On The Water (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/3f/1b/083f1b23-decd-8fe6-2bad-0437d1c5d959/mzaf_9991776491763640927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg
+- titulo: Perfect Strangers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/cb/ba/f2cbbab9-405a-3045-4243-f119b067a4b9/mzaf_8878728032188648786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/b6/db/72b6db01-2c33-90ff-6a67-93163a0e4ae5/00602567833314.rgb.jpg/600x600bb.jpg
+- titulo: Highway Star (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/32/03/db320311-14ab-ae4a-3eb9-5c1b3b62fa41/mzaf_9610489874294929494.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg
+- titulo: Child in Time (1995 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/43/33/984333e4-95ba-474e-f50b-61d91daafbb7/mzaf_9625574555174015582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/78/29/93/7829931e-90a5-c74e-a801-b616ab614b81/0724383401956_3752x3752_400dpi.jpg/600x600bb.jpg
+- titulo: Hush (1998 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/5b/1b/045b1ba5-2260-6640-c2b7-5c0c326906a0/mzaf_10999633969111643791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/bb/7f/4ebb7f8f-b616-8676-b523-e3d519eeeb12/724349833654.jpg/600x600bb.jpg
+- titulo: Sometimes I Feel Like Screaming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/42/a2/2642a209-b212-7759-ee75-d0e492fa7479/mzaf_4661746549750525880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/33/68/c9/mzi.vjvamsmh.jpg/600x600bb.jpg
+- titulo: Black Night (1995 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/9d/d7/359dd7d9-11d4-fdf1-f6cb-c160ba481613/mzaf_13181867513999091726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/78/29/93/7829931e-90a5-c74e-a801-b616ab614b81/0724383401956_3752x3752_400dpi.jpg/600x600bb.jpg
+- titulo: Knocking At Your Back Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/a5/c0/6ea5c06c-66d0-b3ca-0487-642ec5a29127/mzaf_4135261030130217878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/2f/93/742f932b-551d-76da-2bd0-c7860b803812/18UMGIM31697.rgb.jpg/600x600bb.jpg
+- titulo: Guilt Trippin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/83/dc/9783dc2b-bdae-0b87-3275-8a462099c56c/mzaf_8114523478075094347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/15/2e/9a152e47-131a-0e0c-27bb-99f3490232db/cover.jpg/600x600bb.jpg
+- titulo: Lazy (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/18/18/ce181811-0cc1-c521-ed3d-6d79b319d2b9/mzaf_18247129512569337753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg
+- titulo: When A Blind Man Cries (1997 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/56/ae/f656aee6-a5d4-8b4b-27c0-5bba6c813fb2/mzaf_1126615662053576701.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/c9/2f/c7c92f65-50ce-a90c-bc2f-0412439efcb9/24UMGIM13453.rgb.jpg/600x600bb.jpg
+- titulo: Space Truckin' (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/95/83/83958302-7f3e-9086-7a9a-aaef2deb6ff6/mzaf_9430384610150825477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg
+- titulo: Maybe I'm A Leo (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/02/05/230205e1-3335-33a2-1031-2cbae51d0274/mzaf_15453668369599943816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg
+- titulo: Strange Kind of Woman (2002 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/ec/49/d6ec49af-7eb0-6e31-5e07-797e1f22e87f/mzaf_6041510976807712122.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/27/72/1f2772b2-bcc2-e724-43f3-8cddb3460685/5021732725233.jpg/600x600bb.jpg
+- titulo: Pictures Of Home (Remastered 2012)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/5a/03/9e5a031e-2624-4804-04dc-6d315b248434/mzaf_15992551949774799266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/e2/d7/8ae2d771-1fc4-1977-d627-567b54910da3/00600753627372.rgb.jpg/600x600bb.jpg

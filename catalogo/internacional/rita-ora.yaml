@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rita Ora
+revisado: true
+revisar: []
+estreia: 2012
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#062032'
+parecidos:
+- ellie-goulding
+- bebe-rexha
+- zara-larsson
+- anne-marie
+- clean-bandit
+- katy-perry
+- jason-derulo
+- nick-jonas
+- dua-lipa
+- little-mix
+- selena-gomez
+- ava-max
+- meghan-trainor
+- jessie-j
+- charlie-puth
+fontes:
+  musicbrainz: c9dd033c-0270-463c-b3ec-f4b7712486fe
+  deezer: 1678249
+faixas:
+- titulo: For You (Fifty Shades Freed)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/46/9b/65469b28-8c26-b715-a8a0-b51795544d7d/mzaf_13166985671568552472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/05/dc/ce/05dccee2-ed7e-8ffc-2038-439987e32c49/18UMGIM01206.rgb.jpg/600x600bb.jpg
+- titulo: Ritual
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/54/d8/3f54d850-1b7b-5589-cc06-8fa07fff0124/mzaf_1257025730824259381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/82/d3/a182d334-9334-027b-73c8-80c37adcf71a/19UMGIM40908.rgb.jpg/600x600bb.jpg
+- titulo: Let You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/18/5b/74185ba4-827d-774a-8c22-7b49ca9e2658/mzaf_7210304711438456299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/d8/44/e0d84496-d258-76e2-89cb-f71bbce946e8/190295541347.jpg/600x600bb.jpg
+- titulo: Your Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/9b/59/a39b5958-c468-1038-dd41-957283b18601/mzaf_16598643274441916174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/a9/51/5e/a9515e66-66c4-d681-4000-33f6271dfdd2/190295788841.jpg/600x600bb.jpg
+- titulo: Anywhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/53/e7/8653e762-1847-8c19-bcee-d9d27407c3ec/mzaf_7974775654156557789.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/99/b0/2d99b0e0-1d03-a570-3eae-8548738b3db0/190295720391.jpg/600x600bb.jpg
+- titulo: Mad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/43/04/08430471-a996-9791-1d33-de862c3e87ff/mzaf_8571387850870372841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/72/73/cb7273ed-b802-38df-ca83-000e920190e7/26UMGIM69967.rgb.jpg/600x600bb.jpg
+- titulo: Poison
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/0d/f7/0c0df763-5d6e-041f-d258-2d99b3f85c56/mzaf_1043148581156634976.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cb/c7/46/cbc74615-7112-0396-d43d-7ff33769f87a/24UMGIM13715.rgb.jpg/600x600bb.jpg
+- titulo: Body On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/d2/8f/04d28f66-4aac-4c02-a54d-2a307c77175a/mzaf_2214052154113055842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b8/00/ef/b800ef61-d4d3-001f-88dc-7142ad1add81/22UMGIM96645.rgb.jpg/600x600bb.jpg
+- titulo: Carry On (from the Original Motion Picture "POKÉMON Detective Pikachu")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/56/d2/f756d218-4af6-e7d0-8d2b-b5951fa809fe/mzaf_10648595949943880357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/30/96/e0/3096e0f2-f4aa-ebf2-0be7-21ab65325ec1/886447658819.jpg/600x600bb.jpg
+- titulo: Grateful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/35/f6/b635f691-12c9-b636-1092-8a89b9feded4/mzaf_9859217150428736785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/76/fa/82/76fa8291-2ed8-5a11-23d4-069c163d48b2/886444821902.jpg/600x600bb.jpg
+- titulo: I Will Never Let You Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/e3/41/6ee34144-2b97-7c49-3f9d-dc5067f56867/mzaf_12688325479680082319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/fd/ae/b4fdae59-5069-ff8e-2b48-6e8ffa16cdcf/24UMGIM13983.rgb.jpg/600x600bb.jpg
+- titulo: If It's Not Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/19/64/de19647c-17bb-75d5-8419-ac5be30ff565/mzaf_16669677822185384837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/aa/3c/4baa3cb9-3991-77c5-5899-18755cc0c46c/8721466269801.png/600x600bb.jpg
+- titulo: You Only Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/17/32/3a1732c9-350f-5e48-6859-d7721065646c/mzaf_16007095443947318396.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cc/bc/78/ccbc7898-b9f3-0b4c-c6a8-73419a37f169/4050538903577.jpg/600x600bb.jpg
+- titulo: Love Ain't It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/d0/fa/33d0fa89-e7f0-de7e-cf05-f75d826bb554/mzaf_509530450948800667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/c4/17/1ec41773-977a-ab39-1de6-acdc0e5add4e/24UMGIM42174.rgb.jpg/600x600bb.jpg
+- titulo: Praising You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/91/c1/2791c1d6-4fbf-894b-4144-14fa399be131/mzaf_16694704398020001679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/86/0e/cd/860ecdc9-bd69-979a-5175-2462f526b0e3/4050538896527.jpg/600x600bb.jpg
+- titulo: Only Want You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/8f/62/7d8f6214-d716-0810-9552-25bbfccd7216/mzaf_4340821728668062023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/d8/44/e0d84496-d258-76e2-89cb-f71bbce946e8/190295541347.jpg/600x600bb.jpg
+- titulo: Bang Bang
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ec/54/67ec548a-830e-a6ec-3e55-7a3246b42640/mzaf_9861671968831824294.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/67/fa/1167fa6d-73a5-d8f5-52e4-09843b2bbce5/190295006853.jpg/600x600bb.jpg
+- titulo: The Girl I Used to Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/e0/25/89e02570-0495-47b5-e8ca-653aa78f5ed3/mzaf_10264798145338332951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/72/73/cb7273ed-b802-38df-ca83-000e920190e7/26UMGIM69967.rgb.jpg/600x600bb.jpg
+- titulo: Drinkin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/5d/df/035ddf96-dd93-7c72-6c9a-9f6b2212ef53/mzaf_10626784928391223932.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/6d/37/7c6d37ee-2ba5-84c2-9205-b2fea6c40a2a/5054197774430.jpg/600x600bb.jpg
+- titulo: You for Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ba/93/13ba93c8-cefb-e19e-c50b-314a8f668052/mzaf_7119576307697453335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/f5/87/97f58777-ba80-c3f1-18fa-7ce22c6509b3/886449360543.jpg/600x600bb.jpg

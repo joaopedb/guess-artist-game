@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Dominguinhos
+revisado: true
+revisar: []
+estreia: 1973
+origem: PE
+formacao: solo
+genero: Forró/Piseiro
+cor: '#e4d894'
+parecidos:
+- luiz-gonzaga
+- elba-ramalho
+fontes:
+  musicbrainz: d5956a2f-bab9-4aa3-a9be-ad393518e5b0
+  deezer: 13682
+faixas:
+- titulo: Eu Só Quero um Xodó
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/a9/60/baa96023-8bd6-61ba-e329-0a15eb3a1bee/mzaf_10384641236470185746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/db/79/b2/db79b28e-d41c-778a-6986-c267e2b02c1b/888831190684.jpg/600x600bb.jpg
+- titulo: Isso Aqui Tá Bom Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/b1/7b/dfb17bbd-be4b-fe89-ef7e-93e4fde77c94/mzaf_17136796893788161635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/db/79/b2/db79b28e-d41c-778a-6986-c267e2b02c1b/888831190684.jpg/600x600bb.jpg
+- titulo: Feira de Mangaio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/77/d1/33/77d133fa-2ae7-a20d-af82-6fa09f0fb949/mzaf_3857904878005250549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/d9/cc/ebd9cc45-2e07-dcb3-0110-42b46abba275/7898324755835.jpg/600x600bb.jpg
+- titulo: Preciso Do Teu Sorriso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/d8/d5/34d8d50f-985e-3844-6f4e-62c6f1b2e64b/mzaf_1146858764319956940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ed/d0/f3/edd0f389-af47-d15b-039d-1e81f10e3e2d/11UMGIM29017.rgb.jpg/600x600bb.jpg
+- titulo: Onde Está Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/4c/d2/a84cd2e4-a6df-d75f-1098-2afdd6e211a8/mzaf_1327751584663510241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/bf/97/2b/mzi.dlnpwtzb.jpg/600x600bb.jpg
+- titulo: Sabiá / Numa Sala de Rebouco / Xote das Meninas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/82/13/488213af-5187-3728-6128-637f3c9eddd0/mzaf_13253377370621701841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/d9/cc/ebd9cc45-2e07-dcb3-0110-42b46abba275/7898324755835.jpg/600x600bb.jpg
+- titulo: Lisbela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/5f/9d/d25f9dd1-de84-4e9b-e0f9-1fe45319d186/mzaf_16241087192048445865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/18/40/mzi.zilqbrqj.tif/600x600bb.jpg
+- titulo: Sanfona Sentida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/ac/7e/1bac7ec5-7b31-eca5-3a01-a54e6340fb38/mzaf_4936302590956628177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/18/40/mzi.zilqbrqj.tif/600x600bb.jpg
+- titulo: Numa sala de reboco / Quando chega o verão / Eu só quero um xodó
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/74/2c/9f/742c9fb0-5405-1617-de32-1ab2c411e8f0/mzaf_3886314690445547637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/90/c8/87/90c887f9-1054-6286-02c0-31b2f4da1c52/5059460026834.jpg/600x600bb.jpg
+- titulo: Preciso de Teu Sorriso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/93/bb/6993bbfc-efb7-8d15-4788-2c989c1f6990/mzaf_9266246717390311406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/ea/2d/2cea2de4-d86c-a634-f556-94170738072a/711641355427.jpg/600x600bb.jpg
+- titulo: De volta pro aconchego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/ba/86/ecba86f3-15ea-d0d7-684e-c34441e73831/mzaf_1496147435005145816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/27/b1/d8/27b1d80d-5dad-13f1-c1dc-b6e0767bacd1/809274047960.jpg/600x600bb.jpg
+- titulo: Contrato De Separação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/72/04/90720439-6004-9283-ccae-ef486f756ed4/mzaf_4520184561890747706.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ef/1f/ba/ef1fba7a-f303-40e6-6ecc-b4360108d8f9/dj.higrlpeo.jpg/600x600bb.jpg
+- titulo: Doce de Coco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e2/a4/af/e2a4afa1-c696-df17-027f-eda9a38c3278/mzaf_10069154067746023934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/98/c5/50/98c5502b-3966-011b-dabf-509287f46006/7898324759635.jpg/600x600bb.jpg
+- titulo: 'Pot-Pourri: De Volta Pro Aconchego/ Gostoso Demais/ Tenho Sede'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c4/7e/78c47e94-91d0-0da5-11f8-91dc116c6648/mzaf_1510547265351199374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2c/ea/2d/2cea2de4-d86c-a634-f556-94170738072a/711641355427.jpg/600x600bb.jpg
+- titulo: Doidinho, Doidinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/f8/88/e3f888d2-f035-dc80-0896-1c5fe2c2399b/mzaf_7987304233334178267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ef/1f/ba/ef1fba7a-f303-40e6-6ecc-b4360108d8f9/dj.higrlpeo.jpg/600x600bb.jpg
+- titulo: Cintura Fina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/2e/e9/5b2ee9c8-b552-bf3c-a475-3c13141662b9/mzaf_5032372461486375878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/c7/92/78/dj.iachvuhl.tif/600x600bb.jpg
+- titulo: Sete Meninas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/c2/b4/0fc2b4d0-5ef5-adb0-8a0a-72790e870447/mzaf_9136042477560347736.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/44/23/2d/44232df0-4c2c-7b5e-8151-9cf33178d6db/cover.jpg/600x600bb.jpg
+- titulo: Plantio de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9a/95/34/9a95341a-24c5-44a1-2c54-51eb77dc529a/mzaf_10720921399483793421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/18/40/mzi.zilqbrqj.tif/600x600bb.jpg

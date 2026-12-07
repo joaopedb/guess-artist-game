@@ -1,0 +1,92 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pato Fu
+revisado: true
+revisar: []
+estreia: 1993
+origem: MG
+formacao: banda
+genero: MPB
+cor: '#2b1c24'
+parecidos:
+- nando-reis
+- os-paralamas-do-sucesso
+- skank
+- barao-vermelho
+- cassia-eller
+- titas
+- lobao
+- biquini-cavadao
+- ira
+- frejat
+- nenhum-de-nos
+- capital-inicial
+- legiao-urbana
+- lulu-santos
+- jota-quest
+- engenheiros-do-hawaii
+- kid-abelha
+- rita-lee
+fontes:
+  musicbrainz: e6abe447-5f3c-4133-81b6-1cd4f0ba09dc
+  deezer: 13520
+faixas:
+- titulo: Sobre o Tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/2a/dc/aa2adc88-ceb3-067f-778d-a8c13f501389/mzaf_3526691961006532959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/1a/06/a71a0645-cc3a-104c-bbd8-8765b33a5de2/mzi.xwfkctdg.jpg/600x600bb.jpg
+- titulo: Canção Pra Você Viver Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/c2/11/16c21107-7a5c-12ca-d6fc-7deac6837edc/mzaf_12963586038518977011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/97/d5/dd/mzi.mldggiko.jpg/600x600bb.jpg
+- titulo: Depois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/de/9e/d5de9ef3-0cf7-a694-9bec-b3be0dae3a0a/mzaf_18344803825634019110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/d0/e6/mzi.anzuisja.jpg/600x600bb.jpg
+- titulo: Perdendo Dentes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/ff/ec/73ffec88-3c71-6935-1ecd-ae0d7dbbafb2/mzaf_16326701029824047319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/d0/e6/mzi.anzuisja.jpg/600x600bb.jpg
+- titulo: Ando Meio Desligado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/85/eb/9285eba2-074f-5645-da16-d1e07c660359/mzaf_8671311479288638500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b5/eb/70/mzi.nscgxlpa.jpg/600x600bb.jpg
+- titulo: Antes Que Seja Tarde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/84/59/4284598a-7db1-428f-4569-0335988ce486/mzaf_1045690873474604911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/8f/22/a78f22d4-150e-c166-f4c6-344ebda17531/886443272880.jpg/600x600bb.jpg
+- titulo: Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/11/d0/7311d03b-6039-821a-bff2-e86f1a8717df/mzaf_9504175697775267385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b5/eb/70/mzi.nscgxlpa.jpg/600x600bb.jpg
+- titulo: Pinga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b2/23/93/b2239394-5220-e27c-6b0b-6757ab685a73/mzaf_17080841900235283181.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2a/a4/4e/mzi.nilbkota.jpg/600x600bb.jpg
+- titulo: Eu Sei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/f5/62/04f562ab-8176-7900-f8f9-ad080070d083/mzaf_4403677274823462352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/97/d5/dd/mzi.mldggiko.jpg/600x600bb.jpg
+- titulo: My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/75/58/727558d3-12cd-9fe7-e951-3287bf7a9b8d/mzaf_6445621904728022754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/1b/dd/d11bddba-2ef8-0027-dbf1-ecf54f65a6d5/0.jpg/600x600bb.jpg
+- titulo: Palco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/3b/22/283b22e5-b906-9529-e0a9-53f93a2eecce/mzaf_15277950598360284065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/93/f7/4193f78a-b95d-d35f-46de-ef733b79b3be/0.jpg/600x600bb.jpg
+- titulo: Made In Japan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6e/e0/62/6ee06266-c6b2-ea5e-5acc-f5bc80b4a835/mzaf_13500333876705073702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/8f/22/a78f22d4-150e-c166-f4c6-344ebda17531/886443272880.jpg/600x600bb.jpg
+- titulo: Ovelha Negra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/9d/6c/929d6c23-cd63-85d1-ccd3-24a1791efc91/mzaf_4057263208624074172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/1b/dd/d11bddba-2ef8-0027-dbf1-ecf54f65a6d5/0.jpg/600x600bb.jpg
+- titulo: Diga Sim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/16/f5/8e16f5c6-d12c-3ad0-975d-24b2936a4fd6/mzaf_12861869448603192174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/d4/87/7fd487c7-3f12-ebe0-7023-f55898823624/0.jpg/600x600bb.jpg
+- titulo: Frevo Mulher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/9b/dd/549bdd1d-278b-dec9-ee40-61d299fb5db4/mzaf_6026672933891150104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/1b/dd/d11bddba-2ef8-0027-dbf1-ecf54f65a6d5/0.jpg/600x600bb.jpg
+- titulo: Sino de Belém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ec/c0/54/ecc05426-8a7e-2f8a-20f2-b9675fd42698/mzaf_10468940794017817636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/7a/d1/8e7ad1b3-25d8-51c4-2e7e-f1992ee042c6/0.jpg/600x600bb.jpg
+- titulo: Agridoce
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1e/b5/67/1eb56735-dac5-b0ec-e97e-ad8655a1bd37/mzaf_10699436113815463444.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/55/e1/f3/mzi.usujwwlb.jpg/600x600bb.jpg
+- titulo: Qualquer Bobagem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/7f/88/747f88c9-28ae-9b4a-b268-491b1cca2dcc/mzaf_11294596061138580589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/1a/06/a71a0645-cc3a-104c-bbd8-8765b33a5de2/mzi.xwfkctdg.jpg/600x600bb.jpg
+- titulo: Menti Pra Você, Mas Foi Sem Querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/cd/d8/cccdd843-9f50-f094-76b3-f4d8963df8c0/mzaf_9315200009990762157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a7/8f/22/a78f22d4-150e-c166-f4c6-344ebda17531/886443272880.jpg/600x600bb.jpg
+- titulo: Anormal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5d/75/58/5d755870-7950-e58b-f833-fd7f59c28f8d/mzaf_733829548540864043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/55/e1/f3/mzi.usujwwlb.jpg/600x600bb.jpg

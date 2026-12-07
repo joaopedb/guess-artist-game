@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Roupa Nova
+revisado: true
+revisar: []
+estreia: 1981
+origem: RJ
+formacao: banda
+genero: MPB
+cor: '#21272d'
+parecidos:
+- fabio-jr
+- sandra-de-sa
+- 14-bis
+- erasmo-carlos
+- lulu-santos
+- tim-maia
+- rita-lee
+fontes:
+  musicbrainz: 6e71462e-0e62-49a8-a2d0-ec7179f58f66
+  deezer: 16476
+faixas:
+- titulo: A Viagem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/16/1c/7e161ce7-4920-7213-fa6b-04eea0756eec/mzaf_13133742182311010148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/56/32/8e/56328e7c-e2dc-83da-8d5a-0d483e5dc731/884977678154.jpg/600x600bb.jpg
+- titulo: Natal Todo Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/58/36/4158361d-9967-dbad-a49b-d49a7e823b1e/mzaf_9759408052324659026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/4e/87/af4e87b7-6bae-c09a-e6c9-7c0c4f1b755c/0.jpg/600x600bb.jpg
+- titulo: Dona
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/a8/ea/4aa8ea4f-a437-23f0-4819-268a3256bd2c/mzaf_5502038291207566789.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/a5/7b/mzi.rvynzhja.jpg/600x600bb.jpg
+- titulo: Sapato Velho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/97/d0/a397d029-fd2a-4041-777d-408265768ea7/mzaf_12377859021112142794.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/19/de/8b/19de8b5f-eb76-ab9e-716e-929343838b0f/00602517680395.rgb.jpg/600x600bb.jpg
+- titulo: A Paz (Heal The World)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a1/11/03/a111038a-b02f-e811-87f5-c7a8a8be4c6d/mzaf_13788408456994146569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/4e/87/af4e87b7-6bae-c09a-e6c9-7c0c4f1b755c/0.jpg/600x600bb.jpg
+- titulo: Noites Traiçoeiras
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/f2/42/07f24226-fb90-a22d-3be9-432f6fb6f0d6/mzaf_3216463403276331671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/e7/fa/6ce7fa67-a7b9-b6c8-9ebd-d4f90b9ceaa7/0.jpg/600x600bb.jpg
+- titulo: Um Sonho a Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/e7/bc/88e7bc92-96d4-d73a-5dfd-13c2fd87d70d/mzaf_4356842018080904417.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c7/9e/a6/c79ea644-7873-be03-0b59-f3befc1baa11/886443715950.jpg/600x600bb.jpg
+- titulo: Volta pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/92/d6/97/92d69764-fcb7-fc27-5624-4f47c6768f07/mzaf_11612282904815372948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/a5/7b/mzi.rvynzhja.jpg/600x600bb.jpg
+- titulo: Coração Pirata
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/40/75/4240755e-a5fd-0b12-fcbf-9b8938707df8/mzaf_11943256093480735141.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/af/d3/bb/mzi.qfdehllr.jpg/600x600bb.jpg
+- titulo: Os Corações Não São Iguais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/69/9c/dc699c6a-bde7-f916-1625-9edae16e3f13/mzaf_8612482038261569492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2d/1c/0a/2d1c0a9d-0130-091a-5c4d-0554f502f51d/0.jpg/600x600bb.jpg
+- titulo: Seguindo No Trem Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/b6/f6/b5b6f60a-4788-fd0f-b3a5-ac07c4bb6a86/mzaf_18041308107723439490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8c/af/83/8caf8321-558d-f47d-26b1-60434e833d50/0.jpg/600x600bb.jpg
+- titulo: A Força do Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/ba/46/fcba4659-3468-ed11-2fd3-478c5fe501e1/mzaf_10274798590003791564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8c/af/83/8caf8321-558d-f47d-26b1-60434e833d50/0.jpg/600x600bb.jpg
+- titulo: Linda Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/a3/bf/c8a3bfef-91f8-9dc0-0236-59f706855bc0/mzaf_11413638499169210507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/a5/7b/mzi.rvynzhja.jpg/600x600bb.jpg
+- titulo: Show De Rock'n Roll
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/59/32/2a/59322ac0-688a-6c6d-77e4-dccf86f1d6ec/mzaf_2714369405220834859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ca/54/1f/mzi.frxeenys.jpg/600x600bb.jpg
+- titulo: Então É Natal (Happy X-Mas War Is Over)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/a5/76/73a5760e-748e-bc1a-19d4-8e2e60271fea/mzaf_3460186806133211696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/4e/87/af4e87b7-6bae-c09a-e6c9-7c0c4f1b755c/0.jpg/600x600bb.jpg
+- titulo: Meu Universo e Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/7d/e6/3a7de6cb-d404-4f71-78e0-f3c3c9fe2419/mzaf_2193175121623934668.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8c/af/83/8caf8321-558d-f47d-26b1-60434e833d50/0.jpg/600x600bb.jpg
+- titulo: Amar é...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/51/5e/59515e7a-4df0-a679-d98e-cf4a8813912b/mzaf_13232198000904762453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8c/af/83/8caf8321-558d-f47d-26b1-60434e833d50/0.jpg/600x600bb.jpg
+- titulo: Amo em Silêncio (Silence is Golden)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/6f/4c/14/6f4c1451-abf1-317f-9973-715bc6198bce/mzaf_3675962252796642359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fd/88/31/fd8831c4-aaea-87cd-4516-097afb83a927/886444766166.jpg/600x600bb.jpg
+- titulo: Um Anjo Muito Especial (My Special Angel)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/b0/65/2eb065ef-6d77-6ace-be68-5bbb1e610c8c/mzaf_17956347252366430665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/4e/87/af4e87b7-6bae-c09a-e6c9-7c0c4f1b755c/0.jpg/600x600bb.jpg
+- titulo: Natal Branco (White Christmas)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/55/cf/a6/55cfa65b-53de-3dff-2067-fa16639ab5e0/mzaf_10268465494859729452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/af/4e/87/af4e87b7-6bae-c09a-e6c9-7c0c4f1b755c/0.jpg/600x600bb.jpg

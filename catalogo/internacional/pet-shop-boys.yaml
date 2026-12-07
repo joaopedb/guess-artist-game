@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pet Shop Boys
+revisado: true
+revisar: []
+estreia: 1984
+origem: GB
+formacao: dupla
+genero: Pop
+cor: '#1a3991'
+parecidos:
+- duran-duran
+- a-ha
+- tears-for-fears
+- cyndi-lauper
+- simple-minds
+- eurythmics
+fontes:
+  musicbrainz: be540c02-7898-4b79-9acc-c8122c7d9e83
+  deezer: 986
+faixas:
+- titulo: Always on My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/6a/f1/ef6af117-1f7f-f9f3-8495-65696d49d674/mzaf_12266455741132424512.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: It's a Sin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/1a/27/5d1a27a8-d478-1ebc-a0a5-624c91c8ef9f/mzaf_16489847436767288726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: Domino Dancing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/b8/c0/0db8c062-8a45-64f0-47c9-720030141039/mzaf_12230843335522120395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: West End Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/90/09/b5900978-bbfb-7e6c-93d8-0fe4713211da/mzaf_16813858284806810472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/00/04/3a0004fb-5532-fa36-f7cd-01a2b3da8efd/190295758547.jpg/600x600bb.jpg
+- titulo: Go West (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/4d/c8/ff4dc804-f1a8-3dea-1c5a-8cb1c10a88b5/mzaf_5930043493640022686.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e4/64/18/e464183b-ba88-6732-7f9f-a2dc30a74e9f/5099994641554_1535x1535_300dpi.jpg/600x600bb.jpg
+- titulo: Being Boring
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/55/88/92558895-c63f-6f52-03f0-fe37cc4f047e/mzaf_16780102525707496452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/80/c9/3480c954-8813-8e24-9164-61ab26b1a1dd/190295810191.jpg/600x600bb.jpg
+- titulo: She's Madonna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/9e/c2/7e9ec2c3-48ae-c735-69ca-af69e5a21c76/mzaf_6292137394438231539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f3/fa/1d/f3fa1d98-480b-82df-57f1-17593ba424d7/00094638972853.jpg/600x600bb.jpg
+- titulo: What Have I Done to Deserve This? (with Dusty Springfield)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/45/4d/55454d6f-602d-83bf-061b-daaf89b80de4/mzaf_5042943077816388400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/37/95/1a/37951a3d-6f9b-b5fc-fdac-e4818029ba00/5054197358579.jpg/600x600bb.jpg
+- titulo: Always on My Mind / In My House (2018 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/76/b2/9e76b2bc-60a2-8623-1ec4-96148c59bacd/mzaf_3098145683455752042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/23/46/43/2346438e-b7a9-0e1b-2f79-3e826fb92d9d/190295758462.jpg/600x600bb.jpg
+- titulo: Rent
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/fb/6f/a5fb6fd5-325e-8739-ac1f-a19d540d5bfa/mzaf_5245474355636731912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: Suburbia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/dd/02/f7dd02ed-0b1d-64bf-5fcb-fb9517d9c23f/mzaf_14978653328120791062.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: It's Alright
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/da/d0/77dad0e4-b183-84d1-8d49-15cef0db235c/mzaf_12036570875967430718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: Left to My Own Devices
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/12/1a/d7121a22-a60e-7a53-301c-6cbd7c0ad327/mzaf_14179976565187778863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/3c/01/b7/3c01b76c-bdf5-7115-429e-59aed4169470/dj.mxbxrwzr.jpg/600x600bb.jpg
+- titulo: New York City Boy (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/84/19/7684196c-9701-06f3-2b51-e2d2da5001f3/mzaf_9811241772393823037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/28/0f/07/280f07d1-0801-d54c-aa74-1b493d4a762b/5099969882456_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: So Hard
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/09/90/bd0990e3-a6dc-c092-3d4b-1a6d3c7d6ced/mzaf_3452086112816132681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/80/c9/3480c954-8813-8e24-9164-61ab26b1a1dd/190295810191.jpg/600x600bb.jpg
+- titulo: Love Comes Quickly (2001 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1d/14/691d1499-9ab1-3540-cc6f-923c5a35177e/mzaf_7391706401221523746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3f/cb/87/3fcb8754-e772-7fcf-c54f-fbcb8976aff5/5054197358463.jpg/600x600bb.jpg
+- titulo: Leaving (2017 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/f2/74/6af27425-fbc1-bf98-51e9-062873debbf9/mzaf_13611592358454651130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f8/10/36/f8103660-4b5c-4d56-e8b5-8f2390cb0550/190295852764.jpg/600x600bb.jpg
+- titulo: To Face the Truth (2018 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/b8/60/2db86010-eb51-30b5-d058-4f901b22c743/mzaf_673808541862589613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4d/10/ca/4d10ca06-7792-8f7c-56f9-488fb9bcee64/5054197358616.jpg/600x600bb.jpg
+- titulo: Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/57/0f/10570f80-0686-ce0b-e3ea-0d4306f676c7/mzaf_16565441245449323892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/b7/ce/d1b7ceb0-3466-b7b7-727c-4be9f9c0ed16/190295758530.jpg/600x600bb.jpg

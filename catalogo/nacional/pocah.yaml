@@ -1,0 +1,66 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: POCAH
+revisado: true
+revisar: []
+estreia: 2018
+origem: RJ
+formacao: solo
+genero: Funk
+cor: '#667e9e'
+parecidos:
+- rebecca
+- valesca-popozuda
+- dennis
+- lexa
+fontes:
+  musicbrainz: 9df10c86-274d-469e-a303-83304b6a9715
+  deezer: 66952022
+faixas:
+- titulo: Brincadeira Gostosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a0/68/cfa06811-9cb2-2687-d8f0-0cdf7dcbc0b0/mzaf_15379081643500237302.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/75/bb/0a75bb39-aba4-574d-e1e4-51defb49f0e3/25UM1IM97602.rgb.jpg/600x600bb.jpg
+- titulo: Sarrei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/81/8e/bb818e95-9728-3a94-55d3-99f3ad3f4789/mzaf_18153444454943486822.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/a1/5a/10a15a40-95cb-6c0a-35a5-c54472b9f14f/0.jpg/600x600bb.jpg
+- titulo: Não sou obrigada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/2d/14/452d14df-cc5f-01a5-8646-1926f8734e17/mzaf_6909721910785134127.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e0/47/34/e047343b-eda8-4f12-d350-8948dd5969dc/190296880940.jpg/600x600bb.jpg
+- titulo: Tatuagem (Toma Lapada)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/4d/ff/f64dffab-393b-9b9d-4e9c-e0ffd9ca2f6c/mzaf_7088852118603867755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/ee/b3/daeeb332-4409-689e-1f35-29d8587d3686/26UMGIM67042.rgb.jpg/600x600bb.jpg
+- titulo: Boombox
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/65/09/a36509c4-77a5-7ec4-01fe-52ffdc58ca2c/mzaf_3958660605279240401.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/d7/60/08d760ed-925c-1be6-ce55-bed4af824b4b/0.jpg/600x600bb.jpg
+- titulo: Para não
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/06/4f/9a064f9f-8300-9950-8ffe-43c857cb7f34/mzaf_9878658789487590147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/09/23/e0/0923e020-9ecc-70d1-8dca-f7b651dd33b7/190296865398.jpg/600x600bb.jpg
+- titulo: Quer mais?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/f2/1d/c9f21d65-81fa-dc4c-8b4a-d0ffe6e8e777/mzaf_5774851905923022465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/15/95/dd/1595dd90-9dc4-6358-28c7-6e6f664eb1cc/190296892646.jpg/600x600bb.jpg
+- titulo: BANDIDONA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/0e/be/a70ebe7f-3498-0017-6302-39fb26a3fba3/mzaf_9606855696112696508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/fb/f2/48fbf2cb-cb33-3c1a-b6f1-a1fd39798cda/5054197901799.jpg/600x600bb.jpg
+- titulo: Resenha lá em casa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/e1/f4/8ee1f4f0-7786-fe7c-9408-8220292f2aaf/mzaf_10590077665644564678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/da/78/11/da7811d6-1b4c-8e4b-59dd-b69e2e1ae32b/190296867729.jpg/600x600bb.jpg
+- titulo: ASSANHADINHA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7a/79/f87a79b1-05e3-17fb-b6ff-7da9dea94738/mzaf_11067374888214893714.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/75/22/78/75227849-5562-85f0-25d4-c1873cc1a2b7/5054197774867.jpg/600x600bb.jpg
+- titulo: Nem On Nem Off
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/72/52/5e725209-24a6-be4b-3c66-8d2eecf64a6b/mzaf_10964669271478774063.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/0a/7e/240a7e12-4c86-2f17-45c0-faf2cdb14c2d/190296780349.jpg/600x600bb.jpg
+- titulo: Oh Quem Voltou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/91/59/18/915918c2-9d0c-2608-070f-e531d7eeef1c/mzaf_3759468682307228853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/30/4a/ae/304aaeca-4aef-54d0-b38a-fcb357b9ea24/7891430244378.jpg/600x600bb.jpg
+- titulo: Mulher do Poder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/b9/a0/3eb9a0aa-50a7-e630-740f-141f8507444e/mzaf_15914476387400089145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/3a/bd/2c/3abd2cf7-6c94-b1e1-12ef-9be6e46bcf7a/0.jpg/600x600bb.jpg
+- titulo: Casa Dos Machos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/29/62/7b2962de-82b9-fc3b-3cae-8cbee06a8fd6/mzaf_13876395072274611503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2b/b9/36/2bb9367a-f325-5573-4320-3ff6c72d2bea/8023353026475.png/600x600bb.jpg
+- titulo: Agora Eu Tô Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/82/2a/f6822a00-a3b3-3853-6d5c-0c142183838d/mzaf_4580349347124534381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2b/b9/36/2bb9367a-f325-5573-4320-3ff6c72d2bea/8023353026475.png/600x600bb.jpg
+- titulo: Queima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/ae/fb/6baefb88-bf79-3da2-8d02-1558a2887cc8/mzaf_16000701186851243081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/8c/1d/d88c1de8-1575-4cbc-6e1a-3a4def87d78e/8429006679751.jpg/600x600bb.jpg

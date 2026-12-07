@@ -1,0 +1,44 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tove Lo
+revisado: true
+revisar: []
+estreia: 2012
+origem: SE
+formacao: solo
+genero: Pop
+cor: '#161b29'
+parecidos:
+- charli-xcx
+- ellie-goulding
+- troye-sivan
+- miley-cyrus
+- kesha
+- zara-larsson
+- bebe-rexha
+- dua-lipa
+- selena-gomez
+fontes:
+  musicbrainz: 56756959-1e78-429c-b897-e1d056cb0225
+  deezer: 4103977
+faixas:
+- titulo: Habits (Stay High)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/15/d5/4315d5a4-ce82-fe27-347d-e2e61e8b1046/mzaf_7675516999432634890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/1f/34/121f3422-402d-00af-bb9d-5962c1a32194/15UMGIM46653.rgb.jpg/600x600bb.jpg
+- titulo: HEAT
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/00/01/d1000162-e1fc-7d06-dc04-51895b45fbdd/mzaf_10309966169117176687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/c7/df/72c7dfa4-1dcb-aa7a-a976-e591ba943728/00196922982446_Cover.jpg/600x600bb.jpg
+- titulo: source of life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/bd/4c/95bd4c38-8008-5fb0-a415-6d9462fb2c1e/mzaf_4367419519283619818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/600x600bb.jpg
+- titulo: No One Dies From Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/34/60/87346088-5f98-b3f7-2484-12304725071f/mzaf_11955579937844217460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/4a/ad/354aad69-7308-4207-63ab-cb66c4c843c3/653738999322_Cover.jpg/600x600bb.jpg
+- titulo: if I could I would
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/48/23/d54823a9-4c63-891a-1fd8-0649a5739e55/mzaf_10339424269042717949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/600x600bb.jpg
+- titulo: die for my art with a lonely heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/52/be/3952beea-4221-6186-7ca5-2e5526e65066/mzaf_2188222638220922375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/ee/b1/e2eeb1c6-a96a-d768-643c-20e087bce6d8/00823375156413_Cover.jpg/600x600bb.jpg
+- titulo: Grapefruit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/b2/54/b7b25453-7a0a-b8d5-ec02-242d788cac5c/mzaf_8996353089149955989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/35/4a/ad/354aad69-7308-4207-63ab-cb66c4c843c3/653738999322_Cover.jpg/600x600bb.jpg

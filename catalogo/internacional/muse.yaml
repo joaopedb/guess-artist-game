@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Muse
+revisado: true
+revisar: []
+estreia: 1995
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#b5512a'
+parecidos:
+- u2
+- the-cranberries
+- lenny-kravitz
+- radiohead
+- blur
+- the-killers
+- franz-ferdinand
+- kasabian
+fontes:
+  musicbrainz: 9c9f1380-2516-4fc9-a3e6-f9f61941d090
+  deezer: 705
+faixas:
+- titulo: Supermassive Black Hole
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/4a/63/764a63c0-9533-97ce-51a5-31a23b57f2eb/mzaf_3187296926844362175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c1/5d/4ac15dc9-2ae6-1d5b-3add-43bae227f941/825646095452.jpg/600x600bb.jpg
+- titulo: Starlight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/2c/2a/002c2a41-d59f-92a6-740a-35641b4e1e48/mzaf_9814325723002930170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c1/5d/4ac15dc9-2ae6-1d5b-3add-43bae227f941/825646095452.jpg/600x600bb.jpg
+- titulo: Uprising
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/a4/b6/5da4b6a7-2f9f-13e9-aa21-498bff20c4d6/mzaf_14558173256317852502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/13/26/531326a2-b93d-9ab8-30cc-e4a9392e7b86/825646092666.jpg/600x600bb.jpg
+- titulo: Hysteria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/2b/cd/012bcd29-e307-6001-b04c-adb2d812b15f/mzaf_11957251313499178138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/73/ab/4a73abdf-1d55-b3fe-484d-e023a507428e/5054197904233.jpg/600x600bb.jpg
+- titulo: Feeling Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/dc/28/83dc2854-a93e-2df6-97aa-5fba088682c9/mzaf_3127996149581193535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/c0/fe/75/c0fe75c5-8f22-f054-6b31-c2b55b02c8eb/825646096909.jpg/600x600bb.jpg
+- titulo: Madness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/db/dd/87dbdd26-1a88-8b93-e680-0f33c071a3a5/mzaf_6646172458591933214.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/d7/40/dfd74080-9f2a-4bdc-b4a0-1cc50aeb1b08/825646557646.jpg/600x600bb.jpg
+- titulo: Plug in Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/9d/c1/1e9dc1ad-2d67-e8f7-58b1-ab28529fb8e1/mzaf_8197174296348522167.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/c8/0b/0cc80b73-aa09-492d-4fcc-984cab29acfa/825646096909.jpg/600x600bb.jpg
+- titulo: Knights of Cydonia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/8c/45/e78c45b7-55a3-5a7e-b784-3fd16a8d799b/mzaf_12671993076903648703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c1/5d/4ac15dc9-2ae6-1d5b-3add-43bae227f941/825646095452.jpg/600x600bb.jpg
+- titulo: Undisclosed Desires
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/cf/1c/9fcf1c84-92b0-33b3-c6f4-1db8d0aecf5c/mzaf_470380846503177635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/13/26/531326a2-b93d-9ab8-30cc-e4a9392e7b86/825646092666.jpg/600x600bb.jpg
+- titulo: Time is Running Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/97/80/6d9780b4-c55b-1a44-efbd-f5b474db05f8/mzaf_11184790201860208089.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/73/ab/4a73abdf-1d55-b3fe-484d-e023a507428e/5054197904233.jpg/600x600bb.jpg
+- titulo: Supremacy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6f/26/b46f26ed-dc6f-8933-23a2-ef5775863753/mzaf_3488122982655286153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/df/d7/40/dfd74080-9f2a-4bdc-b4a0-1cc50aeb1b08/825646557646.jpg/600x600bb.jpg
+- titulo: Cryogen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f3/f1/a0f3f16a-1310-60b2-7508-d83faae7f37f/mzaf_2419829592295779784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg
+- titulo: Resistance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/7c/89/487c8967-f367-7a37-069a-e98d9bbe223f/mzaf_8219087260396315690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/53/13/26/531326a2-b93d-9ab8-30cc-e4a9392e7b86/825646092666.jpg/600x600bb.jpg
+- titulo: The Sickness In You & I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/05/85/5f058510-ce45-b9ae-6146-3cb86dbf05eb/mzaf_5236858111279569598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg
+- titulo: Hush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/b2/c8/b3b2c873-c121-7120-3f11-4556a2d3774d/mzaf_6429455923812652392.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg
+- titulo: Neutron Star Collision (Love Is Forever) (Soundtrack Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/c4/13/0ec41367-8aa7-6a20-fa9c-5a33cd591d63/mzaf_14244858607295096447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/45/fc/6f45fc7c-7552-a9de-88a2-187c3a054ecd/mzi.afrymjyc.jpg/600x600bb.jpg
+- titulo: Nightshift Superstar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/57/65/db576525-5a44-2c7d-2f23-cff35483a89a/mzaf_4663376161786911428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg
+- titulo: Shimmering Scars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/44/ca/7044caad-31e3-654e-58d8-d55e49450c0e/mzaf_4602175775946874483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg
+- titulo: The Dark Forest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/80/e3/ef80e3e2-2f23-113a-2a61-fa1253dadd5a/mzaf_2225638206363679158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/8f/4b/5f8f4b32-9d11-b416-a6f9-3fb23e045dd0/5026854898216.jpg/600x600bb.jpg

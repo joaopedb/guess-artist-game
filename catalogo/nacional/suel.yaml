@@ -1,0 +1,30 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Suel
+revisado: true
+revisar: []
+estreia: 2023
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#1a3038'
+parecidos:
+- imaginasamba
+- kamisa-10
+- rodriguinho
+- sorriso-maroto
+fontes:
+  musicbrainz: 54e6f471-0585-4aa9-ace0-0a1f330e4e55
+  deezer: 238486
+faixas:
+- titulo: Cama De Amigos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/2b/2c/4c2b2c54-373c-a2dd-eb7b-8360ffc6e130/mzaf_13809922689854446671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/a6/5a/34a65a99-3554-0848-0693-4040c3fa4cf3/25UM1IM17724.rgb.jpg/600x600bb.jpg
+- titulo: Com Você Tô Completo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/5e/b8/385eb8d7-554a-5817-a818-b1c27b5c002f/mzaf_1995947661776996871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/fa/62/54fa629b-899a-b890-57d9-5220f515e743/25UMGIM02416.rgb.jpg/600x600bb.jpg
+- titulo: Amor de amante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ce/23/5c/ce235ce2-e609-ac6b-70e9-6e2fb8c975ce/mzaf_2878825444447630627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/85/07/6a/85076ad6-8238-6753-4cb9-92baea52a766/190296875632.jpg/600x600bb.jpg
+- titulo: Curto Circuito / A Gente Pega Fogo / De Onde Eu Venho / Clínica Geral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/05/27/db05272f-c3ef-bd28-3985-edba1645816f/mzaf_12866392275505799802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg

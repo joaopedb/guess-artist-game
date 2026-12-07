@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kelly Key
+revisado: true
+revisar: []
+estreia: 2001
+origem: RJ
+formacao: solo
+genero: Pop
+cor: '#e7432e'
+parecidos:
+- rouge
+- wanessa-camargo
+- anitta
+- naldo-benny
+- manu-gavassi
+- mc-marcinho
+fontes:
+  musicbrainz: d3325b80-7fa4-41fb-81a3-0fc6552feeb0
+  deezer: 65028
+faixas:
+- titulo: Baba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/71/c2/7e71c258-c7cc-d179-d70f-c5026603e890/mzaf_7525618762484702370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: Cachorrinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/04/9b/88049b41-1904-1035-02a3-ff12a346bf8d/mzaf_7029600206014578776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a2/27/df/a227df99-b79c-4f5a-b018-dc9222c0defc/685738982226.jpg/600x600bb.jpg
+- titulo: Sou a Barbie Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/39/c0/1939c013-04e3-55ac-18ad-42f08d73a997/mzaf_18160433729838195921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/3a/3a/c8/3a3ac828-4ba2-bd4a-2307-20be1bb9fd85/dj.rylduxwm.jpg/600x600bb.jpg
+- titulo: Adoleta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/cc/5c/c2cc5cc5-08b2-40fd-45b0-599941fd4c7a/mzaf_4865040265049440867.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/69/77/77/6977777e-d675-70f2-f706-23b51322f103/dj.menthpjc.jpg/600x600bb.jpg
+- titulo: Anjo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/30/aa/3e30aa8a-e7b6-e209-b326-b155b077f817/mzaf_2284727607322934950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: Chic, chic...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/6a/97/066a979a-0fc5-add7-63b9-e881c3abdac4/mzaf_14158925611011921552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/69/77/77/6977777e-d675-70f2-f706-23b51322f103/dj.menthpjc.jpg/600x600bb.jpg
+- titulo: Por causa de você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/25/a6/1725a641-8a32-5d8f-10e2-1f627b2d34e5/mzaf_15310892657892181918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/69/77/77/6977777e-d675-70f2-f706-23b51322f103/dj.menthpjc.jpg/600x600bb.jpg
+- titulo: Você é O Cara
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/92/e2/1f92e268-1965-5054-9bb2-31093d4c4723/mzaf_16139899471375647867.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/64/8f/c9/mzi.ohobkmuw.jpg/600x600bb.jpg
+- titulo: Analista
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/40/23/da/4023da99-c8a9-bfcc-d398-cd601d0a82b6/mzaf_15153490286115882397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/22/8b/mzi.zttrbrhc.jpg/600x600bb.jpg
+- titulo: Pegue e puxe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/54/ca/4154ca7d-5c45-346f-8779-4894262be180/mzaf_3468029271147599426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/96/e0/f8/96e0f848-8a30-623d-13fc-aff7adc9a0d6/190296947650.jpg/600x600bb.jpg
+- titulo: Brincar de amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cc/ad/b9/ccadb91b-d3c0-8c6c-d0c2-3c02dce68b0c/mzaf_17465082831171276544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/75/3e/79/mzi.chdzotoa.jpg/600x600bb.jpg
+- titulo: Tudo com você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/4c/90/a74c9075-670b-2960-f746-31fc3c34ab0b/mzaf_4526084837181910469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: Abertura - Escondido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/b5/a3/0cb5a334-b204-cd27-59cb-dc128df4faf6/mzaf_5621710908195877997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: Escuta aqui rapaz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/3a/f7/2e3af780-c216-d239-c41c-c2f23c5ddeb5/mzaf_4351010631188032884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/3a/3a/c8/3a3ac828-4ba2-bd4a-2307-20be1bb9fd85/dj.rylduxwm.jpg/600x600bb.jpg
+- titulo: Clima de Rodeio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/01/3f/1d013f44-6028-911b-eaa9-1fee698507d1/mzaf_10253437245981967603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/19/06/62/1906623d-52c4-f908-875f-f933f3bd08af/886443628892.jpg/600x600bb.jpg
+- titulo: Só quero ficar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/d8/42/6fd842a5-8ec8-701a-5705-427fd2829c7a/mzaf_1105551418116264463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: A loirinha , o play boy e o negão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/11/50/761150a5-a22a-bb74-1dfc-2ce054fa4a34/mzaf_3936586744034788568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/69/77/77/6977777e-d675-70f2-f706-23b51322f103/dj.menthpjc.jpg/600x600bb.jpg
+- titulo: É chamego ou xaveco ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/99/35/0399350b-931f-143a-d946-c6b6803568d1/mzaf_7111720067757185495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/3a/3a/c8/3a3ac828-4ba2-bd4a-2307-20be1bb9fd85/dj.rylduxwm.jpg/600x600bb.jpg
+- titulo: Bolada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/0d/ed/ca0ded9f-b014-324f-a122-109509874d55/mzaf_8457015195762445824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/ef/66/fbef66ba-cbae-867b-bff1-f4c02c424c8e/s05.vincznfo.jpg/600x600bb.jpg
+- titulo: Shake Boom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/a4/c4/c8a4c457-e8e3-1f40-6399-86d12f38d398/mzaf_373327077370017002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/22/8b/mzi.zttrbrhc.jpg/600x600bb.jpg

@@ -1,0 +1,93 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Camila Cabello
+revisado: true
+revisar: []
+estreia: 2015
+origem: CU
+formacao: solo
+genero: Pop
+cor: '#070432'
+parecidos:
+- selena-gomez
+- zara-larsson
+- sabrina-carpenter
+- demi-lovato
+- dua-lipa
+- ariana-grande
+- shawn-mendes
+- zayn
+- little-mix
+- bebe-rexha
+- fifth-harmony
+- alessia-cara
+- katy-perry
+- madison-beer
+- miley-cyrus
+- anne-marie
+- charlie-puth
+- meghan-trainor
+- sam-smith
+fontes:
+  musicbrainz: 01b8b5bf-06cb-45da-85fb-61ada72fcd69
+  deezer: 9236850
+faixas:
+- titulo: Never Be the Same
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/d4/00/5ad40094-d4d5-b952-5eb3-f1f1d7d534f3/mzaf_16405898627340624072.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/28/70/85287029-19b9-cbe3-d1ab-300781875bf4/886446870298.jpg/600x600bb.jpg
+- titulo: I Know What You Did Last Summer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/89/88/dd8988b6-5eb1-eb4a-72ca-d91912e66b78/mzaf_14906937719391678592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ef/06/de/ef06deeb-3890-e06f-905c-5686e23c2b88/15UMGIM06404.rgb.jpg/600x600bb.jpg
+- titulo: Shameless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/ed/f6/3dedf601-422b-631a-a732-016b486191bc/mzaf_5293678245725216879.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a7/a2/46/a7a24662-3a0e-5f00-3f38-b321b89d6d4e/886447905470.jpg/600x600bb.jpg
+- titulo: Crying in the Club
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/54/cd/1454cd77-8211-6c88-bd96-500d48c3f8e5/mzaf_13464115734031948589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/d1/d5/66d1d52f-0aeb-05ef-62ca-64c077d64bce/886446504209.jpg/600x600bb.jpg
+- titulo: Move
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/d8/8f/7dd88f00-fd34-0fea-79a6-89b4739313ec/mzaf_12410122645038779072.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/64/cc/0764cc54-d6a1-8d1f-4381-737fd7a2ed02/24UM1IM06602.rgb.jpg/600x600bb.jpg
+- titulo: Don't Go Yet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/be/60/1dbe6000-8b25-ee49-f88a-76b7db9ea03a/mzaf_16906716016787987809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/ba/21/a7ba21d5-84f7-aba8-28a0-59e376f65c91/886449422241.jpg/600x600bb.jpg
+- titulo: Liar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/3a/a5/1e3aa5f9-bf35-1bbe-88ab-9fb3fe12d8b6/mzaf_15131257504582188061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/60/5e/3f/605e3f52-f6e2-a1ba-62bd-33f7ab32b305/886447928004.jpg/600x600bb.jpg
+- titulo: Sweet Like Candy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/63/12/8263129b-a78b-a9e5-3621-b70a95384f93/mzaf_17140710353561430168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/600x600bb.jpg
+- titulo: I'll Be Home For Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/ca/09/6e/ca096e25-a7a9-7144-a2a1-26fb99b29165/mzaf_11733018137549013296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d3/08/39/d308398e-1d79-9bc5-0005-0e7ace3b036a/886449834280.jpg/600x600bb.jpg
+- titulo: Something's Gotta Give
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/f3/01/93f3017e-cb7d-5c0a-7990-4c0997083527/mzaf_7920629274684178187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/28/70/85287029-19b9-cbe3-d1ab-300781875bf4/886446870298.jpg/600x600bb.jpg
+- titulo: Bad Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/16/a8/c416a811-96f1-ef45-852c-87ef81d6b267/mzaf_2745165206643084944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2f/6b/c1/2f6bc193-83be-3795-e27c-d52b213a217b/17UMGIM89197.rgb.jpg/600x600bb.jpg
+- titulo: I LUV IT
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/7f/93/1f7f9311-9d34-2edb-041b-b7721a207560/mzaf_11874076952428596504.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/2f/fa/552ffac7-28b2-5496-2e38-6a301c6e35b3/24UMGIM91783.rgb.jpg/600x600bb.jpg
+- titulo: Mi Persona Favorita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/90/63/ba9063fe-69ce-d7d6-3831-6e427e16c7cb/mzaf_7830028127536965080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/f2/dc/3cf2dcad-ae73-21b1-5a26-c4563819c399/18UMGIM87657.rgb.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/90/2d/e6902dce-b879-0314-d228-58700342d2f8/mzaf_4144910657627470058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/4d/50/b04d5073-88b5-354c-84fb-e9e12ab9ea4c/886449526093.jpg/600x600bb.jpg
+- titulo: Know No Better
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/6f/4e/986f4eb3-4055-4991-2e87-a14ac86b0f21/mzaf_14715116612578597734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/21/e6/c921e609-7f7a-88e9-0980-2a613126c59f/5060525430947_cover.jpg/600x600bb.jpg
+- titulo: Consequences
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/61/ed/b161ed94-26bc-381b-cd81-ed6ec757b42f/mzaf_12796758337392836688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/28/70/85287029-19b9-cbe3-d1ab-300781875bf4/886446870298.jpg/600x600bb.jpg
+- titulo: HE KNOWS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/3c/47/193c478d-9d2c-f52c-48c5-1a69db1dcc57/mzaf_13630480670308260154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/2f/fa/552ffac7-28b2-5496-2e38-6a301c6e35b3/24UMGIM91783.rgb.jpg/600x600bb.jpg
+- titulo: Easy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ec/e6/e7ece676-4102-3a44-91e0-34f946773e66/mzaf_4775089895321400876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/d5/7e/c5d57e36-4270-8730-d009-5e82a71016f7/886448121220.jpg/600x600bb.jpg
+- titulo: She Loves Control
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/3f/82/803f8244-0bbd-b834-2b51-efe5d118da59/mzaf_1682700246221642754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/28/70/85287029-19b9-cbe3-d1ab-300781875bf4/886446870298.jpg/600x600bb.jpg
+- titulo: HOT UPTOWN
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/9f/76/e99f762e-e30c-26e4-c071-715bf362e24b/mzaf_12206408890810516251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/46/e3/8746e363-cc23-75dd-3fbc-32244777cdae/24UMGIM39247.rgb.jpg/600x600bb.jpg

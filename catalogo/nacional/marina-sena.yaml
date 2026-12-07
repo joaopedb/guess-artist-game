@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marina Sena
+revisado: true
+revisar: []
+estreia: 2021
+origem: MG
+formacao: solo
+genero: Pop
+cor: '#d41610'
+parecidos:
+- liniker
+- duda-beat
+- anitta
+- luisa-sonza
+- iza
+fontes:
+  musicbrainz: 2b1e7c27-2663-43df-9c23-8601e173e6ef
+  deezer: 516265
+faixas:
+- titulo: Mon Amour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/a0/d0/caa0d0d8-b1bc-dc6b-a9d9-8327348153f5/mzaf_3050331451776149851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/b6/0f/87b60f8e-33cb-011a-07ba-f516ac83096c/196874896808.jpg/600x600bb.jpg
+- titulo: Mandinga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/5a/3d/0a5a3d70-1b4d-49d0-fdab-7d11957433fb/mzaf_9208173236859275084.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/5a/a8/075aa8d3-d09c-2e45-63d3-214a444d0d6e/26UMGIM40596.rgb.jpg/600x600bb.jpg
+- titulo: Numa Ilha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/04/4c/e6044ccc-f570-7041-fd21-0b404072ea5b/mzaf_17871748536930288580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/81/db/9781db99-7eef-f025-5fb4-98933249794d/196872694222.jpg/600x600bb.jpg
+- titulo: CARNAVAL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/4a/6b/044a6b81-178e-3762-9b16-302d06c10bb6/mzaf_13837387951091871053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Lua Cheia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/cd/19/a7cd192a-bf02-0683-cfeb-d85d17b2d9b3/mzaf_483007823746368595.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Por Supuesto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/76/bb/1e/76bb1e02-d365-7478-d416-220e35994f8e/mzaf_8663878566296483322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/ca/ae/edcaaee4-2fee-c88e-291d-3698baa67352/8445162478366.jpg/600x600bb.jpg
+- titulo: Doçura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/26/3d/69263d36-533f-7938-4977-dc922c7b5bd3/mzaf_6044202532072638321.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Carta de Maria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/0d/20/580d206e-97de-96c9-1fb0-4641b3a39726/mzaf_4899989332574964928.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/a4/bb/99a4bb65-da86-2596-f9bb-dc4df3930b1c/199538547351.jpg/600x600bb.jpg
+- titulo: Saí para ver o mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/64/f3/ef64f324-a118-263e-7da9-69a778bd3dc2/mzaf_8171518279279050609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/9a/17/a39a17f0-3f4a-45eb-5d80-e01d2dc3001c/196873932682.jpg/600x600bb.jpg
+- titulo: Desmitificar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/1e/da/0d1eda50-d565-ea46-7a0a-2cc07f416d99/mzaf_5362962153202258817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Coisas Naturais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/0f/ff/5a0fff45-7216-95e1-8add-2280003563fe/mzaf_579274042491555193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Ouro de Tolo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ac/5f/5aac5f01-7c41-991b-21cc-1fb4a9513bad/mzaf_17801576597195845094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: Fala Quem É
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/12/27/8312271e-f181-fd0d-5b5a-7c1f5bd68f79/mzaf_14287902597710786642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/62/7a/97627af4-2a8f-8135-1e92-c03d1ec6b5ed/25UM1IM86118.rgb.jpg/600x600bb.jpg
+- titulo: Mágico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/ea/52/11ea5213-f63a-6188-1950-9f64e2e2ba7c/mzaf_13926874688375817913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg
+- titulo: real valor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/43/b0/2743b0ec-b595-771a-3a3e-5233c03c9a58/mzaf_9672253762329425527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/2c/8f/0e2c8f34-8c28-cf1d-0412-9d5877638210/23UM1IM62306.rgb.jpg/600x600bb.jpg
+- titulo: Se eu não lembrar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/06/a7/b306a71f-003c-187f-3dcf-d991c817c868/mzaf_4752304174075921851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/2e/21/3b2e21b4-57f7-f735-16b1-2a622626e3a0/8445162776523.jpg/600x600bb.jpg
+- titulo: Tudo Pra Amar Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/64/14/b4641495-4a4b-6c2f-e564-0165e06030f0/mzaf_11777164665427131076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/8c/3f/0c8c3f4c-3a95-d991-01d4-ed7590cbb1d7/196871051170.jpg/600x600bb.jpg
+- titulo: Voltei Pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/41/0c/6a410c06-ce03-f83c-002d-2c280812535c/mzaf_9174132728735822454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/7c/d3/c27cd353-d19f-8f59-8857-d1b66c1801a5/8445162534253.jpg/600x600bb.jpg
+- titulo: Anjo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/ca/49/2eca498d-545d-8974-0fa2-b83d1db04191/mzaf_12342872885410063534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/44/9d/d9449d4c-46ea-d73d-015c-6437f281bbaa/196872989106.jpg/600x600bb.jpg

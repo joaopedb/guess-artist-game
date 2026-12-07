@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Daniel
+revisado: true
+revisar: []
+estreia: 1998
+origem: SP
+formacao: solo
+genero: Sertanejo
+cor: '#946c70'
+parecidos: []
+fontes:
+  musicbrainz: c11be8ce-f5d4-4de6-9e42-6feb23ee34e2
+  deezer: 64998
+faixas:
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Adoro amar você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/ff/27/ceff27ba-aaf1-b817-59f8-d9732e8d24a3/mzaf_11356295755921206107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/db/a2/f9/dba2f9ea-347c-e250-1500-2237dd621304/dj.mgpopwew.jpg/600x600bb.jpg
+- titulo: Saudade De Minha Terra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/d5/5e/37d55ee3-d269-44eb-d820-1a03b7deb3d0/mzaf_14365818221849591679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/8f/90/bf8f90f4-ac2e-8b10-5965-487bf44ba81c/06UMGIM60304.rgb.jpg/600x600bb.jpg
+- titulo: Declaração de amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b0/50/25/b050256d-b5d6-1f20-95d2-65cb10bba554/mzaf_1100689350484746038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/93/f6/bf/93f6bf29-b6fd-ad23-3323-6aa850359acf/5059460006690.jpg/600x600bb.jpg
+- titulo: Do Outro Lado do Rádio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/df/cc/47dfcc9f-8f2d-b2e3-b297-e62b3be349ed/mzaf_10628544599819126642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/67/3e/66673e82-02eb-c79c-595a-ecf3558750b4/cover.jpg/600x600bb.jpg
+- titulo: Caminheiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/b5/49/3bb54987-6959-8428-1297-0176c41e4209/mzaf_15011843279614613382.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/c1/c9/50c1c968-1752-b80d-6d50-0bd25dbfcd4e/cover.jpg/600x600bb.jpg
+- titulo: Só Dá Você na Minha Vida/Adoro Amar Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/62/30/c4623016-9c25-9fda-7e66-ca85f81c97f0/mzaf_13273875001741895348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/67/3e/66673e82-02eb-c79c-595a-ecf3558750b4/cover.jpg/600x600bb.jpg
+- titulo: Poeira da Estrada/Dia de Visita/Fazenda São Francisco (Maior Proeza)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0d/ac/550dac6f-b1c1-5a08-0ee2-c97ca7ccfdb4/mzaf_366382530423184808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/67/3e/66673e82-02eb-c79c-595a-ecf3558750b4/cover.jpg/600x600bb.jpg
+- titulo: Raridade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c2/48/fe/c248fe49-7b3f-c9df-3a32-3533b6a68641/mzaf_7641710179692414354.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6a/eb/2f/6aeb2fbf-5b5a-36c6-5029-b3080ea93f66/0.jpg/600x600bb.jpg
+- titulo: Um homem apaixonado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/06/a9/7706a918-ecd9-dd63-5460-a3ec878994c3/mzaf_1184903469106195348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2f/fb/a6/mzi.fnyqpkud.jpg/600x600bb.jpg
+- titulo: Os amantes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/4b/89/af4b89ca-1eac-a17b-158d-d5fb6016989a/mzaf_2889702492082687332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2e/0b/39/2e0b393d-b765-8384-2011-19cb02f3e454/5059460030565.jpg/600x600bb.jpg
+- titulo: Te Amo Cada Vez Mais (Duas Vozes)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/1a/1a/af1a1a33-0a9d-cd59-1763-43a415c40231/mzaf_15050383502883249467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/67/5d/05675dfd-0761-ac49-363c-5466768ecbbc/cover.jpg/600x600bb.jpg
+- titulo: Romaria (Duas Vozes)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/e1/02/f4e102a1-5c7e-973d-5caa-900ed63dd809/mzaf_11674011195460650790.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/7d/55/e67d55e4-bc03-52d9-ab38-687dbfdd1f7e/cover.jpg/600x600bb.jpg
+- titulo: Tocando em frente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/49/c5/da49c508-600b-17ad-b708-48892b042d1e/mzaf_2330597633146871975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/13/30/0d1330c0-845d-9d9f-a71d-ce7c0849946a/cover.jpg/600x600bb.jpg
+- titulo: Poeira da estrada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/72/72/807272e1-3f7d-60c5-4c40-99cd7157e0a1/mzaf_963273274740163489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/42/ea/6342ea83-28b3-02be-7a1c-591006a1779e/190296811906.jpg/600x600bb.jpg
+- titulo: O menino da porteira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/0d/0c/2c0d0c22-a82a-87d6-0cbb-99b8914a1f02/mzaf_935395038777715521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/51/29/bc/mzi.rzmmvtmy.jpg/600x600bb.jpg
+- titulo: Mágoa de boiadeiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/08/8e/c2088e21-0997-2c50-2d2b-f212ef3bb7cb/mzaf_1905264318059773403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/be/5f/f0/be5ff004-9739-0ae8-db3e-97be21abb995/23UM1IM58923.rgb.jpg/600x600bb.jpg
+- titulo: Tantinho (Duas Vozes)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/d7/a5/4bd7a53c-16c1-4262-0af6-a55f2d1df088/mzaf_1568531132330458088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/f5/a0/13f5a07e-182b-6300-3926-49d125945fae/cover.jpg/600x600bb.jpg
+- titulo: Tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/83/1a/dc831a63-6165-60c1-e4d5-9ee323f5994b/mzaf_14041883759947716657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/57/73/6f577321-1367-d72c-2472-310bde236681/cover.jpg/600x600bb.jpg

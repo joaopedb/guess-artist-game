@@ -4,12 +4,28 @@ revisar: []
 estreia: 2011
 origem: US
 formacao: solo
+genero: Pop
 cor: '#383838'
 parecidos:
+- zara-larsson
+- katy-perry
+- selena-gomez
+- demi-lovato
 - taylor-swift
+- little-mix
+- justin-bieber
 - sabrina-carpenter
 - rihanna
+- fifth-harmony
+- miley-cyrus
+- jessie-j
+- bebe-rexha
+- meghan-trainor
+- camila-cabello
+- madison-beer
 - dua-lipa
+- britney-spears
+- shawn-mendes
 fontes:
   musicbrainz: f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387
   deezer: 1562681

@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Three Days Grace
+revisado: true
+revisar: []
+estreia: 2003
+origem: CA
+formacao: banda
+genero: Rock
+cor: '#6e6f65'
+parecidos:
+- breaking-benjamin
+- papa-roach
+- linkin-park
+- thirty-seconds-to-mars
+fontes:
+  musicbrainz: fabb37f8-eb2a-4cc1-a72a-b56935bbb72d
+  deezer: 2978
+faixas:
+- titulo: I Hate Everything About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/85/53/108553bc-a276-aa80-b8a5-44546303af9b/mzaf_8202633928597735440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/b9/93/bbb9937d-8afd-69e2-c8f7-d9a1f20c0497/828765347921.jpg/600x600bb.jpg
+- titulo: Animal I Have Become
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/12/03/0e1203f4-8d3e-553e-3220-9b0b6cf72659/mzaf_5412478006643618960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/27/e8/24/27e82486-af65-4634-1b8b-d5f5a21b1844/886445329049.jpg/600x600bb.jpg
+- titulo: Never Too Late
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/17/49/e5174926-9f08-e900-67ce-c6b4224a2418/mzaf_15141345332769724597.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/18/94/811894dc-917a-1e7b-09f6-308b3800da79/888880191748.jpg/600x600bb.jpg
+- titulo: Time of Dying
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/7b/c6/0f7bc6cf-6cdb-40e1-cbbe-13a2165934c5/mzaf_3160288758014091387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/18/94/811894dc-917a-1e7b-09f6-308b3800da79/888880191748.jpg/600x600bb.jpg
+- titulo: Pain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/35/8c/8b358c59-d6af-680b-250c-0572e80416ad/mzaf_6985642729832320045.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/27/e8/24/27e82486-af65-4634-1b8b-d5f5a21b1844/886445329049.jpg/600x600bb.jpg
+- titulo: Painkiller
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/6c/17/126c17ba-9cb6-523e-8bcf-0b73a1310640/mzaf_15634314698720274769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/75/5d/d2755d0a-aeb4-1f8e-900f-1b8027a1e488/886444692298.jpg/600x600bb.jpg
+- titulo: Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/c6/8d/1ac68dbc-2d05-6444-9349-3be5e7148eec/mzaf_15696149942201454561.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/b9/93/bbb9937d-8afd-69e2-c8f7-d9a1f20c0497/828765347921.jpg/600x600bb.jpg
+- titulo: Just Like You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/1f/a0/0f1fa07f-9173-a9bc-54b5-6578f53b56c2/mzaf_6611329714477819862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/b9/93/bbb9937d-8afd-69e2-c8f7-d9a1f20c0497/828765347921.jpg/600x600bb.jpg
+- titulo: I Am Machine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/53/42/8c53424e-5a06-cd7d-3d3d-47882e63fd52/mzaf_7959479040745052257.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/75/5d/d2755d0a-aeb4-1f8e-900f-1b8027a1e488/886444692298.jpg/600x600bb.jpg
+- titulo: Get Out Alive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/44/b9/0244b9dd-f525-e29f-8845-6964e68fdda2/mzaf_9523639184985957345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/42/a6/1942a628-3b1f-30f3-bf4a-eae7469de603/mzi.izwqiyya.jpg/600x600bb.jpg
+- titulo: Break
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/d2/eb/98d2ebed-3bf1-5ec4-c4c5-026899b34b4d/mzaf_10252789657037922799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/e2/38/bee2384c-1e96-4432-545b-537bd91a69a2/884977337617.jpg/600x600bb.jpg
+- titulo: Kill Me Fast
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/4e/60/1d4e602f-37a9-2959-a26c-e1f4540cef83/mzaf_12969984957023606500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/13/2d/a1132d37-2073-4a7b-f7bc-57b34b3b365c/196873036922.jpg/600x600bb.jpg
+- titulo: It's All Over
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/2f/7d/cb2f7d2e-11b1-0819-8f63-7ee3f1bc65d2/mzaf_17224820977855525231.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/42/a6/1942a628-3b1f-30f3-bf4a-eae7469de603/mzi.izwqiyya.jpg/600x600bb.jpg
+- titulo: Fallen Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/f4/22/36f42231-3da1-c7ea-a030-9d84ccd1af99/mzaf_13490392264258296642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/75/5d/d2755d0a-aeb4-1f8e-900f-1b8027a1e488/886444692298.jpg/600x600bb.jpg
+- titulo: World so Cold
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/79/86/d87986cd-cee7-6995-1a50-87ad5153795f/mzaf_142575186570962095.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/84/f1/cf/mzi.susmvvmk.jpg/600x600bb.jpg
+- titulo: Let It Die
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/56/2a/4c562a87-7489-e6bf-72da-8e13005a4b18/mzaf_15474573028665640963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/42/a6/1942a628-3b1f-30f3-bf4a-eae7469de603/mzi.izwqiyya.jpg/600x600bb.jpg
+- titulo: Somebody That I Used to Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/03/8b/73038b5c-3fef-ce03-f356-4544fc0b2d56/mzaf_4794575305407509600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/cf/64/67cf643c-6581-d284-4921-53e36537ef9c/886448579144.jpg/600x600bb.jpg

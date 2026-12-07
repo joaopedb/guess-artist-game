@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Slash
+revisado: true
+revisar: []
+estreia: 1993
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#5e3128'
+parecidos:
+- guns-n-roses
+- aerosmith
+- metallica
+- ac-dc
+- ozzy-osbourne
+- deep-purple
+- scorpions
+- motley-crue
+- van-halen
+fontes:
+  musicbrainz: 5e7a7026-dfc5-4aba-8496-95140716f3db
+  deezer: 10336
+faixas:
+- titulo: Anastasia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/a8/f9/80a8f9e7-d8a6-9cc8-5f3b-e6500077b368/mzaf_2158536172876253044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/14/72/75/14727594-ef7e-7add-257a-bd651a21cb99/5099946354655_01_img001.jpg/600x600bb.jpg
+- titulo: Starlight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/d6/d1/52d6d114-0771-f562-c7dd-dba326457979/mzaf_4190967712266922809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/35/7e/be357e95-b2fe-73c8-e86a-1893b4dc8e79/00670211021486.rgb.jpg/600x600bb.jpg
+- titulo: Ghost
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/38/24/463824a4-7674-dc45-46b6-34b73a9c75ef/mzaf_7475639606261447304.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5f/5e/f7/5f5ef7fd-0147-1376-dacf-f486c0b06f5a/00670211002331.rgb.jpg/600x600bb.jpg
+- titulo: By The Sword
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/55/8d/9c558da6-ae2e-65f9-1c5c-2ab4522c8daf/mzaf_12842049462722112209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1e/87/4c/1e874c0e-4bc7-8532-1838-136b677a19f0/19UMGIM58631.rgb.jpg/600x600bb.jpg
+- titulo: Gotten
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/7f/c9/a67fc98f-dd71-586a-748e-9da77a95bca7/mzaf_8194513686655599526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Bent to Fly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/d8/16/44d8161a-96c8-0eef-9c58-c3b87c494f75/mzaf_1860326621005283534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg
+- titulo: World on Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/31/19/2d311951-a7df-e201-f6c3-f590d58e8d4f/mzaf_5239113613162493347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1e/87/4c/1e874c0e-4bc7-8532-1838-136b677a19f0/19UMGIM58631.rgb.jpg/600x600bb.jpg
+- titulo: Flying Blind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/6b/b1/a76bb19b-14b4-22e2-88c8-73acae41f339/mzaf_14621558095718010402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/29/c9/3e29c925-f9fa-234d-01e9-f54817bf6164/8721555903586.png/600x600bb.jpg
+- titulo: Promise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/20/a7/bc20a768-3f80-e8c3-b21d-ad13efa23681/mzaf_3179582712379205782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Nothing To Say
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/e2/2c/c4e22ccf-f1df-70bf-0077-19c6a2c92640/mzaf_16160633302379600998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Wicked Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/fc/5c/2bfc5caa-6960-28d5-aa21-2428601524d8/mzaf_12559629560553696920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg
+- titulo: Beautiful Dangerous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/ee/c0/95eec0e9-2ba4-4ea1-51c9-218cf37c2642/mzaf_16913192024403359681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Doctor Alibi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/a0/05/d3a005c8-98ff-32ab-2ec0-e898857996c9/mzaf_11748179069610951563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Back From Cali
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/01/07/0f0107e5-ad1f-97a8-f78b-33c90d85aeaf/mzaf_7856833234435872290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/74/73/8e/74738eda-8135-513e-072f-4c2366a0f762/5099963143324_01_img001.jpg/600x600bb.jpg
+- titulo: Shadow Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/63/bc/7e63bca9-4351-fa6a-aac0-f7617cda6325/mzaf_10346261404576152734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg
+- titulo: 30 Years to Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/85/78/728578ea-2abd-fef1-f5dd-75ac32898e85/mzaf_5901775059125757838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg
+- titulo: Not For Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/07/3d/69073d6b-b681-f343-bfd1-dc5462e68966/mzaf_32821526515489470.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/14/72/75/14727594-ef7e-7add-257a-bd651a21cb99/5099946354655_01_img001.jpg/600x600bb.jpg
+- titulo: Battleground
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/b0/d4/21b0d4b9-4c97-ba02-8060-88d98f0c84dd/mzaf_8762121060886204632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg
+- titulo: Apocalyptic Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/e5/1a/b6e51acd-5de4-fe09-0a03-fddd23b75fca/mzaf_5855130623345979446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/14/72/75/14727594-ef7e-7add-257a-bd651a21cb99/5099946354655_01_img001.jpg/600x600bb.jpg
+- titulo: The Unholy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/d2/af/14d2afea-5dbb-fae7-e116-ed03bfba4731/mzaf_8035651615452156411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/79/93/9579931a-24f5-6165-9831-fd92d9ac9c65/dj.rrctiamx.jpg/600x600bb.jpg

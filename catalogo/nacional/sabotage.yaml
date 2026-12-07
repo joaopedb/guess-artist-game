@@ -1,0 +1,66 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Sabotage
+revisado: true
+revisar: []
+estreia: 2000
+origem: SP
+formacao: solo
+genero: Rap
+cor: '#423629'
+parecidos:
+- racionais-mc-s
+fontes:
+  musicbrainz: 9f2c381d-aee1-4c64-ab3f-48e330d1b8d5
+  deezer: 56463732
+faixas:
+- titulo: Mun Rá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/1e/2b/a11e2b77-69bd-196e-cdbe-c050cb8a74ad/mzaf_321599668233751573.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/78/ba/ca/78bacab9-1772-1fd8-bc9e-624529bcb9e9/616576623859_cover.jpg/600x600bb.jpg
+- titulo: Rap É Compromisso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/0d/dc/ce0ddc43-cd7a-5ad5-7912-20aa85811f0a/mzaf_14344246322217176982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/66/26/3b6626a2-7fb2-f1f9-a1e0-909c856a2d92/708208531929_cover.jpg/600x600bb.jpg
+- titulo: Um Bom Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/98/66/0f986613-98cb-b2fd-f98b-1b5deef88559/mzaf_18027647848524294682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: Canão Foi Tão Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/6c/01/3c/6c013c40-873a-af7f-2752-5a7a4f6b9621/mzaf_1197461947950643174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bc/ac/52/bcac5255-f53f-12a2-7612-94f454be2c62/195729571907_cover.jpg/600x600bb.jpg
+- titulo: Respeito É pra Quem Tem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/92/3e/b9923ed3-436a-ed30-bed0-d736110d414e/mzaf_17142659978449746600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: No Brooklin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/85/81/12858146-a048-7d50-fc73-69e304f791d4/mzaf_1955815539683325858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: Na Zona Sul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/43/fb/cf43fb6b-81c9-4b2c-91a8-cfc3f0db2b27/mzaf_15343599935835840076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: País da Fome
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/0c/69/520c69a4-b384-270d-4f0c-e1404dc65994/mzaf_1434551968169398024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/66/26/3b6626a2-7fb2-f1f9-a1e0-909c856a2d92/708208531929_cover.jpg/600x600bb.jpg
+- titulo: Cantando pro Santo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a4/67/30a4672b-61dd-6903-61f5-1a9928c24bae/mzaf_17694881090945624351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: País de Fome
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/7d/5b/1e7d5bce-5306-f503-4146-c5414ddbffb1/mzaf_15449112208877614836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: A Cultura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/ae/dc/a6aedc6d-ae74-a3c3-8c0b-2a8d462df423/mzaf_12244581821337713793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: Love Song (A Maior Dor de um Homem)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/56/9d/2c/569d2cf6-a249-302a-902f-a8f826dbbb88/mzaf_1229708156419310505.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/42/44/fe/4244febd-17a5-5921-97e8-3b656276753d/759108520186_cover.jpg/600x600bb.jpg
+- titulo: Monstro Invisível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/c3/d6/37c3d67c-d4b9-9fd2-bb93-33e0e2561250/mzaf_17943438761644254403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f3/e5/e6/f3e5e6f8-a3c1-69cb-663d-39531f484c9c/195039886593_cover.jpg/600x600bb.jpg
+- titulo: Respeito É Lei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/dd/29/a6dd2941-0f7c-a132-5226-2a2d1bc4a1ad/mzaf_15417843094363906297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/f6/d5/f1f6d5c9-1194-85aa-dfd4-b1727b7b83d1/7891430885373.jpg/600x600bb.jpg
+- titulo: Incentivando o Som
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/db/82/6fdb82f3-1b9e-7b07-d724-121193992899/mzaf_17842822945273845523.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg
+- titulo: O Invasor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/67/13/9d6713dc-220e-509a-9fa6-e1c932853110/mzaf_11784894097552173415.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/59/4a/86/594a8652-8a6d-d5b5-8d63-ccd36f8e6516/195039860364_cover.jpg/600x600bb.jpg
+- titulo: Introdução
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e2/d2/57e2d28d-fd05-d4dd-bce5-c75088e86204/mzaf_741039139969692303.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/ea/09/bbea09b3-1cae-5bd6-39c1-13046493ceca/702730616994_cover.jpg/600x600bb.jpg

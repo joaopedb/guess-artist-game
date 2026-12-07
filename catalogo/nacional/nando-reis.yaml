@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nando Reis
+revisado: true
+revisar: []
+estreia: 1994
+origem: SP
+formacao: solo
+genero: Rock
+cor: '#d98730'
+parecidos:
+- lulu-santos
+- frejat
+- cassia-eller
+- pato-fu
+- titas
+- os-paralamas-do-sucesso
+- barao-vermelho
+- skank
+- biquini-cavadao
+- kid-abelha
+- jota-quest
+- teatro-magico
+- cazuza
+fontes:
+  musicbrainz: cda86e8a-a26a-4b3a-959c-bc9f8a88a1c1
+  deezer: 65623
+faixas:
+- titulo: Pra Você Guardei O Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/0a/b1/8d0ab149-74f3-a854-e7f5-041572468630/mzaf_16085765901851305077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/9d/d3/9f9dd3e3-3b17-0749-de20-c9d3ecbf3258/09UMGIM11178.rgb.jpg/600x600bb.jpg
+- titulo: All Star
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/1a/ab/681aabab-8ff2-529f-a657-57f31c142eff/mzaf_6558703657052139517.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/59/fa/15/59fa15d1-760b-ac6f-82fe-fcfa4d7f446e/mzm.xtguxtqs.jpg/600x600bb.jpg
+- titulo: N
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/76/fe/7376fecb-17ff-543c-6f2d-15c06c956804/mzaf_9120754175310452318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/92/61/da9261fb-17b1-a888-7cad-e90473f4c367/06UMGIM39002.rgb.jpg/600x600bb.jpg
+- titulo: Onde Você Mora?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/f0/87/f0f08732-70c3-b5bf-8ea9-aedc6ea22be0/mzaf_4020406806623505331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/50/1b/66/501b6603-8fb9-ee54-0c72-23aa5db00ff1/0.jpg/600x600bb.jpg
+- titulo: De Tanto Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/a7/b8/27a7b855-2a6d-863a-8040-70b83b7d437d/mzaf_5947656110895953078.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/9e/c3/779ec333-bf95-1990-6e47-38e561e915b4/0.jpg/600x600bb.jpg
+- titulo: De Janeiro a Janeiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/3a/5f/da3a5f55-1c97-d053-60bd-e817b4bcf7f7/mzaf_2692385605609800935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/50/81/6f/50816ff8-05f9-9f9c-78d4-06d2e2fba1b2/dj.zswtoddm.jpg/600x600bb.jpg
+- titulo: Sim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/ce/e2/13cee246-e9d0-aee2-6fba-05f59274db45/mzaf_17372194490555415963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/8d/72/b98d7206-3063-a838-ee9c-7e0133eab8ab/0.jpg/600x600bb.jpg
+- titulo: Espatódea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/fb/85/c9fb8595-9ab1-047d-3b04-179d7fa6ac19/mzaf_13666840750871961286.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/92/61/da9261fb-17b1-a888-7cad-e90473f4c367/06UMGIM39002.rgb.jpg/600x600bb.jpg
+- titulo: O segundo sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5f/bc/46/5fbc46ef-7037-49fb-40a7-9ad3c5fd9fde/mzaf_13807901337694143806.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d13/h15/s06.taiplric.jpg/600x600bb.jpg
+- titulo: Sei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/82/bb/c5/82bbc530-19d5-4996-e01f-d2cec2262e76/mzaf_1248407190875588671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/07/53/e7/0753e792-1c96-42c2-f893-3a5c69d477e1/0.jpg/600x600bb.jpg
+- titulo: Como Vai Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/1c/f4/3f1cf491-a14e-65d9-ea26-45a557b762dd/mzaf_12540870477831656374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/65/df/a4/65dfa4e2-55d1-3d24-f291-68ee86fd8ec3/0.jpg/600x600bb.jpg
+- titulo: Luz Dos Olhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/17/f1/7117f111-1b4e-2b23-2c90-87301f44f665/mzaf_13198443947542373314.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ee/6c/51/ee6c5168-0dd5-d87e-a3c8-1374097df0a5/00602557585056.rgb.jpg/600x600bb.jpg
+- titulo: Só Posso Dizer (São Paulo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/f2/97/49f297aa-493a-aea6-f30c-6d428267eb0c/mzaf_16380452464473367232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/79/80/ca/7980ca60-45f6-f87d-9930-4bd430737f29/0.jpg/600x600bb.jpg
+- titulo: Sou Dela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/61/58/d26158fb-e63a-5303-1b2a-87c7ced6d4db/mzaf_3139574958474247220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/92/61/da9261fb-17b1-a888-7cad-e90473f4c367/06UMGIM39002.rgb.jpg/600x600bb.jpg
+- titulo: Relicário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/9d/ac/bc9dac56-431f-aeda-5f09-b533dc7644af/mzaf_17619716901652669784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/0c/7c/ec/0c7cec42-db21-b386-4df8-ac7541db64da/V4HttpAssetRepositoryClient-ticket.ioiwcnvn.jpg-6766795303294222759.jpg/600x600bb.jpg
+- titulo: Amada Amante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/0e/22/2b0e2266-3ded-3745-b280-89aa7373eb50/mzaf_4055739671779057805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/9e/c3/779ec333-bf95-1990-6e47-38e561e915b4/0.jpg/600x600bb.jpg
+- titulo: Cegos do castelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/b2/1f/d2b21fda-beee-1477-30b8-1f2bb0e0964c/mzaf_15193484657806856275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m07/d13/h15/s06.taiplric.jpg/600x600bb.jpg

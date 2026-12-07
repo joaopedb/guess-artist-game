@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lexa
+revisado: true
+revisar: []
+estreia: 2013
+origem: RJ
+formacao: solo
+genero: Funk
+cor: '#667e9e'
+parecidos:
+- luisa-sonza
+- gloria-groove
+- pocah
+- pedro-sampaio
+- dennis
+- rebecca
+- melody
+- valesca-popozuda
+- pabllo-vittar
+fontes:
+  musicbrainz: 336f59a3-a060-4dfd-ae55-79fdcb8a7367
+  deezer: 7351232
+faixas:
+- titulo: Brincadeira Gostosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a0/68/cfa06811-9cb2-2687-d8f0-0cdf7dcbc0b0/mzaf_15379081643500237302.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/75/bb/0a75bb39-aba4-574d-e1e4-51defb49f0e3/25UM1IM97602.rgb.jpg/600x600bb.jpg
+- titulo: Sapequinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/53/28/705328c5-85c5-320f-7532-7f32b3ede5b8/mzaf_13282816633350348998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/bd/0c/77bd0c9f-bce9-6783-a224-9873174a2c3c/7891430346775.jpg/600x600bb.jpg
+- titulo: Provocar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/26/11/c62611f9-33d5-8f7b-fe4a-9354777960a1/mzaf_3259968407214763014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/f8/37/8df837f0-28ad-e538-9043-e27c5bf362a1/7891430332471.jpg/600x600bb.jpg
+- titulo: Aquecimento da Lexa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cf/2f/08/cf2f08f4-b793-a610-e86d-702f4bc7c2d3/mzaf_17135178773792383356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/d1/6b/43d16b73-1c64-d01e-deee-bc8bcef00983/7891430452674.jpg/600x600bb.jpg
+- titulo: Amiga Com Amiga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/27/15/d227159a-5e8f-ea7b-a436-ce54c6ffba5a/mzaf_2969638035322122043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/f8/c6/80f8c6b6-acda-2590-4b15-f6a19c6a3d12/196874000649.jpg/600x600bb.jpg
+- titulo: Upgrade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/ec/60/42ec60aa-4711-65c0-65ad-12e5e4786173/mzaf_8315335248213266725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/92/15/5a92151e-8fd4-6f77-f2cd-0c527aba8729/196872703399.jpg/600x600bb.jpg
+- titulo: É Arte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/e1/b2/f0e1b25b-09b2-24b1-19be-7ad801be9779/mzaf_2552082551394280944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/3a/82/7b3a827c-afed-5f02-adf2-bdd0282102a5/196873478180.jpg/600x600bb.jpg
+- titulo: Quebrar Seu Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/66/e0/6366e057-2ce7-f54b-227f-fbde34b7c502/mzaf_14308809303175702608.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/a6/0a/caa60ab2-d1eb-c41c-7c6d-6013e10de949/195497204472.jpg/600x600bb.jpg
+- titulo: Tapa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/52/90/4b52903a-6b29-7a4d-31f4-c08767f8d04c/mzaf_6217906043148028996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/9f/e1/4d9fe1c1-cede-75c8-2926-187ef980a1f7/7891430843274.jpg/600x600bb.jpg
+- titulo: Bate Palma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/37/bb/db37bbf1-cd61-fa52-7326-57dcd14a044e/mzaf_5564003899187613077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f9/e1/36/f9e1361f-1726-f416-66ed-7711e10de7a5/194491767662.jpg/600x600bb.jpg
+- titulo: Posso Ser
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/1a/f7/a71af751-c886-5275-cfcb-011f226f4015/mzaf_5148701084877938299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/a2/6b/16/a26b164f-3bda-73a1-a233-8b5b403f3307/0.jpg/600x600bb.jpg
+- titulo: Amor Bandido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/5d/e6/0b5de64b-ab90-3a74-072c-250fd87fa227/mzaf_8437863767022836092.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/16/20/38/162038f2-0cd6-915b-9402-ed5a2deadb15/7891430365677.jpg/600x600bb.jpg
+- titulo: Pior Que Sinto Falta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/80/d8/eb80d86e-a1d9-ef76-9f75-09da9db0f3d4/mzaf_11547616064961885837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/f6/af/78/f6af7826-506c-e50a-2b3b-e77a98452bfb/7891430387822.jpg/600x600bb.jpg
+- titulo: Rabisca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bc/24/89/bc24891f-22ab-2670-905d-fb17c28fe13f/mzaf_17951755131621936550.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/af/b0/94/afb0947c-aec5-f5e6-9c73-454ba1a28119/7891430827977.jpg/600x600bb.jpg
+- titulo: Cavalgada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/88/46/57884616-cf1a-35a5-f39b-6c1235050e19/mzaf_12878170322788417292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7e/c8/03/7ec8034f-5900-24d8-719f-104033d9456a/7891430701178.jpg/600x600bb.jpg
+- titulo: Necessito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/de/12/eede1249-2924-e0a2-3715-7d0468b3fae4/mzaf_17780504048146193644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/fe/bb/2ffebba9-0a65-c6ba-1d64-3ec51e3b2b22/7891430892272.jpg/600x600bb.jpg

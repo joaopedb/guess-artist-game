@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Snow Patrol
+revisado: true
+revisar: []
+estreia: 1998
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#3f3939'
+parecidos:
+- keane
+- coldplay
+- the-killers
+- train
+- the-fray
+- alanis-morissette
+fontes:
+  musicbrainz: a66999a7-ae5c-460e-ba94-1a01143ae847
+  deezer: 1642
+faixas:
+- titulo: Chasing Cars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/68/b8/4468b8d7-2c00-dbd7-b23d-da9b549181d6/mzaf_8587988611471810350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Open Your Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/17/85/28178597-4980-9b11-7c6f-96f8e972034d/mzaf_17209310060846074732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/d3/5c/58d35c0b-7e43-51fa-43c0-42ad17e538f3/mzaf_4248733528733290721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/16/36/a8/1636a8a3-0ca0-b8d8-cdaf-1d25d07fbb8b/06UMGIM25441.rgb.jpg/600x600bb.jpg
+- titulo: Called Out In The Dark (Reworked)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/39/e8/5c39e809-4ea9-79fb-d128-5bcb6cfef46d/mzaf_18016721911588751702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9c/75/96/9c759663-7e22-0483-279a-dbcd0e88b9ca/19UMGIM79528.rgb.jpg/600x600bb.jpg
+- titulo: You Could Be Happy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/36/d3/6036d383-853c-86f5-4b49-be018fa61655/mzaf_1102018893799359029.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Just Say Yes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/75/53/257553ed-9618-04dc-3c16-945444aa499f/mzaf_9113850458687265856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/56/be/69/56be69d6-c144-5753-c611-dacc62e79409/00602527255477.rgb.jpg/600x600bb.jpg
+- titulo: These Alarms
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/a4/8a/63a48a76-6623-4446-1529-927d0cb05432/mzaf_3365435072013702547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/2f/4a/582f4a16-048d-5cc2-e722-8ed21d8f6cc1/4099964270594.jpg/600x600bb.jpg
+- titulo: You're All I Have
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/c2/7a/43c27a51-ba23-7009-8c03-966fec9837e6/mzaf_8392715280477499446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Signal Fire (From "Spiderman 3")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/5b/63/615b6322-7208-5607-2893-a9230e5cdc1f/mzaf_18296173177798061939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/b3/f8/d2b3f803-61b3-72f1-251d-c38aaededb5e/26UMGIM20628.rgb.jpg/600x600bb.jpg
+- titulo: Set The Fire To The Third Bar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/7d/d8/5b7dd804-021d-791a-b340-29e2a6fa055f/mzaf_6894477816556884886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Make This Go On Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/a3/75/c9a37591-3ad2-0683-440b-1b8e46956cd7/mzaf_14900826199747283178.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Chocolate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/82/55/32825500-22c2-22aa-254e-9a207932bb0a/mzaf_691201931595198747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/4f/62/d34f629f-25c0-6967-62e4-a443f7ae644f/23UMGIM17582.rgb.jpg/600x600bb.jpg
+- titulo: Don't Give In
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/74/43/b0/7443b062-1ac9-41f6-19dc-b895a24f059d/mzaf_12605768754458592369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/31/d1/ac/31d1ac43-ab76-bc79-765d-57c28067ed9b/00602567647232.rgb.jpg/600x600bb.jpg
+- titulo: All
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/63/57/8e6357c5-e875-1553-c522-a87eda80b3f3/mzaf_4401725226859695589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/eb/1e/4beb1ed3-cae1-bb2e-9c73-c4924bb62a77/24UMGIM48829.rgb.jpg/600x600bb.jpg
+- titulo: Take Back The City
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/94/b0/3b94b064-edf9-ad5e-4796-d4fa796c1f7f/mzaf_980039935764776328.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/40/48/af/4048afd8-3846-3a46-284a-adc1edcc7029/00602517880016.rgb.jpg/600x600bb.jpg
+- titulo: Shut Your Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/7f/71/cd7f7198-87ca-c739-e3f4-c723914371de/mzaf_10841610412057894643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3b/48/42/3b484287-4676-d8d4-cd40-77dae527806f/18UMGIM83548.rgb.jpg/600x600bb.jpg
+- titulo: Somewhere A Clock Is Ticking
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/fe/f5/bbfef562-8784-e1c4-45d3-ea10ef460f31/mzaf_9917272590304133152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/4f/62/d34f629f-25c0-6967-62e4-a443f7ae644f/23UMGIM17582.rgb.jpg/600x600bb.jpg
+- titulo: Crack The Shutters
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/7c/7b/8c7c7b84-dbde-a949-4e3b-d1dc057b2631/mzaf_7975949797635129931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9c/75/96/9c759663-7e22-0483-279a-dbcd0e88b9ca/19UMGIM79528.rgb.jpg/600x600bb.jpg
+- titulo: How To Be Dead
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/75/e4/b675e4b0-791d-1227-6e78-5c194c4f1325/mzaf_9968789763763558279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/4f/62/d34f629f-25c0-6967-62e4-a443f7ae644f/23UMGIM17582.rgb.jpg/600x600bb.jpg

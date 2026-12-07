@@ -1,0 +1,44 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Humberto & Ronaldo
+revisado: true
+revisar: []
+estreia: 2013
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#60222b'
+parecidos:
+- joao-bosco-vinicius
+- israel-rodolffo
+- diego-arnaldo
+- cleber-cauan
+- george-henrique-rodrigo
+- fernando-sorocaba
+- clayton-romario
+- hugo-guilherme
+- diego-victor-hugo
+- guilherme-benuto
+- gusttavo-lima
+- bruninho-davi
+- jefferson-moraes
+- marcos-belutti
+- ze-neto-cristiano
+fontes:
+  musicbrainz: 0fb759af-6059-489f-99d9-c4d99b319713
+  deezer: 1702209
+faixas:
+- titulo: Mtg Quero Te Encontrar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/fb/4a/c8fb4a50-e8b6-b66e-61f5-53dfd825d14f/mzaf_13335231278397304723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/d2/07/72d20732-3536-0b2a-a43a-86a401204bb1/198342611807_cover.jpg/600x600bb.jpg
+- titulo: Apaixonado Nela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/50/03/1c5003de-ca34-5ad9-a21f-b760349d2d22/mzaf_16985966000371024043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/55/16/14551606-4bcd-17d0-50de-ebe02ca74333/198937814989_cover.jpg/600x600bb.jpg
+- titulo: Não Fala Não pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/f0/fc/35f0fc4c-2c62-e584-fe44-5239e4580464/mzaf_624289642595671194.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/c5/1c/a8c51c5d-5c71-0212-f322-ce39eb7c2b48/0.jpg/600x600bb.jpg
+- titulo: Emocionou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c6/12/53/c612532a-58cd-d8f0-7c40-c6cd505e8013/mzaf_11688675425235245709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ad/ad/9a/adad9a96-b128-8795-abe1-2b13138b8e42/0.jpg/600x600bb.jpg
+- titulo: Pretinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0f/b6/850fb613-bcbf-e0a3-2474-be0ab37f6cd0/mzaf_16865500907240663667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/50/b1/be50b135-bc1b-73a4-3d3c-70ec02ee82a3/0.jpg/600x600bb.jpg

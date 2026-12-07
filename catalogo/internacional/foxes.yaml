@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Foxes
+revisado: true
+revisar: []
+estreia: 2010
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#4a1c24'
+parecidos:
+- anne-marie
+- olly-murs
+- rita-ora
+- paloma-faith
+- nick-jonas
+fontes:
+  musicbrainz: 19fccfa3-84ad-42b2-b52d-d5d9a5a6046e
+  deezer: 411803
+faixas:
+- titulo: Cruel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/a8/1c/18a81c2e-9451-853c-5e5b-1d641c5667ed/mzaf_10537203984904885248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/37/5b/84375bde-20e2-aeca-757a-9f3085b0619a/dj.kcqfqgre.jpg/600x600bb.jpg
+- titulo: Sister Ray
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/39/03/633903c1-f7cf-44e7-94e0-69de7aed34e2/mzaf_14378348876189690576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c6/0e/dd/c60eddc2-6bd5-4084-b70a-0396f4824b6b/5400863062286_cover.jpg/600x600bb.jpg
+- titulo: Body Talk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/93/96/f99396d9-0c19-9ea1-cb9f-46be587cc1b9/mzaf_7252916048985041338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/37/5b/84375bde-20e2-aeca-757a-9f3085b0619a/dj.kcqfqgre.jpg/600x600bb.jpg
+- titulo: Devil Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/66/04/0d660408-3867-0487-e159-31f8f4ca0013/mzaf_2620604426359292042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/37/5b/84375bde-20e2-aeca-757a-9f3085b0619a/dj.kcqfqgre.jpg/600x600bb.jpg
+- titulo: Better Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/33/39/57333941-5ec6-180a-bc4d-78eb36582328/mzaf_4279013474155963452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/41/a7/41/41a7410b-46cc-4520-8daf-13233087d642/886445416909.jpg/600x600bb.jpg
+- titulo: Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2a/51/41/2a514115-2369-f20a-cd25-c7b87d2a8271/mzaf_11139106289032820456.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/0f/df/3d0fdf44-9733-7f8f-def5-846be65c5830/0540086303584_cover.jpg/600x600bb.jpg
+- titulo: Sky Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a4/07/9d/a4079dbb-34fa-2dfe-8430-e8f6d00e113b/mzaf_11740551738475929323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/20/35/622035e5-5a04-09b7-9092-23770efc8003/5400863073138_cover.jpg/600x600bb.jpg
+- titulo: Shaking Heads
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/b6/3a/12b63abb-3103-a042-eb0c-9e250a7a7092/mzaf_10739569304380324821.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ac/a7/e9/aca7e90a-9820-6b80-5f1d-7d2aa49aec69/dj.qilxpftu.jpg/600x600bb.jpg
+- titulo: Gentleman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/ef/e9/1aefe913-7a76-5942-49c2-5586f65e2348/mzaf_9506348072586047743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/23/0c/91/230c9117-5988-4085-78f3-9c7792a45f89/5400863062255_cover.jpg/600x600bb.jpg
+- titulo: Growing on Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/6f/0f/236f0f45-37a1-5698-eb74-4189832d1c33/mzaf_11154363258371389804.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/23/0c/91/230c9117-5988-4085-78f3-9c7792a45f89/5400863062255_cover.jpg/600x600bb.jpg
+- titulo: Echo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/c0/55/85c05503-dd47-9f4a-f661-4d34758cf140/mzaf_10553796237384747101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ac/a7/e9/aca7e90a-9820-6b80-5f1d-7d2aa49aec69/dj.qilxpftu.jpg/600x600bb.jpg
+- titulo: Amazing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/e7/57/13e75776-3402-f9f3-2a6e-5ceb33f0a8c8/mzaf_9569392274786380619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/37/5b/84375bde-20e2-aeca-757a-9f3085b0619a/dj.kcqfqgre.jpg/600x600bb.jpg
+- titulo: Too Much Colour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/e0/67/76e0672c-517e-d6e8-6684-f5a965b60abd/mzaf_8993582635117625065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/23/0c/91/230c9117-5988-4085-78f3-9c7792a45f89/5400863062255_cover.jpg/600x600bb.jpg
+- titulo: White Coats
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/c2/bc/7ac2bcea-edeb-bc22-63f8-f947d2c1f3c4/mzaf_17083538526461528009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ac/a7/e9/aca7e90a-9820-6b80-5f1d-7d2aa49aec69/dj.qilxpftu.jpg/600x600bb.jpg
+- titulo: Night Glo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/fc/5d/0ffc5d56-a1c1-dedc-a04e-500d78b82754/mzaf_8082543665032207825.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ac/a7/e9/aca7e90a-9820-6b80-5f1d-7d2aa49aec69/dj.qilxpftu.jpg/600x600bb.jpg
+- titulo: If You Leave Me Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/68/fc/1668fc32-e1bb-0eb1-0d29-9b4b57381f84/mzaf_2069965794215540031.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/37/5b/84375bde-20e2-aeca-757a-9f3085b0619a/dj.kcqfqgre.jpg/600x600bb.jpg
+- titulo: Holding Onto Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/38/34/ee3834b5-9ab1-a273-e911-d5561d16c834/mzaf_7219504801901277618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/34/2f/f0/342ff07e-5c51-6e5d-53d6-f7d4ec4b6d9f/886444511605.jpg/600x600bb.jpg
+- titulo: Let Go for Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/df/b2/d5dfb2be-4dc1-2c01-3c72-6bee53975aca/mzaf_6122404237141509942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/da/bb/5b/dabb5b43-43f8-21ce-b427-35be79726dcf/dj.bbomcled.jpg/600x600bb.jpg
+- titulo: The Kick
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/ae/fd/a6aefd89-4030-c57f-26ce-cae8222f9bf4/mzaf_16007588411583235947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/23/0c/91/230c9117-5988-4085-78f3-9c7792a45f89/5400863062255_cover.jpg/600x600bb.jpg
+- titulo: Talking to Ghosts
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/74/4b/c2744b18-c101-56a5-e5b4-044b59a40d04/mzaf_6599744867436335670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/ac/a7/e9/aca7e90a-9820-6b80-5f1d-7d2aa49aec69/dj.qilxpftu.jpg/600x600bb.jpg

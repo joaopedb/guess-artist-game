@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Rolling Stones
+revisado: true
+revisar: []
+estreia: 1964
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#f42736'
+parecidos:
+- the-who
+- the-doors
+- eric-clapton
+- jimi-hendrix
+- bob-dylan
+- david-bowie
+- neil-young
+- dire-straits
+- creedence-clearwater-revival
+- pink-floyd
+- joe-cocker
+- fleetwood-mac
+fontes:
+  musicbrainz: b071f9fa-14b0-4217-8e97-eb41da73f598
+  deezer: 11
+faixas:
+- titulo: Start Me Up (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/5f/97/fe5f9751-21e6-662e-601c-cbdcb9733d52/mzaf_14530716341270119799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/ce/84/f6ce84ab-f31b-51c6-125f-269a2fdd2639/21UMGIM70501.rgb.jpg/600x600bb.jpg
+- titulo: (I Can't Get No) Satisfaction (Mono)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/aa/c4/3daac43c-6266-572f-9e1b-dd480a3829f1/mzaf_12071433016458168720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/27/9a/23/279a230f-9e52-e516-1ff0-828fe251979a/13ABKIM00065.rgb.jpg/600x600bb.jpg
+- titulo: Paint It, Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/f5/ec/daf5ece2-6853-c6a4-d481-389001453f75/mzaf_3869995397273029315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/89/04/cd890449-e58f-7257-2c60-9c8c31f24ce3/13ABKIM00063.rgb.jpg/600x600bb.jpg
+- titulo: Sympathy For The Devil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/59/c8/0059c8b8-b027-cb7d-1ea9-9122f070b95d/mzaf_17016696902089150159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/20/9b/1b209b39-3970-fbae-ea99-cdc1df44997d/13ABKIM00044.rgb.jpg/600x600bb.jpg
+- titulo: Anybody Seen My Baby? (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/11/45/e311453d-e15f-97fb-b3e0-3b1620df8f66/mzaf_13074631412134883160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3f/bc/fe3fbc66-0f8f-c988-1310-ffdc72aa94f3/23UMGIM65461.rgb.jpg/600x600bb.jpg
+- titulo: Miss You (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/45/fd/5545fd75-b870-f748-4d6f-4d817464ff01/mzaf_6306526521300092411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d9/6d/64/d96d6477-52a7-2f7e-dcb3-64ca658e9da5/08UMGIM15738.rgb.jpg/600x600bb.jpg
+- titulo: Gimme Shelter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/53/1a/df531ac5-2aa6-ba5c-842a-4fccbe1aa250/mzaf_11977102568325806534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/64/67/696467fe-9ed1-b65e-1016-a10d07e6464d/20UMGIM14087.rgb.jpg/600x600bb.jpg
+- titulo: Beast Of Burden (Remastered 1994)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/48/b9/f748b99b-526e-8b7a-6de5-1d271768ff3f/mzaf_8893963038833005923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5d/40/14/5d40147c-85c2-b7df-6bde-d77a563c955e/00602517843028.rgb.jpg/600x600bb.jpg
+- titulo: Wild Horses (2009 Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/8c/3b/c58c3bb8-f81e-5ebe-699a-d4041fd72294/mzaf_8720392396525416648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/d6/16/27d616d1-8489-c8a3-be35-561a8e5cd3c8/15UMGIM15404.rgb.jpg/600x600bb.jpg
+- titulo: In The Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/e8/39/d1e839da-9ece-7752-4f3c-53fb7aa78419/mzaf_12897325274501086665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/cd/86/1ccd867e-7def-1fbe-e4d0-90b1cad7936f/26UM1IM29303.rgb.jpg/600x600bb.jpg
+- titulo: Mr Charm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/66/98/61669824-3bad-44e6-c945-bc7acd3232f7/mzaf_8769406904017203766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/d5/b1/5ad5b194-b6e3-369f-1de6-f2e962582ad4/26UMGIM36901.rgb.jpg/600x600bb.jpg
+- titulo: Jumpin' Jack Flash (Mono Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/9e/2f/959e2fc3-0275-74e3-6080-cbe71a230477/mzaf_5456727880465414142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/85/8b/ed/858beda4-d2f9-7afa-731a-b49d3802ad5b/16ABKIM00068.rgb.jpg/600x600bb.jpg
+- titulo: You Can't Always Get What You Want
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/11/54/43115496-b126-b6fb-1fb6-6c833b5f1a7c/mzaf_15844463664300841496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/64/67/696467fe-9ed1-b65e-1016-a10d07e6464d/20UMGIM14087.rgb.jpg/600x600bb.jpg
+- titulo: Love Is Strong (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/ed/f6/f2edf662-7276-ff13-6b78-2613285eecfa/mzaf_18171353724980369676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/3f/bc/fe3fbc66-0f8f-c988-1310-ffdc72aa94f3/23UMGIM65461.rgb.jpg/600x600bb.jpg
+- titulo: Angry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/25/b1/a425b11c-c158-af23-ebd6-64dfbeb54a8e/mzaf_7672151669943504923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/af/55/b7/af55b7c8-e6d2-d806-8186-a6207bef2638/23UMGIM99574.rgb.jpg/600x600bb.jpg
+- titulo: Can't You Hear Me Knocking (2009 Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/0f/db/bb0fdbab-9384-078a-9d56-19d5b54c11a0/mzaf_15216658142526754317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/d6/16/27d616d1-8489-c8a3-be35-561a8e5cd3c8/15UMGIM15404.rgb.jpg/600x600bb.jpg
+- titulo: She's So Cold (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/92/d8/e792d8af-085a-8c8f-1f88-0fd59d496f3d/mzaf_2468265757249334179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6c/12/aa/6c12aab8-9306-691a-8eee-2e762ae3e445/08UMGIM17006.rgb.jpg/600x600bb.jpg
+- titulo: Waiting On A Friend (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/87/50/92875025-ae70-757f-a2c7-3873b4d8770a/mzaf_14121614565493917795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f6/ce/84/f6ce84ab-f31b-51c6-125f-269a2fdd2639/21UMGIM70501.rgb.jpg/600x600bb.jpg

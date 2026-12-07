@@ -1,0 +1,64 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Troye Sivan
+revisado: true
+revisar: []
+estreia: 2007
+origem: ZA
+formacao: solo
+genero: Pop
+cor: '#501a0b'
+parecidos:
+- tove-lo
+- charli-xcx
+- sabrina-carpenter
+- madison-beer
+- zara-larsson
+fontes:
+  musicbrainz: e5712ceb-c37a-4c49-a11c-ccf4e21852d4
+  deezer: 4746199
+faixas:
+- titulo: Rush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/34/10/1f34103b-0275-2f29-0344-ead41b222dfa/mzaf_2942719688939555927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/00/60/20006070-f7d5-a5ec-b82f-6125fb757e40/dj.fqqflvso.jpg/600x600bb.jpg
+- titulo: One Of Your Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/b0/c2/4eb0c25c-a18d-60c8-5563-bc6b4e535f5a/mzaf_2249308717107476604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/11/1c/90111cf2-1f6f-6f3d-0fec-010b76845a4e/dj.osmqzygp.jpg/600x600bb.jpg
+- titulo: Party
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/22/9c/ec229c1c-5d9c-65e0-b50e-224789e0e9eb/mzaf_11271506471427986934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/f8/64/ddf86493-0797-459b-e6f1-a680096e026e/26UM1IM00508.rgb.jpg/600x600bb.jpg
+- titulo: Angel Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/31/8f/45318f30-4499-40a5-8684-2c03df507d8f/mzaf_14765131927021054198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/8b/a2/9d8ba26b-b1ae-0ea9-f911-b5e5a622a6db/21UMGIM85807.rgb.jpg/600x600bb.jpg
+- titulo: i'm so tired...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/5a/82/205a82b7-d1e9-d1fd-832f-d0d97cded72b/mzaf_11772534052546250029.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/ed/ba/f1edba90-e315-c320-2ca1-530a7c74b941/5056167111702_1.jpg/600x600bb.jpg
+- titulo: Got Me Started
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/57/d6/2857d6d2-c6d5-422f-cb5d-3be9a1a97218/mzaf_14962134582714888219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/00/60/20006070-f7d5-a5ec-b82f-6125fb757e40/dj.fqqflvso.jpg/600x600bb.jpg
+- titulo: The Good Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/29/28/e8292806-7d3d-b564-68e2-221656cbcfaa/mzaf_3474213538259796151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/79/69/da79693c-67d7-0f85-aa93-8d042abbab5b/18UMGIM30626.rgb.jpg/600x600bb.jpg
+- titulo: There for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/a2/60/1ea260da-6834-0654-cca1-878eff67aec7/mzaf_3549253168170803487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9f/1f/ea/9f1fea1f-792e-1265-cfda-dc2a6c1e90b7/886446532165.jpg/600x600bb.jpg
+- titulo: '1999'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/97/da/1c97dab3-818a-177f-2885-7f82e7acca1d/mzaf_6680443070444896869.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/2e/17/b92e178e-96d8-ae48-5083-0c86267f2be1/190295409562.jpg/600x600bb.jpg
+- titulo: Dance To This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/d4/e9/42d4e968-681b-af5a-e422-7b0e9721bf90/mzaf_2172016765495710767.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/79/69/da79693c-67d7-0f85-aa93-8d042abbab5b/18UMGIM30626.rgb.jpg/600x600bb.jpg
+- titulo: Canada Dry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/4c/fd/1c4cfd36-3550-0cb6-eb66-fb56478af699/mzaf_10586071529218361979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/f8/64/ddf86493-0797-459b-e6f1-a680096e026e/26UM1IM00508.rgb.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/5d/78/695d7807-43a2-5ddc-44f2-b4135d287a83/mzaf_4872297416293730707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/48/37/5448378f-7944-5d21-4c8f-fd369b0ba6fa/196871241830.jpg/600x600bb.jpg
+- titulo: Strawberries & Cigarettes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/2c/6c/172c6c32-de31-dba8-7211-9a73bc5bdf7b/mzaf_13144726353844981512.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/35/04/f63504f1-2150-48e6-4af5-a6a8de123f7f/19UMGIM15690.rgb.jpg/600x600bb.jpg
+- titulo: FOOLS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/61/b0/6b61b0dc-15be-54e9-4113-694410024920/mzaf_2479014934077241756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/be/8e/2fbe8e03-8f6f-db84-86d5-1e2bff7f94aa/26UMGIM16948.rgb.jpg/600x600bb.jpg
+- titulo: Better Place (Family Harmony)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/65/51/a665513f-4db0-76ac-bf92-db26af78f002/mzaf_16984624602022477646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/48/37/5448378f-7944-5d21-4c8f-fd369b0ba6fa/196871241830.jpg/600x600bb.jpg

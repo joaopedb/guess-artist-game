@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Luan Santana
+revisado: true
+revisar: []
+estreia: 2008
+origem: MS
+formacao: solo
+genero: Sertanejo
+cor: '#a05d67'
+parecidos:
+- gustavo-mioto
+- maiara-maraisa
+- jorge-mateus
+- matheus-kauan
+- lucas-lucco
+- marcos-belutti
+- marilia-mendonca
+- lauana-prado
+- thaeme-thiago
+- yasmin-santos
+- ze-felipe
+- gusttavo-lima
+- naiara-azevedo
+- felipe-araujo
+- henrique-juliano
+- fernando-sorocaba
+- paula-mattos
+fontes:
+  musicbrainz: 70598780-d9bf-47f3-9c7e-292f8608c103
+  deezer: 1264078
+faixas:
+- titulo: DEJA VU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/14/2d/1a142de8-3da4-010b-76bd-c87856bdd705/mzaf_5925603811242273067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d0/2e/f7/d02ef752-d233-ceff-aa5c-00a8e3f2c0eb/196871663830.jpg/600x600bb.jpg
+- titulo: MORENA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/4e/05/804e05de-1e83-3fd8-0d87-e64ed492c324/mzaf_2241380066150990641.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2d/79/04/2d7904d1-53f3-1428-fe8b-d35e56108ad6/886449338627.jpg/600x600bb.jpg
+- titulo: Te Esperando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/54/d4/d454d45f-3546-5be8-5489-fc667ac75651/mzaf_11203078619449753547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/1f/0d/d8/1f0dd87e-d149-8636-2f86-8f92343d5092/7891430282226.tif/600x600bb.jpg
+- titulo: ILHA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/21/6a/9e216a74-ad92-3cb7-bd9d-570a70f8e1ab/mzaf_3979952020692444220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c0/0f/ed/c00fedcc-228b-7e95-355e-d3c6b6055fc2/886449238859.jpg/600x600bb.jpg
+- titulo: Eu, Você, O Mar e Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/24/c7/a724c75e-3aac-d4bb-5f24-42a8c56b3ead/mzaf_17361491848744437391.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/9a/46/e7/9a46e788-3b22-08bd-066f-45d1862df634/7891430082970.jpg/600x600bb.jpg
+- titulo: Fantasma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/76/1d/ce761d1b-9cbd-1203-92bf-945135454690/mzaf_12269786686334197477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/dd/9a/88/dd9a8872-b6bb-74ea-f0b2-96e72ff2372c/7891430437329.jpg/600x600bb.jpg
+- titulo: Acordando o Prédio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/37/58/e53758e2-3b10-fd39-c897-e3e194ad3ef9/mzaf_15088374763946136293.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3d/0c/18/3d0c18b9-7dd2-2aad-af59-60021e3ad1ab/7891430148072.jpg/600x600bb.jpg
+- titulo: EU SOU SENTIMENTO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/db/1f/9cdb1fd4-8cda-25a0-88e1-a4458c59ae89/mzaf_10394449591575247264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/bb/04/80bb0498-3aae-d29e-4c2d-84b41b00ed33/196872137446.jpg/600x600bb.jpg
+- titulo: Dia, Lugar e Hora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3d/a8/07/3da80736-e283-492d-2ebd-7936de129bf4/mzaf_13702586300013327742.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/5a/5b/b6/5a5bb6fe-bb24-cf16-156f-84cfba669eb6/7891430123871.jpg/600x600bb.jpg

@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mike Posner
+revisado: true
+revisar: []
+estreia: 2006
+origem: US
+formacao: solo
+genero: Pop
+cor: '#1b2c37'
+parecidos:
+- kygo
+- clean-bandit
+- onerepublic
+- ellie-goulding
+- bebe-rexha
+- jonas-blue
+- the-chainsmokers
+- lost-frequencies
+fontes:
+  musicbrainz: 5b64e344-b2fb-47bd-bd7b-4c793b17d472
+  deezer: 378294
+faixas:
+- titulo: Cooler Than Me (Single Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/47/9d/62479dbc-ceb2-389d-3a52-79e55864aac6/mzaf_15576015965681164751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/93/1c/8c931cb9-b68a-ab55-cf3f-f466b51a1898/196874636527.jpg/600x600bb.jpg
+- titulo: I Took A Pill In Ibiza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a2/a8/7aa2a808-9004-01bb-ff3a-6af32f4e6797/mzaf_6349863525890989340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/ee/2f/b1ee2fbc-01e6-9f40-ab58-c9f9605f6333/16UMGIM13738.rgb.jpg/600x600bb.jpg
+- titulo: I Went Back To Ibiza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/5f/b5/9f5fb57b-aa3b-9a7e-231f-c1796a0ad46f/mzaf_13511713888047304871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/74/b1/8074b193-244d-dad9-7c36-90a201d70bb6/054391219268.jpg/600x600bb.jpg
+- titulo: Please Don't Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b4/2d/61b42dfb-f139-6843-2a08-1123c2684628/mzaf_60410297642993849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/03/ee/a4/03eea490-fb95-4458-044e-f837b1ae6764/884977677065.jpg/600x600bb.jpg
+- titulo: Beautiful Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/9c/2c/5d9c2cb2-299d-5e95-e8c5-db928f75f7d1/mzaf_7441781350768622762.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/bd/39/c9bd390b-83f2-2d04-2375-a27bd7127cd8/196872542776.jpg/600x600bb.jpg
+- titulo: I'm Not Dead Yet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/a9/15/68a91541-a15f-0712-7503-b8717187a671/mzaf_13084612905596489858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/5f/cd/365fcd66-7f8e-b4b1-ed58-a6179609d57b/196589606426.jpg/600x600bb.jpg
+- titulo: Be As You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6c/a9/7d6ca9d6-a898-d800-0d63-573a7b86c8ff/mzaf_15702611054979729799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/f7/bc/4bf7bc35-4792-7758-7708-788a621835b4/16UMGIM05002.rgb.jpg/600x600bb.jpg
+- titulo: Stuck In The Middle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/71/3d/da713d22-b12f-56ec-b18f-57cef9fa1354/mzaf_4056057450354351822.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/28/65/16/286516ff-2d4e-e7c6-63b9-3fb3f07af183/18UMGIM78943.rgb.jpg/600x600bb.jpg
+- titulo: Nothing Is Wrong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/b7/12/c6b712b8-381a-50f3-cd70-90944f15c153/mzaf_13309095012744062172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/49/ce/a149ceb1-c11b-72da-95ff-3ba20bd0862e/19UMGIM88147.rgb.jpg/600x600bb.jpg
+- titulo: BACK TO IBIZA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/d2/dc/cad2dc50-ee2f-2920-b04b-8e0af39d4659/mzaf_8502128551458670428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/b6/fc/b5b6fcbd-e502-760c-172e-747a08f35ca1/054391213228.jpg/600x600bb.jpg
+- titulo: Move On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/33/44/f2334462-d70d-c215-f65b-e3cd496de797/mzaf_9282826949605691318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/28/65/16/286516ff-2d4e-e7c6-63b9-3fb3f07af183/18UMGIM78943.rgb.jpg/600x600bb.jpg
+- titulo: Blame It All On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/1f/5d/061f5df4-9d17-b5ca-b8a9-feaf0c7565cf/mzaf_11207457844713886149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/cb/08/a0cb0833-780c-b373-bbc9-5feb35cd4a61/824296765043_cover.jpg/600x600bb.jpg
+- titulo: God's Lottery
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/d0/90/f4d090c1-1039-ba5d-c131-ee70324d1284/mzaf_3766687997064907552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/49/ce/a149ceb1-c11b-72da-95ff-3ba20bd0862e/19UMGIM88147.rgb.jpg/600x600bb.jpg
+- titulo: Song About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bc/75/50/bc7550bb-b190-2e40-bf1c-192a360a5075/mzaf_3387186925589008271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/99/7e/d6/997ed61f-5d79-24e6-3aba-7b00a0d3fd52/00602577139222.rgb.jpg/600x600bb.jpg
+- titulo: Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/77/0d/6a/770d6a76-0cd1-2ed0-1aad-92ba66905c9d/mzaf_9055480710102361163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/88/52/2d88528c-cc14-7246-9c26-44253c96c059/196589094421.jpg/600x600bb.jpg
+- titulo: Howling at the Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/ae/55/78ae55ec-75bb-291e-f95e-280d8f187fc9/mzaf_10658950698820624351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/10/15/50/10155041-310c-d26f-4e19-eba9643ec364/196589736734.jpg/600x600bb.jpg
+- titulo: Not That Simple
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/8c/f2/f88cf2fa-20d1-e2d1-7ddf-c6cfa751783d/mzaf_17584163561155764840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/ee/2f/b1ee2fbc-01e6-9f40-ab58-c9f9605f6333/16UMGIM13738.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ferrugem
+revisado: true
+revisar: []
+estreia: 2015
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#cf7a2f'
+parecidos:
+- thiaguinho
+- pericles
+- sorriso-maroto
+- mumuzinho
+- turma-do-pagode
+- di-proposito
+- pixote
+- rodriguinho
+- imaginasamba
+- grupo-menos-e-mais
+- tiee
+- doce-encontro
+- dilsinho
+- bom-gosto
+- marvvila
+- grupo-clareou
+fontes:
+  musicbrainz: 4677c3cf-cc38-4e88-9969-bd3d3bf9fda1
+  deezer: 4397349
+faixas:
+- titulo: Arrependidaço (Onde Você Anda)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/f9/11/d5f91132-91cc-e424-f866-4a6a83a224e0/mzaf_14366475240325215634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/ea/2e/2dea2ea2-cbfb-3b10-f24e-522372c93b2e/5026854214887.jpg/600x600bb.jpg
+- titulo: Casal do Mal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/ea/45/8cea456b-77fe-9f6e-eebf-99325c9d2208/mzaf_6886109635251706184.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/d4/8e/05d48e19-c948-e568-bbe8-074310a1d7ce/5026854384634.jpg/600x600bb.jpg
+- titulo: Amar ou Odiar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/8d/84/6f8d84c9-9fca-8e64-a856-8d7639fa78dc/mzaf_11532535324698507569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/d4/8e/05d48e19-c948-e568-bbe8-074310a1d7ce/5026854384634.jpg/600x600bb.jpg
+- titulo: Apagar (Fundo Raso)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/4d/c3/8e4dc351-73bf-0823-669d-762e931c7f83/mzaf_17743680502242078979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/d7/6f/71d76f59-91af-6777-50f3-ac751d274e6f/5021732818485.jpg/600x600bb.jpg
+- titulo: Foguete
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/8b/73/088b7322-1488-7907-5188-f8fcddd278db/mzaf_17532938840092652882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/90/b9/9790b963-2798-c421-6a4d-7a527ed03a26/199806273579.jpg/600x600bb.jpg
+- titulo: Interessante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/9d/f2/cb9df2a5-e75a-d4e1-61c0-06f1273748e0/mzaf_5392704463313606412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/e8/6c/b4e86c55-18a1-641b-ab70-485b2b0e1838/5054197656378.jpg/600x600bb.jpg
+- titulo: Dúvida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/65/a4/7f65a475-a3e4-fef2-d282-5d086808f6e8/mzaf_9467348963203164980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/f4/75/41f475de-f91f-3324-5548-3d7215279142/196874557099.jpg/600x600bb.jpg
+- titulo: Eu não sou de me entregar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/5e/d3/295ed37e-6273-9070-b9bc-98b2e7e603eb/mzaf_11539115270990527832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/5a/75/125a7505-0f6d-a7e0-e43f-db3c488b5cb4/190296778698.jpg/600x600bb.jpg
+- titulo: Havaianas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/7e/93/937e938e-ac48-8973-25cc-f74f3de5bacc/mzaf_4687575853768100267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/c3/07/24c30789-1859-6d77-8bac-703b3f7c1a08/5026854199450.jpg/600x600bb.jpg
+- titulo: Todo Amor do Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/02/7f/c7027f3d-c739-f9fd-d122-85d9d275ba38/mzaf_15544763884379097585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/22/1e/9b221e2b-25f4-be56-5494-a48e8fedbf5d/5054197677007.jpg/600x600bb.jpg
+- titulo: Eu Já Digitei (Apaguei Pra Todos)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/eb/a2/f4eba2f5-12a7-318b-b0bd-13eeb8803412/mzaf_1414632599241894357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/66/77/02667797-3e1c-d0cf-3004-fbc5295e229a/827568003812.jpg/600x600bb.jpg

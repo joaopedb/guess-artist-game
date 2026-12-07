@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Cranberries
+revisado: true
+revisar: []
+estreia: 1990
+origem: IE
+formacao: banda
+genero: Rock
+cor: '#5d90c7'
+parecidos:
+- u2
+- alanis-morissette
+- r-e-m
+- coldplay
+- queen
+- muse
+- keane
+- oasis
+- lenny-kravitz
+- radiohead
+fontes:
+  musicbrainz: c98d40fd-f6cf-4b26-883e-eaa515ee2851
+  deezer: 196
+faixas:
+- titulo: Linger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/4e/cf/f94ecfd5-b9b1-b3d0-adcc-8777f8f8bdbb/mzaf_16462146849275750488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Zombie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/00/ff/9000ff02-dd85-0c13-0c59-035e061959de/mzaf_11720704507667042891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d0/66/be/d066be58-4e41-f0cb-66e2-add8ca9f0e20/4050538274080.jpg/600x600bb.jpg
+- titulo: Ode To My Family
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/28/04/c728041d-c1b4-52cd-20ff-1f4ecdc61fc2/mzaf_16681004304872964935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/ee/ef/f6eeeff8-2e19-de40-0116-95027c0a39b5/mzaf_10617887194351019441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Animal Instinct
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/1c/8e/531c8e7b-59c6-e673-0d58-ec4e4c78615f/mzaf_2119469324859933590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Promises
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/c2/1b/64c21b91-e3af-85df-3f95-f3eb53ed14d1/mzaf_9923445756286557474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/2b/a9/242ba9b4-b310-a23e-8036-53f7e911d222/06UMGIM11278.rgb.jpg/600x600bb.jpg
+- titulo: Salvation
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/72/c0/ce72c026-0c69-9239-3917-fd5110012ce8/mzaf_2158035007482446993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d5/e1/3f/d5e13f0b-c20b-d818-4261-4748a8cfb3a0/00044006309125.rgb.jpg/600x600bb.jpg
+- titulo: Just My Imagination
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/fe/07/11fe0766-f1c0-09c7-8c55-0c8f6d47a8ec/mzaf_10451217112398371434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: When You're Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/8b/4f/188b4f5c-8d87-b319-5bd8-62000613a1ff/mzaf_2488720898783894087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Sunday (Remastered 2026)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/fb/49/18fb495a-e179-df6a-2e8c-2713ca298c87/mzaf_13403747631823865891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/cb/18/5ccb18f7-ab44-3478-cf33-7953837907d2/18UMGIM43740.rgb.jpg/600x600bb.jpg
+- titulo: Free To Decide
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/99/c5/5f99c5fe-f9c8-cb5d-c711-d799a0b2e016/mzaf_5576469496765300456.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: You And Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/a6/7e/4fa67e05-36ac-d240-fe11-a92d9e5d7ec5/mzaf_14761252342715204176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/df/6f/aadf6f21-49e4-64e5-da92-58a71fa7e28d/06UMGIM03109.rgb.jpg/600x600bb.jpg
+- titulo: I Can't Be With You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/79/5f/51795fe7-a6b3-c758-ce03-fe153051207b/mzaf_11201844421219093259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Twenty One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/91/10/4e9110a2-4758-ef9d-c860-7f9a224232f4/mzaf_10964829013748274460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/77/a3/a377a309-8e52-f787-2250-2b34d320bf7b/25UMGIM64146.rgb.jpg/600x600bb.jpg
+- titulo: Why
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/8f/7e/d18f7ec5-371f-55a4-3d42-dc45afbe4ff0/mzaf_13803690001279599694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d0/66/be/d066be58-4e41-f0cb-66e2-add8ca9f0e20/4050538274080.jpg/600x600bb.jpg
+- titulo: Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/a6/25/a2a6255a-0ff6-b6fe-52b7-8ff698b10d45/mzaf_16161159663578518566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg
+- titulo: Dreaming My Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/2d/a3/162da39b-55d2-0849-ca6a-066cf37bc025/mzaf_14968073468252274810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/77/a3/a377a309-8e52-f787-2250-2b34d320bf7b/25UMGIM64146.rgb.jpg/600x600bb.jpg
+- titulo: Such A Waste (2027 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/76/88/6976886e-5f02-dac4-4cf2-9bf01323a198/mzaf_13974305405180388472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/8e/60/e28e601f-e959-5b77-8c12-0c71012c86d4/26UM1IM31953.rgb.jpg/600x600bb.jpg
+- titulo: Analyse
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/3d/97/153d9710-258f-0008-0394-c10315daac06/mzaf_10552577079456865426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/38/47/fd3847f2-ca3b-1823-31e9-f1c24c2edad6/00008811270728.rgb.jpg/600x600bb.jpg
+- titulo: Ridiculous Thoughts
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/b1/47/9ab1472c-de7f-b2ac-e493-1d7afe96eeb2/mzaf_10682153774771755084.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c8/85/b6c885de-fde6-d40d-c95a-d89ede4270ae/06UMGIM09433.rgb.jpg/600x600bb.jpg

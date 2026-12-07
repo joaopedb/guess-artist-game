@@ -1,0 +1,91 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Christina Aguilera
+revisado: true
+revisar: []
+estreia: 1997
+origem: US
+formacao: solo
+genero: Pop
+cor: '#905b50'
+parecidos:
+- jennifer-lopez
+- britney-spears
+- the-pussycat-dolls
+- mariah-carey
+- beyonce
+- jessie-j
+- leona-lewis
+- madonna
+- rihanna
+- kylie-minogue
+- kelly-clarkson
+- destiny-s-child
+- p-nk
+- nicole-scherzinger
+- miley-cyrus
+- nelly-furtado
+- whitney-houston
+fontes:
+  musicbrainz: b202beb7-99bd-47e7-8b72-195c8d72ebdd
+  deezer: 116
+faixas:
+- titulo: Genie In a Bottle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/63/7c/e9637c84-3cbe-ad95-a5be-b6962ed54e08/mzaf_11300153256112368673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/25/9b/6b259bc3-3e53-4339-80b0-5b50131c8901/888880771674.jpg/600x600bb.jpg
+- titulo: Say Something
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/17/9b/01179ba4-0d00-07d8-00d8-c0f54cc98a21/mzaf_15206567944351406604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f4/19/56/f41956df-120e-321f-a1cb-626b48c14ab6/886444314022.jpg/600x600bb.jpg
+- titulo: Lady Marmalade (From "Moulin Rouge" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/1e/3e/5c1e3e93-f8a8-a7f3-b5b7-ddee312407e4/mzaf_12001892607201862453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e1/ae/99/e1ae9974-ef04-a3f2-445c-422f1cf0f88f/00606949050726.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/a2/cf/1fa2cfca-5eb6-c361-02fd-665280d57212/mzaf_14355860194011638271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/54/c8/4854c8db-36ed-4c5b-3c09-9739b570d93e/dj.gctnwros.jpg/600x600bb.jpg
+- titulo: Your Body
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/84/ee/4c84eea9-ab22-443e-e0a4-99e114360a26/mzaf_16419367356077842464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/79/74/8979742a-9b0f-cce3-e10c-d16f9252af6b/886443642737.jpg/600x600bb.jpg
+- titulo: I Turn to You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/88/47/698847a1-63a4-eb03-20f4-b8ec42d2613b/mzaf_14866508133128747079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/25/9b/6b259bc3-3e53-4339-80b0-5b50131c8901/888880771674.jpg/600x600bb.jpg
+- titulo: Hurt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/d1/b3/b4d1b341-79ce-c572-cbbe-f566146c0b10/mzaf_6717119407409193003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/8b/bf/738bbfac-806f-4a42-8378-a5481f1d9713/884977781328.jpg/600x600bb.jpg
+- titulo: Fighter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/ae/22/39ae220a-cead-434b-902e-2998be9557cd/mzaf_2205008391556540252.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/54/c8/4854c8db-36ed-4c5b-3c09-9739b570d93e/dj.gctnwros.jpg/600x600bb.jpg
+- titulo: Candyman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/fc/e9/65fce93a-0337-dfa2-c420-6b9c65160b98/mzaf_10621270855697174191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/8b/bf/738bbfac-806f-4a42-8378-a5481f1d9713/884977781328.jpg/600x600bb.jpg
+- titulo: Ain't No Other Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/7b/33/1f7b3384-8f92-70c8-467b-0ff841da2d0e/mzaf_540190231270090687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/8b/bf/738bbfac-806f-4a42-8378-a5481f1d9713/884977781328.jpg/600x600bb.jpg
+- titulo: What a Girl Wants
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/5e/27/075e272a-1c3b-ed92-ed24-6eb9150e128f/mzaf_7885141226279522232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/25/9b/6b259bc3-3e53-4339-80b0-5b50131c8901/888880771674.jpg/600x600bb.jpg
+- titulo: Not Myself Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/eb/cf/54ebcfab-fd99-fe8f-d812-b823eaff9810/mzaf_5374395444259110301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/88/4c/d2/884cd2ee-6efb-a627-5e31-6a9b6522aba2/884977625011.jpg/600x600bb.jpg
+- titulo: Come On Over (All I Want Is You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/58/73/19587388-8fad-e418-fedf-e74a9079b1e9/mzaf_13071760518768027963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/25/9b/6b259bc3-3e53-4339-80b0-5b50131c8901/888880771674.jpg/600x600bb.jpg
+- titulo: The Voice Within
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/45/ff/4445ff5e-bc15-fdaf-8f15-c2e238f1d442/mzaf_4471064464664473583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/48/54/c8/4854c8db-36ed-4c5b-3c09-9739b570d93e/dj.gctnwros.jpg/600x600bb.jpg
+- titulo: 'We Remain (From “The Hunger Games: Catching Fire” Soundtrack)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/b9/23/81b92365-afa6-8df0-abe3-048130a43274/mzaf_10815695001964348664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f6/af/50/f6af5090-8e1d-7db3-2fb1-6aa0f42bdd72/00602537597093.rgb.jpg/600x600bb.jpg
+- titulo: Come on over Baby (All I Want Is You) (Radio Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/97/1a/98971ade-db5b-e943-910c-d21d3e108c30/mzaf_3663252827977474975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/25/9b/6b259bc3-3e53-4339-80b0-5b50131c8901/888880771674.jpg/600x600bb.jpg
+- titulo: You Lost Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/00/8e/26008e82-f4e1-df72-d09a-477cb610cff0/mzaf_6559113810919348448.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/1a/64/631a64b9-2d5d-1c74-82ab-ffefb7d355fc/886447321584.jpg/600x600bb.jpg
+- titulo: Reflection (2020) (From "Mulan")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/e3/10/c0e31028-4280-e438-1bfe-dcdbb916ebd0/mzaf_7288216831268004963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/a8/83/8aa883d0-bf0b-5c8d-2578-499144f2c790/20UMGIM18788.rgb.jpg/600x600bb.jpg
+- titulo: Somos Novios
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/1d/d0/8c1dd0f0-9ec7-53f1-9314-e30b665ee340/mzaf_16775243872503325280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/c8/40/1ac8407f-5bb0-00ff-ddfa-5d2f47cf7e9f/15UMGIM02109.rgb.jpg/600x600bb.jpg
+- titulo: Pero Me Acuerdo de Tí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/ae/be/a1aebe2c-dc87-fd32-70aa-5bd349bac082/mzaf_13111122541750440828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/b0/35/67b035ac-f7e7-b1de-ffe4-0122fa1b06e0/mzi.lqqsidaf.jpg/600x600bb.jpg

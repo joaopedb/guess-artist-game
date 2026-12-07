@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Foo Fighters
+revisado: true
+revisar: []
+estreia: 1995
+origem: US
+formacao: banda
+genero: Rock
+cor: '#c42537'
+parecidos:
+- pearl-jam
+- red-hot-chili-peppers
+- queens-of-the-stone-age
+- green-day
+- oasis
+- nirvana
+fontes:
+  musicbrainz: 67f66c07-6e61-4026-ade5-7e782fad3a5d
+  deezer: 566
+faixas:
+- titulo: Everlong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/ef/2e/19ef2e72-b1ad-6e23-851d-9c223cc2b8a1/mzaf_12972016389975921482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: Learn to Fly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/05/85/85058565-6ce2-8c1c-ef1b-02911f58cbc9/mzaf_16439524412883886744.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: Best of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/38/c1/4f38c1af-9a24-cf33-0ea0-c2bc5f46aadf/mzaf_3387697270793350298.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: The Pretender
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/41/f8/5f41f86a-1d7a-0c1e-7b29-55cd5fa40c4c/mzaf_1876575708645472937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/a8/d2/1aa8d22d-f1ab-0462-e6f0-4f19b2594383/886971151626.jpg/600x600bb.jpg
+- titulo: Times Like These
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/76/83/ae76832e-8269-ef1b-7c8a-e16846723f93/mzaf_12045736907607686013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/52/1a/f0521adc-86b3-a8ee-0fa4-47d7a78f6c5f/828765555524.jpg/600x600bb.jpg
+- titulo: Walk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/04/58/33045842-cdbd-7ebc-7fcd-a4935e669a55/mzaf_9958400367304057406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/0b/5a/f30b5a14-7bc9-e81a-fb7a-8a2783d15be5/884977880991.jpg/600x600bb.jpg
+- titulo: My Hero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/c6/0e/10c60e07-532a-6a3c-1bd9-6ba0a9b55c8e/mzaf_4405670919098203986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: All My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/0f/ce/610fce88-cc6d-b849-ea1a-c4c32a4494d9/mzaf_17781446508729268650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/52/1a/f0521adc-86b3-a8ee-0fa4-47d7a78f6c5f/828765555524.jpg/600x600bb.jpg
+- titulo: These Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/fb/b2/defbb203-a171-7d36-ddab-c60558dbfaa3/mzaf_2389529808361267051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/0b/5a/f30b5a14-7bc9-e81a-fb7a-8a2783d15be5/884977880991.jpg/600x600bb.jpg
+- titulo: The Sky Is A Neighborhood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/c2/0e/ddc20e39-72e0-fd6b-2979-12556f925d5e/mzaf_4373355323271196916.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f1/76/93/f176933e-6b89-25a5-1f78-2a0fb27c2b4c/886446580234.jpg/600x600bb.jpg
+- titulo: Breakout
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/da/0f/91da0f9c-a2bc-666c-beb4-92752c1f0e82/mzaf_4247384348957911335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/69/7d/52697ded-2765-732d-a5c3-69569a0ecaef/mzaf_17337498512922110196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f1/76/93/f176933e-6b89-25a5-1f78-2a0fb27c2b4c/886446580234.jpg/600x600bb.jpg
+- titulo: Monkey Wrench
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/e4/03/f2e40311-ed8c-69fa-5f02-c1dd6adf7b6c/mzaf_9235822901006162411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/600x600bb.jpg
+- titulo: Big Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/34/a7/9334a760-9e53-1f86-4944-c79a7293b893/mzaf_3027482058678627137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/68/64/3e686418-eb76-c367-464d-f6d2ce3c6765/828765549622.jpg/600x600bb.jpg
+- titulo: Wheels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/b8/7c/b9b87ce8-c200-97f8-c0db-410fafa35545/mzaf_8136248438835873815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/c5/db/f8c5db15-620a-1ec6-36c5-43ba3c7c690a/dj.djjzfxdd.jpg/600x600bb.jpg
+- titulo: Window
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/37/82/9d3782ee-44fa-3f4e-02f0-ac045157a1e2/mzaf_4678404136758203466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/4d/3d/ab4d3dcb-704e-4ab5-bbaf-dcfaf6163c1a/196874077870.jpg/600x600bb.jpg
+- titulo: Walking After You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/fa/6b/62fa6ba8-1b7d-ac45-09b0-0d74a501937b/mzaf_11432680693077122931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/600x600bb.jpg
+- titulo: Generator
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/07/ae/3207aec7-33b1-cd0c-e8ee-2c58051d4613/mzaf_7368895047430426562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/02/55/ef025575-aa1d-efc2-f789-04f592275b8a/888880335630.jpg/600x600bb.jpg
+- titulo: Rope
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/48/35/3248358b-f818-df2e-0613-d2a8b5aebce0/mzaf_8731507379385494191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/0b/5a/f30b5a14-7bc9-e81a-fb7a-8a2783d15be5/884977880991.jpg/600x600bb.jpg
+- titulo: This Is a Call
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/96/d5/de96d5f7-046c-3d4a-461e-5afaeaf8edfe/mzaf_6560433354117688715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/68/64/3e686418-eb76-c367-464d-f6d2ce3c6765/828765549622.jpg/600x600bb.jpg

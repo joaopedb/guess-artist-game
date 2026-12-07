@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Destiny's Child
+revisado: true
+revisar: []
+estreia: 1997
+origem: US
+formacao: banda
+genero: R&B/Soul
+cor: '#cf997b'
+parecidos:
+- mariah-carey
+- kelly-rowland
+- brandy
+- usher
+- tlc
+- mary-j-blige
+- toni-braxton
+- jennifer-lopez
+- janet-jackson
+- beyonce
+- ciara
+- ne-yo
+- aaliyah
+fontes:
+  musicbrainz: a796b92e-c137-4895-9c89-10f900617a4f
+  deezer: 595
+faixas:
+- titulo: Say My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/13/06/e9130681-c5c0-c94d-a651-b1ee714b6bc2/mzaf_9891318158440995827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/31/d6/f031d618-abab-bd94-64c3-dafd1acc2f59/mzi.rmjsqgje.jpg/600x600bb.jpg
+- titulo: Survivor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/95/68/9e956830-e466-64b0-e719-546d815ef2c5/mzaf_6331976939945965822.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg
+- titulo: Emotion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/2e/9e/652e9e98-c2fe-2eee-ef4e-23295b11584a/mzaf_18187078743097119309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg
+- titulo: Bills, Bills, Bills
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/05/26/14052679-c3ca-f479-b45f-04021b92e6f3/mzaf_17233141558253164305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/29/74/c92974ce-2bdd-4b86-a261-01adc901bb65/mzi.cmambura.jpg/600x600bb.jpg
+- titulo: Lose My Breath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/36/77/cf367723-e0bf-d18f-83e2-62d4c9b8f765/mzaf_4631720467281034912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a8/27/mzi.gampjudr.jpg/600x600bb.jpg
+- titulo: Jumpin', Jumpin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/57/2f/8d572f15-12b0-297f-954a-122f445656a9/mzaf_11968128009678860612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/29/74/c92974ce-2bdd-4b86-a261-01adc901bb65/mzi.cmambura.jpg/600x600bb.jpg
+- titulo: Cater 2 U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/b1/2e/6bb12e30-0d31-14b3-cc25-50b4e7fdd972/mzaf_16341942069135955966.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a8/27/mzi.gampjudr.jpg/600x600bb.jpg
+- titulo: Dangerously In Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/fe/b1/a3feb142-90d3-f033-9348-d7d5ea0ee4e4/mzaf_15118296882332631858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg
+- titulo: Bootylicious
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/17/55/32175594-cf8a-fbd8-9e5d-27176b03e59d/mzaf_3960538872055453162.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg
+- titulo: Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/02/2e/8c022e69-a26b-b0a1-cd57-27ee507d40d0/mzaf_17612351972561346757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/9b/03/089b030f-e2fb-5cda-ab14-df702c0cd6be/888880941176.jpg/600x600bb.jpg
+- titulo: 8 Days of Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/08/05/bb0805e3-70e5-9926-da1e-0612878819e3/mzaf_1857668781937516209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/6c/79/0b6c7971-6713-9a4a-bcca-b37e6373aef7/886449439836.jpg/600x600bb.jpg
+- titulo: Nasty Girl (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/d7/a8/cfd7a87b-2826-ccd7-8e94-f67f841b1fa9/mzaf_17718715725282453559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg
+- titulo: Free
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/ee/67/12ee67de-74e1-9b30-19a6-ee74134787c7/mzaf_4341468444315502967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a8/27/mzi.gampjudr.jpg/600x600bb.jpg
+- titulo: Bug A Boo (#1's Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/6f/de/a46fdec0-831a-f90a-96e8-0dc21068f3a5/mzaf_15995345090337916104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/9b/03/089b030f-e2fb-5cda-ab14-df702c0cd6be/888880941176.jpg/600x600bb.jpg
+- titulo: Through With Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/93/13/d293133f-2ab2-b2b0-58e4-08477c11d9a6/mzaf_5761151557021902825.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dd/a8/27/mzi.gampjudr.jpg/600x600bb.jpg
+- titulo: So Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/4e/91/704e918e-6363-c685-7e48-27ccfa8c0714/mzaf_6932365972404744513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9b/77/a9/mzi.idjwpnmb.jpg/600x600bb.jpg
+- titulo: Stand Up For Love (2005 World Children's Day Anthem)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a5/a2/7a/a5a27abf-1f85-40dd-719b-cb210d998a83/mzaf_12685133129029525632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/77/74/48/mzi.vfdovapn.jpg/600x600bb.jpg
+- titulo: T-Shirt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/7a/48/8d7a48b1-23b9-6335-5d73-80616741fc99/mzaf_8894924747041002028.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/51/62/41516225-e2c5-41c8-0f6d-26cd9b521590/886443810129.jpg/600x600bb.jpg
+- titulo: Brown Eyes (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/3a/f2/043af2e1-2650-d783-056b-cb767b44e4c6/mzaf_17053337764602625348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/67/1c/f9/mzi.giffxgjz.jpg/600x600bb.jpg

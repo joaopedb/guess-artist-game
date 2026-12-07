@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Red Hot Chili Peppers
+revisado: true
+revisar: []
+estreia: 1984
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#1175b5'
+parecidos:
+- nirvana
+- foo-fighters
+- pearl-jam
+- lenny-kravitz
+- guns-n-roses
+- green-day
+- oasis
+- aerosmith
+- blur
+- r-e-m
+- the-white-stripes
+- u2
+- the-cranberries
+fontes:
+  musicbrainz: 8bfac288-ccc5-448d-9573-c33ea2aa5c30
+  deezer: 182
+faixas:
+- titulo: Californication
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/0f/c3/a80fc353-0d46-2bae-fcb5-3309a8dab291/mzaf_14016528946754054551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/8e/ff/048effa0-da05-a993-f2e0-172cd0613377/093624931942.jpg/600x600bb.jpg
+- titulo: Otherside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/dd/6e/35dd6ec9-f48f-c2e5-e3a9-d2b4ffb68938/mzaf_7554066806462076232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/8e/ff/048effa0-da05-a993-f2e0-172cd0613377/093624931942.jpg/600x600bb.jpg
+- titulo: Scar Tissue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/95/2e/c5952e61-660d-dca6-9b2d-952b98293f95/mzaf_17905603843260750874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/8e/ff/048effa0-da05-a993-f2e0-172cd0613377/093624931942.jpg/600x600bb.jpg
+- titulo: Can't Stop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c4/62/74c462b7-3f9b-c744-7b27-75dc13e956a8/mzaf_17956135004516972137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/ec/27/73ec2771-a008-e55b-8ccd-faf6257d5cd0/093624932178.jpg/600x600bb.jpg
+- titulo: Snow (Hey Oh)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/8a/c4/048ac46b-5b32-c026-84a8-c1b5d0edc58d/mzaf_6463686514350051186.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5e/49/35/5e493511-d87b-5aa2-b379-30fffbae902b/093624932154.jpg/600x600bb.jpg
+- titulo: Under the Bridge
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/fd/0e/1ffd0eac-69a5-ad0a-c0ea-0f5b819df56f/mzaf_3070457270209131862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/fe/3f/a0fe3ff1-d068-b00e-6265-0b53dd144dcf/093624931997.jpg/600x600bb.jpg
+- titulo: By the Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/bf/e7/debfe7e1-fc0b-d56b-f408-39251bd27bfa/mzaf_9290614631646921806.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/ec/27/73ec2771-a008-e55b-8ccd-faf6257d5cd0/093624932178.jpg/600x600bb.jpg
+- titulo: Dani California
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/b9/01/f1b901df-65a4-f45a-221f-b5cca7339db9/mzaf_4461412539430774044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/c7/92/b3c79219-56da-c92d-2d3d-251d2f0311da/mzi.uftybaxp.jpg/600x600bb.jpg
+- titulo: The Zephyr Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/de/a7/aadea73c-b20b-9112-f595-d2a508d74700/mzaf_13355521719536313323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/ec/27/73ec2771-a008-e55b-8ccd-faf6257d5cd0/093624932178.jpg/600x600bb.jpg
+- titulo: Dark Necessities
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/b9/bf/c2b9bfe5-440c-48cf-4b9e-7921c1768e66/mzaf_14394701260435106542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/3e/ed/223eedeb-3ad1-2bd8-c863-ab6fb39d658a/093624920137.jpg/600x600bb.jpg
+- titulo: Give It Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/82/d1/ce82d1fc-7168-664d-050d-3877cddc05f8/mzaf_6727884598986083470.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2b/2b/56/2b2b564c-e21e-bd40-a8cf-cb47dedcb7df/093624932147.jpg/600x600bb.jpg
+- titulo: Road Trippin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/35/f4/f035f4d3-e819-ea8b-7525-e7039cb6a8b3/mzaf_17755627608618270760.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/86/1d/4c861dab-5428-f3b7-8068-82bb69db5e89/093624932130.jpg/600x600bb.jpg
+- titulo: Dosed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/2f/70/852f7062-aa91-36ef-15d1-62012288c9c4/mzaf_12233230454927582263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/ec/27/73ec2771-a008-e55b-8ccd-faf6257d5cd0/093624932178.jpg/600x600bb.jpg
+- titulo: Parallel Universe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/ca/28/34ca28dd-c57b-543a-5a15-46a4469d360c/mzaf_11437164132552079726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/86/1d/4c861dab-5428-f3b7-8068-82bb69db5e89/093624932130.jpg/600x600bb.jpg
+- titulo: Tell Me Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/bf/48/9dbf4889-5f08-1b40-7a11-bf1ff2794956/mzaf_3946534470862048213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/5e/49/35/5e493511-d87b-5aa2-b379-30fffbae902b/093624932154.jpg/600x600bb.jpg
+- titulo: Soul to Squeeze
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/6e/21/cd6e2124-9a01-d22a-547b-b9ae4a04a453/mzaf_15801501676657955478.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/fe/3f/a0fe3ff1-d068-b00e-6265-0b53dd144dcf/093624931997.jpg/600x600bb.jpg
+- titulo: Fortune Faded
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/33/fe/ab33fe76-2a40-6a8d-7de3-03a3f98fc0ac/mzaf_11031341486485779684.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a0/fe/3f/a0fe3ff1-d068-b00e-6265-0b53dd144dcf/093624931997.jpg/600x600bb.jpg

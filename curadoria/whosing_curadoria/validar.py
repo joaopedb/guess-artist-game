@@ -9,7 +9,8 @@ from .catalogo import slug
 FORMACOES = ("solo", "dupla", "banda")
 
 
-def validar(entradas: list[tuple[str, str, object]], geografia: dict) -> list[str]:
+def validar(entradas: list[tuple[str, str, object]], geografia: dict, generos: dict | None = None) -> list[str]:
+    """`generos` (shared/generos.json): quando dado, todo artista precisa de um gênero da lista do Modo."""
     ids_por_modo: dict[str, set[str]] = {}
     for modo, id_, _ in entradas:
         ids_por_modo.setdefault(modo, set()).add(id_)
@@ -38,6 +39,9 @@ def validar(entradas: list[tuple[str, str, object]], geografia: dict) -> list[st
             erro(f"origem '{origem}' não é uma UF conhecida")
         if modo == "internacional" and origem not in geografia["paises"]:
             erro(f"origem '{origem}' não é um país conhecido (geografia.json)")
+
+        if generos is not None and dados.get("genero") not in generos[modo]:
+            erro(f"genero '{dados.get('genero')}' não está na lista do Modo (generos.json)")
 
         if dados.get("revisado") is False:
             erro("ainda não revisado (revisado: false)")

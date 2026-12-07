@@ -1,0 +1,43 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cleber & Cauan
+revisado: true
+revisar: []
+estreia: 2015
+origem: DF
+formacao: dupla
+genero: Sertanejo
+cor: '#4a2120'
+parecidos:
+- humberto-ronaldo
+- diego-victor-hugo
+- israel-rodolffo
+- george-henrique-rodrigo
+- diego-arnaldo
+- joao-bosco-vinicius
+- jefferson-moraes
+- hugo-guilherme
+- guilherme-benuto
+- ze-neto-cristiano
+- marcos-belutti
+- ph-e-michel
+- fernando-sorocaba
+- bruninho-davi
+- henrique-diego
+- clayton-romario
+- lauana-prado
+fontes:
+  musicbrainz: 93836bcf-7f0a-464a-8a5d-9014d3bd70c0
+  deezer: 4317603
+faixas:
+- titulo: Oxe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/f2/40/97f2400b-55c9-4565-1847-c2f4ee634635/mzaf_7835316730951483398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/08/a8/ec08a8ab-31a6-dc7b-508c-0db15b103c47/7891430800574.jpg/600x600bb.jpg
+- titulo: Boca Ocupada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/04/08/c2/0408c203-ce43-0234-d6bb-5f99b37e62b5/mzaf_13143712789776912472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/3f/be/7c3fbe1f-cfd6-0497-9c4f-c651c2218de5/7891430571979.jpg/600x600bb.jpg
+- titulo: Cabo de Guerra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8d/bd/3e/8dbd3ef7-276d-e60f-3394-4a6e8adadcca/mzaf_17631892422439185852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d3/21/75/d3217507-4665-f6ef-9de2-799d8157bc84/7891430602673.jpg/600x600bb.jpg
+- titulo: Pede Pra Voltar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/2f/b3/392fb3da-9325-49b9-56b2-cb90e0c7967e/mzaf_17143094945000648754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/6e/cb/086ecbfa-d709-05ed-8517-53407e354878/7891430575670.jpg/600x600bb.jpg

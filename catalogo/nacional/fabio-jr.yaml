@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fábio Jr.
+revisado: true
+revisar: []
+estreia: 1976
+origem: SP
+formacao: solo
+genero: MPB
+cor: '#7c1c29'
+parecidos:
+- roupa-nova
+- sandra-de-sa
+- roberto-carlos
+- fagner
+- erasmo-carlos
+fontes:
+  musicbrainz: f3e83286-b99e-4852-b3fd-fdc49ba701d2
+  deezer: 314749
+faixas:
+- titulo: Alma Gêmea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/1c/3f/ba1c3fc0-6591-1b55-3aa4-ceb0d130f128/mzaf_17189256742846346613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5d/0e/45/5d0e45f0-1ff3-94f1-3c63-4216f2ca0089/886443176300.jpg/600x600bb.jpg
+- titulo: Caça e Caçador
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/d3/00/57d3004e-33e4-a89d-9865-b34ad4375765/mzaf_17815097705209048220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg
+- titulo: Só Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/a1/28/14a12820-6c30-682a-69cd-0652481ff7bd/mzaf_134910708756488247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg
+- titulo: Quando Gira o Mundo (Que no Se Acabe El Mundo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/47/7d/4b477d66-9c25-7e85-0221-38c362cb2fa8/mzaf_13165665877138130378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/d2/9e/21/mzi.euxdnmam.jpg/600x600bb.jpg
+- titulo: Bate O Sino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/c7/81/78c7812c-d8b6-e055-f7a3-5fb6cebea8c2/mzaf_13475987285865683613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9d/93/e7/9d93e7c9-1b49-7cb3-8fc0-f580e73351b2/886443798731.jpg/600x600bb.jpg
+- titulo: 20 e Poucos Anos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f9/19/bcf91962-6aba-39d8-46b0-84a38fe27ecb/mzaf_14995836935705603819.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/0c/30/30/0c303077-8b51-0577-7b95-33f1cd732fd9/7891430033378.jpg/600x600bb.jpg
+- titulo: Volta ao Começo (Quiero Beber Hasta Perder El Control)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/86/83/9e86835d-7830-c13c-c72c-59d58aa7e230/mzaf_8731971443444510633.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg
+- titulo: O Que É Que Há
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/b3/a6/2db3a62b-55c2-548c-1dc3-2c789c95f1ea/mzaf_15737885131865804154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/03/03/50/03035020-e2a9-a922-1649-b9941555c72f/7891430033279.jpg/600x600bb.jpg
+- titulo: Pareço um Menino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/27/7a/03277a48-d83b-98cd-bb88-4e3191c1db69/mzaf_7091114576650707474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5d/0e/45/5d0e45f0-1ff3-94f1-3c63-4216f2ca0089/886443176300.jpg/600x600bb.jpg
+- titulo: Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/28/5c/84285cf4-eb33-5e14-a525-b1fa01dbbe76/mzaf_3758832567272432527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/8d/61/ed/8d61ed16-f7ca-17e0-48ae-53b809ab7163/088057061243.png/600x600bb.jpg
+- titulo: Sem Peso e Sem Medida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/8c/2a/f78c2a23-9d31-5ecc-014b-c095b6925343/mzaf_15549747838645000713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/f5/13/f3f51367-ba41-0a66-dd0f-64106d2f763e/mzi.nbhanodh.jpg/600x600bb.jpg
+- titulo: Pai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/12/98/0912983e-a77c-5f76-74d0-e0dba0a0c5a4/mzaf_18288874211556801899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg
+- titulo: Felicidade (Gente Di Mare)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/6e/79/af6e79f0-8b32-9ea1-7e43-162f4ebeaa60/mzaf_5596555737936866745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg
+- titulo: Desejos e Delírios
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/74/55/df7455c6-89ff-2736-4fcf-72bc91b3512c/mzaf_2197280645703837847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/f5/13/f3f51367-ba41-0a66-dd0f-64106d2f763e/mzi.nbhanodh.jpg/600x600bb.jpg
+- titulo: Casinha branca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9b/0a/56/9b0a56f6-dab0-64d7-73ca-b119b41494be/mzaf_14245286311228336180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0e/16/a4/mzi.wgihjlbh.jpg/600x600bb.jpg
+- titulo: Esqueça (Forget Him)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/e5/d7/2fe5d776-efd5-e3e9-cb5b-a3cdb89410bc/mzaf_13280752822443151300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/fe/eb/98/mzi.ztsojntc.jpg/600x600bb.jpg
+- titulo: Senta Aqui (Sientate)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/a2/e7/6ba2e794-6f44-72cc-bcef-2a66b8a7f5c2/mzaf_11721780781376398558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/62/d2/24/mzi.bgmrgrxl.jpg/600x600bb.jpg
+- titulo: Nada Por Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/92/c0/2092c01a-6d5d-a387-69ac-f57bbf14fd8b/mzaf_6227222265037511691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/57/a0/45/57a045b4-ad5e-9959-49d9-798f5fbe7928/886972724225.jpg/600x600bb.jpg
+- titulo: Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/3d/4a/373d4ab8-03c5-34a7-b4ed-72e1c42bfeb3/mzaf_14511825412123362461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/1e/34/681e34f7-c792-ab87-1e4a-23d3b5b8ccad/886443662957.jpg/600x600bb.jpg
+- titulo: Enrosca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/0e/08/960e0820-3864-f40b-0410-f5fd73521792/mzaf_12836150189338618105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/76/f1/58/dj.mkwqfyzw.jpg/600x600bb.jpg

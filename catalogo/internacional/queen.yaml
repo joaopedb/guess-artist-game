@@ -4,8 +4,26 @@ revisar: []
 estreia: 1973
 origem: GB
 formacao: banda
+genero: Rock
 cor: '#a73688'
-parecidos: []
+parecidos:
+- the-rolling-stones
+- aerosmith
+- deep-purple
+- dire-straits
+- u2
+- the-who
+- elton-john
+- pink-floyd
+- lynyrd-skynyrd
+- toto
+- scorpions
+- guns-n-roses
+- david-bowie
+- billy-idol
+- the-police
+- bruce-springsteen
+- ac-dc
 fontes:
   musicbrainz: 0383dadf-2a4e-4d10-a46a-e9e041da8eb3
   deezer: 412

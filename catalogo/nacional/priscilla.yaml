@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: PRISCILLA
+revisado: true
+revisar: []
+estreia: 2008
+origem: SP
+formacao: solo
+genero: Pop
+cor: '#061c41'
+parecidos:
+- luisa-sonza
+- jao
+- gloria-groove
+- anitta
+- pabllo-vittar
+- manu-gavassi
+- iza
+- giulia-be
+fontes:
+  musicbrainz: 66c2552b-026a-4481-8735-e202a6987644
+  deezer: 4089983
+faixas:
+- titulo: Não Testa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/a2/4d/47a24d75-2c4a-fb7a-823c-0ad58249761a/mzaf_2304834480193409956.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Girassol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/42/21/7a422151-9648-4206-8418-1e79fbc9b54e/mzaf_9704795008120920635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/d5/38/69d53834-9f00-1d70-bab6-8d94262881f9/886448185116.jpg/600x600bb.jpg
+- titulo: Nosso Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/04/33/3904337a-d8aa-1f8a-22bd-014e746793f9/mzaf_14111933710053258316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Sua Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/a5/1f/32a51f8f-cbd3-a479-9c2c-ce703c99bfc9/mzaf_4745579019485486696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: SOBREVIVI
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/57/1b/54571b6b-9b6c-5a41-335e-31a85adf9719/mzaf_13479523392809281094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/18/4a/07184a33-173a-4595-f581-f1a55583e2ff/dj.geexiitu.jpg/600x600bb.jpg
+- titulo: Destino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/84/3a/21843a28-67f0-808b-de92-7ac5ddeea0d8/mzaf_3721180327719151400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Obsessão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/bb/60/33bb60ba-1da4-dee4-a5cc-a6223d61f270/mzaf_7477935994957937502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Melhor Sozinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/51/47/585147a0-7722-25a2-d4da-287f40bde395/mzaf_16577617043929686777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Meu Santo Me Guarde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/9c/ce/989cce12-06d8-8949-7338-16a66cb30dfa/mzaf_388514569662809785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Respirar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/fa/70/e1fa70b0-a7a6-98a6-1fb3-a89a2b9e8a55/mzaf_5746627846055879487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: Doce Com Amargo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/c3/45/98c345ba-9816-f9d1-6136-933b295d6524/mzaf_119519809623433848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/13/27/731327eb-6eba-ca81-d3a2-fdc1d72e6252/fe454afc-d176-4879-9cb3-90bf0d2da397.jpg/600x600bb.jpg
+- titulo: QUER DANÇAR
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/3a/ed/443aedd5-c882-0c9f-dddc-152d86b901b1/mzaf_622581012765120602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/15/28/ae152813-03f2-fac0-c298-51a9eabe5f27/196871560627.jpg/600x600bb.jpg
+- titulo: UNICÓRNIOS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/f7/12/50f712d8-6fcc-ce09-44c8-67fc9896ea77/mzaf_3726695333048670041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/59/a5/dd59a57c-e224-a24d-1663-f2f8bfeef1e9/196871317252.jpg/600x600bb.jpg
+- titulo: 10/10
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d3/20/abd320eb-bcb9-100f-055f-915b9041eec9/mzaf_5874968169216921016.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/59/a5/dd59a57c-e224-a24d-1663-f2f8bfeef1e9/196871317252.jpg/600x600bb.jpg
+- titulo: Você É Um Perigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/aa/b6/10aab6c3-5b1f-5d8c-5fc6-3262b5126dc2/mzaf_11542455123165276053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/91/84/5391841a-7165-8262-8fce-0a08a3362e80/886449280827.jpg/600x600bb.jpg
+- titulo: HIGH
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ae/49/87ae4934-f2ca-7a30-d0cc-c2c51d10dd9a/mzaf_14065609529707807237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/59/a5/dd59a57c-e224-a24d-1663-f2f8bfeef1e9/196871317252.jpg/600x600bb.jpg
+- titulo: Amor Blindado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/83/17/2f83175a-f41c-ef43-962c-83b37b34f7fb/mzaf_17459322576921493780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/c0/31/2bc031bf-c10e-30db-8627-d877d3ddf34c/196872684698.jpg/600x600bb.jpg
+- titulo: Tem Dias
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/bd/34/f1/bd34f14b-555e-49f2-df58-8abe237509e3/mzaf_7823441349539709664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/70/e8/38/70e838e2-c39c-1ee3-e17d-e9dd7e6e65e2/886449032495.jpg/600x600bb.jpg
+- titulo: SINAL VERDE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/04/f7/c004f727-24ad-23fc-4579-3ccdc14e9b34/mzaf_2905214601449926041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/59/a5/dd59a57c-e224-a24d-1663-f2f8bfeef1e9/196871317252.jpg/600x600bb.jpg

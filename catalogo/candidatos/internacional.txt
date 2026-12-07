@@ -1,0 +1,318 @@
+# Candidatos ao catálogo Internacional (gerado em 2026-12-04).
+# Um artista por linha. Apague quem não quiser e acrescente quem faltar; depois o `buscar` roda em cima deste arquivo.
+# Origem: rede = relacionado de artistas do piloto no Deezer (lig. = quantos o citam), ranking = Deezer, sugestão = completar épocas e gêneros.
+# Já no catálogo (piloto): não aparecem aqui.
+
+## rede
+Ellie Goulding
+Katy Perry
+Sam Smith
+Miley Cyrus
+Anne-Marie
+Selena Gomez
+Zara Larsson
+Sia
+Clean Bandit   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Charlie Puth
+David Guetta   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Jessie J
+Bebe Rexha
+Demi Lovato
+Meghan Trainor
+OneRepublic
+Rita Ora
+Little Mix
+Drake
+P!nk
+Britney Spears
+Christina Aguilera
+Shawn Mendes
+Usher
+Jennifer Lopez
+Calvin Harris   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Alessia Cara
+Mariah Carey
+Nick Jonas   # Jonas Brothers
+Jason Derulo
+Madison Beer
+Justin Bieber
+Kelly Clarkson
+Ava Max
+The Rolling Stones
+Camila Cabello
+Kelly Rowland   # ex-Destiny's Child
+Justin Timberlake
+Brandy
+Madonna
+Chris Brown
+Whitney Houston
+Ne-Yo
+Avicii   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Ciara
+James Bay
+The Script
+Papa Roach
+Destiny's Child   # Beyoncé e Kelly Rowland
+Nickelback
+James Arthur
+Elton John
+Mary J. Blige
+U2
+Rag'n'Bone Man
+ZAYN   # ex-One Direction
+Kesha
+Guns N' Roses
+Nirvana
+AC/DC
+Aerosmith
+Metallica
+Red Hot Chili Peppers
+Birdy
+Alicia Keys
+Janet Jackson
+George Ezra
+Pitbull
+Lewis Capaldi
+Fifth Harmony
+Niall Horan   # ex-One Direction
+Stevie Wonder
+Pink Floyd
+Bastille
+The Killers
+Halsey
+John Legend
+Oasis
+Black Eyed Peas
+Martin Garrix   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+James Blunt
+Three Days Grace
+3 Doors Down
+The Pussycat Dolls
+Diana Ross
+David Bowie
+Wiz Khalifa
+Conan Gray
+Joe Cocker
+Green Day
+Harry Styles   # ex-One Direction
+The Who
+Stone Sour
+Tate McRae
+The Fray
+One Direction
+Olly Murs
+Marvin Gaye
+Aretha Franklin
+The Police
+Robin Schulz   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Thirty Seconds to Mars
+Trey Songz
+Tina Turner
+Disturbed
+Rod Stewart
+Kylie Minogue
+Phil Collins   # ex-Genesis
+Lana Del Rey
+Lil Wayne
+System of a Down
+Earth, Wind & Fire
+R.E.M.
+Tiësto   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Led Zeppelin
+Toni Braxton
+Eurythmics
+Dire Straits
+Bon Jovi
+Nicole Scherzinger
+Jonas Blue   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Scorpions
+The Temptations
+Deep Purple
+Khalid
+Flo Rida
+Galantis   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Tove Lo
+Foo Fighters
+Lionel Richie
+Eric Clapton
+Post Malone
+Alesso   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Genesis
+a-ha
+Barry White
+Franz Ferdinand
+Cyndi Lauper
+Lynyrd Skynyrd
+Toto
+Kool & The Gang
+Jason Mraz
+Kings of Leon
+Louis Tomlinson   # ex-One Direction
+Leona Lewis
+Donna Summer
+Kasabian
+Evanescence
+Tom Odell
+Mike Posner
+Limp Bizkit
+Keane
+Pearl Jam
+Tyga
+Robbie Williams
+Charli xcx
+Bruce Springsteen
+Sting   # ex-The Police
+Fleetwood Mac
+Big Sean
+Jackson 5   # Michael Jackson criança
+Marshmello   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+George Michael
+ZZ Top
+Blur
+Nelly Furtado
+James Brown
+KISS
+Prince
+The White Stripes
+Snow Patrol
+Slash   # ex-Guns N' Roses
+Tears for Fears
+Bee Gees
+G-Eazy
+Doja Cat
+Train
+H.E.R.
+Lost Frequencies   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Alanis Morissette
+Jeremih
+Simply Red
+Kygo   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+blink-182
+girl in red
+Paloma Faith
+Labrinth
+Breaking Benjamin
+Afrojack   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Boyz II Men
+Bob Dylan
+TLC
+Steve Aoki   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Foxes
+Lorde
+Fergie
+The Cranberries
+Avenged Sevenfold
+Bob Sinclar   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Lenny Kravitz
+Van Halen
+R3HAB   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+The Strokes
+Lil Nas X
+DJ Khaled   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Martin Solveig   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Creedence Clearwater Revival
+Eagles
+Queens of the Stone Age
+Passenger
+SZA
+Meek Mill
+Jhené Aiko
+Duran Duran
+Timbaland   # DJ/produtor: faixas quase sempre com feat., deve ficar só palpitável
+Five Finger Death Punch
+The Black Keys
+Rae Sremmurd
+Pet Shop Boys
+Robin Thicke
+PARTYNEXTDOOR
+Christina Perri
+INXS
+Neil Young
+The Kooks
+Aaliyah
+Simple Minds
+Tory Lanez
+Céline Dion
+Mark Ronson
+Good Charlotte
+Weezer
+The Vamps
+Kehlani
+Summer Walker
+Dove Cameron
+Troye Sivan
+Miguel
+Billy Idol
+KAROL G
+Jonas Brothers
+Gwen Stefani
+Tame Impala
+Liam Payne   # ex-One Direction
+John Lennon   # ex-Beatles
+Frank Sinatra
+Paul McCartney   # ex-Beatles
+Otis Redding
+The Beach Boys
+
+## sugestão
+The Beatles
+Elvis Presley
+ABBA
+Bob Marley & The Wailers
+Radiohead
+Muse
+Gorillaz
+Daft Punk
+The Cure
+Depeche Mode
+The Smiths
+Mötley Crüe
+Iron Maiden
+Black Sabbath
+Ozzy Osbourne
+The Doors
+Jimi Hendrix
+Janis Joplin
+Simon & Garfunkel
+Cat Stevens
+Billy Joel
+Shakira
+Bad Bunny
+J Balvin
+Daddy Yankee
+Luis Fonsi
+Maluma
+Ricky Martin
+Enrique Iglesias
+Rosalía
+BLACKPINK
+BTS
+Eminem
+Kanye West
+Kendrick Lamar
+Travis Scott
+50 Cent
+Snoop Dogg
+Dr. Dre
+2Pac
+The Notorious B.I.G.
+Nicki Minaj
+Cardi B
+Lizzo
+Amy Winehouse
+Norah Jones
+Michael Bublé
+Hozier
+The Chainsmokers
+Twenty One Pilots
+Panic! At The Disco
+Fall Out Boy
+My Chemical Romance
+Paramore
+Avril Lavigne
+Simple Plan
+
+## fora da lista
+# removido: Olly Alexander (Years & Years) (nome confuso: usar 'Years & Years')
+# removido: The Jacksons (duplicado de Jackson 5 (e de Michael Jackson))
+# removido: Selena Gomez & The Scene (duplicado de Selena Gomez)

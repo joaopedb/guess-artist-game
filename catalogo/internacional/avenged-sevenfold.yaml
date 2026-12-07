@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Avenged Sevenfold
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: banda
+genero: Rock
+cor: '#445f7c'
+parecidos:
+- stone-sour
+- disturbed
+- five-finger-death-punch
+fontes:
+  musicbrainz: 24e1b53c-3085-4581-8472-0b0088d2508c
+  deezer: 406
+faixas:
+- titulo: Nightmare
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/cb/1a/3bcb1a6f-454f-3ed1-dcd5-c625e655ef1d/mzaf_3539115713037855755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/1e/1b/841e1ba9-120d-491f-4be6-6c943f19d907/mzi.jjswxbfu.jpg/600x600bb.jpg
+- titulo: Hail to the King
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/d9/16/ffd91632-e631-b07d-55f3-4e9301d15b1d/mzaf_9117976168845623510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/8f/cb/c38fcb39-bbca-3e38-4b5d-1add583d2e92/093624942214.jpg/600x600bb.jpg
+- titulo: Afterlife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/fc/89/63fc89a6-4f01-2bd4-d273-0416a563812a/mzaf_1427039531191848331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: So Far Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/dd/53/cfdd533e-60f6-59d6-a789-c59e36e51a58/mzaf_17138154897990796058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/40/5a/c1/405ac1ec-ca61-153a-8ae1-2836deff29b9/mzi.fezpsple.jpg/600x600bb.jpg
+- titulo: A Little Piece of Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/8b/82/a58b823f-c4a7-89fd-cbef-e20f7abb1073/mzaf_517939577814034961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: Buried Alive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/5a/2d/6a5a2d36-8da1-e512-d419-28036c06afbe/mzaf_17899774050875539639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/1e/1b/841e1ba9-120d-491f-4be6-6c943f19d907/mzi.jjswxbfu.jpg/600x600bb.jpg
+- titulo: Gunslinger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/cd/0c/50cd0c71-0dd3-f8ef-b2e4-2922facdf0b3/mzaf_8604483900807205884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: Dear God
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/8a/b0/148ab045-5981-e512-0f1b-0af43aad3aa2/mzaf_17953848829139440971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: Bat Country
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/bb/ff/46bbff71-796a-cfee-28a0-a219b1a382ce/mzaf_7209004148895784325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/70/dc/f870dcfd-a1b4-5e29-1e1e-7764a802d90a/s07.sotroeja.jpg/600x600bb.jpg
+- titulo: Seize the Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/42/19/d8421966-5d9d-379a-dad9-511ba17029e2/mzaf_16418950134012121295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/70/dc/f870dcfd-a1b4-5e29-1e1e-7764a802d90a/s07.sotroeja.jpg/600x600bb.jpg
+- titulo: Unholy Confessions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/2b/8e/932b8e55-4d89-456c-cc98-08d600edb288/mzaf_2513728666222235598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/20/cb/4620cb89-d601-98bf-4720-869a384d5f7e/cover.jpg/600x600bb.jpg
+- titulo: Shepherd of Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/36/27/de3627b6-c17c-7c3d-ab0e-9222ee5c5e74/mzaf_6660913249105142869.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/8f/cb/c38fcb39-bbca-3e38-4b5d-1add583d2e92/093624942214.jpg/600x600bb.jpg
+- titulo: Critical Acclaim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/5f/2a/8c5f2a0b-4287-f9cf-68b6-2920be89b31c/mzaf_18070679866644035066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: This Means War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/a2/c7/39a2c7b3-4c07-cf2f-7913-667b9f838b04/mzaf_3722331162639769407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/8f/cb/c38fcb39-bbca-3e38-4b5d-1add583d2e92/093624942214.jpg/600x600bb.jpg
+- titulo: Almost Easy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/26/11/6d2611f4-4fe0-4b6b-432b-92d848112127/mzaf_2830135926932353852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/21/00/c42100f9-f329-aad4-7535-9055429efc3f/mzi.tbskuyey.jpg/600x600bb.jpg
+- titulo: Welcome to the Family
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/5e/08/cf5e0819-66ba-b8e7-91f0-6ae0317a972a/mzaf_9683743777075125921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/40/5a/c1/405ac1ec-ca61-153a-8ae1-2836deff29b9/mzi.fezpsple.jpg/600x600bb.jpg
+- titulo: Blinded in Chains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/73/12/31731290-4d7b-2ed4-335d-2f7fca6c4596/mzaf_11885958758894746809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1d/e8/41/1de84191-303f-b4ae-daa3-3d24b41b5cb1/mzi.bgjsukia.jpg/600x600bb.jpg
+- titulo: Danger Line
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/43/ff/e443ff32-675d-8852-20d9-5b0e4a9c4534/mzaf_1874912823067723383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/40/5a/c1/405ac1ec-ca61-153a-8ae1-2836deff29b9/mzi.fezpsple.jpg/600x600bb.jpg
+- titulo: Natural Born Killer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/02/7b/f8027b3b-e434-a8bd-4bf9-5dd1bb9131be/mzaf_17181548717444704321.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/1e/1b/841e1ba9-120d-491f-4be6-6c943f19d907/mzi.jjswxbfu.jpg/600x600bb.jpg
+- titulo: Acid Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/67/fa/d767faaf-eb36-d28c-0fad-9517ac81da70/mzaf_5272697024406408650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/8f/cb/c38fcb39-bbca-3e38-4b5d-1add583d2e92/093624942214.jpg/600x600bb.jpg

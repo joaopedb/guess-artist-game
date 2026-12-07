@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tiësto
+revisado: true
+revisar: []
+estreia: 1996
+origem: NL
+formacao: solo
+genero: Eletrônica
+cor: '#fc3d46'
+parecidos:
+- david-guetta
+- afrojack
+- steve-aoki
+- r3hab
+- calvin-harris
+- martin-garrix
+- alesso
+- avicii
+fontes:
+  musicbrainz: aabb1d9f-be12-45b3-a84d-a1fc3e8181fd
+  deezer: 434
+faixas:
+- titulo: Thank You (Not So Bad)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/f8/56/3bf8561c-0157-9d1d-ffe6-3560ad6ce7e9/mzaf_14722866377743867360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/bf/3f/8dbf3f83-e277-bf20-6c6e-44bb623d2a8f/196871655651.jpg/600x600bb.jpg
+- titulo: Lay Low
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/74/a6/f074a6be-8132-fecd-99d1-f9a576010bfc/mzaf_12429329076361486103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/03/a0/8703a070-c3f0-1ca5-3f0b-5c12388b554e/5054197482489.jpg/600x600bb.jpg
+- titulo: Jackie Chan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/f2/ac/dff2acfe-46dc-8d62-bd36-da68f90de21b/mzaf_9227845145080011709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e5/d6/72/e5d6729e-ad66-c946-5978-7cc19a9a5dc0/00602567668169.rgb.jpg/600x600bb.jpg
+- titulo: The Business
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/ca/ca/1ecaca66-201b-eba5-bb0c-841255770bc6/mzaf_15243505698877449639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/81/b8/cf81b800-bc37-cb1e-008e-a1211ce21d19/075679803429.jpg/600x600bb.jpg
+- titulo: Ritual
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/54/d8/3f54d850-1b7b-5589-cc06-8fa07fff0124/mzaf_1257025730824259381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/82/d3/a182d334-9334-027b-73c8-80c37adcf71a/19UMGIM40908.rgb.jpg/600x600bb.jpg
+- titulo: Need To Feel Loved
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/83/08/27830826-6eea-228c-5457-a843edc04d05/mzaf_13220819316493155090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/a0/d4/fda0d4c3-8e4d-09d3-7387-d06af4ff17ce/8718274973235.png/600x600bb.jpg
+- titulo: Coffee (Give Me Something)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/4c/c5/cb4cc533-f7c2-9c20-6217-cf98a327066b/mzaf_13628714280770660847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/8b/ed/c88bed94-758b-576b-0b83-6489da29a3a9/190295143053.jpg/600x600bb.jpg
+- titulo: Red Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/24/24/9c24240c-b7cd-2859-e410-0f50de1bc87d/mzaf_8156535175548598972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5a/ff/b4/5affb40a-b96b-ef88-804f-7bd98bcea78b/00602557660487.rgb.jpg/600x600bb.jpg
+- titulo: CONTIGO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/81/66/b18166e9-3f45-7d71-bffc-61c0ae14cc07/mzaf_8135670259742130059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/5c/b8/ec5cb83e-f24f-9984-56ac-8402b522368d/24UMGIM13229.rgb.jpg/600x600bb.jpg
+- titulo: Pump It Louder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/12/4f/57124f67-1185-b5db-66fd-911adaaa2889/mzaf_13846960645639542815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5f/0a/d4/5f0ad465-a8d9-81b8-903f-eec8baac7291/075679717153.jpg/600x600bb.jpg
+- titulo: Rule The World (Everybody)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/c1/e4/fac1e41e-a4f8-82e9-2014-a9196e28593e/mzaf_8410686818312979567.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/c5/78/4fc578bb-e2b0-32d8-c305-fc63743b6be2/24UMGIM51462.rgb.jpg/600x600bb.jpg
+- titulo: Hard To be Around
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/39/35/ca393580-c3cb-9454-5b97-f441d59bf8ed/mzaf_9891861450819069226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/d7/96/91d7962e-96bd-56d9-6db3-781cf2f19416/075679559647.jpg/600x600bb.jpg
+- titulo: I Follow Rivers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/ec/f6/caecf663-e0af-2f78-bf06-0f7b7823ced6/mzaf_11181382414889162567.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/86/e4/8086e454-fcb4-967e-f5de-3710fb7da4a6/075679630933.jpg/600x600bb.jpg
+- titulo: Secrets (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/fc/77/60fc77fe-d548-301c-bbe5-9d2266836353/mzaf_819337373000380411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/54/2f/83/542f8310-b0c6-3f77-45ab-40efc20b48f2/00602547321053.rgb.jpg/600x600bb.jpg
+- titulo: RVN (Raven)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/97/f5/3d97f5e1-32d9-5664-aa2c-5627838f10e2/mzaf_8350415764095561209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/60/8e/11608e35-4e26-7aaa-5d8d-c5759732a494/5021732973573.jpg/600x600bb.jpg
+- titulo: The Motto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/92/32/2b9232f2-f4c1-7d7c-0d77-c79272dd35c1/mzaf_11730977082135211109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/46/bc/d446bcf7-e633-ab67-a2fe-35a95ca74a6c/075679766038.jpg/600x600bb.jpg
+- titulo: Beautiful Places
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/e3/c6/a0e3c6c2-8b37-cbd1-6277-46e39e67a21a/mzaf_3464876870361603107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/d0/b4/bbd0b400-6087-2e8c-1b89-3950fe6499ec/075679589514.jpg/600x600bb.jpg
+- titulo: Adagio For Strings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/49/cd/a449cd6c-1909-5589-24ad-fdf5c14f75f4/mzaf_6873707031600902325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/98/da/e798da87-e16c-5f14-0d94-3f2874ad2129/8715197080323.jpg/600x600bb.jpg
+- titulo: Mockingbird
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/97/d0/4697d035-27f7-ff21-798e-21e87591b59b/mzaf_11744967217647727921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/80/67/bd806726-f09a-b0c5-23c5-9c0a1076ec33/5021732270498.jpg/600x600bb.jpg

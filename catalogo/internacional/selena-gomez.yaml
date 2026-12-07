@@ -1,0 +1,93 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Selena Gomez
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Pop
+cor: '#db9f51'
+parecidos:
+- miley-cyrus
+- demi-lovato
+- camila-cabello
+- zara-larsson
+- ariana-grande
+- katy-perry
+- dua-lipa
+- sabrina-carpenter
+- zayn
+- alessia-cara
+- bebe-rexha
+- madison-beer
+- nick-jonas
+- anne-marie
+- ellie-goulding
+- rita-ora
+- little-mix
+- charlie-puth
+- fifth-harmony
+fontes:
+  musicbrainz: e4bc69e2-a064-4f93-ada1-f7f209cc1cc3
+  deezer: 292185
+faixas:
+- titulo: Calm Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c7/54/c3c754cd-6680-4818-9182-e08a719d59ba/mzaf_1190051474475595816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ee/f1/dc/eef1dc82-f516-fd0f-581c-3f952a0e2243/22UMGIM92113.rgb.jpg/600x600bb.jpg
+- titulo: It Ain't Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/a1/62/4aa162cb-3687-56d8-0c20-4d730fd3fef7/mzaf_13718832839927689114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/23/69/25/23692576-388d-e0bb-71c7-c87453baa161/886446456454.jpg/600x600bb.jpg
+- titulo: Come & Get It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/e5/cb/4de5cb2a-7a09-6737-4969-bfa95abcdeb5/mzaf_11236943599907931580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f2/6d/11/f26d1169-a599-9a94-aceb-142b8f9c060a/13DMGIM03858.rgb.jpg/600x600bb.jpg
+- titulo: Same Old Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/7a/70/867a70f0-f1c4-0d11-1c87-81d641da3ee4/mzaf_7647356248636928743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cf/5f/63/cf5f6360-1cdf-3482-a7d9-36bdc715cb84/00602547680846.rgb.jpg/600x600bb.jpg
+- titulo: Hands To Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/25/82/712582e9-4b58-962e-7399-cd8c03ff951d/mzaf_6923986181189766285.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/23/33/76/233376bf-d737-9438-e563-12c927c9cb7f/15UMGIM48241.rgb.jpg/600x600bb.jpg
+- titulo: Fetish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/24/66/8524662a-4944-d394-f564-b901f2f1f00e/mzaf_4057995323926705264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/36/84/71368448-d35c-abc3-9998-a37d2d6cffcb/00602557818048.rgb.jpg/600x600bb.jpg
+- titulo: Good For You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/ca/f5/cecaf59b-278c-2b71-d56c-3b59a52008f5/mzaf_8431303634262293186.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/33/f4/2e33f4a3-112d-be8c-d0e4-b1661dac6f6b/15UMGIM48242.rgb.jpg/600x600bb.jpg
+- titulo: Slow Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/54/a9/e854a99a-a32a-4f36-b8b8-32049cca5f8d/mzaf_299469405812678009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/02/27/1e/02271e27-21e2-d044-1678-2644184681c9/13DMGIM03981.rgb.jpg/600x600bb.jpg
+- titulo: Lose You To Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/91/0a/a2910a04-46b7-fda1-4cd7-b602dfa48399/mzaf_11930876727703398032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/c5/f5/05c5f579-085a-7ac7-2c93-b23ec638c451/20UMGIM14807.rgb.jpg/600x600bb.jpg
+- titulo: The Heart Wants What It Wants
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/91/fe/4291fe04-efee-9bde-13c3-8f04dafe9de0/mzaf_11850616979107122049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/10/df/8710df62-5898-f41d-b11f-47dc614531e3/14DMGIM05704.rgb.jpg/600x600bb.jpg
+- titulo: People You Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/de/42/26de42a9-9696-1f31-1c49-a88076e9ad65/mzaf_3745592038602726828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/5e/35/1d5e35f4-dbd3-f588-1f0b-1244fc2aad55/19UM1IM04673.rgb.jpg/600x600bb.jpg
+- titulo: Let Somebody Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/eb/28/5ceb28b5-5e07-62d5-c2fc-10e86bafebb6/mzaf_11588831374014573310.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/df/60/00/df600071-c5c7-24e7-e4d7-1a6b71fa44e7/190296529818.jpg/600x600bb.jpg
+- titulo: Back To You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/36/67/58366770-6541-57a3-fa58-8f7ad0b1cb8e/mzaf_11238694758091585166.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/8a/fb/9b8afb81-03ad-975a-a2d8-93533fb7dd67/18UMGIM26534.rgb.jpg/600x600bb.jpg
+- titulo: Ice Cream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/f6/78/c4f678ba-f083-21b6-c6cc-15dadedabe1d/mzaf_14876609161592985484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/64/46/c364465f-6271-8aae-93a8-b9979d2befe5/20UMGIM82075.rgb.jpg/600x600bb.jpg
+- titulo: Kill Em With Kindness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/3d/e6/c13de643-702c-9c79-8a99-4c25967d0e4b/mzaf_14363731564533230023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/85/be/22/85be22e4-b915-5318-847b-cc438fa8e535/17UMGIM86543.rgb.jpg/600x600bb.jpg
+- titulo: Bad Liar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/06/a7/b806a75c-a8d7-c127-690c-d56d7be409b2/mzaf_4771135512902643763.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/90/27/e89027db-a2c6-90f3-d2ea-1a2cd6072f1e/17UMGIM99580.rgb.jpg/600x600bb.jpg
+- titulo: Single Soon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/1a/fb/ac1afb99-65e4-c17c-c104-dd1e3b74751c/mzaf_12834660421071390040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/21/45/37214531-57d0-b6d2-5dcd-0a4b6318d86f/23UMGIM91977.rgb.jpg/600x600bb.jpg
+- titulo: Ojos Tristes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e8/fb/75e8fb8d-e78f-73d0-d6dd-8db9ceb957bb/mzaf_6856791991860965327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/05/65/23056516-0ba3-97d6-b1be-55e5d1bd209b/25UMGIM10095.rgb.jpg/600x600bb.jpg
+- titulo: How Does It Feel To Be Forgotten
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/30/d5/6430d5be-de4e-966a-bbfd-a700b3e04a6a/mzaf_5329296974413528954.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/b1/e6/1ab1e65d-69d0-7f61-4626-a6145f916cba/25UMGIM10095.rgb.jpg/600x600bb.jpg
+- titulo: Sunset Blvd
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/94/f4/9394f4d4-a037-fe84-15d1-fa678e0ee1e3/mzaf_12175394454021325750.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/05/65/23056516-0ba3-97d6-b1be-55e5d1bd209b/25UMGIM10095.rgb.jpg/600x600bb.jpg

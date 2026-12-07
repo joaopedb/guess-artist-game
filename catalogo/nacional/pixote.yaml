@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pixote
+revisado: true
+revisar: []
+estreia: 2001
+origem: SP
+formacao: banda
+genero: Pagode/Samba
+cor: '#9f8b81'
+parecidos:
+- turma-do-pagode
+- jeito-moleque
+- sorriso-maroto
+- mumuzinho
+- pericles
+- thiaguinho
+- doce-encontro
+- bom-gosto
+- pique-novo
+- exaltasamba
+- os-travessos
+- ferrugem
+- rodriguinho
+- di-proposito
+fontes:
+  musicbrainz: 53437d50-b3de-4e16-a4e0-73f2c5c5ddc9
+  deezer: 147184
+faixas:
+- titulo: Nem de Graça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/39/3b/62393b93-3288-6ef8-4739-fd72f6c591e3/mzaf_8954734992802984390.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ec/a5/5b/eca55bb1-6aa3-7dbf-689b-887feebc1eac/0.jpg/600x600bb.jpg
+- titulo: Saudade Arregaça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/ea/99/19ea9948-127f-7634-791c-a84a87a367f4/mzaf_5860375282507621837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cc/7a/22/cc7a2291-bd5d-9b98-46df-07907a3bc7d2/0.jpg/600x600bb.jpg
+- titulo: Vida e Mô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/4f/7d/074f7dd2-5d10-ec9e-3716-4424abe185cd/mzaf_14761244724846041877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ee/f5/bceef5ad-fd31-f14a-8e54-0dd7778e2e6a/0.jpg/600x600bb.jpg
+- titulo: Coração e Cadeado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/e6/f1/6ce6f1f5-4526-dfe9-9aab-93f268570982/mzaf_13479488589771068222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/8c/42/ff8c4297-82f3-82e0-638a-d9d99f65548a/0.jpg/600x600bb.jpg
+- titulo: Papo Furado / Quero Mais / História de Cinema / Amor Eterno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1f/19/8b/1f198be7-b863-7c15-7397-6f8b483cf54e/mzaf_5701064761162141090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/6c/a5/f56ca54c-d4f8-36fb-a16c-d20f72ba1c79/0.jpg/600x600bb.jpg
+- titulo: Como É Que Não Gama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/87/03/1c870344-90f6-1b42-72fe-dd3d3d47f844/mzaf_8183032390264774269.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/43/15/f7431590-4df6-9249-8488-a36aaff92ceb/0.jpg/600x600bb.jpg
+- titulo: Quando o Sol Nascer / Resumo da Felicidade / Eternamente Feliz / Armadilha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/af/a0/5cafa0f4-b162-d448-3df1-f4d8c0447b6b/mzaf_6621355052531596973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg
+- titulo: Vou Ver e Te Aviso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/90/70/fc/9070fc1a-b529-02fd-6d93-29b55e6a6ebf/mzaf_17684230046640151528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/1f/89/531f8996-6f5b-2761-90e4-52987dad8634/0.jpg/600x600bb.jpg
+- titulo: Defeito do Seu Beijo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/de/f5/cddef5e6-9ae3-1a98-1e14-bbbfbd42f5a5/mzaf_5361029289033378055.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/aa/17/28aa1755-67d2-0606-b79a-08b23b9273cf/0.jpg/600x600bb.jpg
+- titulo: Primeira Noite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/ef/95/4fef954a-71ab-5080-93f0-e590899e3881/mzaf_12122437059059412421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/e3/28/29e3289c-fbf1-09b0-e87a-ddc4b3e52a82/0.jpg/600x600bb.jpg
+- titulo: No Meio do Processo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/95/4a/30954a9d-dc6c-1c8c-4559-e07ed0326916/mzaf_12108323563775698833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/08/0f/d4080fee-c416-f6d4-c011-8aa7219365b9/0.jpg/600x600bb.jpg
+- titulo: Dilema / Meu Amor / Coisas do Amor (Fã de Carteirinha)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/42/75/574275a4-4f15-22ba-7da4-1aabd4fcab15/mzaf_17858426393577290267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c9/ee/ee/c9eeee57-3be7-3a96-b810-e4966211d2d7/886449320684.jpg/600x600bb.jpg
+- titulo: Pensamentos Intrusivos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/7c/9e/c77c9e76-1613-9fae-ad39-94e997c294fd/mzaf_6714340087810171555.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/e2/bd/11e2bde8-3e64-b66e-a429-acceecf814ee/0.jpg/600x600bb.jpg
+- titulo: Ele e Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7f/ef/40/7fef40a2-fc01-caf3-6845-463fe50f61b7/mzaf_1834221681667167817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/38/de/05/38de0528-d528-0054-3c0d-21e33cd9d3b0/0.jpg/600x600bb.jpg
+- titulo: Ex Nunca Vira Ex
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/79/e8/36/79e836d6-55b1-da93-53e1-43e7809ff663/mzaf_9522103183136910389.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/41/4a/ba414aaa-7c3d-4455-6d08-5584985b32a4/0.jpg/600x600bb.jpg

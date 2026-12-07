@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Olodum
+revisado: true
+revisar: []
+estreia: 1987
+origem: BA
+formacao: banda
+genero: Axé
+cor: '#e3d213'
+parecidos:
+- timbalada
+- daniela-mercury
+- chiclete-com-banana
+- asa-de-aguia
+- carlinhos-brown
+fontes:
+  musicbrainz: 6171965e-3875-4101-bf19-688e1317d90d
+  deezer: 65531
+faixas:
+- titulo: I Miss Her
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/4e/8e/484e8e8a-4a0c-fcc4-acc7-df466bc3c214/mzaf_1424538448756957225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/63/32/43/633243ce-68c7-890d-9814-d3f9cd7960e5/dj.ocmcpwzj.jpg/600x600bb.jpg
+- titulo: Vem meu amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/03/ec/f203ec9a-58dd-fbb7-c9db-b6c658061369/mzaf_2594865904909640009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bf/fb/5a/bffb5ac8-5c08-398f-0800-2aceecbfb0ec/090317943268.jpg/600x600bb.jpg
+- titulo: Ginga Olodum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/16/ba/e516bac8-eaf6-7fe7-4670-f62121c6ce0f/mzaf_18039201331289073109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/c5/04/73c5040f-fa7c-3f8d-8ab9-3aeff28aef26/198704914171_Cover.jpg/600x600bb.jpg
+- titulo: Requebra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/32/bf/2a32bffc-a073-88ed-46d6-b7a1bb727863/mzaf_9767127581188749952.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/fb/b6/34/mzi.ejxinriz.jpg/600x600bb.jpg
+- titulo: Várias Queixas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2f/8c/0c/2f8c0c1a-4cc9-3f9c-9622-7cd0a45a105c/mzaf_5603859996756701219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/85/c2/cc85c294-6bbf-f767-9a32-3e36060bd629/3615934818071.png/600x600bb.jpg
+- titulo: Humildade e Respeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/f1/34/1ff134a5-1e74-5aee-f224-301b48d882af/mzaf_18058413521186607544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/a0/53/8ca053a1-5042-9a86-f00d-f131dc34dc59/0.jpg/600x600bb.jpg
+- titulo: Faraó divindade do Egito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/14/45/b114452f-da18-fb0b-a275-63e4f30b69df/mzaf_17651105914242136754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8e/08/cb/8e08cb30-f887-09d5-1b6b-4ee0d4696951/706301047965.jpg/600x600bb.jpg
+- titulo: Ritos Dogons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6f/94/2b/6f942b8a-5f4d-1205-bef6-d12c05475f3e/mzaf_6070518352995272812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cc/85/c2/cc85c294-6bbf-f767-9a32-3e36060bd629/3615934818071.png/600x600bb.jpg
+- titulo: Madagáscar olodum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c8/7a/6dc87a93-f96a-1ddb-87eb-a8f28cb995c7/mzaf_10062641171824061592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d22/h06/s05.whfmejcv.jpg/600x600bb.jpg
+- titulo: Olodum Fulalá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/f3/43/d9f343d4-2804-61f9-f405-a1a862e17744/mzaf_472919261566501245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/5f/09/285f0921-be6c-ccfc-ad3b-8a9cbb1296e6/8447053298749.jpg/600x600bb.jpg
+- titulo: Nossa Gente (Avisa Lá)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/07/1e/22071e2e-4143-fda0-9736-a524ad9dce7e/mzaf_1388598339385807276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/fb/b6/34/mzi.ejxinriz.jpg/600x600bb.jpg
+- titulo: Canto Ao Pescador / Jeito Faceiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/e9/ad/c5e9adbe-d04b-8008-1f2b-cbcf67b29c37/mzaf_13197161329504050298.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d3/f3/18d3f384-c492-ecdf-5280-91111f120c39/8023353059091.png/600x600bb.jpg
+- titulo: Revolta olodum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/c8/a5/e5c8a502-872d-c968-fa4f-81ff0d8b5a0c/mzaf_15242892845662080544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d22/h06/s05.whfmejcv.jpg/600x600bb.jpg
+- titulo: Rosa / Deusa Do Amor / É Lindo De Se Ver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/35/14/bb351457-7825-9635-7059-6db2cbe8316c/mzaf_16309373156816546470.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d3/f3/18d3f384-c492-ecdf-5280-91111f120c39/8023353059091.png/600x600bb.jpg
+- titulo: Nos Bailes da Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ba/67/95/ba6795b1-beb4-9fdd-f86f-58165fdbf49b/mzaf_16648510334668063251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/55/0a/d6/550ad630-1dde-5670-c6e3-5704dbadfa49/886444497121.jpg/600x600bb.jpg
+- titulo: Acima Do Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a8/55/8b/a8558b90-e4c5-6b26-94b1-4db0d2b9c9d1/mzaf_14302319815833379756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7a/3c/6f/7a3c6f0e-49fb-9f09-b96c-9504d49aee6d/00094635554250.jpg/600x600bb.jpg
+- titulo: Faraó (Divindade Do Egito)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/91/59/4591599f-1ae3-066d-565f-546f15b6c576/mzaf_4955693060523270160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/28/1d/78/281d7899-6945-ce0d-ed3c-686a3b7a24f8/075596344869.jpg/600x600bb.jpg
+- titulo: Onda Azul / Girassol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/ab/b1/76abb151-c6be-8988-d291-09599821c46c/mzaf_15889296259985505500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d3/f3/18d3f384-c492-ecdf-5280-91111f120c39/8023353059091.png/600x600bb.jpg
+- titulo: O nome da rosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/92/59/c8925975-06ab-d020-606e-cc63547b7faa/mzaf_10416124203156949295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8b/b8/27/8bb8276d-8289-d1c9-43f4-0f1128c34992/190296852749.jpg/600x600bb.jpg

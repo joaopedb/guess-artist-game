@@ -4,8 +4,27 @@ revisar: []
 estreia: 1972
 origem: US
 formacao: solo
+genero: Pop
 cor: '#3f2628'
-parecidos: []
+parecidos:
+- jackson-5
+- stevie-wonder
+- diana-ross
+- kool-the-gang
+- whitney-houston
+- earth-wind-fire
+- barry-white
+- prince
+- lionel-richie
+- marvin-gaye
+- george-michael
+- madonna
+- tina-turner
+- phil-collins
+- donna-summer
+- bee-gees
+- mariah-carey
+- simply-red
 fontes:
   musicbrainz: f27ec8db-af05-4f36-916e-3d57f91ecf5e
   deezer: 259

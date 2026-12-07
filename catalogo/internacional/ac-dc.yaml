@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: AC/DC
+revisado: true
+revisar: []
+estreia: 1974
+origem: AU
+formacao: banda
+genero: Rock
+cor: '#ccb165'
+parecidos:
+- aerosmith
+- deep-purple
+- guns-n-roses
+- zz-top
+- queen
+- van-halen
+- scorpions
+- lynyrd-skynyrd
+- kiss
+- the-rolling-stones
+- metallica
+- nirvana
+- led-zeppelin
+- bon-jovi
+- billy-idol
+- slash
+fontes:
+  musicbrainz: 66c662b6-6e2f-4930-8610-912e24c63ed1
+  deezer: 115
+faixas:
+- titulo: Highway to Hell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/8c/8a/bd8c8a51-ca40-636b-a43b-9f513aecc69e/mzaf_1239996645587378749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/600x600bb.jpg
+- titulo: Back In Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/56/b3/5656b31c-1370-6061-2fae-d5310bcd5f12/mzaf_4847538512996886203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/600x600bb.jpg
+- titulo: Thunderstruck
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/cb/bb/11cbbbcc-49f3-11e2-cbe9-9f8c02ce390f/mzaf_13150709707479713449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/600x600bb.jpg
+- titulo: You Shook Me All Night Long
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/3a/f1/373af1af-20e2-cf85-ac54-13d99531667a/mzaf_14967856267404443580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/600x600bb.jpg
+- titulo: T.N.T.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/06/89/450689e7-c41a-6077-aaa2-70ecc80ba7d6/mzaf_11685623573551796541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/2d/a8/b5/2da8b582-64aa-d25f-2cdf-ad63a3e04920/dj.jnlhrcpf.jpg/600x600bb.jpg
+- titulo: Hells Bells
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/c3/2f/4ac32f48-a005-9e46-5052-399f9d94975b/mzaf_13248563403692727275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/600x600bb.jpg
+- titulo: Shoot to Thrill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/8f/04/9d8f0426-1376-24ab-5149-dd5697008c87/mzaf_9065934984675972331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/600x600bb.jpg
+- titulo: Rock N Roll Train
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/50/5e/72505ef6-1bc5-cc03-d808-f46a82216a54/mzaf_7007714410794743888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bd/c3/48/bdc34862-f50d-b32a-39f9-354113a3f3eb/dj.gkzjejoy.jpg/600x600bb.jpg
+- titulo: It's a Long Way to the Top (If You Wanna Rock 'N' Roll)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/b6/ea/33b6eaeb-a57f-d581-63bd-24f215729d07/mzaf_9009075874058714796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/2d/a8/b5/2da8b582-64aa-d25f-2cdf-ad63a3e04920/dj.jnlhrcpf.jpg/600x600bb.jpg
+- titulo: Dirty Deeds Done Dirt Cheap
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/1e/44/0f1e44cc-9289-d3cb-78e8-b6f9aee61937/mzaf_5848176797996619023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/b1/f7/51b1f7d1-f157-39b1-f850-e08e5206ff63/886443673489.jpg/600x600bb.jpg
+- titulo: For Those About to Rock (We Salute You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/d2/7e/69d27e69-4ea2-0320-fb05-68eebd121a51/mzaf_8485419798275885294.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/14/7e/d7/147ed798-ff65-ad74-6fd3-86e452dca077/dj.hnuoonld.jpg/600x600bb.jpg
+- titulo: Touch Too Much
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/e6/ee/84e6eef2-ccfc-0e4c-d345-36c0ded8243d/mzaf_16612522977747650013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/c8/ef/b9c8ef42-bbc9-64df-11f8-717571f6730f/886443673458.jpg/600x600bb.jpg
+- titulo: Jailbreak
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/5b/68/585b6821-11b3-6c04-4a3f-b1355b70e243/mzaf_1155834823314786618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/77/03/38/7703387e-5392-b941-2275-7a6a2c343d0a/886443673410.jpg/600x600bb.jpg
+- titulo: If You Want Blood (You've Got It)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/85/2e/e6852e83-11ac-3e70-d9b3-e77ddb0da417/mzaf_16322904954682238338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/c8/ef/b9c8ef42-bbc9-64df-11f8-717571f6730f/886443673458.jpg/600x600bb.jpg
+- titulo: Whole Lotta Rosie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/f3/ac/faf3ac12-45c4-ce0f-818d-475ef6658eca/mzaf_15897436412963553519.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bd/c3/48/bdc34862-f50d-b32a-39f9-354113a3f3eb/dj.gkzjejoy.jpg/600x600bb.jpg
+- titulo: War Machine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/dc/ba/15dcba6b-c072-1a0b-ed0c-fd40ed2a85ef/mzaf_12356279261576656973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/bb/a2/f0/bba2f0d7-4d9e-c617-d49e-3ae02fd5d440/dj.xbkfgllk.jpg/600x600bb.jpg
+- titulo: Let There Be Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/25/69/602569dc-9936-6081-fcaa-c4c9dd0639a4/mzaf_18386375953966756264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/d3/26/63/d32663dc-f5a0-090b-d249-fd24cd47a8ab/dj.eynsaemm.jpg/600x600bb.jpg
+- titulo: Hard as a Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/df/9a/1edf9a5b-7e2a-cdbf-d419-46f12688f797/mzaf_14610769928643546593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d2/eb/98/d2eb9865-9ce3-e2d9-24a7-836c0773c746/886443673366.jpg/600x600bb.jpg
+- titulo: Rock or Bust
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/55/89/ff558957-6ba0-8d6e-0fd3-da6cc6f82af5/mzaf_1071424592067002101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/13/ce/c713cea7-5298-9229-76cd-49cb108700ec/dj.vxywatzz.jpg/600x600bb.jpg
+- titulo: Who Made Who
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/ea/2d/9bea2d9f-255a-347c-9e00-706054f9dc10/mzaf_2684869217753152124.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/46/78/aa/4678aae9-d350-3d60-6952-080de8bf81bf/dj.sxqmstwj.jpg/600x600bb.jpg

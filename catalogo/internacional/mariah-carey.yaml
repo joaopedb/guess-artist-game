@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mariah Carey
+revisado: true
+revisar: []
+estreia: 1990
+origem: US
+formacao: solo
+genero: Pop
+cor: '#910101'
+parecidos:
+- destiny-s-child
+- whitney-houston
+- toni-braxton
+- jennifer-lopez
+- janet-jackson
+- brandy
+- mary-j-blige
+- kelly-rowland
+- beyonce
+- tlc
+- usher
+- christina-aguilera
+- boyz-ii-men
+- ne-yo
+- ciara
+fontes:
+  musicbrainz: 494e8d09-f85b-4543-892f-a5096aed1cd4
+  deezer: 65
+faixas:
+- titulo: All I Want for Christmas Is You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/9a/77/b19a775c-4876-4c8c-1785-42b06cc2e0fc/mzaf_2961749173587349854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a2/2e/30/a22e30d1-d843-2713-110e-8c78a04e59e3/886448926689.jpg/600x600bb.jpg
+- titulo: Obsessed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/99/54/889954fd-3a70-f023-a614-9fc43eacd193/mzaf_3125818262613118279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/99/0e/53990ea0-7941-32e6-84f1-47c0230abb3f/09UMGIM27932.rgb.jpg/600x600bb.jpg
+- titulo: We Belong Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/0b/ce/a90bce4b-6b02-1560-71fc-4dd66daffc8f/mzaf_6977381879930857313.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/7c/ea/c87cea61-9107-72ce-102f-75d66c83ba35/21UMGIM00852.rgb.jpg/600x600bb.jpg
+- titulo: My All
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/32/06/50320673-848c-66d1-08d7-b4540bdf96ac/mzaf_10391451860660327799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b8/fb/9b/b8fb9b86-32ab-5f6a-0e50-35b0e991ee44/mzi.stdlgspm.jpg/600x600bb.jpg
+- titulo: Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/b0/0207b019-9ae7-7dad-1858-040167aa87d0/mzaf_10713580945536762973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/f5/19/cff5191f-a668-2c7f-f73a-fe51f519b577/dj.yrzoirxd.jpg/600x600bb.jpg
+- titulo: It's Like That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/a4/42/82a4425b-8855-f1bb-6c81-ee0000b8c031/mzaf_14714937134243017251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/64/f9/1b64f9da-ada5-a81b-db9e-1cd53fc9f379/21UMGIM00838.rgb.jpg/600x600bb.jpg
+- titulo: Touch My Body
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/54/68/425468aa-c960-bdcd-f50c-f82a4db68604/mzaf_2456608319464324871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/2c/82/292c82c3-9c0d-d05b-969a-878c22b33415/21UMGIM02955.rgb.jpg/600x600bb.jpg
+- titulo: Shake It Off
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/d1/47/efd147e0-5465-22c9-6728-cd3d48ebd01b/mzaf_5763018265710480467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/34/66/31/346631f0-dc0e-500f-7cb8-537e7523e022/15UMGIM78299.rgb.jpg/600x600bb.jpg
+- titulo: Hero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/e6/16/8ee616f8-be3d-8733-66d4-aac382df17d8/mzaf_4565011465364563889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/f5/19/cff5191f-a668-2c7f-f73a-fe51f519b577/dj.yrzoirxd.jpg/600x600bb.jpg
+- titulo: Fantasy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/25/a4/ae25a4a8-dae0-c339-19ad-a4b1a3481911/mzaf_18294055442106974648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c7/07/01c70785-7c45-a82b-7d9a-49f521e4d373/074646670026.jpg/600x600bb.jpg
+- titulo: I Want To Know What Love Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/2b/04/502b041b-d500-1084-a0f5-73859252aefa/mzaf_9026195741211501299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/99/0e/53990ea0-7941-32e6-84f1-47c0230abb3f/09UMGIM27932.rgb.jpg/600x600bb.jpg
+- titulo: Christmas (Baby Please Come Home)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/2f/e8/bd2fe860-7e43-7040-5ad7-5444144716db/mzaf_7778351664210431680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg
+- titulo: When You Believe (from The Prince of Egypt)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/12/07/f7120746-7a95-5360-5604-554f4191e90a/mzaf_3204114296630793322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/f5/19/cff5191f-a668-2c7f-f73a-fe51f519b577/dj.yrzoirxd.jpg/600x600bb.jpg
+- titulo: Bye Bye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/94/ed/a394ed67-8416-421b-55de-13d09eb06007/mzaf_15970584497798952995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/29/16/24/291624f9-48fa-700b-cc6e-f4b9a6dadd1c/08UMGIM09834.rgb.jpg/600x600bb.jpg
+- titulo: Fall in Love at Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/31/d9/2731d9f7-fb3a-afe9-63e5-ffd6730f579a/mzaf_11829862258377399598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/18/e9/5818e955-427a-c599-5f83-5b97c55f1df1/886449588008.jpg/600x600bb.jpg
+- titulo: One Sweet Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/01/53/fb0153d1-18bf-315c-0e6e-4bc6222adb14/mzaf_3877132085912471331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c7/07/01c70785-7c45-a82b-7d9a-49f521e4d373/074646670026.jpg/600x600bb.jpg
+- titulo: Hark! The Herald Angels Sing / Gloria (In Excelsis Deo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/b8/55/e0b85510-fad6-f79e-2ab3-f7025397cbf3/mzaf_5958197049851027151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg
+- titulo: Always Be My Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/d5/6f/20d56f44-94d3-01e2-41db-f3a26643c7fa/mzaf_13623249793411359115.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c7/07/01c70785-7c45-a82b-7d9a-49f521e4d373/074646670026.jpg/600x600bb.jpg
+- titulo: I Still Believe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/95/c8/5f95c8bb-67f1-b4d2-4ebe-5f47933078ee/mzaf_1686145820586861412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/f5/19/cff5191f-a668-2c7f-f73a-fe51f519b577/dj.yrzoirxd.jpg/600x600bb.jpg
+- titulo: It's A Wrap
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/1d/00/661d00b4-0ac5-cee3-0207-d30708526e1d/mzaf_18196174197177341105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/42/cd/61/42cd61a5-8272-c936-60f8-b676972a3005/23UMGIM11297.rgb.jpg/600x600bb.jpg

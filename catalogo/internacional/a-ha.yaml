@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: a-ha
+revisado: true
+revisar: []
+estreia: 1984
+origem: 'NO'
+formacao: banda
+genero: Pop
+cor: '#94b8e0'
+parecidos:
+- duran-duran
+- cyndi-lauper
+- pet-shop-boys
+- tears-for-fears
+- simple-minds
+- eurythmics
+- inxs
+- phil-collins
+- tina-turner
+- genesis
+fontes:
+  musicbrainz: 7364dea6-ca9a-48e3-be01-b44ad0d19897
+  deezer: 3106
+faixas:
+- titulo: Take on Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/03/33/6003331f-74c7-fbf7-2499-939314f42fdc/mzaf_15375523369136074903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/4a/9d/384a9db2-9eeb-fb20-110b-109ecc2df4b4/mzi.pwgjhwsv.jpg/600x600bb.jpg
+- titulo: Crying in the Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/4b/d4/284bd4e4-f1c0-7088-614a-6cbdb63181db/mzaf_12148020592084333241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b6/ea/9c/b6ea9c6e-1fb6-5b99-354b-08e0874eaaaf/603497883325.jpg/600x600bb.jpg
+- titulo: Hunting High and Low
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/d3/a9/25d3a955-734d-9d4a-738d-133bdd43de19/mzaf_8993977754083869146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e1/c8/mzi.ixgzfcmc.jpg/600x600bb.jpg
+- titulo: Stay on These Roads
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/22/e0/0c22e0f3-082b-5035-37e4-582d1a399aca/mzaf_6344654146365903434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c5/60/7f/mzi.tlgqcigj.jpg/600x600bb.jpg
+- titulo: There's Never a Forever Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/ab/c9/e0abc92e-c890-b097-8d8e-6e20403eaab8/mzaf_3435307808129841242.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/66/2f/f3/662ff32a-ba60-8d65-a487-3661cfa8ac66/603497886883.jpg/600x600bb.jpg
+- titulo: You Are the One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/49/bf/5b49bfd7-2fb5-1c48-e890-e8883018255a/mzaf_1052903331065561404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c5/60/7f/mzi.tlgqcigj.jpg/600x600bb.jpg
+- titulo: The Sun Always Shines on T.V.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/a5/62/48a56269-7045-a7a3-99ee-c12c8bf0db3a/mzaf_3578625557637566968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/21/c6/3a/21c63aa1-8c84-2af6-374c-ff520bb63e4d/mzm.qcpavuiv.jpg/600x600bb.jpg
+- titulo: Scoundrel Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/3a/19/d53a192e-e7ff-41fa-ede4-48d7cc927529/mzaf_2044512147953848475.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/4a/9d/384a9db2-9eeb-fb20-110b-109ecc2df4b4/mzi.pwgjhwsv.jpg/600x600bb.jpg
+- titulo: Cry Wolf (2016 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/da/18/25da1896-c0a5-c0b1-53e6-7ebfa2a22fe5/mzaf_14830315201129545152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/22/6d/5d/226d5d15-e9cb-e6f2-2264-6cda2046a760/603497847761.jpg/600x600bb.jpg
+- titulo: Lifelines (2016 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/bc/7b/92bc7b28-6638-c84e-84a3-0f5a45435172/mzaf_12496832600768127758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/87/ef/10/87ef1060-949c-7fe0-127a-1dcc0be01141/190295391898.jpg/600x600bb.jpg
+- titulo: Summer Moved On (2016 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/aa/94/4aaa94dc-1855-e659-7715-dde2aa13529e/mzaf_3001846136913165753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9e/85/bb/9e85bb44-1a7b-f57c-8eb1-d77cc4b55017/190295391881.jpg/600x600bb.jpg
+- titulo: Living a Boy's Adventure Tale
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/48/a6/0948a661-5cca-7f35-7491-3b17ee1dd8aa/mzaf_15835107513064336718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c6/e1/c8/mzi.ixgzfcmc.jpg/600x600bb.jpg
+- titulo: The Living Daylights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/3b/ed/3c3bed92-a8b8-3aa1-06ce-81117905a8db/mzaf_8144020611983786921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/86/98/7d/86987d9d-320b-0246-4f4e-343b32056b8d/mzi.qmnpjmnr.jpg/600x600bb.jpg
+- titulo: The Blood That Moves the Body (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/ff/b7/f3ffb78d-8851-f188-7642-128c2dec22ac/mzaf_16898808757695170161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/22/6d/5d/226d5d15-e9cb-e6f2-2264-6cda2046a760/603497847761.jpg/600x600bb.jpg
+- titulo: Touchy!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/6a/6d/466a6d40-ef0f-7ab3-5f76-718117a21dda/mzaf_17088502363392954939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/4a/9d/384a9db2-9eeb-fb20-110b-109ecc2df4b4/mzi.pwgjhwsv.jpg/600x600bb.jpg
+- titulo: The Sun Always Shines On TV (MTV Unplugged)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/27/51/fd275158-4a3c-4feb-54d2-d340bbad9fac/mzaf_16686285400671966410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/b2/4b/cab24b5b-e15f-62ba-d4c7-ddc19ee17e7a/00602557961836.rgb.jpg/600x600bb.jpg
+- titulo: True North
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/95/e0/c595e096-ab52-7424-297d-0b4486f5cd14/mzaf_1142172887545321253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d1/ac/e9/d1ace959-a678-eb03-5cb7-a664f8d8aaed/886449730162.jpg/600x600bb.jpg

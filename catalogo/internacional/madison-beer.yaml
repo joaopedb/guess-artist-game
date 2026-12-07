@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Madison Beer
+revisado: true
+revisar: []
+estreia: 2013
+origem: US
+formacao: solo
+genero: Eletrônica
+cor: '#704b44'
+parecidos:
+- sabrina-carpenter
+- selena-gomez
+- zara-larsson
+- tate-mcrae
+- ariana-grande
+- camila-cabello
+- halsey
+- demi-lovato
+- zayn
+- alessia-cara
+- tove-lo
+- charli-xcx
+fontes:
+  musicbrainz: 749ef494-8518-4b49-b685-63d8e728d25c
+  deezer: 5130634
+faixas:
+- titulo: make you mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/cb/36/52cb36f9-e0be-37d9-235c-328ee46d6820/mzaf_218426770219429576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/b4/0d/93b40d81-6e77-701e-4ecd-35866891b5b3/196871804554.jpg/600x600bb.jpg
+- titulo: bittersweet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/23/be/9123be2a-506d-0470-97c9-b7e7524ad87c/mzaf_11621720843486479319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/66/29/f266291b-75c0-2521-c8f1-c81a97d4cdc7/196873663302.jpg/600x600bb.jpg
+- titulo: POP/STARS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/6d/da/be6dda93-0fc9-9545-38a7-04bfd3a4c67d/mzaf_12674869634233540340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/f8/8a/93f88a32-342c-b650-ef1c-ebc1c9f804c3/00198704643309_Cover.jpg/600x600bb.jpg
+- titulo: MORE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/93/c1/e193c163-a331-4254-e0dd-ded06c120cd0/mzaf_60462543943836709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/cf/d7/f8cfd7ec-2b3d-0dd8-3a6e-4d04d3a8e2ae/00198704643330_Cover.jpg/600x600bb.jpg
+- titulo: All Day And Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/79/d0/aa79d005-d209-a623-a254-9430272919a0/mzaf_222878850625349439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/52/0e/b7520e4d-0f37-68bd-d80d-56ee076d3019/19UMGIM24221.rgb.jpg/600x600bb.jpg
+- titulo: VILLAIN
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/ed/94/0aed9496-8905-9bbd-543a-b964327fd0f4/mzaf_13980202443288533483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/11/24/671124b5-7b83-672c-46fc-92245524db3d/00198704643033_Cover.jpg/600x600bb.jpg
+- titulo: yes baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/c6/5f/99c65fff-91d2-de02-9f0c-88d091425f0e/mzaf_8920416925474377655.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/8f/eb/aa8febc0-3684-f79d-1b0f-7052f18bb4a3/196873565033.jpg/600x600bb.jpg
+- titulo: Reckless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/ab/a4/d3aba47d-ba23-0805-60bb-a210e68f6100/mzaf_7898557933509496293.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/ca/80/02ca8087-dbf7-83fe-6c98-c0f936da3484/886449298617.jpg/600x600bb.jpg
+- titulo: bad enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/de/b9/e3deb90c-fbc8-6e3f-0156-9298db4c6e08/mzaf_1321499528172416398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/7f/ea/407feabc-a261-4dc3-dc57-50c7a0e72c0d/196873675152.jpg/600x600bb.jpg
+- titulo: angel wings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/05/b3/5405b309-a69f-30a2-1daf-f74079b90353/mzaf_5432023407339171873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/7f/ea/407feabc-a261-4dc3-dc57-50c7a0e72c0d/196873675152.jpg/600x600bb.jpg
+- titulo: Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/7a/39/817a39d0-29a8-2c53-8fa8-d09556b51621/mzaf_17215540817385749205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/d0/2e/67d02e0e-496e-e6bf-8805-11d29fbea0a6/886448369202.jpg/600x600bb.jpg
+- titulo: 15 MINUTES
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/10/f7/de10f78e-66ca-2a1b-78ca-2fc9be050094/mzaf_4263015658998266387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/c0/46/c6c04615-69bc-ae58-4296-0ac3d7ac402c/196871994095.jpg/600x600bb.jpg
+- titulo: Sweet Relief
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/ed/fc/d8edfce6-1c74-8020-4cde-1dc7a8028178/mzaf_16940210869496861774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/7d/dd/807ddd08-6729-62d8-e4a9-b106c6d8c584/196589361196.jpg/600x600bb.jpg
+- titulo: Home with You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/0d/cf/120dcf2e-b2f4-9914-af17-38bacb842b50/mzaf_16164107547860258263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/89/88/ba898843-6983-e917-5652-4eb42e453730/810520030353_1.jpg/600x600bb.jpg
+- titulo: Home To Another One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/4b/6f/33/4b6f33b0-acbd-75ac-c16a-921db676447e/mzaf_15379748970550821508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/5e/be/635ebe7d-9e80-1d12-5e7e-81c5a5938b73/196871242332.jpg/600x600bb.jpg
+- titulo: Selfish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/3e/9b/c83e9b58-b2d4-5a62-6ceb-14bc0a42c358/mzaf_18102645362233131117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c0/d2/25/c0d22514-466c-5ab8-d683-4a0554921fb9/886448285250.jpg/600x600bb.jpg
+- titulo: lovergirl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/b0/5b/80b05b98-d0d5-6da2-d179-5c29566f37a9/mzaf_5662897885870519531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/bb/6f/aabb6fc0-eff8-814c-9774-8e8705793cd9/196874345818.jpg/600x600bb.jpg
+- titulo: Hurts Like Hell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/32/23/c0322368-70ec-de49-ca90-af0d0f55f52e/mzaf_7306559652206080158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/87/b0/0587b0c6-c0da-6584-2bf6-e0f121c351ca/5060550030655_1.jpg/600x600bb.jpg

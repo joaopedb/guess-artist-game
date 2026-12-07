@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Vitor Kley
+revisado: true
+revisar: []
+estreia: 2016
+origem: RS
+formacao: solo
+genero: Pop
+cor: '#b8c7c2'
+parecidos:
+- melim
+- lagum
+- tiago-iorc
+- jota-quest
+- skank
+fontes:
+  musicbrainz: 231b2ccc-dafc-4f2d-af41-d70198bc15c4
+  deezer: 7746050
+faixas:
+- titulo: Pupila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/fc/f65ffcad-19bb-2d55-3d8e-e54c1230d53e/mzaf_6765024619469496506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/a4/95/39a495b0-ea65-9e37-b3ae-01df87a460c0/19UMGIM52977.rgb.jpg/600x600bb.jpg
+- titulo: O Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/56/b4/cf56b4a0-4784-899a-7562-a7be81c3945c/mzaf_15969258806270192378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ad/a4/f9/ada4f91f-f85b-9ea3-e2cd-b28a0cdfc1df/196292866964.jpg/600x600bb.jpg
+- titulo: O Risco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/e1/09/dfe10993-c363-42c9-82bc-6a07c51123fd/mzaf_504904246241655281.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/43/c8/cb43c885-0bc1-0d1a-9a05-8f46f328befc/885288764017.jpg/600x600bb.jpg
+- titulo: Morena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/a9/8b/fca98b56-8816-796a-f9b5-d67d385019ec/mzaf_7606186505501946875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/4b/6d/824b6d6c-b03b-9a18-d5a7-3af0f339c6fc/759108683836.png/600x600bb.jpg
+- titulo: Primeiros Erros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8b/00/de8b00f6-e6f9-0562-678f-6a085bc5146c/mzaf_6973102337004784117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b4/fc/9f/b4fc9f6e-c107-df33-5b34-6f20af2ae7ed/197186971726.jpg/600x600bb.jpg
+- titulo: Ainda Bem Que Chegou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/f0/dc/e6f0dc5c-87ad-585a-7771-81cd25a91913/mzaf_11054884969755258579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/ac/79/85ac7922-51e6-7601-d117-32a7cfd8608e/8445162088206.png/600x600bb.jpg
+- titulo: A Tal Canção Pra Lua (Microfonado)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/bd/19/a1bd1923-12c6-5937-71e9-9f7ae38a7b4f/mzaf_10656631131685412137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/c1/d3/e5c1d3b4-01a9-524f-5927-3c63a57b21d0/8429006463763.png/600x600bb.jpg
+- titulo: A Cura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/7f/e2/747fe257-973a-a986-9828-0a2152f6c104/mzaf_2763924223819853469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/63/f4/7563f4e8-22f6-77e9-b7d9-4a8bab581283/8445162308519.png/600x600bb.jpg
+- titulo: Só nós 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/79/9d/46/799d46d9-4ba1-4c33-a146-8f760a64d63a/mzaf_13152092706967310915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/01/d8/da/01d8da37-e4a2-eebb-d186-da34e9fb9e08/196871592598.jpg/600x600bb.jpg
+- titulo: Fique Na Minha Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/38/eb/f238eb78-b9fa-0fe0-b256-980e3398e6b1/mzaf_12854515403005008441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9e/3b/46/9e3b467c-30a2-466c-4fff-985f6ab80ab9/7898324318955.jpg/600x600bb.jpg
+- titulo: Marvin (Microfonado)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/67/01/21670118-0141-6478-61f1-e640efdb3910/mzaf_13295410623696453591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/7e/ee/837eee6b-c95f-9a2c-f3fc-29f3db764053/198588388914.jpg/600x600bb.jpg
+- titulo: Nós Do Bonfim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/04/1e/97041edd-fd0c-7d28-92f2-9379a480c7aa/mzaf_7567469953998811225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/21/59/df/2159df7b-5bf0-b8b9-4522-5cabaa5561fd/19UM1IM12632.rgb.jpg/600x600bb.jpg
+- titulo: Por Você - Sozinho e Bem Acompanhado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/9a/d1/fb9ad10f-c5b6-087c-1980-4635b5c5c099/mzaf_6386848058122896292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/6b/bf/f66bbf75-ab30-1e10-9957-c4fa518203d8/885288122640.jpg/600x600bb.jpg
+- titulo: Hoje O Céu Abriu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/7c/cb/097ccb24-2db0-0b14-fbe9-02896a86bd78/mzaf_916793060891952008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/41/66/cd416605-be3f-cd48-05e4-1565a1b933d3/20UMGIM65387.rgb.jpg/600x600bb.jpg
+- titulo: amor não eh pra mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/0b/75/1c0b75c9-f1ab-936d-70b2-37141efccc5c/mzaf_10409782321661665705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/e1/3c/5ee13c1f-1526-3fa4-fb2f-55f962be7f59/190296639661.jpg/600x600bb.jpg
+- titulo: Somos Instantes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/52/6d/e0/526de061-589d-22b6-5bec-fb9b51f38c36/mzaf_6199764729177334123.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/19/3a/95/193a95d8-9160-e8c7-75a5-4d47877ee076/1963621487812_cover.jpg/600x600bb.jpg
+- titulo: terra de ninguém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/d4/c4/e9d4c4b4-87ba-0f13-bae0-4ea5e36c87ae/mzaf_13738648833511348241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/cf/67/dccf6706-2f4a-f096-efde-a96407b678ac/24UMGIM74627.rgb.jpg/600x600bb.jpg
+- titulo: De Novo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/fa/5d/17fa5dad-81de-e40d-66fc-115d63ccc263/mzaf_18041591718293561524.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/a3/10/f1a3104b-41c7-b8fb-dc4d-dab42d103005/8447053258064.jpg/600x600bb.jpg
+- titulo: INTENSAMENTE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e4/bd/1a/e4bd1ac1-5fdd-9f68-16da-844b89d521ab/mzaf_13312526743504778972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/f1/bc/0af1bc39-5cd7-435b-9e1a-84411d5618e3/7891430771676.jpg/600x600bb.jpg
+- titulo: Sino de Belém (Jingle Bells)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/a0/cf/aca0cff2-1c3a-34f7-7e50-374a28929308/mzaf_13571420467436301960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/3e/31/e13e3116-b86f-d058-c12c-e2f86279fee4/8445162278713.png/600x600bb.jpg

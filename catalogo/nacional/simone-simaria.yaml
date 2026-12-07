@@ -1,0 +1,66 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Simone & Simaria
+revisado: true
+revisar: []
+estreia: 2004
+origem: BA
+formacao: dupla
+genero: Sertanejo
+cor: '#453c21'
+parecidos:
+- naiara-azevedo
+- gustavo-mioto
+- marilia-mendonca
+- ze-felipe
+- maiara-maraisa
+- lauana-prado
+- felipe-araujo
+- yasmin-santos
+- luan-santana
+- matheus-kauan
+- gusttavo-lima
+- luiza-maurilio
+- thiago-brava
+- lucas-lucco
+- marcos-belutti
+- jorge-mateus
+fontes:
+  musicbrainz: 10a8eced-d8f6-445e-883f-4c3d13938d9d
+  deezer: 4542250
+faixas:
+- titulo: Foi Pá Pum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/b2/d2/f4b2d271-dfb5-4105-e8fd-5b0c94bcb2f7/mzaf_14192418624218875349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/a7/b0/bba7b071-2f47-fb3e-c104-979f9f7e97b2/20UMGIM95230.rgb.jpg/600x600bb.jpg
+- titulo: Loka
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/49/5b/94495bce-bb82-3e19-32b2-a6637cc6d685/mzaf_4689765340890153517.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/1a/f8/ae1af89d-dd0c-88c7-d9b9-960d66c3d71c/16UMGIM88264.rgb.jpg/600x600bb.jpg
+- titulo: Vontade De Morder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/e6/55/07e655cc-0f59-734d-b51d-e672d7609ddc/mzaf_11408029020344164023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/f2/b3/84f2b34f-e020-d941-1392-84e149977bc9/22UMGIM00757.rgb.jpg/600x600bb.jpg
+- titulo: Tua Graça Me Basta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fa/55/16/fa551660-181d-3178-06c7-25d1f8819e7e/mzaf_4191387001759818331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e6/f6/c2/e6f6c296-b8c1-7ec0-c547-9ebd773c404f/7891430610579.jpg/600x600bb.jpg
+- titulo: Ta Tum Tum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/fb/ad/95fbad1a-c687-d56a-a571-a55ff6f42718/mzaf_6117366432364913456.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/11/27/c511270d-e9ee-204a-6e02-48c8cf378b56/18UMGIM03156.rgb.jpg/600x600bb.jpg
+- titulo: Amoreco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/64/b1/3a64b1cd-be22-9eef-aa8d-e9c90191bfdb/mzaf_11165477916285994775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/49/d3/dc/49d3dc0c-bf59-4a34-1373-3875ac0068fc/20UMGIM02873.rgb.jpg/600x600bb.jpg
+- titulo: Um Em Um Milhão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/82/7c/f7827c35-c93e-13f2-f8ac-5d7ddf3c6540/mzaf_6033161584650949566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/71/c8/b871c8c2-9d66-0a6f-53d4-783e18e5dc5e/18UMGIM37522.rgb.jpg/600x600bb.jpg
+- titulo: Paga De Solteiro Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/3b/cb/503bcb53-20d9-2084-db2a-83626e271e06/mzaf_13707089302393614875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/80/ab/0980ab87-0686-2d23-3818-51332ddec4cf/18UMGIM66567.rgb.jpg/600x600bb.jpg
+- titulo: Os Boys Amam O Ex Chora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f4/33/26/f4332654-52c6-dc03-9226-22f97efa7e07/mzaf_11262446803317184897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c0/a1/85/c0a1859c-a997-e7d2-5960-f3cbcc609a9c/20UMGIM17029.rgb.jpg/600x600bb.jpg
+- titulo: Já Sabe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/45/7b/e0/457be01d-25d1-f312-e608-eaece7dbb93a/mzaf_14795313011190556291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/12/ee/1312eea0-7cc8-5897-c5a8-d08a4b7785a7/21UMGIM23863.rgb.jpg/600x600bb.jpg
+- titulo: No Llores Más
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/e8/67/f7e86790-457a-1fb8-3fa0-67d1955dbbd8/mzaf_7305565498488730485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/8d/b0/538db01e-3a98-9f30-fb7f-b72070d4465d/20UM1IM14427.rgb.jpg/600x600bb.jpg
+- titulo: Não Desisto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0b/aa/2c/0baa2cf8-c418-9aaa-7e8d-abb3df67b4a2/mzaf_8978153364745012412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5d/1f/7b/5d1f7b9b-346d-533e-1def-a6f90cb5fe8a/195081382753.png/600x600bb.jpg

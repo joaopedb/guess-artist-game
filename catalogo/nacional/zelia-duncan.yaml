@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Zélia Duncan
+revisado: true
+revisar: []
+estreia: 1990
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#d78d56'
+parecidos:
+- adriana-calcanhotto
+- zeca-baleiro
+- marisa-monte
+- ney-matogrosso
+- vanessa-da-mata
+- djavan
+- marina-lima
+- maria-bethania
+- caetano-veloso
+- gal-costa
+- ana-canas
+- lenine
+- ana-carolina
+fontes:
+  musicbrainz: afc99b75-f453-4123-8bd7-3aeea65cb521
+  deezer: 9220
+faixas:
+- titulo: Catedral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/75/de/c075decd-1e95-aa48-35e1-b37abbac59c2/mzaf_8393012857693125650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/f7/5b/da/f75bdac3-bff6-afda-2631-244d5b3484a4/dj.sqljgloo.jpg/600x600bb.jpg
+- titulo: Alma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/d2/84/e9d28439-2539-18f5-19fe-1cd9625f4bff/mzaf_9709312205582534241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/9b/83/739b8340-c5b1-05ac-27be-11cfe31e0b69/06UMGIM41776.rgb.jpg/600x600bb.jpg
+- titulo: Pagu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/5d/a6/c15da646-f090-9103-5847-8c989fbdccd1/mzaf_8199095382240154507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/30/ab/e330abe2-58d4-7c08-74ed-b1889ad281a5/06UMGIM54136.rgb.jpg/600x600bb.jpg
+- titulo: Quase sem querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/c3/93/69c39313-e366-7c50-b1ab-06893f99ee84/mzaf_5796599600391245119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/66/d8/9a/66d89a8d-8843-f041-765a-f03be94cf1e3/dj.nzkipeje.jpg/600x600bb.jpg
+- titulo: Enquanto durmo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/86/6f/19866fe1-6974-1ab5-ad53-9f29f4eeac79/mzaf_18244992558952584601.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/38/58/33/385833b2-4ae4-6111-c3aa-a0941d42c5a6/dj.oimvwwel.jpg/600x600bb.jpg
+- titulo: PROPOSTA PARA UM ESTADO CRÍTICO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/33/47/163347d4-b761-5f28-9929-573d36cb9063/mzaf_12026975756746162254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/54/a3/5754a3ac-70b5-b061-9e6b-c1d94e490226/0631685102781.jpg/600x600bb.jpg
+- titulo: Não vá ainda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/af/91/82af91f9-4cff-7cc8-3cf3-50499c19889a/mzaf_1082188732972734592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/f7/5b/da/f75bdac3-bff6-afda-2631-244d5b3484a4/dj.sqljgloo.jpg/600x600bb.jpg
+- titulo: Tudo Sobre Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/8c/dd/c38cdd1f-d40f-6938-88e3-e43a7d8a47a6/mzaf_6178542300940187030.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/76/a1/mzi.nklorlmh.jpg/600x600bb.jpg
+- titulo: Nos lençóis desse reggae
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/5c/8d/865c8d72-f2ce-6968-2448-20ed59c8229b/mzaf_14363670807277000124.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/f7/5b/da/f75bdac3-bff6-afda-2631-244d5b3484a4/dj.sqljgloo.jpg/600x600bb.jpg
+- titulo: Lá vou eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/94/0c/8a940c12-10f0-cd18-64d4-5fe2b1f05611/mzaf_5492070721119475049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/f7/5b/da/f75bdac3-bff6-afda-2631-244d5b3484a4/dj.sqljgloo.jpg/600x600bb.jpg
+- titulo: Partir, Andar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/80/f2/8980f2aa-893a-32b6-0f6e-0de68bbb3773/mzaf_11394275966826594516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/17/3d/6d/173d6d64-38ee-7296-fd1d-6b3dc290412c/00044001891724.rgb.jpg/600x600bb.jpg
+- titulo: Me Revelar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/51/43/995143d7-af50-fc34-e905-d73b56259e1a/mzaf_2101414121969762651.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/9b/83/739b8340-c5b1-05ac-27be-11cfe31e0b69/06UMGIM41776.rgb.jpg/600x600bb.jpg
+- titulo: Carne E Osso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/ea/c8/50eac849-4796-fcd2-d201-4c404f15751d/mzaf_1061777175533350178.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/9e/8a/649e8a38-7fa6-dc07-8284-d038f8c89f14/06UMGIM63217.rgb.jpg/600x600bb.jpg
+- titulo: Sentidos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/07/e0/62/07e06296-13d2-1b6e-0222-5c7b5315684a/mzaf_16168088313060387993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/17/3d/6d/173d6d64-38ee-7296-fd1d-6b3dc290412c/00044001891724.rgb.jpg/600x600bb.jpg
+- titulo: Por Isso Eu Corro Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/15/60/df156056-3ffa-f14a-190e-1f2266999cc8/mzaf_930330584582766688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/76/a1/mzi.nklorlmh.jpg/600x600bb.jpg
+- titulo: Breve Canção De Sonho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/a8/31/daa83118-129d-934a-36d9-840b758fb2ea/mzaf_16381455839937699150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5b/58/0b/5b580b7a-dcd0-ccdc-f8ff-1e310e598478/Cover.jpg/600x600bb.jpg
+- titulo: Sempre Não É Todo Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/90/9e/5e909e1d-9b44-419f-0532-5d076d610cd2/mzaf_9689403628419490126.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9d/04/fe/mzi.xqklrpsa.jpg/600x600bb.jpg
+- titulo: Só Pra Lembrar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/80/b7/6b80b75d-6fb0-c29c-3b27-509aa4344e42/mzaf_6758540314035656996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/9d/bf/ab9dbf09-ab57-ee48-3aed-6022483a96ac/193483829302.jpg/600x600bb.jpg
+- titulo: Vi, Não Vivi (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/2d/1e/472d1e66-2cf8-ea2c-1244-6b95c805ce78/mzaf_10662845157019305585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/9e/8a/649e8a38-7fa6-dc07-8284-d038f8c89f14/06UMGIM63217.rgb.jpg/600x600bb.jpg

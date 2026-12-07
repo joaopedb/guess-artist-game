@@ -1,0 +1,67 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Green Day
+revisado: true
+revisar: []
+estreia: 1989
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#aa205a'
+parecidos:
+- foo-fighters
+- blink-182
+- red-hot-chili-peppers
+- weezer
+- pearl-jam
+- the-killers
+- oasis
+- nickelback
+- aerosmith
+- nirvana
+- good-charlotte
+- guns-n-roses
+- linkin-park
+- 3-doors-down
+fontes:
+  musicbrainz: 084308bd-1654-436f-ba03-df6697104e19
+  deezer: 52
+faixas:
+- titulo: Basket Case
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/6a/a6/1a6aa6ec-2cf5-0655-f0cf-5cdaa9e4c59c/mzaf_11474228803212272640.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/5d/0d/bd5d0d79-a26e-7dbb-3589-976bc18e3d7e/093624915652.jpg/600x600bb.jpg
+- titulo: Wake Me up When September Ends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/be/b3/0bbeb3b3-cc4a-39a1-cbb0-8608ba3b36d8/mzaf_8665124831735520659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d19/h16/mzi.mfzifpxv.jpg/600x600bb.jpg
+- titulo: Good Riddance (Time of Your Life)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6b/01/dc6b0130-6867-ed42-4536-1d465606c1f9/mzaf_11798141747134297142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/85/64/23/856423d8-c6ac-6959-c9e4-c7daeb2cd3db/093624915317.jpg/600x600bb.jpg
+- titulo: 21 Guns
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/2b/35/b52b35c0-e2b1-4aa8-3aa8-43daede77621/mzaf_3845353262823725441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/36/d6/b836d655-7ef3-5c93-734e-fb77c4981308/mzi.opxridrf.jpg/600x600bb.jpg
+- titulo: When I Come Around
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/cf/a4/95cfa46a-4bd1-6c80-bd35-8e3a2230f7bc/mzaf_7404057727951184752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/83/e7/8883e74b-1b7c-0725-09de-21e4e00d54b5/093624915713.jpg/600x600bb.jpg
+- titulo: Holiday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/f1/d0/86f1d039-f2d6-2f5b-b34b-2b63504fa6d0/mzaf_3363059623415356317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/17/f0/0e17f011-aadf-d4d1-1c7e-b61ce39f968b/093624947301.jpg/600x600bb.jpg
+- titulo: She
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/e7/5a/c4e75a36-a04a-6c22-c067-ac4ed16b4a55/mzaf_11722632162682221063.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/83/e7/8883e74b-1b7c-0725-09de-21e4e00d54b5/093624915713.jpg/600x600bb.jpg
+- titulo: The Saints Are Coming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/3f/c7/d23fc7b5-83c9-9d8f-16eb-36133db4d5ad/mzaf_6852259665618742300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3e/9f/cc/3e9fcc1c-8666-e5a9-4212-e957e48fd726/00602517131378.rgb.jpg/600x600bb.jpg
+- titulo: Welcome to Paradise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/42/c8/1d42c894-c013-52aa-dc34-3c8e11e62d57/mzaf_15619154471616725059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/83/e7/8883e74b-1b7c-0725-09de-21e4e00d54b5/093624915713.jpg/600x600bb.jpg
+- titulo: Know Your Enemy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/14/5d/a7145d65-1efd-8c31-ce9a-d931130a80c9/mzaf_14660193744896377837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/36/d6/b836d655-7ef3-5c93-734e-fb77c4981308/mzi.opxridrf.jpg/600x600bb.jpg
+- titulo: Longview
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/68/60/22686017-2125-a2d4-fc7f-76109dad3f95/mzaf_15648786730763113585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/be/62/39/mzi.jkpykfhr.jpg/600x600bb.jpg
+- titulo: Burnout
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/df/ff/61dfff08-3072-20ef-92e2-92d19a8d91c4/mzaf_1236559643724385368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2f/d2/f1/mzi.gnwoilqt.jpg/600x600bb.jpg
+- titulo: Minority
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/cc/63/02cc6356-7b34-e386-3c32-a4878e8f3bdc/mzaf_12905899926926236638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e3/2d/mzi.xncbnqkn.jpg/600x600bb.jpg

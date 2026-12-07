@@ -4,10 +4,26 @@ revisar: []
 estreia: 2006
 origem: US
 formacao: solo
+genero: Pop
 cor: '#80032f'
 parecidos:
 - sabrina-carpenter
+- katy-perry
+- miley-cyrus
+- shawn-mendes
+- little-mix
+- demi-lovato
 - ed-sheeran
+- anne-marie
+- meghan-trainor
+- bebe-rexha
+- ellie-goulding
+- zara-larsson
+- one-direction
+- niall-horan
+- sam-smith
+- selena-gomez
+- kelly-clarkson
 - dua-lipa
 fontes:
   musicbrainz: 20244d07-534f-4eff-b4d4-930878889970

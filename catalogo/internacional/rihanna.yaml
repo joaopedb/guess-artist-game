@@ -4,11 +4,28 @@ revisar: []
 estreia: 2005
 origem: BB
 formacao: solo
+genero: Pop
 cor: '#609a9e'
 parecidos:
 - beyonce
 - lady-gaga
+- david-guetta
+- britney-spears
+- katy-perry
+- the-pussycat-dolls
+- jennifer-lopez
+- flo-rida
+- christina-aguilera
+- usher
+- jason-derulo
+- pitbull
+- justin-timberlake
+- kesha
+- jessie-j
 - ariana-grande
+- calvin-harris
+- nicki-minaj
+- black-eyed-peas
 fontes:
   musicbrainz: 73e5e69d-3554-40d8-8516-00cb38737a1c
   deezer: 564

@@ -104,6 +104,10 @@ def dz_top(deezer_id: int) -> list[dict]:
     return _get("deezer", f"{DZ}/artist/{deezer_id}/top", {"limit": 50}).get("data", [])
 
 
+def dz_generos_albuns(deezer_id: int) -> list[int]:
+    return [a.get("genre_id", -1) for a in _get("deezer", f"{DZ}/artist/{deezer_id}/albums", {"limit": 100}).get("data", [])]
+
+
 def dz_relacionados(deezer_id: int) -> list[str]:
     return [a["name"] for a in _get("deezer", f"{DZ}/artist/{deezer_id}/related", {"limit": 20}).get("data", [])]
 
@@ -128,3 +132,19 @@ def itunes_buscar(artista: str, titulo: str) -> list[dict]:
 
 def imagem(url: str) -> Image.Image:
     return Image.open(io.BytesIO(_get("imagem", url, binario=True)))
+
+
+def link_funciona(url: str) -> bool:
+    """O preview ainda toca? Pede só o primeiro byte (a CDN da Apple aceita Range)."""
+    pedido = urllib.request.Request(url, headers={"Range": "bytes=0-0", "User-Agent": "WhoSingVerificador/0.1"})
+    for tentativa in range(3):
+        try:
+            with urllib.request.urlopen(pedido, timeout=20) as r:
+                return r.status in (200, 206) and r.headers.get("Content-Type", "").startswith(("audio", "application/octet"))
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404, 410):
+                return False
+        except (urllib.error.URLError, TimeoutError):
+            pass
+        time.sleep(3 * (tentativa + 1))
+    return True  # rede instável não é prova de link quebrado: não troca à toa

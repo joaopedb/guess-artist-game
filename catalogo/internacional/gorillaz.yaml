@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Gorillaz
+revisado: true
+revisar: []
+estreia: 2000
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#532834'
+parecidos:
+- tame-impala
+- the-strokes
+- franz-ferdinand
+- blur
+- radiohead
+fontes:
+  musicbrainz: e21857d5-3256-4547-afb3-4b6ded592596
+  deezer: 14
+faixas:
+- titulo: Feel Good Inc.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/59/e0/8159e01e-fa32-c607-f76c-f3fd4f95192a/mzaf_15903337756715110889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/b0/4a/41b04abc-ebea-f7ae-93ff-eb55a454daf3/825646290994.jpg/600x600bb.jpg
+- titulo: Clint Eastwood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/4c/0a/da4c0a95-59bd-adec-3b05-74e411d5d57b/mzaf_11898479491904626644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/ca/55/e6/ca55e6b7-d8b3-a2ce-8009-e5232a30fb3f/825646177608.jpg/600x600bb.jpg
+- titulo: On Melancholy Hill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/c6/25/0bc6251e-e7fa-3a65-2a47-384a5f395530/mzaf_6231439827454836939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/69/1f/7e691f10-3cc1-67ec-5dc3-df3d8df68fa7/5099962829359.jpg/600x600bb.jpg
+- titulo: Rhinestone Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/2e/f1/692ef13f-5bc8-2904-6c04-59a45e4f9814/mzaf_11538887935132251948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/69/1f/7e691f10-3cc1-67ec-5dc3-df3d8df68fa7/5099962829359.jpg/600x600bb.jpg
+- titulo: Tomorrow Comes Today
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/e1/6f/3ce16fe4-3e28-e92a-77dd-1c7e3162b3f8/mzaf_8164803939893887730.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/8d/47/5b8d47da-71ea-93ab-dffc-733f11332659/825646290703.jpg/600x600bb.jpg
+- titulo: Kids with Guns
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/a2/0e/3da20e22-a64b-0710-0633-e8997eb2605e/mzaf_7654676708071667622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/17/2b/27/172b27d5-1d4e-8ade-cb2b-a4ff47aca407/mza_8524132254078437865.jpg/600x600bb.jpg
+- titulo: O Green World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/d7/dd/ecd7dd5f-28a8-aae9-bdd6-cb8a3d8d101d/mzaf_6699736985608374959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/600x600bb.jpg
+- titulo: El Mañana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/6b/79/606b790a-2ba4-1ed1-8387-f9bdd1702abf/mzaf_6119505887471233739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/600x600bb.jpg
+- titulo: 5/4
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/28/9b/a9289baf-f158-085c-23ac-21fbbc47ea1c/mzaf_14305796433391086999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/8d/47/5b8d47da-71ea-93ab-dffc-733f11332659/825646290703.jpg/600x600bb.jpg
+- titulo: November Has Come
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/22/88/872288a2-793e-5328-6f56-11a9db3775ca/mzaf_2818317313910899360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/600x600bb.jpg
+- titulo: Sound Check (Gravity)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/69/9e/0b699ef3-8c1d-5eb5-4630-d57c76caf3e0/mzaf_14270252606957027333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/8d/47/5b8d47da-71ea-93ab-dffc-733f11332659/825646290703.jpg/600x600bb.jpg
+- titulo: Rock the House
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/18/18/3a181868-e2f6-90bc-aa65-46609f95fafd/mzaf_16059752675523115348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/fc/e7/76fce783-7be6-2dcd-7b54-1306c7d872ea/825646264261.jpg/600x600bb.jpg
+- titulo: Last Living Souls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/02/b3/5802b30b-8097-ead7-124a-34e37ed7072f/mzaf_15573731215569767200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/600x600bb.jpg
+- titulo: DARE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/d5/99/e3d599a6-15c9-113d-65a1-f637c22de0e0/mzaf_11995878542823587618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/600x600bb.jpg
+- titulo: Souk Eye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/75/ec/0775ec54-66a2-9344-1770-af5018a73ea3/mzaf_8848615707313605933.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/a2/c0/c8a2c0cc-28e9-c0c6-f425-f6aaf13191f4/190295620660.jpg/600x600bb.jpg
+- titulo: Sleeping Powder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e4/07/bce4078a-ab2f-4103-5c87-9bbef20a4694/mzaf_6057744293835734918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/17/38/72/173872e7-68f0-6cea-3128-48173db58d48/190295773427.jpg/600x600bb.jpg
+- titulo: Re-Hash
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/9f/51/799f514a-bcfd-177c-95da-06cec2116340/mzaf_11898783183254377876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5b/8d/47/5b8d47da-71ea-93ab-dffc-733f11332659/825646290703.jpg/600x600bb.jpg

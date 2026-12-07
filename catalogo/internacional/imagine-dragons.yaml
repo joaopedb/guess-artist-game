@@ -4,11 +4,22 @@ revisar: []
 estreia: 2009
 origem: US
 formacao: banda
+genero: Indie/Alternativo
 cor: '#1a1b2b'
 parecidos:
+- onerepublic
 - coldplay
 - ed-sheeran
 - maroon-5
+- sia
+- bastille
+- the-fray
+- rag-n-bone-man
+- james-blunt
+- george-ezra
+- mike-posner
+- the-script
+- birdy
 fontes:
   musicbrainz: 012151a8-0f9a-44c9-997f-ebd68b5389f9
   deezer: 416239

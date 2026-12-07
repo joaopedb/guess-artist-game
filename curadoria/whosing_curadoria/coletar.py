@@ -47,6 +47,7 @@ def coletar(nome: str, modo: str, geografia: dict, catalogo: set[str]) -> dict:
             avisos.append("estreia: nenhum lançamento datado no MusicBrainz")
 
     # Deezer: top e relacionados; iTunes: previews
+    genero = None
     faixas, relacionados, fontes_ids = [], [], {"musicbrainz": mb["id"] if mb else None}
     dz = _escolher(fontes.dz_procurar(nome), nome, "name", "Deezer", avisos)
     if dz:
@@ -56,11 +57,13 @@ def coletar(nome: str, modo: str, geografia: dict, catalogo: set[str]) -> dict:
             if casada:
                 faixas.append(casada)
         relacionados = fontes.dz_relacionados(dz["id"])
+        genero, aviso = regras.genero(fontes.dz_generos_albuns(dz["id"]), modo)
+        avisos += [aviso] if aviso else []
     if len(faixas) < 8:
         avisos.append(f"faixas: só {len(faixas)} com preview, não será sorteável")
 
     cor = regras.cor_dominante(fontes.imagem(faixas[0]["capa"])) if faixas else None
-    return regras.montar_yaml(nome=nome, estreia=estreia, origem=origem, formacao=formacao,
+    return regras.montar_yaml(nome=nome, estreia=estreia, origem=origem, formacao=formacao, genero=genero,
                               parecidos=regras.parecidos(relacionados, catalogo, id_), faixas=faixas,
                               cor=cor, avisos=avisos, fontes=fontes_ids)
 
@@ -99,3 +102,27 @@ def lista_inicial(modo: str, limite: int) -> list[str]:
 
 
 TOP_MUNDIAL = 3155776842
+
+
+def preencher_generos(pasta: Path, modo: str) -> int:
+    """Preenche `genero` onde falta. Se o gênero sair duvidoso, o artista volta para revisão."""
+    feitos = 0
+    for arquivo in sorted(pasta.glob("*.yaml")):
+        texto = arquivo.read_text(encoding="utf-8")
+        dados = yaml.safe_load(texto)
+        deezer = (dados.get("fontes") or {}).get("deezer")
+        if dados.get("genero") or not deezer:
+            continue
+        valor, aviso = regras.genero(fontes.dz_generos_albuns(deezer), modo)
+        novo = {}
+        for chave, v in dados.items():  # mantém a ordem do arquivo, com genero logo após formacao
+            novo[chave] = v
+            if chave == "formacao":
+                novo["genero"] = valor
+        if aviso or valor is None:
+            novo["revisado"] = False
+            novo["revisar"] = list(dados.get("revisar") or []) + [aviso or "gênero: preencher"]
+        cabecalho = "".join(l + "\n" for l in texto.splitlines() if l.startswith("#"))
+        arquivo.write_text(cabecalho + yaml.safe_dump(novo, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+        feitos += 1
+    return feitos

@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Vanessa da Mata
+revisado: true
+revisar: []
+estreia: 2002
+origem: MT
+formacao: solo
+genero: MPB
+cor: '#bd1939'
+parecidos:
+- maria-gadu
+- adriana-calcanhotto
+- marisa-monte
+- zeca-baleiro
+- gilberto-gil
+- caetano-veloso
+- lenine
+- djavan
+- ana-canas
+- gal-costa
+- zelia-duncan
+- tribalistas
+- silva
+- ana-carolina
+- ney-matogrosso
+fontes:
+  musicbrainz: f3580347-b84a-47d8-b86e-cad642322a47
+  deezer: 16993
+faixas:
+- titulo: Amado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/66/5d/99/665d9983-9a8f-fb69-184e-75634785b38a/mzaf_12904517263210914554.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/55/f6/f2/55f6f28d-42c2-c918-4dfd-b20b9bede0e3/884977335903.jpg/600x600bb.jpg
+- titulo: Ainda Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/d8/ea/b7d8ea4a-7ffe-d636-df6a-bd655035ea43/mzaf_7011572033155410395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/91/7f/83/mzi.szvidjou.jpg/600x600bb.jpg
+- titulo: Ai, Ai, Ai...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/33/1f/38331fab-fbff-ef36-950b-4b5c53a91ee2/mzaf_670535255084656685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/91/7f/83/mzi.szvidjou.jpg/600x600bb.jpg
+- titulo: Nossa Canção
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/33/ec/1933ecb2-b3d6-ed5b-447f-f6560dc58129/mzaf_8685099487293046933.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/06/be/mzi.unsaycet.jpg/600x600bb.jpg
+- titulo: Só Você e Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/55/0a/68/550a6836-1598-77b9-7998-4ae5c8f8cc99/mzaf_1633885052733075708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/14/b2/94/14b2944b-e621-9020-8e92-256b7727d650/0.jpg/600x600bb.jpg
+- titulo: Sonho Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/27/de/7727de16-2b04-b83f-d480-2f800a12191a/mzaf_16428210506606716171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/03/f2/5903f2a0-91ab-83d8-9230-ec1dce0b1283/0.jpg/600x600bb.jpg
+- titulo: Não Me Deixe Só
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/9b/d5/2c9bd53f-d8e6-eef3-7e6d-9c901a628672/mzaf_6385441493362868300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/06/be/mzi.unsaycet.jpg/600x600bb.jpg
+- titulo: Boa Sorte (Alok, Vanessa da Mata e Cat Dealers)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/54/a9/1854a913-6c38-e4ee-d97a-c06d4426505c/mzaf_826638766556391677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/56/8e/da/568eda19-1c5c-192d-003c-260371cb950d/196589882776.jpg/600x600bb.jpg
+- titulo: Assassinos de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/81/13/48811314-639c-7c74-0449-62352bcbf124/mzaf_2581439122132469584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/a3/85/19a385b7-78b0-b132-59fb-3be438cc5275/196873796864.jpg/600x600bb.jpg
+- titulo: As Palavras
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/07/5d/92075d84-5df6-381d-64e1-6545c09278fa/mzaf_1796645177599544673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/12/0c/89/mzi.jyqvehro.jpg/600x600bb.jpg
+- titulo: Segue o Som
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/eb/f6/02ebf67f-2891-7c47-91a7-d0a66cf4ffa6/mzaf_9035104073586096981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/93/69/ea/9369ea28-4e00-1e76-62af-89399a6fa6c4/886444433068.jpg/600x600bb.jpg
+- titulo: Nada Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/6f/10/a16f10bc-1f3e-ddf0-77fd-291ef00d241d/mzaf_3737163727138158486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/b5/71/a2b57168-512d-f898-4d0d-5e133bcedefe/0.jpg/600x600bb.jpg
+- titulo: Wave
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/c5/9d/d5c59d03-f692-0d4d-b838-95256cbf64a8/mzaf_8340173365830617217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/76/6b/0b/766b0b50-1be4-e252-543c-5f7e8cea833f/886444014328.jpg/600x600bb.jpg
+- titulo: Vermelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/15/48/0e1548e8-3dee-498b-9ff6-db2d9e5a9bfa/mzaf_10442265396776094958.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/cd/41/d3/mzi.wbipjwgp.jpg/600x600bb.jpg
+- titulo: Foi Deus Quem Fez Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/6d/b3/776db303-3478-8d5d-3472-bc5629ccfe1b/mzaf_16955479517713971211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/39/c9/2d39c95f-789c-c675-a467-3fb11809b4ea/cover.jpg/600x600bb.jpg
+- titulo: Vem Doce
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/85/a4/2085a489-3700-1b1d-5d60-089c83786ca0/mzaf_17535646902300729341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/e8/3e/83e83e1c-cda2-11d1-8106-f1d3e63c046c/0.jpg/600x600bb.jpg
+- titulo: Nação de Passarinhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/b0/78/a5b07856-e197-61cb-5b22-868b1dccab82/mzaf_16713938985083303990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/cf/6b/89cf6bab-fef3-a2d4-2bab-22c012691746/0.jpg/600x600bb.jpg
+- titulo: Eu Sou Neguinha?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/9a/33/2a9a33d5-dad7-e315-680e-267d8179e0cb/mzaf_219406672692676660.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/91/7f/83/mzi.szvidjou.jpg/600x600bb.jpg
+- titulo: Apenas Mais uma de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/67/4d/95674d40-792e-5856-2be6-ffb5f64f7d67/mzaf_9714056443632384590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/c6/8f/15c68f88-506b-b43b-c80c-c1cbb34552b6/0.jpg/600x600bb.jpg
+- titulo: Comentário a Respeito de John
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/28/b8/b5/28b8b5c0-4fb0-21db-d802-9065771c6630/mzaf_9016916300528028763.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d6/9d/a7/d69da76d-4b32-0fe9-cf39-edc26c75d8cd/0.jpg/600x600bb.jpg

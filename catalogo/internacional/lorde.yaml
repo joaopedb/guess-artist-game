@@ -1,0 +1,61 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lorde
+revisado: true
+revisar: []
+estreia: 2012
+origem: NZ
+formacao: solo
+genero: Indie/Alternativo
+cor: '#7a7878'
+parecidos:
+- lana-del-rey
+- harry-styles
+- hozier
+- troye-sivan
+- girl-in-red
+fontes:
+  musicbrainz: 8e494408-8620-4c6a-82c2-c2ca4a1e4f12
+  deezer: 4448485
+faixas:
+- titulo: Royals
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/b6/98/e7b698e4-ce3f-613f-f84a-86625aeee1e4/mzaf_13424106343364364831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/a5/09/96a50916-169b-724c-b722-b8c474406352/13UAAIM68691.rgb.jpg/600x600bb.jpg
+- titulo: Team
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c2/46/74c24675-7cdd-d09e-b39c-223a2881686d/mzaf_13266583961202843842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/a5/09/96a50916-169b-724c-b722-b8c474406352/13UAAIM68691.rgb.jpg/600x600bb.jpg
+- titulo: Ribs
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/8c/1a/138c1a93-5fdf-f1a3-c288-c0fd8d7c8d2f/mzaf_12940840614985303434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/a5/09/96a50916-169b-724c-b722-b8c474406352/13UAAIM68691.rgb.jpg/600x600bb.jpg
+- titulo: Buzzcut Season
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/b7/f6/6bb7f630-b2f8-89c3-1a10-6d0692f8fe99/mzaf_10895452081851500963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/a5/09/96a50916-169b-724c-b722-b8c474406352/13UAAIM68691.rgb.jpg/600x600bb.jpg
+- titulo: Girl, so confusing featuring lorde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/62/76/33627676-0be9-e722-aa48-5f39ed72a15a/mzaf_12626152225439775463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/2b/5f/8d2b5f79-df89-eb5f-7a6c-c7e59e66cfc8/075679641427.jpg/600x600bb.jpg
+- titulo: What Was That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/37/21/c1372170-0217-29b6-f368-8e99b8f34af4/mzaf_5474991363617380877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/3c/07/723c07a7-4ff6-b052-927d-6997fff13676/25UMGIM60545.rgb.jpg/600x600bb.jpg
+- titulo: Liability
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/f7/8a/93f78a0a-11fc-d2b9-44b3-32ccf30ae016/mzaf_3308956915771056638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8d/0d/15/8d0d1532-493b-52ec-6a29-a239ced6931b/17UMGIM81023.rgb.jpg/600x600bb.jpg
+- titulo: Yellow Flicker Beat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/c8/fa/e9c8fa6a-d4e9-cde4-1a4d-c71422def782/mzaf_12311827452317706764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/f4/a1/95f4a1e8-0c9c-3953-cadf-fbabd3c3654b/14UMGIM51157.rgb.jpg/600x600bb.jpg
+- titulo: David
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/e2/97/c3e2978e-467f-9ee9-4476-ed613b8c0f62/mzaf_8117521666101713017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/3c/07/723c07a7-4ff6-b052-927d-6997fff13676/25UMGIM60545.rgb.jpg/600x600bb.jpg
+- titulo: A World Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/9a/d8/f09ad815-aac9-fdfd-2136-1f84bad94ff5/mzaf_17980213763807556421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/a5/09/96a50916-169b-724c-b722-b8c474406352/13UAAIM68691.rgb.jpg/600x600bb.jpg
+- titulo: Supercut
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/10/93/fb1093b0-ebdd-41ea-7412-6195b868bc18/mzaf_16686823053102149553.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8d/0d/15/8d0d1532-493b-52ec-6a29-a239ced6931b/17UMGIM81023.rgb.jpg/600x600bb.jpg
+- titulo: The Louvre
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/cb/65/7fcb65ef-47a8-3a00-cbcf-135aa7dfd088/mzaf_7783496692189039288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8d/0d/15/8d0d1532-493b-52ec-6a29-a239ced6931b/17UMGIM81023.rgb.jpg/600x600bb.jpg
+- titulo: Shapeshifter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/87/0c/95870c11-e6c1-89b4-a8c7-3f97c03caa82/mzaf_1194450337084303830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/3c/07/723c07a7-4ff6-b052-927d-6997fff13676/25UMGIM60545.rgb.jpg/600x600bb.jpg
+- titulo: Man Of The Year
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/c9/fd/a4c9fd2d-1768-1cf5-1605-197c0f981a9e/mzaf_6811083173776681709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/3c/07/723c07a7-4ff6-b052-927d-6997fff13676/25UMGIM60545.rgb.jpg/600x600bb.jpg

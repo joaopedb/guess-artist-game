@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Enrique Iglesias
+revisado: true
+revisar: []
+estreia: 1995
+origem: ES
+formacao: solo
+genero: Pop
+cor: '#5b5242'
+parecidos:
+- ricky-martin
+- pitbull
+- jennifer-lopez
+- shakira
+- maluma
+fontes:
+  musicbrainz: 35f866dc-c061-48ba-8157-cf2e0eac4857
+  deezer: 2792
+faixas:
+- titulo: Bailando (Spanish Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/80/a1/db80a10c-d888-a249-9caa-ada02e545e35/mzaf_7166611617876551805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/8d/fb/ad8dfb63-7053-d6ed-92fb-9fda15543d78/18UMGIM87222.rgb.jpg/600x600bb.jpg
+- titulo: El Perdón (with Enrique Iglesias)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/13/28/e41328d2-0493-1002-ed60-38012866ff27/mzaf_7266773112682538876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/fb/cd/15fbcd9b-f5f1-c96b-3231-a4d12bffb4ee/886446312910.jpg/600x600bb.jpg
+- titulo: SUBEME LA RADIO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/a9/a4/b1a9a419-89e5-80ed-729b-93a36a60e660/mzaf_18217658924280215014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/2e/4b/012e4be1-32b6-4b30-627f-7e47af66cdec/886446503073.jpg/600x600bb.jpg
+- titulo: 'You''re My #1'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/b8/e3/c2b8e32d-52d7-f0f3-d693-b1c1c59eaa5a/mzaf_1961054661222177361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/1c/1c/bd1c1c01-39d3-2a67-e25b-fc3033929e2c/00606949056629.rgb.jpg/600x600bb.jpg
+- titulo: Tonight (I'm Fuckin' You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/17/ca/8717ca95-29c7-3ccd-4f30-20629f80f7a1/mzaf_8440937632639324393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/77/bb/2477bb8d-5154-b892-ebc2-439d35df9e4b/00602527669199.rgb.jpg/600x600bb.jpg
+- titulo: I Like It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/89/46/e5894674-a72b-594a-0687-cd59241d09aa/mzaf_12547025991723979864.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/77/bb/2477bb8d-5154-b892-ebc2-439d35df9e4b/00602527669199.rgb.jpg/600x600bb.jpg
+- titulo: El Perdedor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/75/bf/ee75bf82-9a6b-31f4-36c8-651c8abe72d8/mzaf_1657725494006469653.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/8d/fb/ad8dfb63-7053-d6ed-92fb-9fda15543d78/18UMGIM87222.rgb.jpg/600x600bb.jpg
+- titulo: Hero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/00/d3/9900d399-6366-89a4-cb4d-b8d70d439eaf/mzaf_1464384098463082941.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/9c/03/3c9c03b1-e67f-f78d-7c8a-a8344b603679/06UMGIM39481.rgb.jpg/600x600bb.jpg
+- titulo: Cuando Me Enamoro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/86/35/ea86357a-486a-48d0-a5a8-2066607397e1/mzaf_654275741523146972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/77/bb/2477bb8d-5154-b892-ebc2-439d35df9e4b/00602527669199.rgb.jpg/600x600bb.jpg
+- titulo: Experiencia Religiosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ab/42/63ab422f-394c-7511-67d3-bf49c0fb3f5e/mzaf_3493085592046519743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/48/01/6f4801f2-3c2e-1585-0b3b-2fb7ec9cfaa9/195081844084.jpg/600x600bb.jpg
+- titulo: Si Tú Te Vas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/23/10/1f23106c-3d37-29c7-d2bc-42673057a822/mzaf_383233642105037262.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/48/01/6f4801f2-3c2e-1585-0b3b-2fb7ec9cfaa9/195081844084.jpg/600x600bb.jpg
+- titulo: Bailamos (From "Wild Wild West")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/90/91/ab9091c1-adcb-c4ff-98ae-471aca7f8b14/mzaf_5123010792137438218.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/8d/fb/ad8dfb63-7053-d6ed-92fb-9fda15543d78/18UMGIM87222.rgb.jpg/600x600bb.jpg
+- titulo: Nunca Te Olvidaré
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/38/97/2038975c-7072-35ac-2ad4-f8d231af4cc5/mzaf_7945160767700064022.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/43/e5/4543e5b7-09b6-a17e-ff27-f355bfc7e9c3/195081842936.jpg/600x600bb.jpg
+- titulo: Loco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/4e/8a/214e8a7a-118a-4e96-ff3d-9b8a255a773f/mzaf_11302733189099527682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ad/8d/fb/ad8dfb63-7053-d6ed-92fb-9fda15543d78/18UMGIM87222.rgb.jpg/600x600bb.jpg
+- titulo: Could I Have This Kiss Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/19/23/c91923e6-12fb-1213-7223-126ad674470e/mzaf_9269519604403968165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/ee/6d/4bee6de5-f0c2-de3b-a6cd-7d5060b3bd14/00606949054021.rgb.jpg/600x600bb.jpg
+- titulo: ME PASE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e3/ee/58e3ee5e-8059-f9d9-d626-0ff30649dce1/mzaf_7173334642049728159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/86/d3/7e86d3bd-3a1b-898a-d248-807ddb36140d/886449292097.jpg/600x600bb.jpg
+- titulo: Dirty Dancer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/3d/88/393d88d3-f699-316e-c2ae-c3f0dca07456/mzaf_17223409023088700157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/24/77/bb/2477bb8d-5154-b892-ebc2-439d35df9e4b/00602527669199.rgb.jpg/600x600bb.jpg
+- titulo: Tamo Bien
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/37/46/2e3746cf-fd22-95b4-2b04-a01a67214a87/mzaf_31531376229831942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/d0/fb/abd0fba8-d6d7-4b52-ba87-ffce314f0671/199066761458.jpg/600x600bb.jpg
+- titulo: Ay Haiti!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/db/4a/2bdb4a43-3c28-88ec-235a-2c95dcd4a93d/mzaf_13380878168816267622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/00/cd/c8/mzi.qpinrtou.jpg/600x600bb.jpg

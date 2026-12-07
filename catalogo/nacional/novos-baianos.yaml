@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Novos Baianos
+revisado: true
+revisar: []
+estreia: 1970
+origem: BA
+formacao: banda
+genero: MPB
+cor: '#60786c'
+parecidos:
+- gilberto-gil
+- caetano-veloso
+- gal-costa
+- elis-regina
+- jorge-ben-jor
+- ney-matogrosso
+- gonzaguinha
+- maria-bethania
+- milton-nascimento
+- erasmo-carlos
+fontes:
+  musicbrainz: 7b543eba-995a-4c30-a37e-f8cac424f167
+  deezer: 241426
+faixas:
+- titulo: Mistério do Planeta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/f6/87/08f68728-81e0-4e1f-93ae-3afea1193bee/mzaf_5768269870425856766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Brasil pandeiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ea/80/89ea80f2-0a45-5b01-01d9-d59ea4089155/mzaf_11395957417037793623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Preta pretinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/39/bd/2739bd9a-241e-f3b2-bb7b-6f3ec20f2323/mzaf_3885882179535091778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: A Menina Dança
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/05/39/300539b7-0495-48fc-1276-51fe1d4c8b3c/mzaf_3992073920560398417.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Acabou Chorare
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/6c/31/516c3139-e60a-6a63-709d-8729635be101/mzaf_2105931913111514553.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Na Cadência Do Samba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/55/3c/0b553c2d-9188-1dcc-95ec-bd72409061d4/mzaf_14341928861330521271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/0d/31/140d31b1-c2fe-5855-18a1-565512d1c527/Cover.jpg/600x600bb.jpg
+- titulo: Swing de Campo Grande
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/c0/cd/50c0cdd9-a2f3-ea10-e583-4dee91f61abf/mzaf_11847872246168402775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Tinindo Trincando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/16/a5/dd16a538-12c9-b504-c501-3b5dfcf38a0c/mzaf_13393788441164596011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Besta É Tu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/66/72/a16672e3-0678-2eaf-b3aa-663eb37e0ea0/mzaf_15070752853122893870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f0/78/81f0780b-c2d5-52bd-d80e-0c429eeebc36/196873466569.jpg/600x600bb.jpg
+- titulo: Preta Pretinha No Carnaval
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/54/ec/0954ec30-601a-fb77-42df-ad63264fd8b2/mzaf_7487935643866228734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/0d/31/140d31b1-c2fe-5855-18a1-565512d1c527/Cover.jpg/600x600bb.jpg
+- titulo: Eu sou o caso deles
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/97/51/38975169-b340-995f-fe92-79345eeab8ca/mzaf_392395468990955156.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/df/55/61df55a1-f738-d8f2-7dd9-a93dec681f60/190296952555.jpg/600x600bb.jpg
+- titulo: Linguagem do alunte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/5f/3e/b15f3e43-49d6-dba1-dda4-76e95feff294/mzaf_2021159190827082803.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/df/55/61df55a1-f738-d8f2-7dd9-a93dec681f60/190296952555.jpg/600x600bb.jpg
+- titulo: Vagabundo não é fácil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/9a/fb/b79afbb9-6ec1-16fc-9c01-f156a2aff055/mzaf_10405293136215081630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/df/55/61df55a1-f738-d8f2-7dd9-a93dec681f60/190296952555.jpg/600x600bb.jpg
+- titulo: Farol Da Barra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/8d/8f/f48d8fb9-8c2f-01e3-f68c-417fad7d3405/mzaf_1675505506350970485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/be/6f/e7/dj.bkdxoamj.jpg/600x600bb.jpg
+- titulo: O samba da minha terra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/20/82/a3/2082a3cb-513b-3831-4f8f-079f38625f37/mzaf_4073043650816799565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/90/ea/45/90ea45f5-9210-fe74-d99c-2ca5b054cb4c/825646610129.jpg/600x600bb.jpg
+- titulo: Quando você chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f1/ca/6f/f1ca6f43-35b0-9f45-8d1f-49da11a0d074/mzaf_5218393874530575479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/90/ea/45/90ea45f5-9210-fe74-d99c-2ca5b054cb4c/825646610129.jpg/600x600bb.jpg
+- titulo: Os pingos da chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/18/f3/8318f39d-0466-b5b4-77cd-e36bad49a439/mzaf_6317118373981176856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/df/55/61df55a1-f738-d8f2-7dd9-a93dec681f60/190296952555.jpg/600x600bb.jpg
+- titulo: América Tropical
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/c1/d5/d8c1d54d-b02d-d52e-ab83-c61310ae5387/mzaf_11169389916202228692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/14/0d/31/140d31b1-c2fe-5855-18a1-565512d1c527/Cover.jpg/600x600bb.jpg
+- titulo: Com qualquer dois mil réis
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/e7/3a/7ce73a2b-53d3-91a5-9042-2a3af8932682/mzaf_7149248776155331902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b8/8a/28/mzi.uzndpaos.jpg/600x600bb.jpg
+- titulo: Sorrir e cantar como Bahia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/2f/1f/582f1fa4-92e3-3d4e-836e-8f5913be220e/mzaf_2818778958626121576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/df/55/61df55a1-f738-d8f2-7dd9-a93dec681f60/190296952555.jpg/600x600bb.jpg

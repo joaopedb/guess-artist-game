@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Good Charlotte
+revisado: true
+revisar: []
+estreia: 1996
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#27140e'
+parecidos:
+- blink-182
+- simple-plan
+- fall-out-boy
+- green-day
+fontes:
+  musicbrainz: b267ca80-034e-4dc1-9ed4-ec45f1fed41d
+  deezer: 703
+faixas:
+- titulo: The Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/cd/8a/59cd8abe-bb7d-1dd1-528f-609065e43d8f/mzaf_11731785089249230258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/09/55/14095590-b0bd-4d8c-2dc6-866f370e7663/888880383457.jpg/600x600bb.jpg
+- titulo: Lifestyles of the Rich & Famous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/2e/ba/eb2eba9a-b3e2-a4a2-2bf2-1065b8b835d3/mzaf_9494576995843924610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/09/55/14095590-b0bd-4d8c-2dc6-866f370e7663/888880383457.jpg/600x600bb.jpg
+- titulo: The River
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/4b/11/134b1150-73af-de56-98af-2c94ca45adb1/mzaf_3797945446808353026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Be In Love (Dance Floor Anthem)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/a3/5b/d7a35b74-e967-7e5c-4cfb-801667e1a176/mzaf_7828638424492941546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: Hold On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/8a/b4/518ab470-09de-8e63-5c5a-566aaf9998a4/mzaf_8032431413391958323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: Predictable
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/b4/ce/77b4cebd-647b-125f-8dde-9b4f95f41ef3/mzaf_7127239081977712252.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/c1/90/16c19094-7270-bd87-02b8-69548933ce32/111119242523.jpg/600x600bb.jpg
+- titulo: The Chronicles of Life and Death
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/8f/62/6b8f62e4-20eb-496c-b571-587302e2f2e1/mzaf_4614540639548361292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/c1/90/16c19094-7270-bd87-02b8-69548933ce32/111119242523.jpg/600x600bb.jpg
+- titulo: Keep Your Hands Off My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/51/f1/7751f1c2-e7d3-578c-52c2-702a9702a113/mzaf_14949851500909578778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/3f/60/cc3f6071-6b8f-8a41-2f9b-eb83956fdaf7/888880572332.jpg/600x600bb.jpg
+- titulo: We Believe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/a1/3d/7da13d93-d0ad-7d49-ed77-50850c80c9a7/mzaf_15155783967231040989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/19/47/af1947a2-aa27-52c7-6240-a7e0b5efba67/886446542584.jpg/600x600bb.jpg
+- titulo: Girls & Boys
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/38/87/cc3887b3-601b-86e9-4966-c566f275eb69/mzaf_11544082255747914270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: Little Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/51/4f/08514f64-742c-10ea-fdb5-2cf0278591b2/mzaf_9397321705316265099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/2e/a3/752ea3e4-c7ef-d62e-0cb7-cc80f520b690/888880961198.jpg/600x600bb.jpg
+- titulo: The World Is Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/2d/3c/f52d3cc0-915c-1ef4-4126-762c8cee0fb0/mzaf_11178108862313669174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/af/19/47/af1947a2-aa27-52c7-6240-a7e0b5efba67/886446542584.jpg/600x600bb.jpg
+- titulo: Misery
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/8e/cc/9f8eccb8-ace8-865f-eca1-40a323041aa0/mzaf_4296743764808258265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: Wondering
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/fa/e7/fbfae7ca-1d5c-2745-3c38-aeaa73c835c2/mzaf_12556293088852083838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/09/55/14095590-b0bd-4d8c-2dc6-866f370e7663/888880383457.jpg/600x600bb.jpg
+- titulo: Last Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/43/96/19439611-3d64-aa73-f79b-66a992862be0/mzaf_8119679298208028610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/df/a5/f1dfa573-e9d2-7356-26a8-3795584ff128/13UABIM54144.rgb.jpg/600x600bb.jpg
+- titulo: Like It's Her Birthday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/22/06/f9220666-78bd-38b7-87e2-9d01ca83d890/mzaf_140303683261420168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ae/95/70/ae957082-f25a-ac18-00e2-eff204b90c59/05099990770852.jpg/600x600bb.jpg
+- titulo: Riot Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/c3/ce/b1c3ce0e-cd2f-bd07-05a5-787c96b5a263/mzaf_13063867313641731395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/09/55/14095590-b0bd-4d8c-2dc6-866f370e7663/888880383457.jpg/600x600bb.jpg
+- titulo: The Young & the Hopeless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/38/97/9e389765-60db-6973-bc05-6dff1eba77f7/mzaf_13708468369065825253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/28/ab/0028ab2a-890d-de12-7b08-9f9c2e1801c2/mzi.yvhhvovz.jpg/600x600bb.jpg
+- titulo: Emotionless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/49/dc/db49dc8a-15ab-5a86-2336-4cdda8f8ae4b/mzaf_13666659417162340048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/09/55/14095590-b0bd-4d8c-2dc6-866f370e7663/888880383457.jpg/600x600bb.jpg

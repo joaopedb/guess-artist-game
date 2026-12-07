@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Beth Carvalho
+revisado: true
+revisar: []
+estreia: 1969
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#bd8f46'
+parecidos:
+- martinho-da-vila
+- alcione
+- zeca-pagodinho
+- paulinho-da-viola
+- diogo-nogueira
+fontes:
+  musicbrainz: 02809fda-8319-4628-b165-a51213bf30ac
+  deezer: 12449
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/eb/2a/16eb2a1d-1dc7-0ac9-c2bd-80fcd22d3b1d/mzaf_15466973342722187177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9c/b2/ea/9cb2ead5-edda-3d9d-8346-fc9962536b4c/884977478761.jpg/600x600bb.jpg
+- titulo: Andança
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/47/86/784786e8-ca58-9a22-69c5-3a7c02befffc/mzaf_5857782880419883992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/fa/6a/24/mzi.vnctkmcf.jpg/600x600bb.jpg
+- titulo: Olho por Olho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/60/94/eb60949d-a0c9-b5f1-054d-28c58008565f/mzaf_16990935115418458884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/cc/21/ba/mzi.nezzicvd.jpg/600x600bb.jpg
+- titulo: Dor de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/a3/48/10a34838-def5-bd1b-0eab-4afc83ea42cf/mzaf_11812263898228018971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/b2/33/68b23300-f14d-8eba-f743-6085f32bb81d/886443714809.jpg/600x600bb.jpg
+- titulo: O Mundo é um Moinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/06/0d/d3/060dd31f-72e7-98f7-093d-c217237964b3/mzaf_9182327697868390058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/75/3a/e3/753ae3db-0810-fa13-c9d2-26e53b6afdfe/mzm.ubpsvcbo.jpg/600x600bb.jpg
+- titulo: Água de Chuva no Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/99/b8/de99b86b-0127-82eb-aafb-350c80f9bdfa/mzaf_245691619080447889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a1/9e/5d/a19e5df2-855b-4fb8-c490-bca4a524d13c/7898420124092.jpg/600x600bb.jpg
+- titulo: Se Você Jurar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f3/ca/a3/f3caa39c-e6a4-1500-7cea-44de31c4f7b5/mzaf_6705062305752426422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/91/d4/a7/91d4a7bc-a0a1-06ad-33d6-87ffd4aee016/7891430027179.jpg/600x600bb.jpg
+- titulo: Coisinha do Pai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/62/d9/0f/62d90ff0-0cdc-8a3e-5986-39fdeacec74c/mzaf_4421002202961699132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c4/7f/1b/c47f1b32-84af-c954-c743-b9c791c48daf/886447304976.jpg/600x600bb.jpg
+- titulo: Sem Ataque, Sem Defesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/0a/e7/140ae722-e205-c2f4-da8f-c1ac78e7f1a2/mzaf_1650942254239846195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/e0/8a/10e08a79-22dd-ad83-f0f5-df72a038c85e/00602557804195.rgb.jpg/600x600bb.jpg
+- titulo: Bar Da Neguinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/de/a0/36dea093-8e5f-21f0-8715-62887c62d027/mzaf_7055978022335580582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/b5/cf/c4b5cf51-459b-ac3b-e552-f08187c4b90f/06UMGIM49464.rgb.jpg/600x600bb.jpg
+- titulo: Saco de Feijão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/86/9b/8b869b9e-bca4-68e5-ed2e-421055e06932/mzaf_8262517403786752211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/cc/21/ba/mzi.nezzicvd.jpg/600x600bb.jpg
+- titulo: Quando o povo entra na dança
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/db/c1/a0dbc1e4-9faa-785b-35ce-3bf7dd460881/mzaf_5255875876439919565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1f/fc/79/1ffc7993-0fa4-ae73-d585-75e3cb5f718e/mzi.dswotokb.jpg/600x600bb.jpg
+- titulo: Coraçao Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/78/69/2178695f-bdc5-c4de-b124-a55ac187cef4/mzaf_7658438993221039890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/fa/23/d9fa23e1-5ba4-7010-b804-46084f914cd2/mzi.bvutzsic.jpg/600x600bb.jpg
+- titulo: Eu Só Peço a Deus (Solo Le Pido a Dios)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/76/05/b57605f6-4cfa-d577-8806-2202adf7d193/mzaf_9106926855167611545.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/b2/33/68b23300-f14d-8eba-f743-6085f32bb81d/886443714809.jpg/600x600bb.jpg
+- titulo: Trem das Onze
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/04/d3/8904d3ab-5da9-dca0-baee-7416c312cb40/mzaf_9595000604169840518.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/bb/4d/c8bb4db0-b0d6-20ea-b571-8aa63a483bfc/803680091159.jpg/600x600bb.jpg
+- titulo: Malandro Sou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/bb/e3/41bbe391-9bac-b17c-49de-4f50fcd5ae69/mzaf_3901735082047398192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/f7/91/15f791bf-f9cb-f35d-6885-75bdcd6aecf4/743217378127.jpg/600x600bb.jpg
+- titulo: Samba no Quintal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/fa/54/4dfa546a-86d0-a7ac-ec83-33c4f7725d4b/mzaf_188734544712582245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/fa/6a/24/mzi.vnctkmcf.jpg/600x600bb.jpg
+- titulo: Goiabada Cascão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/28/60/8d286083-eab2-26f5-9e6c-f3917c02a71a/mzaf_2542483248026125009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5e/76/d4/mzi.stqohefu.jpg/600x600bb.jpg
+- titulo: As Rosas Não Falam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/68/42/fd684298-5b70-5b15-56ed-b38c827ac4e1/mzaf_7119524759851980392.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/eb/84/0f/eb840f72-5f74-1934-535a-9c46213d8bbd/886447239988.jpg/600x600bb.jpg
+- titulo: Coisa de Pele
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/03/ff/1c03ff2e-7ff7-a324-6c28-b714d45c7f29/mzaf_6552269798808891350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/b2/33/68b23300-f14d-8eba-f743-6085f32bb81d/886443714809.jpg/600x600bb.jpg

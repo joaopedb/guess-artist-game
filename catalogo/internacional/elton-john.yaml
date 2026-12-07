@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Elton John
+revisado: true
+revisar: []
+estreia: 1969
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#35283d'
+parecidos:
+- rod-stewart
+- paul-mccartney
+- billy-joel
+- bee-gees
+- tina-turner
+- phil-collins
+- joe-cocker
+- bruce-springsteen
+- fleetwood-mac
+- sting
+- john-lennon
+- queen
+- the-beach-boys
+fontes:
+  musicbrainz: b83bc61f-8451-4a5d-8b8e-7e9ed295e822
+  deezer: 413
+faixas:
+- titulo: Sacrifice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/ed/99/20ed99e0-545e-1cac-7011-7638534095bd/mzaf_13036906434841785473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/07/22/fb0722ae-e0b7-1f4b-7066-ab6dd8f99bff/06UMGIM35178.rgb.jpg/600x600bb.jpg
+- titulo: Nikita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/31/a0/ae31a047-dbee-85b4-d8b0-116e3780d25f/mzaf_16052147145100029441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/f7/09/7bf709e7-dd67-cf24-e478-cad9c591d40e/00731455847628.rgb.jpg/600x600bb.jpg
+- titulo: Rocket Man (I Think It's Going To Be A Long, Long Time)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/5d/d9/5a5dd982-89c1-1711-a63f-45e0eb1a90f8/mzaf_583421675996983565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/c0/ea/bac0ea58-3bc2-3b82-8127-6193ee5cc5f4/09UMGIM35390.rgb.jpg/600x600bb.jpg
+- titulo: I'm Still Standing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/14/f1/4d14f179-6279-5f35-f9c2-a189c22d5fe5/mzaf_4058421935632368379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/e5/b4/45e5b409-0564-a7a3-186c-1dc116c3ffb7/06UMGIM49712.rgb.jpg/600x600bb.jpg
+- titulo: Your Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/dd/5b/68dd5bf3-4474-d3ac-9a72-b2bcc56e1ade/mzaf_13501855654982730835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/c3/a1/b6c3a14f-f1c0-a82e-4e17-39f9a21aea8e/08UMGIM07352.rgb.jpg/600x600bb.jpg
+- titulo: Goodbye Yellow Brick Road (Remastered 2014)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/aa/6c/4baa6cba-cb8f-4aa9-b15d-8a527a3a99e6/mzaf_18082081394541086880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/600x600bb.jpg
+- titulo: Hold Me Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f2/68/bcf2685e-40a0-79e3-3ecb-cb1bc5bf7258/mzaf_10552679888358902679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/79/8d/44798d46-1503-f69a-03a0-050762fd0e8b/22UMGIM92163.rgb.jpg/600x600bb.jpg
+- titulo: Skyline Pigeon (Piano Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/c4/ee/72c4eecd-050d-7b3f-4ce0-3c9977bc5aa5/mzaf_9571051289167902295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/49/cd/b8/49cdb8de-4752-8cec-f795-b7547930990d/06UMGIM34697.rgb.jpg/600x600bb.jpg
+- titulo: I Guess That's Why They Call It The Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/89/64/f88964ac-4cce-5e31-34d0-fd4973764231/mzaf_11057971183621008543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/e5/b4/45e5b409-0564-a7a3-186c-1dc116c3ffb7/06UMGIM49712.rgb.jpg/600x600bb.jpg
+- titulo: Don't Go Breaking My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/3a/86/f93a861c-dafd-19fc-7f22-34b691474f3a/mzaf_5187025995070032353.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/91/95/f991955f-ff92-1cc7-9279-ca1d81824d93/00731452816320.rgb.jpg/600x600bb.jpg
+- titulo: The One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/57/f8/4557f86a-bbb6-281b-20de-fad437b7fb59/mzaf_7873751307886335374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/59/f5/0059f5c6-bf53-9641-d1ad-a1bbd840ce57/00731455848021.rgb.jpg/600x600bb.jpg
+- titulo: Tiny Dancer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/5f/bc/015fbcbc-7791-5102-9a76-6d6648f362b0/mzaf_6818294948067833285.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/d7/21/46d72100-a10b-902e-8ee6-98a22ad26769/06UMGIM52391.rgb.jpg/600x600bb.jpg
+- titulo: You Gotta Love Someone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d9/88/e2d98856-40e7-1e4a-24a6-dc529e7e58ad/mzaf_17916949634761668666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f5/15/ea/f515eae1-daa2-f58f-4602-c8cc324b7d69/00602517304659.rgb.jpg/600x600bb.jpg
+- titulo: Empty Garden (Hey Hey Johnny) (Remastered 2003)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/7d/d0/8a7dd0b7-e4ed-0859-bff6-efef26cefb33/mzaf_4415471870799745430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/c4/0e/58c40e30-98f8-1215-42f9-82ea7eec6918/22UM1IM16650.rgb.jpg/600x600bb.jpg
+- titulo: Candle In The Wind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/b6/9d/61b69d36-6703-a016-7a07-4110cdcbb5ff/mzaf_11055821117014137674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/600x600bb.jpg
+- titulo: Daniel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/9f/ff/909fff95-affa-dd67-9d1c-49ece448cc81/mzaf_2100567448208248595.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/49/cd/b8/49cdb8de-4752-8cec-f795-b7547930990d/06UMGIM34697.rgb.jpg/600x600bb.jpg
+- titulo: Crocodile Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/5b/b7/f15bb7d8-084a-a9e6-1e99-a97b49288b9c/mzaf_3291118970131530294.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/c4/0e/58c40e30-98f8-1215-42f9-82ea7eec6918/22UM1IM16650.rgb.jpg/600x600bb.jpg
+- titulo: Bennie And The Jets (Remastered 2014)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/a3/d0/22a3d051-1f24-62c4-a31a-3f87217625e6/mzaf_9475209543753260040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/600x600bb.jpg
+- titulo: Merry Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/600x600bb.jpg
+- titulo: I'm Your Puppet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/4e/44/b84e4436-abd5-9e9e-2a13-6bac735adf31/mzaf_12414472174044860981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/6c/74/bd6c74d1-ffa9-8ba8-1a21-f7340f7d5a13/06UMGIM58762.rgb.jpg/600x600bb.jpg

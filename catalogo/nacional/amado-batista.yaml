@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Amado Batista
+revisado: true
+revisar: []
+estreia: 1978
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#aa766d'
+parecidos:
+- leonardo
+- sergio-reis
+- chitaozinho-xororo
+- zeze-di-camargo-luciano
+- bruno-marrone
+fontes:
+  musicbrainz: ae0b5f40-f185-4740-b488-437dc4c0faac
+  deezer: 15032
+faixas:
+- titulo: Meu Ex-Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/b9/5b/85b95b78-0f4b-3ef0-420c-f99e9117a2ef/mzaf_10337965535000773276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/b3/b5/c4b3b560-cc8e-d0d8-64e1-0adf9316b19a/mzi.zsblghfy.jpg/600x600bb.jpg
+- titulo: Secretaria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/22/07/2f/22072f3c-e7e2-e649-3489-4d2e6e8f7165/mzaf_11466204619887840160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/64/9a/0b649add-d4ea-1dfe-9c7a-9a53b6dd323e/b8181073-da27-4e36-893b-9583ea03b062.jpg/600x600bb.jpg
+- titulo: Separação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/d1/84/c6d1848c-4537-e603-435d-7a2c9672d415/mzaf_6589817273363237669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/47/57/2b/mzi.bdmbyyto.jpg/600x600bb.jpg
+- titulo: Se Não For Por Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/83/9f/3b/839f3b6e-1a1a-9b69-b194-7cf5d528c3dc/mzaf_771836827503405136.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/95/02/9a/95029a21-c295-0e8e-b3c4-97def5b35008/22UMGIM18140.rgb.jpg/600x600bb.jpg
+- titulo: Sou Igualzinho A Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/93/7c/55937c74-9cdd-7dd7-4e43-f430598f0072/mzaf_13816017912372759829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/55/7f/6f/557f6f0c-84c6-2116-65a0-ab43e9e4c7ef/22UMGIM60909.rgb.jpg/600x600bb.jpg
+- titulo: Estou Só
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/72/eb/b472ebf1-3515-e5b8-874d-25e3e84a5dc4/mzaf_14914500972473021341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0c/bb/b9/0cbbb965-83b2-6ecf-8037-92fe54a672da/contsched.pdhqigut.jpg/600x600bb.jpg
+- titulo: Seresteiro das Noites
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/eb/10/a8eb10a1-ce07-cf45-c974-d523d71474b0/mzaf_5310523342294494685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/13/99/e51399ea-dc34-3396-cf91-e61ef85c8505/743214063422.jpg/600x600bb.jpg
+- titulo: Não É Segredo Pra Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/c1/57/2cc157b3-4755-9475-290e-db78a0cc04f2/mzaf_11317550996050499080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/55/7f/6f/557f6f0c-84c6-2116-65a0-ab43e9e4c7ef/22UMGIM60909.rgb.jpg/600x600bb.jpg
+- titulo: Menininha Meu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/8f/38/4e8f386a-98b7-5528-83b3-d6f534c386b8/mzaf_6179999078463857163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/13/99/e51399ea-dc34-3396-cf91-e61ef85c8505/743214063422.jpg/600x600bb.jpg
+- titulo: Amantes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/05/5d/78055df1-3b25-6b9c-9ffb-0db17f2df813/mzaf_11940302562329436760.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/bc/d1/05/mzi.xjwvqxrg.jpg/600x600bb.jpg
+- titulo: Folha seca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/58/83/8b5883c3-487f-9cab-32a6-80960098982e/mzaf_18443552914286074568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0c/bb/b9/0cbbb965-83b2-6ecf-8037-92fe54a672da/contsched.pdhqigut.jpg/600x600bb.jpg
+- titulo: O fruto do nosso amor (Amor perfeito)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/c2/9b/77c29b4a-cdd6-14fc-6073-efc354def01e/mzaf_14932946698367007797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0c/bb/b9/0cbbb965-83b2-6ecf-8037-92fe54a672da/contsched.pdhqigut.jpg/600x600bb.jpg
+- titulo: Borboleta Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/e5/ba/eee5ba5b-cf6c-dc70-399f-9c38518d540b/mzaf_2563290568182288996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/2f/71/bb2f7156-7bf2-e2d2-5ce7-0745766ea457/24UM1IM28395.rgb.jpg/600x600bb.jpg
+- titulo: A única
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/fa/1b/c4fa1b3f-98d2-79b3-8b64-d86b1275c9c4/mzaf_15765878121348807734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0c/bb/b9/0cbbb965-83b2-6ecf-8037-92fe54a672da/contsched.pdhqigut.jpg/600x600bb.jpg
+- titulo: O pobretão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/0b/57/df0b5731-2554-1a23-3359-44f95bd05b7e/mzaf_16592419466659022014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/70/e1/54/70e15452-e2bb-c570-2e75-947f836355f1/dj.vflnbiqe.jpg/600x600bb.jpg
+- titulo: Estrela dos meus sonhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/c7/1a/6dc71a9a-6019-3eab-da91-2bdd375fe6ad/mzaf_17211037054305898053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ac/de/16/mzi.vjliqlvs.jpg/600x600bb.jpg
+- titulo: Serenata
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/ab/ea/f3abea85-0ad6-f045-5923-cdc619356301/mzaf_17800237646649126435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/0c/bb/b9/0cbbb965-83b2-6ecf-8037-92fe54a672da/contsched.pdhqigut.jpg/600x600bb.jpg
+- titulo: Processado por Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/4b/95/af4b955c-4d4d-f597-a1e9-6e030bd20d78/mzaf_1982077820265204741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b6/24/b0/mzi.lpbbgipu.jpg/600x600bb.jpg
+- titulo: Amor pra Valer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9c/b0/70/9cb070fc-1339-1ebe-9277-11763b7ad680/mzaf_7695220166734577808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/4d/fd/3b/mzi.hlnpbqel.jpg/600x600bb.jpg

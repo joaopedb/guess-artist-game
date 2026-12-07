@@ -1,0 +1,67 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Guilherme & Santiago
+revisado: true
+revisar: []
+estreia: 1994
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#2a1f30'
+parecidos:
+- edson-hudson
+- bruno-marrone
+- joao-bosco-vinicius
+- leonardo
+- zeze-di-camargo-luciano
+- gusttavo-lima
+- fernando-sorocaba
+- israel-rodolffo
+fontes:
+  musicbrainz: 45c711b3-7392-41db-90e5-ae54f3d70896
+  deezer: 379496
+faixas:
+- titulo: Jogado Na Rua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/44/69/ea446953-e8f6-970e-508f-408e1a620fdd/mzaf_13994075604331446732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/0b/cc/d40bcc31-b8a9-2604-37ba-e042f6100ff0/5034644509464.jpg/600x600bb.jpg
+- titulo: Pérola Polida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/c4/b5/94c4b544-f32c-28bf-1df5-600658e7115a/mzaf_15049684301043099599.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f4/97/59f4978c-3f11-71d5-4ffa-f2636c2057ff/1200220424870.jpg/600x600bb.jpg
+- titulo: Meia Noite e Meia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/de/be/abdebeb5-9232-f8ba-19cf-bf3bffd5efa1/mzaf_1618340365647520759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/c0/c0/3fc0c0c0-7e27-51e7-cdcb-6ab2f1761434/7891430391423.jpg/600x600bb.jpg
+- titulo: Chovendo Estrelas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/b0/58/c0b0581e-7af4-dfcf-be4b-93b2415a84f9/mzaf_17061198690364465558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/da/20/5cda20ec-d6a5-b71b-9b94-bfa775b7875a/5034644798028.jpg/600x600bb.jpg
+- titulo: Só Falta Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/4a/91/a04a9166-c3ff-ad5a-a869-d5db18be9b3b/mzaf_12516008168693070952.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1f/3b/07/1f3b07c5-7a26-731d-7c22-5a3d5dbecb3d/888003122796.jpg/600x600bb.jpg
+- titulo: Me Esqueça (Forever) (Sumerfield Park)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/6b/fc/6f6bfc77-d69d-8c9c-59ed-fed2d71579d4/mzaf_17567099885971046813.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1d/40/13/1d40134e-8cca-ba3a-bfae-ea88eabaf155/00602557771596.rgb.jpg/600x600bb.jpg
+- titulo: Vou Te Amar (Cigana)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/74/a0/ef74a07b-b185-1fcc-0834-133e90947a1c/mzaf_13902722477012517059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f4/97/59f4978c-3f11-71d5-4ffa-f2636c2057ff/1200220424870.jpg/600x600bb.jpg
+- titulo: Essa Noite Foi Maravilhosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/c9/15/05c91508-21d2-b701-f004-5ece7234e868/mzaf_6439335584776699047.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f4/97/59f4978c-3f11-71d5-4ffa-f2636c2057ff/1200220424870.jpg/600x600bb.jpg
+- titulo: Franguinho Na Panela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/a1/16/b7a1167e-bdda-1e4d-c6d4-0d3fc70bb951/mzaf_2473182493410133352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/0b/cc/d40bcc31-b8a9-2604-37ba-e042f6100ff0/5034644509464.jpg/600x600bb.jpg
+- titulo: Só Um Grande Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/6b/53/896b533f-d9eb-a73e-bbef-d943d4e610bc/mzaf_14663300664771708452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/35/3a/0e353a73-eeb3-03a6-e6b7-6f7a78e5ff40/1200220052035.jpg/600x600bb.jpg
+- titulo: Pedindo Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/97/a6/2997a6dd-d382-4dfc-954a-bf78ffd3084b/mzaf_1612317935391864834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f4/97/59f4978c-3f11-71d5-4ffa-f2636c2057ff/1200220424870.jpg/600x600bb.jpg
+- titulo: E Pra Sempre Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/bb/92/6cbb92fe-1b26-e19b-5fc8-9a59320d7a6f/mzaf_17355688266138315439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/78/11/77781100-0017-7b45-b0f1-35c79c8899d6/5026854140872.jpg/600x600bb.jpg
+- titulo: Pra Desbotar A Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/31/a9/7431a9c6-32ba-b192-0167-580fb8749e76/mzaf_16651786155010393479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/35/3a/0e353a73-eeb3-03a6-e6b7-6f7a78e5ff40/1200220052035.jpg/600x600bb.jpg
+- titulo: Só De Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/c2/ef/11c2ef10-8440-1947-a5d9-0a55e377b6e6/mzaf_6677631803795493340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/ca/a2/72caa2c5-a3b6-1b17-4c73-7bd1fe9677a6/5034644679976.jpg/600x600bb.jpg
+- titulo: Butterfly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/38/81/b2388148-3381-b750-3726-b335f9055a12/mzaf_7031029410557431563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/35/3a/0e353a73-eeb3-03a6-e6b7-6f7a78e5ff40/1200220052035.jpg/600x600bb.jpg

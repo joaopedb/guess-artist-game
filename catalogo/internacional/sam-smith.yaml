@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Sam Smith
+revisado: true
+revisar: []
+estreia: 2012
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#4d4a46'
+parecidos:
+- charlie-puth
+- ed-sheeran
+- james-arthur
+- shawn-mendes
+- alessia-cara
+- ellie-goulding
+- dua-lipa
+- miley-cyrus
+- anne-marie
+- maroon-5
+- sia
+- clean-bandit
+- john-legend
+- meghan-trainor
+fontes:
+  musicbrainz: 5a85c140-dcf9-4dd2-b2c8-aff0471549f3
+  deezer: 1097709
+faixas:
+- titulo: I'm Not The Only One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/ce/af/05ceaf78-569e-6a21-42f9-0e417f376b0b/mzaf_8016789619381223715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f2/59/8a/f2598a7e-945a-3cb6-24e1-9c3ead873760/15UMGIM50961.rgb.jpg/600x600bb.jpg
+- titulo: Promises
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/a2/bd/e8a2bd01-0394-6d5d-3fbb-d5b34793424f/mzaf_11252844480495897337.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/95/94/14/9594147f-63c4-92ba-bfd5-74e8199aba51/886447242926.jpg/600x600bb.jpg
+- titulo: Too Good At Goodbyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/a9/45/d0a945e0-5f4a-0d73-c090-5153e23843df/mzaf_8339766638801834606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ae/07/09/ae0709cd-457b-76cf-957d-e9bab41a65fb/00602567458951.rgb.jpg/600x600bb.jpg
+- titulo: Stay With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/03/87/840387c6-4329-9712-5d9e-4bc2b2ab098e/mzaf_16097629246286299461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/8c/1e/f38c1e94-7f33-bbe8-074c-b2c69c8c9208/26UM1IM02247.rgb.jpg/600x600bb.jpg
+- titulo: Dancing With A Stranger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/30/69/c33069cc-5980-a257-d19d-3b7aff8ff6a6/mzaf_7297139468848368484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/75/5b/30755bfd-3225-8a60-ac85-0cf74876f84e/18UMGIM84859.rgb.jpg/600x600bb.jpg
+- titulo: Unholy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/b3/03/44b30336-3a22-74b7-ae9c-c04c1b6a4a54/mzaf_4295127268197707699.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/0c/bd/a40cbd9d-bb38-8164-cd30-e107c8c7bb0e/22UMGIM83430.rgb.jpg/600x600bb.jpg
+- titulo: Fire On Fire (From "Watership Down")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/53/83/d753830e-0e28-45ed-a42f-813cc455413c/mzaf_11635383306320799258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/ff/df/0cffdfcd-90e3-d44b-6d59-a539fad54692/22UM1IM27718.rgb.jpg/600x600bb.jpg
+- titulo: La La La
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d1/ca/c6d1cae2-73a1-685b-59c7-1f2277643896/mzaf_9705221034559541295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/49/68/c349683b-133c-37ae-bd46-b7236413b7b0/25UMGIM03422.rgb.jpg/600x600bb.jpg
+- titulo: Diamonds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/10/3d/09103dc1-d393-ee2e-f2c7-6c5c67fed86f/mzaf_8875597265271479177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/fc/66/e1fc66d0-d9c8-e250-e994-6875bf27e504/20UMGIM49499.rgb.jpg/600x600bb.jpg
+- titulo: Latch
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/dc/c6/2fdcc6e3-6a46-371f-ba2d-fd12eb65baaf/mzaf_5252130973563685128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b3/f2/0d/b3f20d4a-4616-139a-08f6-2e02d4d0da7f/13UMGIM46983.rgb.jpg/600x600bb.jpg
+- titulo: How Do You Sleep?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/d8/af/e6d8af3c-83f8-b4e7-5b6b-66ce9fd49211/mzaf_1509970022265012703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/a0/87/eaa0872c-ff80-8625-c39e-14413d2bcd6b/19UMGIM40102.rgb.jpg/600x600bb.jpg
+- titulo: Desire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/d0/81/12d08160-3e2a-7b93-c9ec-55df3c8f8df8/mzaf_3597527060037878054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/43/52/d2435238-84c2-1264-4e43-928dc5c1b720/196871283625.jpg/600x600bb.jpg
+- titulo: Like I Can
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/76/10/b17610fc-514b-d578-fddc-f42261d574c8/mzaf_16832815469488659362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f2/59/8a/f2598a7e-945a-3cb6-24e1-9c3ead873760/15UMGIM50961.rgb.jpg/600x600bb.jpg
+- titulo: Money On My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/47/7f/b3477fb2-fc9d-b728-4f99-526434cc1a6a/mzaf_9622934216173646138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/8c/ce/e68cce7d-b240-bafd-d15f-1aef236f7343/24UMGIM49156.rgb.jpg/600x600bb.jpg
+- titulo: Lay Me Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/23/50/09235040-5a73-9846-4a20-db2f61bdaf6d/mzaf_7492664568081326437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/5c/4d/a25c4d3b-1ee2-8097-1b27-28cf9d3261d7/24UM1IM09185.rgb.jpg/600x600bb.jpg
+- titulo: Writing's On The Wall (From "Spectre" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/95/cd/5b95cd01-e965-919e-7d5d-778979e7cc6b/mzaf_10591917092998374487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5b/87/fa/5b87fa3f-5797-d1dd-3aca-3aa117681237/15UMGIM43305.rgb.jpg/600x600bb.jpg
+- titulo: I'm Not Here To Make Friends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/ae/ab/f5aeab78-0253-cf25-75fc-b5bc92729ca9/mzaf_1458605113099230799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cc/2c/79/cc2c79af-5b57-b0a9-ad66-9ce6b3f4ce41/22UM1IM07174.rgb.jpg/600x600bb.jpg
+- titulo: Have Yourself A Merry Little Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/c1/f7/cfc1f7ae-9de7-430d-0a53-97038f317f19/mzaf_15464358351841927614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/ff/df/0cffdfcd-90e3-d44b-6d59-a539fad54692/22UM1IM27718.rgb.jpg/600x600bb.jpg
+- titulo: I'm Ready
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/ae/10/beae103d-f49e-2918-9c9a-ca8acff2ee4b/mzaf_4141877089153415518.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2a/a3/56/2aa356d2-c501-3a0a-1961-9a45eb508e37/20UMGIM22975.rgb.jpg/600x600bb.jpg
+- titulo: I Feel Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/83/9c/52839ccc-1bf0-6795-8155-d27655493b6a/mzaf_1493283149553739539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a2/bc/73/a2bc738f-d8e2-20b1-e3e6-2d4ee1705416/19UMGIM95685.rgb.jpg/600x600bb.jpg

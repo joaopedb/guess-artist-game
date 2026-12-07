@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Weezer
+revisado: true
+revisar: []
+estreia: 1992
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#aed139'
+parecidos:
+- the-killers
+- green-day
+- foo-fighters
+- the-kooks
+fontes:
+  musicbrainz: 6fe07aa5-fec0-4eca-a456-f29bff451b04
+  deezer: 418
+faixas:
+- titulo: Island In The Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/a6/03/52a6032e-39c0-fd3e-555d-ce683f3d9d31/mzaf_7707796819108024384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fc/ef/19/fcef196c-3f81-e9da-f02a-b55d900e7d69/16UMGIM53162.rgb.jpg/600x600bb.jpg
+- titulo: Hash Pipe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b9/91/c8b99109-7918-35be-86ef-5f44b8c13952/mzaf_4194190756458836811.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fc/ef/19/fcef196c-3f81-e9da-f02a-b55d900e7d69/16UMGIM53162.rgb.jpg/600x600bb.jpg
+- titulo: Say It Ain't So (Original Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/ac/b6/96acb64d-ccef-21ff-c6f0-f82d2aebae50/mzaf_2299531817533401249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/f8/ab/98f8ab48-2bb6-ef63-4061-404459b02202/16UMGIM52971.rgb.jpg/600x600bb.jpg
+- titulo: Go Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/9a/ed/029aed86-1b5a-fdbe-2615-938c31e0b095/mzaf_11776341746845992866.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/c3/64/27c36409-018a-48cb-d9b2-23212f58d123/14UMGIM36905.rgb.jpg/600x600bb.jpg
+- titulo: Buddy Holly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/14/79/5914793b-4ea3-2410-57df-54468d8031b5/mzaf_11765119965533705431.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/f8/ab/98f8ab48-2bb6-ef63-4061-404459b02202/16UMGIM52971.rgb.jpg/600x600bb.jpg
+- titulo: Beverly Hills
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/d6/f8/a0d6f897-bdf0-6900-a0b1-f78f61913f9c/mzaf_2160760949495910274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/47/40/48/474048e5-27ed-319e-1b60-73dae6a716d8/06UMGIM12419.rgb.jpg/600x600bb.jpg
+- titulo: Take on Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/43/81/20438119-15d2-6e1c-88d6-16c3e32d0e13/mzaf_17605100260193956935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg
+- titulo: I Just Threw Out The Love Of My Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/c2/8a/34c28a7a-b007-57c0-0a3a-b28ff311fd53/mzaf_17712183726750922719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/6e/a1/6e6ea1e8-29f7-9c6b-f929-7b6e00c44734/16UMGIM52975.rgb.jpg/600x600bb.jpg
+- titulo: Everybody Wants to Rule the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/64/32/436432a9-73f9-68c8-e3f2-cde4c5dbee3f/mzaf_13847263208956148530.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg
+- titulo: Africa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/07/8d/bb078d98-5a8b-e333-c577-e477f7e3d75f/mzaf_17806462988562209796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg
+- titulo: Undone - The Sweater Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/a4/87/b0a487e0-9a13-442a-d3a8-d1a3ccd8560d/mzaf_10918661770905463606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/98/ef/02/98ef026e-7d73-f8ce-90d0-b41371ad20aa/16UMGIM52970.rgb.jpg/600x600bb.jpg
+- titulo: My Name Is Jonas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/9e/df/e29edfaa-e12f-d81f-81a0-9c9284e1be67/mzaf_14695840202918996040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/f8/ab/98f8ab48-2bb6-ef63-4061-404459b02202/16UMGIM52971.rgb.jpg/600x600bb.jpg
+- titulo: You Might Think (From "Cars 2"/Soundtrack Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/dc/24/acdc2498-b92c-71ae-4130-1051538254ee/mzaf_2368388566750875937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e7/f7/74/e7f774e3-d1c7-da53-c746-a252d4dacd42/12DMGIM03438.rgb.jpg/600x600bb.jpg
+- titulo: Pink Triangle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/e5/7d/33e57df5-b391-85ee-69db-e2ca2825875d/mzaf_744250085979586297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/6e/a1/6e6ea1e8-29f7-9c6b-f929-7b6e00c44734/16UMGIM52975.rgb.jpg/600x600bb.jpg
+- titulo: Across The Sea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/28/e9/1228e97f-3790-f01f-ad89-21ef63028e05/mzaf_12402253532548757063.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/a1/6d/1fa16d48-6522-9b8f-396c-1a84e92946d0/16UMGIM52973.rgb.jpg/600x600bb.jpg
+- titulo: Happy Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/3c/11/f03c11c8-6bfe-513b-efcd-90d8b706d0bb/mzaf_14414839703649495695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg
+- titulo: C.E.O.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/de/19/afde1946-6158-1ef6-8079-8b0fd6cb41f6/mzaf_5576551895875200290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/4f/c6/7b4fc6dc-bb2a-4b73-0c58-fb1bd3e21102/093624819394.jpg/600x600bb.jpg
+- titulo: Pork And Beans
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/18/97/6318978f-70dc-3f92-9027-e2bbbaecd390/mzaf_518887944286477546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/7f/79/437f79e5-3658-3082-accd-07b27003ca14/16UMGIM53163.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Dreams (Are Made of This)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/0c/f5/270cf5ab-d530-93f9-07e4-3a687b03118b/mzaf_13895808005848895367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg
+- titulo: Stand by Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/40/14/454014dd-8cd5-ab05-7526-c4275311265e/mzaf_8405596911165257670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/97/e6/70/97e670f6-361b-a23d-617a-52bafcd631cd/075679854247.jpg/600x600bb.jpg

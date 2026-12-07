@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tina Turner
+revisado: true
+revisar: []
+estreia: 1969
+origem: US
+formacao: solo
+genero: Rock
+cor: '#0c2035'
+parecidos:
+- joe-cocker
+- elton-john
+- rod-stewart
+- simply-red
+- phil-collins
+- cyndi-lauper
+- george-michael
+- bee-gees
+- lionel-richie
+- elvis-presley
+- prince
+- billy-joel
+fontes:
+  musicbrainz: 9072df14-b61e-42e2-b4f4-6bbb7fdb5586
+  deezer: 1454
+faixas:
+- titulo: The Best
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/69/71/246971a2-8f27-a1f4-35b5-9ecfde5e0b3f/mzaf_1125136054654980958.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/b8/fe/b5b8fe2b-3a89-b3c7-2b42-ade232281576/190296766817.jpg/600x600bb.jpg
+- titulo: We Don't Need Another Hero (Thunderdome)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/77/09/a97709d3-4859-7da2-82fd-8f80e48e9e4e/mzaf_4347905604150593811.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/8b/89/aa8b89fc-0917-bb27-62d3-64161cb8d658/724359032153.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Lose You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/91/6d/71916d0b-885a-34bb-658b-7f04efe6c28f/mzaf_4648643396262261725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/8b/89/aa8b89fc-0917-bb27-62d3-64161cb8d658/724359032153.jpg/600x600bb.jpg
+- titulo: What's Love Got to Do with It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/98/88/669888a3-c36f-38fc-68ac-52913d3b21fb/mzaf_9905505033448750371.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/e6/59/1de659b5-daf7-1d50-bbb4-db00a11b49e2/886448616818.jpg/600x600bb.jpg
+- titulo: Private Dancer (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/80/7e/34807e2c-05ac-03bd-3e95-651e1801f5d9/mzaf_11979655143562791695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/34/58/59/3458594d-aeda-3a73-f6d4-46e0f2c90d08/dj.nzbsifvo.jpg/600x600bb.jpg
+- titulo: Paradise Is Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/97/98/2d979881-457b-48db-e344-12dc7b5dd181/mzaf_4238732612287811971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b7/00/43/b700439d-ea92-6bc5-abae-e661fd6e75d5/0077774632355_1400x1400_300dpi.jpg/600x600bb.jpg
+- titulo: Let's Stay Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/73/de/8a73de98-94b1-84b8-6ba9-f48c060ee974/mzaf_953294914832893360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/34/58/59/3458594d-aeda-3a73-f6d4-46e0f2c90d08/dj.nzbsifvo.jpg/600x600bb.jpg
+- titulo: Proud Mary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/28/14/21281483-1dac-b2cf-35b0-0c7acf109a1c/mzaf_12869991034543092331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/91/a9/3d/91a93dd8-b591-6aab-21b7-da5669f61a9c/dj.glozlwoq.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Fight (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/c9/8a/4ec98a14-434e-faf2-3b57-aeabf9a08082/mzaf_1652860760697579255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/91/a9/3d/91a93dd8-b591-6aab-21b7-da5669f61a9c/dj.glozlwoq.jpg/600x600bb.jpg
+- titulo: Typical Male
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/6f/c0/566fc0ba-e051-0c84-5482-18a232d8b6b7/mzaf_12422787887911214591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b7/00/43/b700439d-ea92-6bc5-abae-e661fd6e75d5/0077774632355_1400x1400_300dpi.jpg/600x600bb.jpg
+- titulo: Better Be Good to Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/a7/2f/91a72f20-1a79-ae1f-d50c-e4589960213f/mzaf_8753706159868508146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/34/58/59/3458594d-aeda-3a73-f6d4-46e0f2c90d08/dj.nzbsifvo.jpg/600x600bb.jpg
+- titulo: Help (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/74/fe/3a74fe2a-f88c-ca5f-ca78-8e071316378d/mzaf_14948545447143362458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/4a/92/734a92bb-789e-4802-b575-0ebcc15c3ae7/825646086252.jpg/600x600bb.jpg
+- titulo: Whole Lotta Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/da/36/b8da36e6-52d3-3839-f936-29ecad9274af/mzaf_8905662850022430041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/97/2a/41/972a4166-fb31-9ec2-ff56-df22a8aff6ba/5054197224720.jpg/600x600bb.jpg
+- titulo: Disco Inferno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/57/2a/2b572a28-13d0-d3f7-9f9f-4fef0c6e831c/mzaf_537247203368023232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/25/14/99251432-af5d-fea9-fff6-dd21cd63378f/077778818953.jpg/600x600bb.jpg
+- titulo: What You Get Is What You See
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/98/33/169833d5-00a8-650d-a1a8-deb070da3848/mzaf_294383852988443811.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/34/58/59/3458594d-aeda-3a73-f6d4-46e0f2c90d08/dj.nzbsifvo.jpg/600x600bb.jpg
+- titulo: I Can't Stand the Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/8b/a8/d28ba846-91d0-f84c-6f41-a5d05a74bbc6/mzaf_3421801709960325676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/34/58/59/3458594d-aeda-3a73-f6d4-46e0f2c90d08/dj.nzbsifvo.jpg/600x600bb.jpg
+- titulo: Missing You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/78/00/e3780032-3125-7ff2-fa96-f4cd6c95b4bc/mzaf_5797283012424689387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/93/67/4e/93674e12-3b6b-6e93-5429-8bd20daea22a/dj.hulddfzl.jpg/600x600bb.jpg
+- titulo: Look Me in the Heart (2005 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/0f/7f/a80f7fb5-8180-3fb1-8c3d-956973e19ad6/mzaf_8389677064026374319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6f/9e/28/6f9e2884-b811-df7e-97aa-3f85c9fb8a0f/5054197750564.jpg/600x600bb.jpg
+- titulo: Goldeneye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/ea/e0/a8eae0af-aa4c-1e0f-f2be-38e37d1bf1bc/mzaf_17496887248093174058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/09/65/7d0965bd-cf88-745c-6716-dfe7e3a4c7b2/05099969415555.jpg/600x600bb.jpg

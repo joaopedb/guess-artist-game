@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cat Stevens
+revisado: true
+revisar: []
+estreia: 1966
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#99634f'
+parecidos:
+- simon-garfunkel
+- bob-dylan
+- neil-young
+- bruce-springsteen
+- rod-stewart
+- elton-john
+fontes:
+  musicbrainz: e2345fdf-2be7-47c5-a6dd-be64353ad134
+  deezer: 282417
+faixas:
+- titulo: Morning Has Broken (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/df/a3/00dfa324-c4ff-ad44-dd0c-646a9595c183/mzaf_2637942092824699712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Moonshadow (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/19/55/a91955ce-3c7c-d667-aae6-29e8f7baf228/mzaf_7615035471897210242.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Where Do The Children Play? (Remastered 2020)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/f5/14/1cf514c8-359d-c0a4-0617-28ebd93ba3cb/mzaf_15853433603585582572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Peace Train (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c9/b2/18c9b249-fbb6-9641-f4b5-b41b9ad021bf/mzaf_7715573772556296624.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Oh Very Young (Remastered 2026)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/c0/a1/cfc0a149-3598-8988-4bc6-f51ba3dbaf3f/mzaf_8960768223080816509.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/11/d3/7c11d3e6-1b8c-08bd-55a2-be22eddc8a33/26UMGIM31357.rgb.jpg/600x600bb.jpg
+- titulo: Lady D'Arbanville (Remastered 2020)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/a1/fb/42a1fbc5-b811-6d54-7fdc-94053eb31749/mzaf_1969951365316816146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ef/0d/15/ef0d1580-1005-743c-581e-f2aa71b85e51/20UMGIM61782.rgb.jpg/600x600bb.jpg
+- titulo: The First Cut Is The Deepest (Stereo Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/d2/35/3dd2357a-43bc-8ace-a91c-beb0d4ce4b97/mzaf_5481921080394721008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f3/5d/e2/f35de25c-7ba4-0217-10c8-885fec99358c/12UMGIM65252.rgb.jpg/600x600bb.jpg
+- titulo: Father And Son (2020 Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/20/1e/3c201ebb-f9f3-e837-c88b-da231d870bc6/mzaf_10765200284850534902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ae/5d/43ae5def-641b-3399-b8cf-5aee9f79cdbc/20UMGIM61781.rgb.jpg/600x600bb.jpg
+- titulo: Pagan Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/65/95/7665956e-70d7-4be0-b6f7-8097b3fff9a2/mzaf_751632654158322982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9b/47/0b/9b470bdf-4237-d4ed-438a-9ec36025885e/4050538856569.jpg/600x600bb.jpg
+- titulo: 'Wild World (Venom: The Last Dance)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/17/22/21172254-7ea8-1d29-f316-1b0e2b85c9ad/mzaf_4347312574886548995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d3/17/02d31779-b780-b228-fe63-6afa24510161/198846710778.jpg/600x600bb.jpg
+- titulo: Another Saturday Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/f8/89/d1f8891a-16f5-c5dc-e751-6c436f99046b/mzaf_13836447112775185124.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Hard Headed Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/d5/43/74d5436b-016c-6670-c755-771373c89a7b/mzaf_16992254760605372294.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ae/5d/43ae5def-641b-3399-b8cf-5aee9f79cdbc/20UMGIM61781.rgb.jpg/600x600bb.jpg
+- titulo: How Can I Tell You (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/f4/1e/e8f41e3a-cb2b-cd32-cab3-88727c7c6596/mzaf_15407282420254364279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Sitting (Remastered 2022)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/2f/9f/a02f9f2a-2790-d1c8-aefb-ba75278aa83f/mzaf_10018100634986276169.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/74/46/e5744645-906c-3350-2a7e-99c8f1619ddd/25UMGIM95251.rgb.jpg/600x600bb.jpg
+- titulo: Can This Be Love?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/13/4a/35134a7f-7ffc-f087-5596-adb727e40287/mzaf_15935349583068817709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ae/5d/43ae5def-641b-3399-b8cf-5aee9f79cdbc/20UMGIM61781.rgb.jpg/600x600bb.jpg
+- titulo: Sad Lisa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/a7/a2/eea7a28e-8b49-7f74-6b67-fbe5299c367b/mzaf_14927326699874631751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ae/5d/43ae5def-641b-3399-b8cf-5aee9f79cdbc/20UMGIM61781.rgb.jpg/600x600bb.jpg
+- titulo: On The Road To Find Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/aa/1c/06aa1cf7-50b8-0e72-ca0e-ec7384980ef6/mzaf_12815604252283635013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ae/5d/43ae5def-641b-3399-b8cf-5aee9f79cdbc/20UMGIM61781.rgb.jpg/600x600bb.jpg

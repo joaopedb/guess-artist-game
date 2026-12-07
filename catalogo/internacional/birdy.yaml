@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Birdy
+revisado: true
+revisar: []
+estreia: 2011
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#442b1c'
+parecidos:
+- tom-odell
+- sia
+- james-bay
+- sam-smith
+fontes:
+  musicbrainz: 1b8bdee5-783a-4eca-88e5-3e9460739546
+  deezer: 107666
+faixas:
+- titulo: People Help the People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/3a/5c/9c3a5c6c-c887-7470-53b6-f22e677c1b6d/mzaf_10284410155175603038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/ab/5f/e7ab5f4c-5acd-4ca2-88dd-ed9ccb7fc8aa/5052498595822.jpg/600x600bb.jpg
+- titulo: Wings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5e/70/ab5e7028-592f-bb89-7764-e8f7cea69b33/mzaf_8684121780255187957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/03/ae/52/03ae5292-6e78-6e41-e32c-367b9476ff08/dj.gyvewmtd.jpg/600x600bb.jpg
+- titulo: Skinny Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/43/69/d4436979-ba54-370f-7b8f-4d2cfaed3f14/mzaf_13713517408628398085.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/88/60/47/88604759-2c44-43fa-503b-471f9c18f9f1/dj.lazpwhtp.jpg/600x600bb.jpg
+- titulo: Let It All Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/16/f0/bf16f067-b40c-39bc-a7ca-03d2a4b92ab9/mzaf_564790862546629113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/5c/f5/125cf51e-f86f-e4e2-b01d-d234ac163772/190295894276.jpg/600x600bb.jpg
+- titulo: Not About Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/3d/d5/603dd5d4-7a53-2b90-c4f3-98f7a20d9105/mzaf_15479965780381672810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/03/77/cd03777e-4456-002a-7e40-a5e1c5427160/075679940889.jpg/600x600bb.jpg
+- titulo: Keeping Your Head Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/d1/5b/7ed15b57-fc86-216c-86c1-f610ef2d2869/mzaf_15559286243732319305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/59/af/9d59af4f-64ae-6ef5-ff8e-8702087d2a6f/825646482092.jpg/600x600bb.jpg
+- titulo: Quietly Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/53/44/14534470-5489-55d7-ed45-81109b7827be/mzaf_9049007557982965346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1b/50/a0/1b50a087-2c53-309a-92f3-7f76ac781cc7/8720766521695.png/600x600bb.jpg
+- titulo: Shelter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/68/f3/6668f312-9fc7-e5d0-d836-49471ae64db7/mzaf_9615138741414294887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/80/b6/8b/80b68b5b-81f2-1ee6-ad78-e0ff97b74af3/825646561346.jpg/600x600bb.jpg
+- titulo: Deep End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/69/88/136988a2-9555-4797-8e41-04f3a57792b0/mzaf_10116539860649109636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/59/af/9d59af4f-64ae-6ef5-ff8e-8702087d2a6f/825646482092.jpg/600x600bb.jpg
+- titulo: Tee Shirt (Soundtrack Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/ce/bc/a8cebc0a-795a-2fe5-2400-84d99d8dbec7/mzaf_10237277709854730644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/03/77/cd03777e-4456-002a-7e40-a5e1c5427160/075679940889.jpg/600x600bb.jpg
+- titulo: Wild Horses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/ef/46/74ef46b6-d39c-ac51-d2f1-0276701650d4/mzaf_18173705398588248325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/10/d5/f9/10d5f94b-3c2a-ce9b-7e8d-b838663873b0/190295941307.jpg/600x600bb.jpg
+- titulo: '1901'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/46/41/e1464160-23b7-c574-dee4-dced42a9ad45/mzaf_14268003619222425762.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/80/b6/8b/80b68b5b-81f2-1ee6-ad78-e0ff97b74af3/825646561346.jpg/600x600bb.jpg
+- titulo: The Otherside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/46/cb/5b46cb0b-b827-86e8-3af5-db203d357719/mzaf_7890093370716047696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/e6/0b/d8e60b46-5625-15bd-f20d-836f43dd8d37/190295058418.jpg/600x600bb.jpg
+- titulo: Voyager
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c3/7f/65c37f0b-8426-1473-5815-1dc62501cf96/mzaf_1926236886801377058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/e6/0b/d8e60b46-5625-15bd-f20d-836f43dd8d37/190295058418.jpg/600x600bb.jpg
+- titulo: Surrender
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/f1/96/52f196d0-b4c9-89bd-e57e-2f285afdedd4/mzaf_17800616214617359711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/e6/0b/d8e60b46-5625-15bd-f20d-836f43dd8d37/190295058418.jpg/600x600bb.jpg
+- titulo: Young Blood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/7b/d9/bd7bd927-8afc-cd59-b611-bdaf5b31bd16/mzaf_16776510010127292768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/ab/5f/e7ab5f4c-5acd-4ca2-88dd-ed9ccb7fc8aa/5052498595822.jpg/600x600bb.jpg
+- titulo: Silhouette
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/97/d0/f897d02d-1235-1fea-f5fd-02501cf28e31/mzaf_16279806874589177466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/59/af/9d59af4f-64ae-6ef5-ff8e-8702087d2a6f/825646482092.jpg/600x600bb.jpg
+- titulo: White Winter Hymnal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/e5/7a/76e57a38-c7d7-988a-43ce-5bffa756c4b8/mzaf_668376174426632751.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/ab/5f/e7ab5f4c-5acd-4ca2-88dd-ed9ccb7fc8aa/5052498595822.jpg/600x600bb.jpg
+- titulo: Second Hand News
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/87/dc/8287dc45-a976-6fc3-72e5-6e90f6cc61ff/mzaf_6060132843835705831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d8/e6/0b/d8e60b46-5625-15bd-f20d-836f43dd8d37/190295058418.jpg/600x600bb.jpg

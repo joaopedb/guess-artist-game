@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Leona Lewis
+revisado: true
+revisar: []
+estreia: 2005
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#967a60'
+parecidos:
+- christina-aguilera
+- kelly-clarkson
+- jessie-j
+- olly-murs
+- sam-smith
+- paloma-faith
+- james-arthur
+fontes:
+  musicbrainz: 8d552dfc-648f-401f-90de-e925013ca537
+  deezer: 13639
+faixas:
+- titulo: Bleeding Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/59/4b/e2594b61-a909-01ce-4ac8-97e44d84a63c/mzaf_10668618336257497729.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/7a/d5/mzi.kgcbrpee.jpg/600x600bb.jpg
+- titulo: Better in Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/25/be/0525be24-f744-83c2-8999-9760cfb1ec1b/mzaf_5874404263168008196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/7a/d5/mzi.kgcbrpee.jpg/600x600bb.jpg
+- titulo: One More Sleep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/93/07/54930710-b873-4e18-25a5-04f60e414ffc/mzaf_10847824643808277481.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/600x600bb.jpg
+- titulo: Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/08/22/f908226b-ea47-6f36-c3f4-f951e2bb8104/mzaf_17282287731874985876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/7a/d5/mzi.kgcbrpee.jpg/600x600bb.jpg
+- titulo: I See You (Theme from Avatar)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/d7/c7/70d7c70d-f539-e517-6bf0-cca75a2724bc/mzaf_10680690267321627775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/bb/4a/26/mzi.lpoyjlvq.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/b0/1e/4ab01ea0-3f48-b90f-961e-5e3f21b8d42d/mzaf_6216616362800915871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/ff/bf/af/dj.jhwkstiw.jpg/600x600bb.jpg
+- titulo: I Got You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5f/18/f7/5f18f753-4626-74e6-6692-d15d79584527/mzaf_9024680441260877597.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5e/01/37/mzi.olmbucma.jpg/600x600bb.jpg
+- titulo: I Will Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/b7/2e/dbb72e61-7307-6b65-ad73-29ff01d4807e/mzaf_7534968579482011991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/fd/99/b6fd99c2-05af-c5a7-da91-d1b5a25cfbfc/mzi.baehlcwm.jpg/600x600bb.jpg
+- titulo: Happy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/f6/ed/4ff6ed56-74eb-3d89-b50c-35761a7f2b8a/mzaf_12611875700547223702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/ff/bf/af/dj.jhwkstiw.jpg/600x600bb.jpg
+- titulo: Collide (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/2c/88/512c882f-7367-da0b-e70e-9f6b3578bdaf/mzaf_12360771246617934367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9d/79/a7/mzi.fgbkeowt.jpg/600x600bb.jpg
+- titulo: Take a Bow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/b0/de/38b0dedc-79fc-e89f-40cd-8f062a31e51b/mzaf_11945535951217061067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/fd/99/b6fd99c2-05af-c5a7-da91-d1b5a25cfbfc/mzi.baehlcwm.jpg/600x600bb.jpg
+- titulo: My Hands
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/36/9f/7e369faa-acbd-eb4c-1901-9d7837010453/mzaf_17821247313480198644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/ff/bf/af/dj.jhwkstiw.jpg/600x600bb.jpg
+- titulo: The First Time Ever I Saw Your Face
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/28/03/9b28032a-97da-7064-afb7-7ee61c9957b3/mzaf_9732237050522646589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/7a/d5/mzi.kgcbrpee.jpg/600x600bb.jpg
+- titulo: Yesterday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/40/99/cf4099ad-0259-d92b-2c00-c460a49c860d/mzaf_7023311176439478131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/fd/99/b6fd99c2-05af-c5a7-da91-d1b5a25cfbfc/mzi.baehlcwm.jpg/600x600bb.jpg
+- titulo: Girls Just Want to Have Fun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/79/c0/ab79c00c-fa3e-19de-455a-12084fd4ca8c/mzaf_15851572034133169725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3f/40/d6/3f40d6cf-62bf-1ba7-3ddb-8247fbbd51ca/886444581301.jpg/600x600bb.jpg
+- titulo: Whatever It Takes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/98/3f/57983f6f-f20d-c19b-d914-df4d269e65c0/mzaf_8175165449025964217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7c/7a/d5/mzi.kgcbrpee.jpg/600x600bb.jpg
+- titulo: Trouble
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a8/09/18/a80918f7-1348-bb8e-789a-f628510bb3df/mzaf_16778108003836992486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bf/3b/44/bf3b44ba-efc0-e3c7-ed8c-44bc05f5b701/886443150973.jpg/600x600bb.jpg
+- titulo: Homeless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/f2/0d/31f20d70-0e70-bfab-73e8-7755070f0d6f/mzaf_6060434644049535690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/fd/99/b6fd99c2-05af-c5a7-da91-d1b5a25cfbfc/mzi.baehlcwm.jpg/600x600bb.jpg

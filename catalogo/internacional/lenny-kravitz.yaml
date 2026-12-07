@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lenny Kravitz
+revisado: true
+revisar: []
+estreia: 1989
+origem: US
+formacao: solo
+genero: Rock
+cor: '#222636'
+parecidos:
+- u2
+- sting
+- prince
+- the-cranberries
+- the-rolling-stones
+- alanis-morissette
+- r-e-m
+- red-hot-chili-peppers
+- david-bowie
+fontes:
+  musicbrainz: 0ef3f425-9bd2-4216-9dd2-219d2fe90f1f
+  deezer: 189
+faixas:
+- titulo: Fly Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/2d/72/5b2d7280-8b1f-9164-c33c-9bd6d35e7a99/mzaf_16588624146654997264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e6/e6/2b/e6e62b8d-3616-dc96-b65e-9ff31eddecd3/13UABIM59279.rgb.jpg/600x600bb.jpg
+- titulo: Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f5/d0/a4/f5d0a4e5-6400-ebde-fa40-80c101bc2078/mzaf_10709781466161246763.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/74/12/9a/74129a2c-806a-b826-8d3b-ce7a32dbbb84/13UABIM52186.rgb.jpg/600x600bb.jpg
+- titulo: Are You Gonna Go My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fe/07/37fe074e-8df3-0630-726e-25ead207519a/mzaf_13052700416842954395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9e/34/ce/9e34ced5-4d33-fbe0-1ddc-192593c827a9/13UABIM49119.rgb.jpg/600x600bb.jpg
+- titulo: It Ain't Over 'Til It's Over
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/c3/4f/38c34fa9-a8cd-3c2f-2f15-0a17341e475c/mzaf_14636199992229180959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/7b/6e/af7b6ebc-dd7b-93aa-7764-5054ae90d63c/13UMGIM87323.rgb.jpg/600x600bb.jpg
+- titulo: Stillness Of Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/e1/16/0be1161b-fe98-e7be-4ae6-3fb6f682e57c/mzaf_5805922296905331299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d5/82/9e/d5829e6c-9dd2-389d-b749-deeb902f997d/00724381123355.jpg/600x600bb.jpg
+- titulo: Can't Get You Off My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/e5/5f/9fe55fba-a100-df33-26de-a9eee28f8222/mzaf_10200270883318412164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e6/e6/2b/e6e62b8d-3616-dc96-b65e-9ff31eddecd3/13UABIM59279.rgb.jpg/600x600bb.jpg
+- titulo: American Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/5f/b2/0c5fb2fb-d63b-71bd-8da9-13dabce84cfa/mzaf_4178331805403826961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e6/e6/2b/e6e62b8d-3616-dc96-b65e-9ff31eddecd3/13UABIM59279.rgb.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out (BBC Radio 2 Allstars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/fe/bf/07febf04-d8de-167b-363b-4f7ae1bbbee5/mzaf_11893697809404400924.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/2a/40/9b2a4017-2de5-65ec-5713-cb8c8551f98b/20UMGIM97999.rgb.jpg/600x600bb.jpg
+- titulo: I'll Be Waiting
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/54/87/4f548796-cb7a-9ea1-929b-efc9038189d7/mzaf_7504932595684514689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3d/4a/91/3d4a91bb-fb9a-a457-8806-ab26533317e3/13UABIM53549.rgb.jpg/600x600bb.jpg
+- titulo: Calling All Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2e/d9/81/2ed98111-1092-5996-3ceb-7713c12efc0d/mzaf_5396791952829313731.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fc/36/76/fc367654-6b39-057b-d7c6-6e6c9def3ca5/13UABIM29978.rgb.jpg/600x600bb.jpg
+- titulo: FLY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/81/24/018124a5-7f06-105f-0731-f6c7386b44c7/mzaf_7116629405737984217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/56/a8/4c56a879-3b9c-260b-0bfa-3447806ea8b8/24UMGIM80590.rgb.jpg/600x600bb.jpg
+- titulo: I Belong To You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/91/93/ad91937d-21d9-e4e2-212b-0bd587de4145/mzaf_734576929389717300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/02/e5/72/02e572cd-d73c-521a-7a96-84f720152462/13UABIM51438.rgb.jpg/600x600bb.jpg
+- titulo: The Chamber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/2a/13/0f2a1331-a435-b805-9670-902127e66233/mzaf_4718617410352897104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/0b/a0/f90ba025-f29b-f8b5-e435-c36a999be7bc/5060186923536.jpg/600x600bb.jpg
+- titulo: Always On The Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/30/73/8c3073b8-eeb2-14fb-9af6-a9f4bd017ba7/mzaf_9362625243487254472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/7b/6e/af7b6ebc-dd7b-93aa-7764-5054ae90d63c/13UMGIM87323.rgb.jpg/600x600bb.jpg
+- titulo: Superlove (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1d/9f/df/1d9fdf3f-7664-d415-b48e-8aeb02eea38f/mzaf_6019764432759818755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/67/5c/a1675cee-2c08-7dff-0e15-230e04c18891/075679958617.jpg/600x600bb.jpg
+- titulo: Where Are We Runnin'?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/91/21/5b912160-2750-fee5-1ee8-354268ba0dbc/mzaf_1407550496829746252.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ab/95/43/ab95431f-0113-dbbc-8b2a-129dba5d74e8/13UABIM51318.rgb.jpg/600x600bb.jpg
+- titulo: Dig In
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/21/eb/aa21eb13-1e21-d389-36ba-b98a0ae2ee01/mzaf_11731537405062242845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d5/82/9e/d5829e6c-9dd2-389d-b749-deeb902f997d/00724381123355.jpg/600x600bb.jpg
+- titulo: Rock And Roll Is Dead
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/15/8f/d8158f24-7ed8-3285-ed92-b7b3d447510e/mzaf_484716493144683108.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/b2/7b/0db27b58-09d6-cf48-9244-c9cb2cd563e6/25UM1IM25915.rgb.jpg/600x600bb.jpg
+- titulo: Stand By My Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/65/fa/2265faf3-695b-c7f2-6f37-8f5db6aee20c/mzaf_7423604686437955053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/af/7b/6e/af7b6ebc-dd7b-93aa-7764-5054ae90d63c/13UMGIM87323.rgb.jpg/600x600bb.jpg
+- titulo: If You Can't Say No
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/98/6a/2c986a60-97c4-3720-201e-74f861ae7544/mzaf_1423383531476579889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/02/e5/72/02e572cd-d73c-521a-7a96-84f720152462/13UABIM51438.rgb.jpg/600x600bb.jpg

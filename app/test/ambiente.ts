@@ -33,13 +33,13 @@ export const FAIXAS = Array.from({ length: 8 }, (_, i) => ({
 /** Catálogo mínimo do Nacional e os 3 Desafios de um dia. Secretos: Legião (1), Titãs (2), Skank (3). */
 export async function semear(db: D1Database, data: string) {
   const artistas = [
-    ["legiao-urbana", "Legião Urbana", 1985, "DF", "banda"],
-    ["titas", "Titãs", 1984, "SP", "banda"],
-    ["skank", "Skank", 1992, "MG", "banda"],
-    ["anitta", "Anitta", 2012, "RJ", "solo"],
+    ["legiao-urbana", "Legião Urbana", 1985, "DF", "banda", "Rock"],
+    ["titas", "Titãs", 1984, "SP", "banda", "Rock"],
+    ["skank", "Skank", 1992, "MG", "banda", "Rock"],
+    ["anitta", "Anitta", 2012, "RJ", "solo", "Pop"],
   ] as const;
   await db.batch([
-    ...artistas.map((a) => db.prepare("INSERT OR IGNORE INTO artistas VALUES ('nacional', ?, ?, ?, ?, ?)").bind(...a)),
+    ...artistas.map((a) => db.prepare("INSERT OR IGNORE INTO artistas VALUES ('nacional', ?, ?, ?, ?, ?, ?)").bind(...a)),
     db.prepare("INSERT OR IGNORE INTO distancias VALUES ('nacional', 'titas', 'legiao-urbana', 1)"),
     db.prepare("INSERT OR IGNORE INTO distancias VALUES ('nacional', 'legiao-urbana', 'titas', 1)"),
     ...["legiao-urbana", "titas", "skank"].map((id, i) =>

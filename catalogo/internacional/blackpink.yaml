@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: BLACKPINK
+revisado: true
+revisar: []
+estreia: 2016
+origem: KR
+formacao: banda
+genero: K-pop
+cor: '#eba3b4'
+parecidos:
+- bts
+fontes:
+  musicbrainz: 48646387-1664-4c9a-9139-9bfd091b823c
+  deezer: 10803980
+faixas:
+- titulo: JUMP
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/e5/22/c0e5223b-b169-bd10-5673-78a4a50ee9b1/mzaf_14292064936326881473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/5e/74/ee5e747e-52e5-458c-e850-0ed3d703b184/8809519880736.jpg/600x600bb.jpg
+- titulo: Kill This Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/ba/1e/22ba1e61-fa99-097d-d253-8662b4369729/mzaf_16918420875403226522.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/ff/95/69ff9512-033c-05ef-d909-cd9c202b1fb6/19UMGIM84562.rgb.jpg/600x600bb.jpg
+- titulo: Pink Venom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/b1/5f/adb15f40-9ec1-a74e-e089-9457c56f6b79/mzaf_11352619383618142718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/72/48/88/72488832-558c-fcba-4aa0-03d88dc79eb3/22UMGIM87808.rgb.jpg/600x600bb.jpg
+- titulo: Shut Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/5f/d9/eb5fd958-d797-3d95-912f-18770da58c69/mzaf_10202928076217579718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/94/b6/96/94b696c4-63be-8196-cae6-1f81be0a4cbe/22UM1IM01017.rgb.jpg/600x600bb.jpg
+- titulo: Kiss and Make Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/07/fb/0207fb2d-82b0-de3c-3ff7-693b5be10c74/mzaf_12128320187362754916.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/94/fc/6d/94fc6d23-7257-8fe3-fa19-fdcc22e90856/190295559472.jpg/600x600bb.jpg
+- titulo: DDU-DU DDU-DU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/1e/1a/551e1aca-9847-6730-9c3f-3297ae3605b8/mzaf_5850823266050053080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/5d/c3/5e5dc3a6-797b-dee5-9f51-2dcbf447c48e/19UMGIM05046.rgb.jpg/600x600bb.jpg
+- titulo: GO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/db/fa/7fdbfaf0-d886-3b09-710d-f3beebd27d84/mzaf_3748266564851993300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/ee/be/c3eebebf-5dd1-b96c-b586-32df3ae454a3/8809519881153.jpg/600x600bb.jpg
+- titulo: Ice Cream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/f6/78/c4f678ba-f083-21b6-c6cc-15dadedabe1d/mzaf_14876609161592985484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/64/46/c364465f-6271-8aae-93a8-b9979d2befe5/20UMGIM82075.rgb.jpg/600x600bb.jpg
+- titulo: BOOMBAYAH
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/46/c7/f546c741-3a63-2cbf-f968-a0844d98d00d/mzaf_948908014375762131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/1f/06/661f06a5-a04a-be0a-8683-4ff5123bda1e/blackpink_fin0807.jpg/600x600bb.jpg
+- titulo: Pretty Savage
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/19/b2/bf19b215-652f-10f3-7c46-015c8e33fb20/mzaf_18317960859887760637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/64/46/c364465f-6271-8aae-93a8-b9979d2befe5/20UMGIM82075.rgb.jpg/600x600bb.jpg
+- titulo: Sour Candy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/1d/38/a91d3870-43be-4c83-8515-74294dae4e8f/mzaf_8114226622702801932.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/4d/f9/5d4df96a-e95e-2fe9-404a-5d570513762d/20UMGIM15390.rgb.jpg/600x600bb.jpg
+- titulo: Lovesick Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/34/85/223485da-cc1c-8bc9-ed49-d50c044685f2/mzaf_3936647775516282553.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/64/46/c364465f-6271-8aae-93a8-b9979d2befe5/20UMGIM82075.rgb.jpg/600x600bb.jpg
+- titulo: Typa Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/09/cf/a409cfec-d357-87cb-4bcf-28ed226d61e3/mzaf_3385389478240672113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/8e/5a/528e5a30-52b0-b68c-f184-635fcf15e6d7/22UM1IM01017.rgb.jpg/600x600bb.jpg
+- titulo: Me and my
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/32/8d/74328d60-0a4f-945b-2271-10a2d705bd9d/mzaf_11264929585863495492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/ee/be/c3eebebf-5dd1-b96c-b586-32df3ae454a3/8809519881153.jpg/600x600bb.jpg
+- titulo: THE GIRLS (BLACKPINK THE GAME OST)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/e0/51/53e051fc-ef76-3ac2-07de-cd19b3fbed2f/mzaf_6643641762713119046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/63/56/62/63566266-fc17-677a-d1a7-92509c7f636d/23UMGIM96676.rgb.jpg/600x600bb.jpg
+- titulo: Love To Hate Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/c0/ef/40c0efbb-3ca0-efe4-90a2-e8c254d83835/mzaf_11279726680685248795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/64/46/c364465f-6271-8aae-93a8-b9979d2befe5/20UMGIM82075.rgb.jpg/600x600bb.jpg
+- titulo: Champion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/99/08/be9908bd-5f94-0cf3-c61e-8f24def9f822/mzaf_14286919132984274853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/b6/b6/0eb6b6f5-3baf-62b8-c905-8617a1275a21/8809519881108.jpg/600x600bb.jpg
+- titulo: Forever Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/47/d9/4947d9bc-d0c7-13a0-6113-2e0e3d23f4a7/mzaf_7648033425603185131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/5d/c3/5e5dc3a6-797b-dee5-9f51-2dcbf447c48e/19UMGIM05046.rgb.jpg/600x600bb.jpg
+- titulo: Tally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/90/24/9d90240e-3ec7-64fe-a527-70a3dcbcdb4c/mzaf_7744353618791802455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/8e/5a/528e5a30-52b0-b68c-f184-635fcf15e6d7/22UM1IM01017.rgb.jpg/600x600bb.jpg
+- titulo: Don't Know What To Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/ed/d0/7fedd015-0835-255c-5567-f556744a0c57/mzaf_3354395689994702629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/2a/db/d62adbe1-6994-581c-b3b2-aeacafa35c1d/19UMGIM30819.rgb.jpg/600x600bb.jpg

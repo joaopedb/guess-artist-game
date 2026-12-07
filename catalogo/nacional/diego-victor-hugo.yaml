@@ -1,0 +1,51 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Diego & Victor Hugo
+revisado: true
+revisar: []
+estreia: 2014
+origem: MG
+formacao: dupla
+genero: Sertanejo
+cor: '#662a1d'
+parecidos:
+- israel-rodolffo
+- guilherme-benuto
+- cleber-cauan
+- murilo-huff
+- george-henrique-rodrigo
+- hugo-guilherme
+- humberto-ronaldo
+- icaro-e-gilmar
+- diego-arnaldo
+- ze-neto-cristiano
+- matheus-kauan
+- clayton-romario
+- yasmin-santos
+- lauana-prado
+- jefferson-moraes
+- felipe-araujo
+fontes:
+  musicbrainz: d66a16bd-3efc-40ae-b392-12b7882ae677
+  deezer: 7068753
+faixas:
+- titulo: OS CARA MEXE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/c1/28/3ec128f7-15be-1371-72f9-332e75c65af1/mzaf_4358350530694588949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/5d/97/f95d978c-0ce8-ec0a-d58d-a37d63c08e57/bc751537-5b12-4da9-8c1e-a5d571f792da.jpg/600x600bb.jpg
+- titulo: Infarto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/13/9e/87139ea2-fe23-9d07-9021-8e22008b37b8/mzaf_6790631886150238280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/3c/24/bc3c2422-5671-5a39-4051-53d005590c07/886447524787.jpg/600x600bb.jpg
+- titulo: Principalmente Pessoas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/17/cb/ea17cb36-99f7-4353-f152-cb2aeb11481e/mzaf_10459210226381557605.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/05/98/1705989e-8a43-d2ab-1eee-e8583fbcf4e3/196871283489.jpg/600x600bb.jpg
+- titulo: Pirulito Vermelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/8f/6a/e18f6acb-c7fd-49aa-2ba7-31d2438b6ef4/mzaf_10623384311757536035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/dd/35/2bdd3543-1edd-22bb-4246-dcdcfbc59bad/196871215114.jpg/600x600bb.jpg
+- titulo: Carmed Chocolate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/a4/a7/0ba4a7bb-905c-ddb3-9dd1-12e76e55137c/mzaf_9326287777633505228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/35/41/9635411d-8a3a-4ada-2306-125d3de200d0/5034644991184.jpg/600x600bb.jpg
+- titulo: Oxe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/f2/40/97f2400b-55c9-4565-1847-c2f4ee634635/mzaf_7835316730951483398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/08/a8/ec08a8ab-31a6-dc7b-508c-0db15b103c47/7891430800574.jpg/600x600bb.jpg
+- titulo: Não Deixa Eu Saber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/01/2a/53/012a53ca-e7be-59a3-62fa-b85a8ea89f3c/mzaf_15420391940780397291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/6f/d1/076fd15f-81fa-5538-6432-19d8604bf797/196871214100.jpg/600x600bb.jpg

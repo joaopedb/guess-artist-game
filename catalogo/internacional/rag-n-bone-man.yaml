@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rag'n'Bone Man
+revisado: true
+revisar: []
+estreia: 2012
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#32302a'
+parecidos:
+- james-blunt
+- george-ezra
+- ed-sheeran
+- james-bay
+- coldplay
+- sam-smith
+- onerepublic
+- birdy
+- ellie-goulding
+fontes:
+  musicbrainz: 37993cdf-f61a-488f-8cca-07e03b8aaa02
+  deezer: 4101559
+faixas:
+- titulo: Human
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/4e/55/5b4e55cc-5c7d-10c4-9bdb-c8d304cd8f32/mzaf_7970543866002632327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/0e/05/0c/0e050ca4-2fe4-6cbc-4b8f-25008ee7af4e/886446273549.jpg/600x600bb.jpg
+- titulo: Skin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/e9/cb/2ee9cbd0-940d-71e1-b67f-acad252e6b4e/mzaf_2234158988575974460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: Giant
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/8d/ec/338dec5d-e79d-ac54-2373-9198a6f87ed7/mzaf_16227261448426896379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/dc/6a/f3dc6adc-800d-34b9-ad6b-fe0bcd72c898/196872436235.jpg/600x600bb.jpg
+- titulo: Anywhere Away from Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/c1/78/8dc17864-edd3-3e57-6922-31300bd97105/mzaf_18269706473117515330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a7/f1/dd/a7f1dd48-fdfb-7871-16ea-be5971f736f1/886449375844.jpg/600x600bb.jpg
+- titulo: Arrow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/fd/f3/ddfdf327-b249-f341-445d-84734e800fb1/mzaf_15161964648641565639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: What Do You Believe In?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/0e/84/b30e8471-95ea-9b89-e816-33b132b61a4b/mzaf_14114757454337368281.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/67/62/3b676279-48f5-de4f-3de4-e69584c504f0/196872199468.jpg/600x600bb.jpg
+- titulo: Innocent Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/19/82/0b1982b2-8f86-0a3b-9b4f-b5a89282a222/mzaf_8476096373628849438.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: All You Ever Wanted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/68/26/f6682648-f727-2a1f-045c-28a8532b8b91/mzaf_17725772425508100973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/b4/59/42b45924-74e8-bacb-5196-3381b5639a6c/886449087358.jpg/600x600bb.jpg
+- titulo: Be the Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/77/9b/56779b1c-8b78-0154-4edf-18df1d851ca0/mzaf_303635999961219322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: As You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/3f/15/fa3f155b-93f7-26d3-1e53-6824b66b9613/mzaf_10161666167517473120.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: Love You Any Less
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/c8/e0/34c8e052-43fc-ea09-a19c-ad58b4066909/mzaf_8621037162703035650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: Rush Of Blood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/cf/38/9ecf3826-7ab0-7b02-ed13-f43dcffec9e8/mzaf_11232981216626040506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/eb/4c/7ceb4c28-f139-ce62-7472-3c60b0dfff9f/196872374940.jpg/600x600bb.jpg
+- titulo: Ego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/1c/e7/ff1ce71b-ad21-918a-4732-a0debea21768/mzaf_752241438711255069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: Bitter End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/83/dd/ce83dd9c-2523-bf3b-059c-d8237fc43556/mzaf_12805209026304833236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/76/1a/e8/761ae875-6ea7-1465-a08d-220f40a10748/886446208510.jpg/600x600bb.jpg
+- titulo: Talking to Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/58/56/9a58560d-d4f1-b65e-20b8-980aab54c74d/mzaf_13565557537613213426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/28/dd/ec/28ddec58-9545-8e68-5648-0678c0d26045/886449255085.jpg/600x600bb.jpg
+- titulo: Crossfire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/c7/85/d4c78566-cbb1-b340-b996-2f23e8ff1769/mzaf_8514726907168135934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/b4/59/42b45924-74e8-bacb-5196-3381b5639a6c/886449087358.jpg/600x600bb.jpg
+- titulo: Pocket
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/6f/da/ce6fda77-bc33-3df5-5266-385baa85f8bd/mzaf_7427765804679491260.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/4e/82/804e8217-03c3-252b-c20d-a7b8be6f52b4/196872118889.jpg/600x600bb.jpg

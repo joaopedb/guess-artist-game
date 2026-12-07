@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ana Vilela
+revisado: true
+revisar: []
+estreia: 2016
+origem: PR
+formacao: solo
+genero: MPB
+cor: '#6f5f43'
+parecidos:
+- tiago-iorc
+- anavitoria
+- melim
+fontes:
+  musicbrainz: e3193cd0-f916-4a20-b4a3-2cfa278f77c8
+  deezer: 11667655
+faixas:
+- titulo: Trem-Bala
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/7d/ac/d37dac54-f6e9-9d7d-8c1e-c04cd0ecfffa/mzaf_10205460217429232531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/eb/ce/adebce6a-2df9-7e53-0e14-0c6247c4f878/7891430160074.jpg/600x600bb.jpg
+- titulo: Promete
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/90/0e/dc900e2e-a0ab-eca0-43fb-6eab2721611c/mzaf_26046575522844174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e7/e0/5a/e7e05a20-083a-a172-85d6-fb38388fffad/7891430183172.jpg/600x600bb.jpg
+- titulo: Que Sorte a Nossa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7c/b5/f9/7cb5f920-9110-c8ce-3d94-f2d44128312e/mzaf_15489810872486384094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/80/92/e880924d-7d2c-1073-6bf5-9fcdb4dfdde3/7891430268572.jpg/600x600bb.jpg
+- titulo: Aindas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/a9/7f/baa97f80-51e6-04ce-7209-68499528323b/mzaf_7890445376843664994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/6f/cecd6ffb-ff26-c1cb-851d-8d4b5738d344/7891430453329.jpg/600x600bb.jpg
+- titulo: Laços
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/70/f0/7b70f0c4-4a44-e291-e94f-2d490f698141/mzaf_7720825468222611182.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/96/6c/a8966c66-565b-9aee-5293-ae603572acfd/0.jpg/600x600bb.jpg
+- titulo: Dádiva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/b9/c2/e5b9c2db-87e6-3e32-8c65-45ab005c86ce/mzaf_15281381277206829207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/6f/cecd6ffb-ff26-c1cb-851d-8d4b5738d344/7891430453329.jpg/600x600bb.jpg
+- titulo: O Leãozinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/00/7c/fc007c59-9166-d62f-d28b-d79f8b68b260/mzaf_11256632159268646958.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/6f/cecd6ffb-ff26-c1cb-851d-8d4b5738d344/7891430453329.jpg/600x600bb.jpg
+- titulo: Entrelinhas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/dd/12/8fdd125b-90f5-5ffa-4bc4-ef01f0d4e3d9/mzaf_16715189440537929606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/6f/cecd6ffb-ff26-c1cb-851d-8d4b5738d344/7891430453329.jpg/600x600bb.jpg
+- titulo: Escreve aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/9a/1c/fa9a1c7b-e499-17ac-3c27-a59431e6fa8f/mzaf_11360850006725042334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/80/92/e880924d-7d2c-1073-6bf5-9fcdb4dfdde3/7891430268572.jpg/600x600bb.jpg
+- titulo: Vento Ventania
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/5c/db/015cdbea-7577-d50a-94d4-1162f47f651a/mzaf_2776091526389933982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d5/24/f1/d524f197-3bda-5e4a-f2ab-2b7e5d495d49/7891430402877.jpg/600x600bb.jpg
+- titulo: Onde Deus Possa Me Ouvir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/98/a6/6898a6b7-e334-6035-7fe4-68c50359eab0/mzaf_3657063137654833669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e2/13/55/e2135510-2551-fe1e-3e58-8eaa21049232/7891430373771.jpg/600x600bb.jpg
+- titulo: Pra Não Te Acordar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/f1/ef/93f1ef98-4ba2-8878-09af-a2da59419541/mzaf_7761178423455185340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d8/9e/32/d89e32f5-2505-830a-6583-0323cdacb0fa/7891430395179.jpg/600x600bb.jpg
+- titulo: Amanhã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/1e/dc/961edc66-6d0f-9ba1-7a68-1bf76a8b4204/mzaf_15653436778077866079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/cb/9a/79cb9a17-707e-e8ae-4331-126ef2a43b9c/0.jpg/600x600bb.jpg
+- titulo: Talvez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/53/f4/1853f422-1fdd-5cb9-eb02-c6153ad20164/mzaf_6386775121933488700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/cd/6f/cecd6ffb-ff26-c1cb-851d-8d4b5738d344/7891430453329.jpg/600x600bb.jpg
+- titulo: Quase
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/df/ae/4adfaec3-0779-8d68-bdd9-675f239c8aac/mzaf_2939153580451173959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/80/92/e880924d-7d2c-1073-6bf5-9fcdb4dfdde3/7891430268572.jpg/600x600bb.jpg
+- titulo: Rolê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/2e/d0/482ed031-6df0-24b9-590c-e2e96204b739/mzaf_7191585411449047423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fc/ae/22/fcae2202-846f-8726-3a38-ab4c8a064426/7891430470425.jpg/600x600bb.jpg
+- titulo: A Gente Combina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/fd/20/9cfd20d0-0e21-26c1-848e-401bb2aba8a6/mzaf_3742854570401683323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/61/f1/1961f145-a5f0-1962-c28b-b0a532d88b2a/0.jpg/600x600bb.jpg
+- titulo: Meu Filho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/38/60/b33860bb-0870-8173-e0e7-5dd6f6140d5c/mzaf_12196537668227949388.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/5b/6a/185b6a76-969a-199a-d658-093c3351c7a9/0.jpg/600x600bb.jpg
+- titulo: ENVELHECER
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/2c/ad/402cad49-2ca9-9d7c-318b-9e0c75798ed6/mzaf_1976681364007239673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/69/d0/d669d072-4334-24c7-9718-cd7ba7fc8a69/eb585993-483d-4a23-87ba-f373ded1fd9c.jpg/600x600bb.jpg

@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Breaking Benjamin
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: banda
+genero: Rock
+cor: '#2c2118'
+parecidos:
+- three-days-grace
+- papa-roach
+fontes:
+  musicbrainz: 854a1807-025b-42a8-ba8c-2a39717f1d25
+  deezer: 5286
+faixas:
+- titulo: The Diary Of Jane
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/5c/24/ec5c2476-f880-7215-f0f8-cfd02eba8ee9/mzaf_6514314969064129700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/cc/6c/5fcc6c92-3c4d-7d69-766d-5ac3817f103b/00050087246327.rgb.jpg/600x600bb.jpg
+- titulo: Breath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/52/07/6f52072e-ba51-9378-1e6d-476358c75c6a/mzaf_7615387745783561068.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/cc/6c/5fcc6c92-3c4d-7d69-766d-5ac3817f103b/00050087246327.rgb.jpg/600x600bb.jpg
+- titulo: So Cold
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/85/fb/6385fb07-fb18-049c-ec0f-4941ea42c394/mzaf_11510556035092056833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/cc/6c/5fcc6c92-3c4d-7d69-766d-5ac3817f103b/00050087246327.rgb.jpg/600x600bb.jpg
+- titulo: I Will Not Bow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/fa/f8/b1faf821-b2bc-4ad3-da41-531fa84f11bd/mzaf_9574214259581331763.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/cc/6c/5fcc6c92-3c4d-7d69-766d-5ac3817f103b/00050087246327.rgb.jpg/600x600bb.jpg
+- titulo: Dance With The Devil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/ed/ed/b0edede0-3b83-4d16-7ed4-f9ece27ea703/mzaf_10984265475747996617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/17/f0/3e17f07a-3234-dfdb-03ad-341c162ead92/00720616264763.rgb.jpg/600x600bb.jpg
+- titulo: Awaken
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/66/34/bc6634f4-6113-c5ff-11ed-cc4d8a0367f1/mzaf_1231201363371402324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/da/b2/a2dab213-1f23-fa6c-3efb-cbdf1d2a30a0/4099964274172.jpg/600x600bb.jpg
+- titulo: Give Me A Sign
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/2b/58/882b5876-91a5-cb83-2c85-b92e15f521f7/mzaf_14517656355419703364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/98/eb/2198ebc5-d0e4-6fb7-47bc-baba445c38a1/00050087126407.rgb.jpg/600x600bb.jpg
+- titulo: Blow Me Away (Soundtrack Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/8c/91/768c91a4-9eb7-5ae4-6299-af0c1021bf60/mzaf_13898558567705524479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bd/42/6a/bd426a0d-e474-470d-e8b2-5fc491faf766/06UMGIM14390.rgb.jpg/600x600bb.jpg
+- titulo: Angels Fall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/fd/34/d8fd34d3-4ec2-08e6-ca76-3a145574af83/mzaf_17883739982237231352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/55/88/9b558804-2cf4-e84e-3be7-f3dff7af9899/00050087324896.rgb.jpg/600x600bb.jpg
+- titulo: Something Wicked
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/d2/4f/11d24f2f-f051-b876-217c-0879615a5d93/mzaf_7142836739629967585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/da/b2/a2dab213-1f23-fa6c-3efb-cbdf1d2a30a0/4099964274172.jpg/600x600bb.jpg
+- titulo: Failure
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/01/24/fd01240a-827a-f67f-54b1-a77a2924bf43/mzaf_8935750780754741700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/55/88/9b558804-2cf4-e84e-3be7-f3dff7af9899/00050087324896.rgb.jpg/600x600bb.jpg
+- titulo: Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/bb/f5/f3bbf568-3e97-12d7-8a6c-34a38d2006dc/mzaf_10623268487245895298.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/98/eb/2198ebc5-d0e4-6fb7-47bc-baba445c38a1/00050087126407.rgb.jpg/600x600bb.jpg
+- titulo: Until The End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/9a/7a/f69a7a2f-c581-39dd-848a-7501bd0dcb47/mzaf_12523017091132431395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5f/cc/6c/5fcc6c92-3c4d-7d69-766d-5ac3817f103b/00050087246327.rgb.jpg/600x600bb.jpg
+- titulo: Dear Agony
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/b8/be/2fb8be94-1203-a52d-d818-832f59c3d949/mzaf_4637354677911031260.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/98/eb/2198ebc5-d0e4-6fb7-47bc-baba445c38a1/00050087126407.rgb.jpg/600x600bb.jpg
+- titulo: Ashes of Eden
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/3b/c4/833bc4b4-d87b-6ebc-7a40-955a87a998a0/mzaf_4613653705035724333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/55/88/9b558804-2cf4-e84e-3be7-f3dff7af9899/00050087324896.rgb.jpg/600x600bb.jpg
+- titulo: Had Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/f8/07/7bf807cd-a6a0-1830-056d-7ff4ef41f509/mzaf_10042291538904683554.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/94/59/3994596f-724f-ba0c-9e06-5b0f9768b94e/00720616265166.rgb.jpg/600x600bb.jpg
+- titulo: Evil Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/45/84/de458477-44db-4c3f-85bd-5d93ecadae4b/mzaf_4867905099258573674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/17/f0/3e17f07a-3234-dfdb-03ad-341c162ead92/00720616264763.rgb.jpg/600x600bb.jpg
+- titulo: You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/5d/3b/865d3be2-49a6-dd88-2627-b345889e9690/mzaf_3994727688577391478.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/17/f0/3e17f07a-3234-dfdb-03ad-341c162ead92/00720616264763.rgb.jpg/600x600bb.jpg
+- titulo: What Lies Beneath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/79/b6/2b79b6d6-ddb2-58ef-f493-24890d7cb525/mzaf_18148082837215616151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/98/eb/2198ebc5-d0e4-6fb7-47bc-baba445c38a1/00050087126407.rgb.jpg/600x600bb.jpg

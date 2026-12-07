@@ -12,9 +12,11 @@ export interface Artista {
   /** UF no Nacional; país no Internacional. */
   origem: string;
   formacao: Formacao;
+  /** Gênero principal, de uma lista fechada por Modo (shared/generos.json). */
+  genero: string;
 }
 
-export type Coluna = "estreia" | "origem" | "formacao" | "parecidos";
+export type Coluna = "estreia" | "origem" | "formacao" | "genero" | "parecidos";
 export type EstadoPista = "exato" | "proximo" | "incorreto" | "quente" | "morno" | "frio";
 
 /** Resultado de um campo ao comparar o Palpite com o Artista secreto. */

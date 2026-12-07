@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: João Gomes
+revisado: true
+revisar: []
+estreia: 2021
+origem: PE
+formacao: solo
+genero: Forró/Piseiro
+cor: '#875d49'
+parecidos:
+- ze-vaqueiro
+- nattan
+- xand-aviao
+- wesley-safadao
+fontes:
+  musicbrainz: 8903824a-5e7e-4634-b772-ac6d9c6962bd
+  deezer: 135512622
+faixas:
+- titulo: Lembrei de Nós
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/e9/ab/87e9ab4e-2e17-e0b8-f388-d719b03f4e49/mzaf_2930190785913646647.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: ABC da Vaquejada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/0e/33/ab0e3362-5ff9-52bf-4a03-d6751c88c914/mzaf_3991742232655313264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/96/42/78964222-0b58-9827-ba97-d66e350fa132/8721416456701.png/600x600bb.jpg
+- titulo: Beija Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/91/cc/9791cc65-5097-8fb5-953b-62a2e1d6e405/mzaf_9981268756141741063.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Arriadin por Tu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/1c/00/a91c009e-05be-e44e-a2b9-36ddafad74a0/mzaf_4071733180782193683.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/f1/d0/15f1d026-ae33-7473-f036-b2d5fa4216a8/196872455205.jpg/600x600bb.jpg
+- titulo: Flor de Flamboyant
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/fb/f6/59fbf620-4147-5fda-80dc-7e835c829fb7/mzaf_15475116791579270959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Mete um Block Nele / Ela Tem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/f7/c8/8bf7c8ba-a0ee-cb8d-bebe-46b3df9b6150/mzaf_12640310017971246016.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Coração de Vaqueiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/87/9c/b6879c2a-37c4-22e5-23eb-9d185b199eb9/mzaf_11225892531913306834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/96/54/5a9654c2-057e-7a41-86c6-39fcbb1a641c/cover.jpg/600x600bb.jpg
+- titulo: Some ou Me Assume
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/32/23/df322372-818d-9236-47a3-870fa5bdf784/mzaf_10912234996764483090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6e/65/506e659c-04b2-b83c-4f81-b19f4e8dfa09/cover.jpg/600x600bb.jpg
+- titulo: Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b6/fb/b8b6fb07-9f96-bfca-eed6-311039694e70/mzaf_12497542337668017489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Aquelas Coisas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2c/f8/8b/2cf88b37-d906-82b2-7d5a-977475c13607/mzaf_16487525872186580795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/af/b1/fd/afb1fd07-a711-25ee-08aa-6127ffbd980f/cover.jpg/600x600bb.jpg
+- titulo: Até Mais Ver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/92/00/93920009-30b0-5075-1623-54611b6ed92e/mzaf_5050952074271912149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Pontes Indestrutíveis
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/dc/7d/5ddc7dd6-4860-c190-0bdc-3b119e03f4d6/mzaf_5107499344300835215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Meu Pedaço de Pecado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bb/17/c4/bb17c428-6c68-082a-ed7f-d9d0ef97edf2/mzaf_15535492644329780460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/e8/03/bbe803d1-cc92-99f3-e494-5a840f5b4473/cover.jpg/600x600bb.jpg
+- titulo: Meu Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/a9/6c/3ea96cb8-10ab-1ab4-f34e-776141f8c0ab/mzaf_7569005318460614159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/87/7a/27/877a27ed-0c7f-eea7-bde7-f08ac3d2f5fc/cover.jpg/600x600bb.jpg
+- titulo: Lenda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/91/9d/b3919d9e-99d3-6779-64fc-b9813d179d5c/mzaf_12196030831588953117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/22/a8/bd22a8f9-4791-4271-4e8a-a51e58fca8c2/cover.jpg/600x600bb.jpg
+- titulo: Dengo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/ec/05/b1ec05de-7cb7-7564-8e43-042fb169165b/mzaf_11619920559372043452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/4c/bd/8d4cbd06-eae7-5c10-fef3-c9ce2bf0c2da/cover.jpg/600x600bb.jpg
+- titulo: Se For Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/60/a6/9c/60a69c5c-3a79-46c7-1f9f-6784733f45bf/mzaf_1988674933570724006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/7a/ce/547acee2-3932-4799-80d9-a03793f5f689/cover.jpg/600x600bb.jpg
+- titulo: Piloto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/e0/4e/40e04e6e-750a-130f-73a5-80efc1a310f8/mzaf_9381951119344056177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3f/21/ed/3f21ed7a-f145-4049-fdb9-c8b2e92a6e0d/cover.jpg/600x600bb.jpg
+- titulo: Idiota Raiz (Deixa Ir)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/d7/40/05d74001-d369-f62f-1c46-89ba55e6f3c0/mzaf_8848717367863227601.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/22/1a/7e/221a7e4c-2d25-83d5-82a6-92a5e60fcf19/197773448457_cover.jpg/600x600bb.jpg

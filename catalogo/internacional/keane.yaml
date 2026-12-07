@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Keane
+revisado: true
+revisar: []
+estreia: 2000
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#41847f'
+parecidos:
+- coldplay
+- snow-patrol
+- alanis-morissette
+- james-blunt
+- the-cranberries
+- the-killers
+- robbie-williams
+- a-ha
+- u2
+- lenny-kravitz
+- train
+fontes:
+  musicbrainz: c7020c6d-cae9-4db3-92a7-e5c561cbad50
+  deezer: 106
+faixas:
+- titulo: Everybody's Changing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/8d/81/558d81c4-a533-5b42-f673-a1790300e361/mzaf_4227024957948882299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/cb/d0/50cbd090-4e22-3491-8e5c-c6f3c46716b2/13UAAIM82555.rgb.jpg/600x600bb.jpg
+- titulo: This Is The Last Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/33/70/6d33706b-dd07-03d2-de1f-dcbe444c3c08/mzaf_5336444470432180095.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/95/5a/d3955ade-d65f-9a8d-ef5a-0f1b48dd1c67/06UMGIM31043.rgb.jpg/600x600bb.jpg
+- titulo: Is It Any Wonder?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/af/7d/46af7d0d-9b4a-6727-a4a2-dc8ff430540a/mzaf_6604202733446895781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/b4/e5/61b4e5c4-0764-44fb-11ff-1e97fe08f584/20UMGIM45830.rgb.jpg/600x600bb.jpg
+- titulo: Crystal Ball
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/86/17/ea8617e0-7249-0860-7da8-e9df674174cc/mzaf_6361562507360944387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/b4/e5/61b4e5c4-0764-44fb-11ff-1e97fe08f584/20UMGIM45830.rgb.jpg/600x600bb.jpg
+- titulo: Silenced By The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/f5/d4/10f5d448-3dd3-8faf-9eb3-2f8edd2fb7d9/mzaf_67761253161295484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/03/75/8c/03758ce2-adf7-268d-0cb7-7d91d7cdc58c/00602527992938.rgb.jpg/600x600bb.jpg
+- titulo: Nothing In My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/1c/8c/2f1c8c20-3174-8a43-8af8-988c79bdeea1/mzaf_8802566248724916465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/b4/e5/61b4e5c4-0764-44fb-11ff-1e97fe08f584/20UMGIM45830.rgb.jpg/600x600bb.jpg
+- titulo: A Bad Dream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/3f/a0/c93fa052-a84b-6829-ff67-9ed0b7c9023b/mzaf_6928006101326438546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/b4/e5/61b4e5c4-0764-44fb-11ff-1e97fe08f584/20UMGIM45830.rgb.jpg/600x600bb.jpg
+- titulo: Somewhere Only We Know (BBC Steve Lamacq Session / 2003)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/1c/87/0a1c8757-a443-9b3a-ac7e-3013cdb2119b/mzaf_16673856119121220621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/51/f1/a151f1fa-f045-a2bd-71ac-5fb7a0973762/09UMGIM36312.rgb.jpg/600x600bb.jpg
+- titulo: Perfect Symmetry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/2f/0c/c72f0cd0-4d89-fe66-f736-b622c3ba5239/mzaf_6729466011547958968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/77/68/85776804-8d70-b32a-d9b6-37988e7b4849/08UMGIM20259.rgb.jpg/600x600bb.jpg
+- titulo: Bedshaped
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/8f/69/408f6998-46bc-4ab2-5f4b-baed6ea1fea9/mzaf_12455218022852365191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/e6/33/16e63393-5b62-987c-1873-4544bc4ad86d/13UAAIM82555.rgb.jpg/600x600bb.jpg
+- titulo: Bend & Break
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/cb/94/d6cb9421-104b-cde4-76ed-91b6f333294b/mzaf_14139267051720509054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/e6/33/16e63393-5b62-987c-1873-4544bc4ad86d/13UAAIM82555.rgb.jpg/600x600bb.jpg
+- titulo: She Has No Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/90/a7/ce90a799-33b1-8865-432f-bf893a7d1769/mzaf_2546334597502154012.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6f/7a/fd/6f7afdfd-1699-0a38-4714-e9be679c9d41/24UMGIM07866.rgb.jpg/600x600bb.jpg
+- titulo: Spiralling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/10/87/90108787-019b-18df-0ae3-43955ac91ec1/mzaf_16502806424372967383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/77/68/85776804-8d70-b32a-d9b6-37988e7b4849/08UMGIM20259.rgb.jpg/600x600bb.jpg
+- titulo: Sovereign Light Café
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/c3/5e/d2c35ea9-8187-10b4-748a-f7d4d7f8ddf0/mzaf_2311810837854101998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/03/75/8c/03758ce2-adf7-268d-0cb7-7d91d7cdc58c/00602527992938.rgb.jpg/600x600bb.jpg
+- titulo: We Might As Well Be Strangers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/fe/69/11fe6967-6aa4-60b0-2cc2-4aab9284b983/mzaf_10534299481652869059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/95/5a/d3955ade-d65f-9a8d-ef5a-0f1b48dd1c67/06UMGIM31043.rgb.jpg/600x600bb.jpg
+- titulo: Try Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/56/6d/23566d71-ee06-ea7b-cb9a-854e590a7bed/mzaf_490255052127923185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/b4/e5/61b4e5c4-0764-44fb-11ff-1e97fe08f584/20UMGIM45830.rgb.jpg/600x600bb.jpg
+- titulo: Can't Stop Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/2e/ce/f42ecef7-c570-f64f-38aa-ba11432df88b/mzaf_15082704385826129524.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/95/5a/d3955ade-d65f-9a8d-ef5a-0f1b48dd1c67/06UMGIM31043.rgb.jpg/600x600bb.jpg
+- titulo: Higher Than The Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/15/63/18156319-7883-37fd-400a-17001ecd16f8/mzaf_12538723155415079714.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/e6/33/16e63393-5b62-987c-1873-4544bc4ad86d/13UAAIM82555.rgb.jpg/600x600bb.jpg
+- titulo: Stop For A Minute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/56/11/04561186-ac03-10b6-4f95-6e7f746e66c6/mzaf_8653393308190345316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/81/37/9d81370c-13f4-b53e-92d9-951c6bc3a39d/10UMGIM07812.rgb.jpg/600x600bb.jpg
+- titulo: The Lovers Are Losing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ef/bc/19/efbc1929-0796-8360-b80a-7be51307fe00/mzaf_12910520811950477805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/27/f6/2a/27f62a49-a9ee-912f-d72f-223a5a6f7795/00602517908550.rgb.jpg/600x600bb.jpg

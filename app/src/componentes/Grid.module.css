@@ -1,5 +1,5 @@
 .grid { display: grid; gap: 8px; }
-.cabecalho, .linha { display: grid; grid-template-columns: minmax(130px, 1.3fr) repeat(4, minmax(0, 1fr)); gap: 8px; align-items: center; }
+.cabecalho, .linha { display: grid; grid-template-columns: minmax(130px, 1.3fr) repeat(5, minmax(0, 1fr)); gap: 8px; align-items: center; }
 .cabecalho span { font: 16px/1 var(--display); letter-spacing: 1.2px; color: var(--dim); text-align: center; }
 .cabecalho span:first-child { text-align: left; padding-left: 4px; }
 .nome { font-weight: 600; padding-left: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
@@ -8,6 +8,6 @@
 .vazio svg { display: block; margin: 0 auto 8px; }
 @media (max-width: 860px) {
   .cabecalho { display: none; }
-  .linha { grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 10px; --r-in: 8px; border-radius: var(--r-in); background: var(--s2); }
+  .linha { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 10px; --r-in: 8px; border-radius: var(--r-in); background: var(--s2); }
   .linha .nome { grid-column: 1 / -1; padding: 0 2px 2px; }
 }

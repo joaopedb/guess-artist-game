@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Los Hermanos
+revisado: true
+revisar: []
+estreia: 1998
+origem: RJ
+formacao: banda
+genero: Rock
+cor: '#cacacb'
+parecidos:
+- pitty
+- skank
+- cassia-eller
+- nando-reis
+- pato-fu
+- jota-quest
+- capital-inicial
+- frejat
+- os-paralamas-do-sucesso
+- teatro-magico
+- detonautas
+- barao-vermelho
+- engenheiros-do-hawaii
+- biquini-cavadao
+- legiao-urbana
+- titas
+- nenhum-de-nos
+fontes:
+  musicbrainz: 557ac15e-7800-44c3-bb62-d4ab34ac1e28
+  deezer: 7691
+faixas:
+- titulo: Anna Júlia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/f0/a4/b9f0a469-b9a8-6375-6a0d-a04aef92c71f/mzaf_1820727386322811557.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/74/08/f3/7408f32c-4852-eae9-7e82-2f10cc2d0397/886443446748.jpg/600x600bb.jpg
+- titulo: Último Romance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/67/69/e867690e-4ae2-5dfa-0d0d-6b3ed6d741ca/mzaf_15765327009064396915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Sentimental
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/71/fb/9b71fbbd-c1cb-ca6f-6125-1c16df20c864/mzaf_11371781515510151200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/44/97/59/mzi.ncrfqsku.jpg/600x600bb.jpg
+- titulo: O Vento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/45/bc/66/45bc6698-8fd7-8d1d-21a2-435b8b56c57e/mzaf_8180161749962566368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/20/06/96/mzi.tskabvfe.jpg/600x600bb.jpg
+- titulo: A Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/0c/bf/b50cbf9f-c37e-7cb1-3b68-fc988b3fb7e2/mzaf_14615492549740183955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/44/97/59/mzi.ncrfqsku.jpg/600x600bb.jpg
+- titulo: O Vencedor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/1b/38/071b3891-106f-8fd2-01bc-47836a497f78/mzaf_403311169735245293.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Quem Sabe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/39/b7/7739b704-f894-6caf-b70a-01ccf1938b4f/mzaf_18063045142356448125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/81/2b/13/mzi.qumzhmon.jpg/600x600bb.jpg
+- titulo: O Velho e o Moço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/04/af/1304af19-8eac-1171-f78d-f3d3e6e7ee98/mzaf_11801348888315549215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Conversa de Botas Batidas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/04/75/7a0475a7-2533-6a42-aa34-b7de32c225aa/mzaf_842215446894851157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Todo Carnaval Tem Seu Fim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/07/d2/d107d22e-9327-4ff4-bfd9-231fa0a361c4/mzaf_10011005511046462832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/44/97/59/mzi.ncrfqsku.jpg/600x600bb.jpg
+- titulo: Morena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/03/9a/c9039a6d-c6bb-defe-0169-b44ac8b4c8ec/mzaf_10825439202986441473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/20/06/96/mzi.tskabvfe.jpg/600x600bb.jpg
+- titulo: Além do Que Se Vê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/1b/c4/f81bc43d-482a-7c5e-c871-dfc9209168c7/mzaf_2614290657085774215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Cara Estranho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/7d/fc/357dfc60-f5c9-78a2-1f9c-c247da40aff4/mzaf_1227833986711823023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: De Onde Vem a Calma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/da/10/48da1003-9a68-45b7-cc87-e46cad27d73c/mzaf_6416986520702306898.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Retrato Pra Iaia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/1d/24/961d247f-4a5d-5a9b-4a8d-26288278e5e1/mzaf_13591177459543822776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/44/97/59/mzi.ncrfqsku.jpg/600x600bb.jpg
+- titulo: Samba a Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/95/42/ff954211-8842-c7ca-fdb1-e118fdc79368/mzaf_1891254767162838033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Do Sétimo Andar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/56/0c/72560ce2-f1d6-0164-a937-8eb4c527498d/mzaf_6734647485773384142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg
+- titulo: Tá Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/29/7e/23297e61-9435-a188-97d2-0fd5579946ce/mzaf_16646153004779900575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/8a/86/588a8648-9cd2-0505-a40b-fb1b2a1b7fb8/mzi.ijqiglri.jpg/600x600bb.jpg

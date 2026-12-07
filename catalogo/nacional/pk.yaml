@@ -1,0 +1,56 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: PK
+revisado: true
+revisar: []
+estreia: 2019
+origem: RJ
+formacao: solo
+genero: Rap
+cor: '#3f3d36'
+parecidos:
+- gaab
+- l7nnon
+- um44k
+fontes:
+  musicbrainz: 86e5bc89-11d9-4cc2-a7ce-421295a256f1
+  deezer: 398961
+faixas:
+- titulo: 'Barcelona (Papasessions #2)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/a1/71/83a17108-6442-1d66-b189-52f95ff58fb3/mzaf_12498955848095177854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/e5/f9/eae5f912-204c-aec9-64e7-c3398b6cfc08/e6191ac4-3422-4a21-8fc8-c67b4512f533.jpg/600x600bb.jpg
+- titulo: Tudo de bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/4e/84/2d4e8403-55d5-6c96-9ddd-e3ea3580eefd/mzaf_18191840605258574667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/74/a1/52/74a15288-44c1-9ea2-eba7-3f84e2e098d5/190296849718.jpg/600x600bb.jpg
+- titulo: Deixa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/16/56/5316569f-ad9b-c672-4fcf-cdfccf8a58e9/mzaf_12687947185058689997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/67/1e/05671ead-9fdc-e176-4d19-1109abaceeef/24UMGIM41051.rgb.jpg/600x600bb.jpg
+- titulo: Do jeito que tu gosta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/52/4f/3a524f3f-1581-3f49-5821-b801b6c89266/mzaf_13305393830798884672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/7d/ff/a07dffc0-d58f-4b2d-07da-1dbd0229a292/190296863912.jpg/600x600bb.jpg
+- titulo: É Só Você Querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/81/11/d78111d2-6a55-f29a-d60b-fcf36718a26e/mzaf_8527258091869377930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/f6/48/29f648c6-8aaf-42c1-f9ef-7509736260eb/26UM1IM43406.rgb.jpg/600x600bb.jpg
+- titulo: Também Quero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/85/a7/f9/85a7f9b3-00db-6e61-ced0-6b102da37e86/mzaf_7332482313670417253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4e/39/34/4e3934df-e2f6-a6a2-c8a6-9194fc979ad8/19UMGIM62641.rgb.jpg/600x600bb.jpg
+- titulo: Qual é Dessa Mina?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/d5/bb/2dd5bb54-198e-206c-da91-bcebb13a83b7/mzaf_8181439089670959177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/7f/91/d17f910b-4ecb-28f3-dc54-d4e696e3350f/190296809941.jpg/600x600bb.jpg
+- titulo: Marginais Boombap 1
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/4b/78/e74b7853-e867-d047-5334-bf5800b6524a/mzaf_12499691168071614185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/e9/57/44e957d2-3af8-3b50-1fe2-b414ba295373/0.jpg/600x600bb.jpg
+- titulo: Por Causa Dela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/0e/de/940ede2f-a08f-5312-a369-569939c89f6d/mzaf_17121640725085144054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c2/42/4ac2425a-0ff8-2ca1-8f63-24c5dcca260a/190296786495.jpg/600x600bb.jpg
+- titulo: Afrodite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/0c/67/4b0c67c5-74cf-f22d-1b9f-816a4776c21b/mzaf_1173933278518446236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/0b/46/500b4696-f8ce-04dd-f061-5740c25f9104/23UMGIM30480.rgb.jpg/600x600bb.jpg
+- titulo: Malvada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a5/de/59/a5de59dd-22ef-733e-270d-44d0f4794cfe/mzaf_4279362306793066500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/8b/b1/9b8bb196-b93a-43bb-f892-ba092a9efee0/196589352507.jpg/600x600bb.jpg
+- titulo: Coração de Gelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f7/c5/71/f7c571f2-1a51-0cca-c694-e691e7707a98/mzaf_423531922228059439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/d8/42/b8d842f8-3b13-8971-77e9-4612a1e874dc/190296447655.jpg/600x600bb.jpg
+- titulo: Barulho Das Ondas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/96/21/199621a4-b7d5-ab69-ccb0-cfafe5410f27/mzaf_16325176655457322259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/f1/78/73f17868-b41d-c146-164e-833482191bbb/198704593352_Cover.jpg/600x600bb.jpg

@@ -1,0 +1,45 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Felipe e Rodrigo
+revisado: true
+revisar: []
+estreia: 2024
+origem: RJ
+formacao: dupla
+genero: Sertanejo
+cor: '#307f91'
+parecidos:
+- israel-rodolffo
+- diego-victor-hugo
+- guilherme-benuto
+- icaro-e-gilmar
+- hugo-guilherme
+- matheus-kauan
+- humberto-ronaldo
+- ze-neto-cristiano
+- clayton-romario
+- cleber-cauan
+- murilo-huff
+- diego-arnaldo
+- george-henrique-rodrigo
+fontes:
+  musicbrainz: ef0f4e84-599f-4f79-ad63-27f02ad596f6
+  deezer: 172071177
+faixas:
+- titulo: Esquina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/ce/47/4cce478f-11e7-7b3d-f11f-1c49f7bfe4e8/mzaf_8764716854560138278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/fb/23/8cfb2323-47c3-b218-5f70-9bd5ef623254/198704939235_Cover.jpg/600x600bb.jpg
+- titulo: Gosta De Rua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/fa/36/81fa36e1-bc60-2586-8804-544c91ee303d/mzaf_10483302243393297471.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/c1/47/78c14703-51f8-3405-588d-44d6b06623c4/823375006237_Cover.jpg/600x600bb.jpg
+- titulo: Se For Chorar Manda Áudio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/66/24/f6662475-5714-da16-1201-b56945516cc6/mzaf_13935307089538505466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/8b/26/ec8b261e-6833-636f-c2d6-25f0511f690c/4517628.jpg/600x600bb.jpg
+- titulo: Chaveiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/b0/82/78b0825d-1e54-7b59-a0a9-949e8921b7fd/mzaf_12035675042828248436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/fb/23/8cfb2323-47c3-b218-5f70-9bd5ef623254/198704939235_Cover.jpg/600x600bb.jpg
+- titulo: Eu Posso Mudar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/05/e0/4f05e029-58a8-c0a8-aa18-29e6e96e248e/mzaf_13672946394621126720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/a4/fd/46a4fd57-af7f-e62d-86af-8e1602ad79ab/196872571158.jpg/600x600bb.jpg
+- titulo: Saudade É Mato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/a9/23/e6a923da-f805-a97b-5ee8-16e3bfb6bde9/mzaf_2151535339553995449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/c3/8d/55c38d42-77ca-275f-8ded-36bc3d848993/823375142560_Cover.jpg/600x600bb.jpg

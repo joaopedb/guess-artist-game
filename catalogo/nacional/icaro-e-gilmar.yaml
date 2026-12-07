@@ -1,0 +1,34 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ícaro e Gilmar
+revisado: true
+revisar: []
+estreia: 2009
+origem: MG
+formacao: dupla
+genero: Sertanejo
+cor: '#8d3d0f'
+parecidos:
+- clayton-romario
+- hugo-guilherme
+- humberto-ronaldo
+- diego-victor-hugo
+- guilherme-benuto
+- fred-fabricio
+- cleber-cauan
+- diego-arnaldo
+- israel-rodolffo
+- george-henrique-rodrigo
+- panda
+- ze-neto-cristiano
+- joao-bosco-vinicius
+- murilo-huff
+fontes:
+  musicbrainz: 47eb9290-c141-41d7-9297-25ce3910eca7
+  deezer: 54838802
+faixas:
+- titulo: Imagina Você,
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/fe/59/c8fe5957-7feb-4718-4997-6985446ba909/mzaf_6386946186571392428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/a2/81/84a2817f-e4d8-65d3-9857-852ba534efdd/885288393125.jpg/600x600bb.jpg
+- titulo: Agora / Um Sonho Louco / Não Posso Ter Medo de Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/ea/91/46ea914b-382f-4a94-13fb-73c6fda99185/mzaf_4009391657372903102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/19/fc/a119fc8b-3dd4-9673-efb8-e3367da967a1/0.jpg/600x600bb.jpg

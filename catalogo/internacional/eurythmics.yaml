@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Eurythmics
+revisado: true
+revisar: []
+estreia: 1981
+origem: GB
+formacao: banda
+genero: Pop
+cor: '#a8a8a8'
+parecidos:
+- simple-minds
+- duran-duran
+- tears-for-fears
+- a-ha
+- inxs
+- pet-shop-boys
+- cyndi-lauper
+- genesis
+fontes:
+  musicbrainz: b4d32cff-f19e-455f-86c4-f347d824ca61
+  deezer: 175
+faixas:
+- titulo: Sweet Dreams (Are Made of This) (2005 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/eb/89/65eb89f3-63b5-51d1-84e9-362ddb0259e1/mzaf_13469396206931835946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/600x600bb.jpg
+- titulo: Miracle Of Love (Remastered Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/0d/d3/140dd325-7c63-0fe7-2f10-90c882b9bfb5/mzaf_16015791360055408612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/6b/27/1f6b2789-4ddc-b3fc-be43-30a78380591f/888880790163.jpg/600x600bb.jpg
+- titulo: There Must Be an Angel (Playing With My Heart)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/c2/b4/90c2b40d-71d8-c1a3-a0e2-cf59c75a5a53/mzaf_7402881944782383558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/35/01/f8/3501f823-0ede-cafd-5473-2f26ae0a899b/dj.skginktq.jpg/600x600bb.jpg
+- titulo: Here Comes the Rain Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f2/83/b1f28339-6791-6e03-3c47-bfebcc3b1897/mzaf_13674328027931307764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/9e/67/ce/dj.tygvjddc.jpg/600x600bb.jpg
+- titulo: When Tomorrow Comes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/84/db/5d84db9a-d1f6-936c-e0af-119cf8813faf/mzaf_11057037757118902633.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/38/3d/mzi.tgtyvlrx.jpg/600x600bb.jpg
+- titulo: I Saved The World Today (Remastered Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/4c/ac/004cac7a-ce47-57d6-961e-9a0ddc7f669a/mzaf_383743584059935331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/94/1b/82/mzi.hxrgbuyl.jpg/600x600bb.jpg
+- titulo: All You Need Is Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/1e/10/9e1e102c-4a3a-92ed-f377-73f3a5e6c421/mzaf_18147055440318739730.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/ae/ac/6eaeac26-49a4-960e-9672-ac8dad7cfea8/00028946720028.rgb.jpg/600x600bb.jpg
+- titulo: Sisters Are Doin' It for Themselves
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/f5/45/abf54502-2f04-3bb5-403b-670d9fd5b3b6/mzaf_12375655249031913755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/9e/67/ce/dj.tygvjddc.jpg/600x600bb.jpg
+- titulo: Thorn In My Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/b8/6e/d2b86e04-30e2-adc1-6607-e9584b462a3c/mzaf_2807958009999849695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/38/3d/mzi.tgtyvlrx.jpg/600x600bb.jpg
+- titulo: Don't Ask Me Why
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/e5/3a/cce53a8f-c041-377e-6746-1dd6d47cf2b7/mzaf_5585649074788382437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/f6/4c/96/f64c9659-adf6-3256-1193-9e02bc14cc3a/dj.qmleubcf.jpg/600x600bb.jpg
+- titulo: Love Is a Stranger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/7c/40/597c4024-5093-0cf5-de26-0aee29858fb7/mzaf_12250202498065480267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/9e/67/ce/dj.tygvjddc.jpg/600x600bb.jpg
+- titulo: Would I Lie to You?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/00/5e/58005e51-1163-8609-1611-10fa3dff8e66/mzaf_1860016130774626031.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/82/46/65/824665ec-aa22-0f93-e511-ba1585978159/mzi.gkkumlce.jpg/600x600bb.jpg
+- titulo: There Must Be An Angel Playing With My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/44/5f/2a445f6d-8884-750f-bf85-d9635edf1f7f/mzaf_3952175177833865956.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ee/77/cd/ee77cdad-c878-46e7-8ed6-dc7343839e6c/00028947810995.rgb.jpg/600x600bb.jpg
+- titulo: Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/60/19/ca60197d-2e7f-b758-07eb-0c0d666d1996/mzaf_4921781399534951130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/f6/4c/96/f64c9659-adf6-3256-1193-9e02bc14cc3a/dj.qmleubcf.jpg/600x600bb.jpg
+- titulo: This City Never Sleeps (2005 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/9a/30/749a3033-315b-eebe-0052-5567383616c0/mzaf_1286686443020231989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/6b/77/c26b777f-13b9-e50f-3d9c-90c46e470b5b/886447028032.jpg/600x600bb.jpg
+- titulo: Missionary Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/9c/19/6b9c19d1-198c-2a4f-e2e5-793c39873e1e/mzaf_11745213018120436247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/f6/4c/96/f64c9659-adf6-3256-1193-9e02bc14cc3a/dj.qmleubcf.jpg/600x600bb.jpg
+- titulo: I Could Give You (A Mirror) (2005 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/52/7b/00527b0e-9cd8-a934-8593-0501fc24219d/mzaf_9949813178914465558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/6b/77/c26b777f-13b9-e50f-3d9c-90c46e470b5b/886447028032.jpg/600x600bb.jpg
+- titulo: Who's That Girl?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/64/43/60644352-ee73-5e07-b318-f0419b00016a/mzaf_9921838161790944826.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/38/3d/mzi.tgtyvlrx.jpg/600x600bb.jpg
+- titulo: It's Alright (Baby's Coming Back) (Remastered Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/9b/71/bc9b718b-5eed-b6ea-e59d-53fafe5eebed/mzaf_17050574465624901807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/9e/67/ce/dj.tygvjddc.jpg/600x600bb.jpg

@@ -4,13 +4,29 @@ revisar: []
 estreia: 2002
 origem: US
 formacao: banda
+genero: Pop
 cor: '#61080a'
 parecidos:
 - ed-sheeran
+- onerepublic
+- charlie-puth
 - coldplay
+- katy-perry
+- p-nk
+- sia
+- sam-smith
 - dua-lipa
+- ellie-goulding
+- clean-bandit
+- shawn-mendes
 - imagine-dragons
+- jessie-j
 - bruno-mars
+- miley-cyrus
+- nick-jonas
+- selena-gomez
+- olly-murs
+- anne-marie
 fontes:
   musicbrainz: 0ab49580-c84f-44d4-875f-d83760ea2cfe
   deezer: 1188

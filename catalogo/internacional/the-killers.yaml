@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Killers
+revisado: true
+revisar: []
+estreia: 2003
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#4673b0'
+parecidos:
+- kings-of-leon
+- snow-patrol
+- oasis
+- keane
+- weezer
+- the-kooks
+- the-cranberries
+- alanis-morissette
+- foo-fighters
+- green-day
+fontes:
+  musicbrainz: 95e1ead9-4d31-4808-a7ac-32c3614c116b
+  deezer: 897
+faixas:
+- titulo: Somebody Told Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/87/bc/6387bc94-49fa-5511-43f4-ed6ee8fe0b4d/mzaf_13833190007925520351.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/600x600bb.jpg
+- titulo: Mr. Brightside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/19/82/9919821c-754c-c106-76f4-d5973d771318/mzaf_13486487224994580415.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/82/0f/5b820fbd-2fe4-c816-8564-6397e46a93de/17UM1IM06938.rgb.jpg/600x600bb.jpg
+- titulo: When You Were Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/5b/c2/e75bc21f-e177-9c5e-956a-02af7e661d94/mzaf_9907086546127737143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/d8/d7/0dd8d755-2147-9954-8b2e-991b25e49f51/17UM1IM06934.rgb.jpg/600x600bb.jpg
+- titulo: Human
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ed/cf/09edcf94-420e-2e75-c51f-259a9d4fb257/mzaf_7821723296315451145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/92/f4/3c92f4ee-056a-1263-da82-59e2cef01ffe/17UM1IM06936.rgb.jpg/600x600bb.jpg
+- titulo: All These Things That I've Done
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/54/fb/8554fb25-5561-1a6e-2f84-a92347bcec6d/mzaf_6367296425764036103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/a2/e7/43a2e738-d879-19ca-8590-d3553087cb00/00602498753842.rgb.jpg/600x600bb.jpg
+- titulo: Read My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/89/c6/0689c6e6-7e76-d66e-9264-91b8495a9949/mzaf_17554357814501361393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/d8/d7/0dd8d755-2147-9954-8b2e-991b25e49f51/17UM1IM06934.rgb.jpg/600x600bb.jpg
+- titulo: Smile Like You Mean It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/6c/86/116c86f3-d679-a0c5-5616-96421436877f/mzaf_5873474736255857306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/600x600bb.jpg
+- titulo: Runaways (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/3b/0a/5a3b0ad2-6575-f7a8-07e4-902995d0ae56/mzaf_17263519208899760702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/33/7e/49/337e4934-bb90-a6ea-13e6-a9d7f61228e9/12UMGIM47497.rgb.jpg/600x600bb.jpg
+- titulo: Here With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/4c/89/f74c8974-0680-7c7f-6193-e64045c49768/mzaf_747772063404907630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/33/7e/49/337e4934-bb90-a6ea-13e6-a9d7f61228e9/12UMGIM47497.rgb.jpg/600x600bb.jpg
+- titulo: Shot At The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/38/ac/9938ac0e-d31e-fc3e-1066-d6209e93a7b4/mzaf_4864417428743090629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/64/9c/11649c80-2066-dba8-77a9-df7eecae26c1/17UM1IM06937.rgb.jpg/600x600bb.jpg
+- titulo: Spaceman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/66/11/196611b0-670c-3754-230e-181438c37250/mzaf_10951203922651487756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3c/92/f4/3c92f4ee-056a-1263-da82-59e2cef01ffe/17UM1IM06936.rgb.jpg/600x600bb.jpg
+- titulo: The Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/d2/38/10d238b9-0e00-498b-2d58-95d4a5c41fc4/mzaf_17860472619647494847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/30/5f/c7305f48-f332-4be8-2ead-3fbc0908ffb9/23UM1IM52006.rgb.jpg/600x600bb.jpg
+- titulo: Miss Atomic Bomb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6b/05/b46b05b7-d0c2-c4ac-3f41-b27711e85a46/mzaf_8332378226744152807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/33/7e/49/337e4934-bb90-a6ea-13e6-a9d7f61228e9/12UMGIM47497.rgb.jpg/600x600bb.jpg
+- titulo: Jenny Was A Friend Of Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/8a/22/b68a22fe-5505-e925-2f0d-b9f1e6f2e570/mzaf_15304929389000483688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/600x600bb.jpg
+- titulo: Caution (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cd/20/5f/cd205f82-5827-eaaf-eb0f-80a0538e49e5/mzaf_6459932115090675158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c0/49/52/c0495206-f0b4-f3c1-fa3b-aaaab274cf73/20UMGIM16909.rgb.jpg/600x600bb.jpg
+- titulo: The Way It Was
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/e3/f8/4ae3f822-5625-656f-0b7d-7539ec537e71/mzaf_271429163276711370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/82/0f/5b820fbd-2fe4-c816-8564-6397e46a93de/17UM1IM06938.rgb.jpg/600x600bb.jpg
+- titulo: Just Another Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/a7/9c/d4a79c63-a5c3-9c2c-4127-7009b7193e96/mzaf_18043321785227395741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/64/9c/11649c80-2066-dba8-77a9-df7eecae26c1/17UM1IM06937.rgb.jpg/600x600bb.jpg
+- titulo: My Own Soul’s Warning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/1e/31/671e31ff-45fe-7164-cdcc-96b49589b95f/mzaf_13576807411688241532.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/30/5f/c7305f48-f332-4be8-2ead-3fbc0908ffb9/23UM1IM52006.rgb.jpg/600x600bb.jpg
+- titulo: For Reasons Unknown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/98/2b/59982b22-b490-3453-0b3a-c350c02378f7/mzaf_8538545332126260944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/d8/d7/0dd8d755-2147-9954-8b2e-991b25e49f51/17UM1IM06934.rgb.jpg/600x600bb.jpg
+- titulo: Romeo And Juliet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/17/11/b8171135-b3ab-460c-9ede-a6eb1caab6d6/mzaf_4053998526787158490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a3/11/78/a3117879-7226-ca32-2629-dbc862b81b77/00602557606256.rgb.jpg/600x600bb.jpg

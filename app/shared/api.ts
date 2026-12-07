@@ -1,4 +1,5 @@
 import type { Partida, Tentativa } from "./partida";
+import type { Numeros } from "./numeros";
 import type { Modo } from "./tipos";
 
 export interface FaixaCompleta {
@@ -12,6 +13,8 @@ export interface Revelacao {
   faixas: FaixaCompleta[];
   capa: string;
   cor: string | null;
+  /** Agregado de todos os jogadores desse Desafio, já contando quem acabou de terminar. */
+  numeros: Numeros;
 }
 
 /** O que o navegador recebe sobre um Desafio. */

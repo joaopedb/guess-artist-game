@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: John Legend
+revisado: true
+revisar: []
+estreia: 1999
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#5c1c1d'
+parecidos:
+- alicia-keys
+- robin-thicke
+- sam-smith
+- jessie-j
+- charlie-puth
+- justin-timberlake
+- mary-j-blige
+fontes:
+  musicbrainz: 75a72702-a5ef-4513-bca5-c5b944903546
+  deezer: 313
+faixas:
+- titulo: All of Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/94/6c/ff946ca7-e49a-fdf8-ea5b-11e6f56a0417/mzaf_17369156110722174773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/22/71/b9/2271b906-85b3-06ee-e611-489b91df0b73/886444160742.jpg/600x600bb.jpg
+- titulo: Minefields
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/3b/15/743b154f-6cf8-a559-8e0e-4f8c25c25a83/mzaf_4739607485232906600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/0b/a4/940ba417-a922-8e8c-b21e-d8fd21acdd1b/075679798329.jpg/600x600bb.jpg
+- titulo: In My Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/aa/14/57/aa145738-45a1-3293-42c3-a388a58a2f0d/mzaf_18227754362342086615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/b2/cd/38b2cd1f-558e-8187-05d7-5331af87f8c1/190296427244.jpg/600x600bb.jpg
+- titulo: P.D.A. (We Just Don't Care)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/6e/80/286e8031-7efa-1f8c-0ecf-06131adddfca/mzaf_6691369402585208521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/66/67fa661a-0194-1ebf-45ad-25991e573f65/886444248969.jpg/600x600bb.jpg
+- titulo: Save Room
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/87/b2/4c87b22a-576a-580e-ceac-12bae0b59fcf/mzaf_8290390887859718069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/fa/66/67fa661a-0194-1ebf-45ad-25991e573f65/886444248969.jpg/600x600bb.jpg
+- titulo: Bring Me Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/13/7a/7f/137a7fed-90e2-a1d3-67d6-04ecbe2e8883/mzaf_2234220083716369366.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/a1/ac/bba1ac7d-828e-fd24-7c75-8c6b453c9e44/196871567749.jpg/600x600bb.jpg
+- titulo: Conversations in the Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/a4/16/0fa41696-b36f-b0dc-1efe-2899ce087e9e/mzaf_1386480538121159711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/87/32/a68732c2-c951-c947-b854-ec9c2630bc65/886448218371.jpg/600x600bb.jpg
+- titulo: Love Me Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/26/dc/b226dcd2-b394-ae33-9b6c-bd3d87e7b517/mzaf_7908817509273310739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6d/7d/75/6d7d750a-b509-2197-d8ec-c352d71d8251/886446193878.jpg/600x600bb.jpg
+- titulo: Preach
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/45/4a/e0454ad7-8b1c-40cb-f7f0-91921b1c6bf3/mzaf_6081434479886445752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/21/8b/69218b89-aaa7-d67c-38c7-30d641eb5664/886447223970.jpg/600x600bb.jpg
+- titulo: Ordinary People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/99/ea/6199eaa8-b041-8634-c47d-f9c0c4a57104/mzaf_13172361864285325844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/7e/a0/dd7ea0de-e317-7ca1-43d6-9ba14592b46f/886447550397.jpg/600x600bb.jpg
+- titulo: One Woman Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/2f/c7/cc2fc7e8-cbc2-93d1-f553-8eab694939bc/mzaf_2609421106698945964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/9b/1e/e59b1eaa-92d3-df4b-73f2-9bd798feb630/17UMGIM01263.rgb.jpg/600x600bb.jpg
+- titulo: Summertime Blue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/af/51/8caf51ca-0b31-fc46-29a8-3caebb0a5f13/mzaf_6628175909875534844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/5f/38/8e5f38f9-fa59-66a9-77cd-759b131253c3/25UMGIM80997.rgb.jpg/600x600bb.jpg
+- titulo: Drown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/93/ff/fd93ff5c-c7ac-f5de-1471-14f82fe87a2d/mzaf_2636116463129809343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/34/b1/0234b1a9-a5d0-d392-79b8-b5b9fdf2025c/286.jpg/600x600bb.jpg
+- titulo: You & I (Nobody in the World)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2f/f9/85/2ff985b4-e2ee-0b15-d569-b907d2957e94/mzaf_4041393333218600135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/7c/60/97/7c60976d-a990-779d-eb8a-359efd2d7d8c/886444825139.jpg/600x600bb.jpg
+- titulo: Everybody Knows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/1e/a5/7e1ea595-41f5-5824-c74a-4568d5df6b50/mzaf_18199178606065460474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c9/f8/6a/c9f86a6d-c058-26ad-920b-d62b73dde055/886971374025.jpg/600x600bb.jpg
+- titulo: Fireflies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/f7/00/e8f70045-cfd6-20fb-47d7-9dff96d95ed8/mzaf_14137996417000292039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/d8/e2/e0d8e283-e48d-2245-0107-08da6aa60d68/26UM1IM12676.rgb.jpg/600x600bb.jpg
+- titulo: Bodies On The Floor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/b2/9c/03b29cd2-47df-63ea-da9a-aa8bff8f549b/mzaf_10852846173799904910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/1b/c6/df1bc6c4-c2a7-66e9-afc0-46c9ae49516a/26UM1IM12676.rgb.jpg/600x600bb.jpg
+- titulo: On Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/53/9d/28539dd2-cee1-1bc7-6153-ec99ca33515c/mzaf_8088555099828555178.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/f7/2b/82f72ba4-524c-fc9d-cb8c-5a96d2ddf536/22UM1IM35267.rgb.jpg/600x600bb.jpg
+- titulo: Start A Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/ae/b9/11aeb9da-43fb-df3e-e87d-9ddc19b6e96e/mzaf_9925677103898086875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8e/5f/84/8e5f8427-3bc9-0f19-a6da-48303179c5c7/00602557403732.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,64 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Felipe Araújo
+revisado: true
+revisar: []
+estreia: 2017
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#5a1f2c'
+parecidos:
+- yasmin-santos
+- maiara-maraisa
+- lauana-prado
+- matheus-kauan
+- naiara-azevedo
+- gustavo-mioto
+- diego-victor-hugo
+- marcos-belutti
+- cleber-cauan
+- israel-rodolffo
+- lucas-lucco
+- paula-mattos
+- ze-neto-cristiano
+- henrique-diego
+- guilherme-benuto
+- bruninho-davi
+- murilo-huff
+fontes:
+  musicbrainz: f81d9801-ef14-4425-8e14-29df1b5b249a
+  deezer: 5423737
+faixas:
+- titulo: Body Splash
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/e4/14/efe414d5-15a4-ed65-463e-524657ecffda/mzaf_6963444078473407984.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/70/82/0870828a-2dd5-75bd-0c3c-7a5d4d411e81/24UM1IM15858.rgb.jpg/600x600bb.jpg
+- titulo: Amando Individual
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/95/01/8e9501ba-abcf-53ca-cc29-d8212a67e0cf/mzaf_1650808119723154779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/75/cc/ab75ccb7-e214-2444-0859-d013ac3b61b7/21UMGIM67587.rgb.jpg/600x600bb.jpg
+- titulo: Amor Da Sua Cama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/2f/08/902f080b-56b4-3150-14e0-a1d9391d2ebe/mzaf_17530623969887585024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/87/cc/d9/87ccd92a-6030-8315-ebc8-fa90a6437590/17UM1IM25245.rgb.jpg/600x600bb.jpg
+- titulo: Ponto G
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/8b/dc/468bdc8a-c4e8-8090-be29-1ad8ef919055/mzaf_17912875352649065411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e3/12/40e3122a-3d2a-a615-215f-716fc4821e4d/26UMGIM36359.rgb.jpg/600x600bb.jpg
+- titulo: Sábado E Domingo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/97/cf/db/97cfdb86-1fc4-ac87-719b-d12606d55069/mzaf_6580099966394301826.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/eb/4b/44/eb4b44a6-8813-2d89-7477-6743cfdefe81/22UMGIM08110.rgb.jpg/600x600bb.jpg
+- titulo: Eu Nunca Amei Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/06/f3/a9/06f3a993-187d-a18d-7f31-117dc0f45b2d/mzaf_4999805550646266749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/4b/b4/004bb4ac-37da-d421-c454-c9495e3de33c/22UMGIM21540.rgb.jpg/600x600bb.jpg
+- titulo: Reincidente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/d3/03/c0d3033c-4d7b-9b50-c0ca-c76d9bf709d1/mzaf_2533829562010409580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/c4/05/3bc40574-2573-0a01-ca95-6dcf4c15224e/20UMGIM39578.rgb.jpg/600x600bb.jpg
+- titulo: Não Tenha Dúvida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8a/dc/27/8adc27e3-1eba-d6f7-d1e9-0cf3a69b1c46/mzaf_2627521147268888048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/ac/b4/c1acb407-efbf-9ece-4245-88a8b158f8e0/7891430782375.jpg/600x600bb.jpg
+- titulo: Você Não Vale
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/c0/11/67c0118f-1f63-8f73-652f-e4b5ad5b5d3b/mzaf_15442898504621259649.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5c/f3/c0/5cf3c047-2c8e-194e-1b6e-443848aeaa49/20UM1IM00025.rgb.jpg/600x600bb.jpg
+- titulo: Eu + Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/90/2f/1b902f1d-330b-2981-ea02-d9e9c8b18b5e/mzaf_2932001453707314145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/44/16/ec441630-1df9-7295-9675-29e7072f4877/190296765780.jpg/600x600bb.jpg
+- titulo: Qual é Dessa Mina?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/d5/bb/2dd5bb54-198e-206c-da91-bcebb13a83b7/mzaf_8181439089670959177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/7f/91/d17f910b-4ecb-28f3-dc54-d4e696e3350f/190296809941.jpg/600x600bb.jpg

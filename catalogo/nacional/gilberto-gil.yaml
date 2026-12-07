@@ -4,10 +4,23 @@ revisar: []
 estreia: 1967
 origem: BA
 formacao: solo
+genero: MPB
 cor: '#006bcf'
 parecidos:
 - caetano-veloso
+- gal-costa
+- elis-regina
+- maria-bethania
 - djavan
+- milton-nascimento
+- ney-matogrosso
+- novos-baianos
+- adriana-calcanhotto
+- marisa-monte
+- zeca-baleiro
+- toquinho
+- vanessa-da-mata
+- gonzaguinha
 fontes:
   musicbrainz: cf6b70f6-2616-481c-912c-0263cabfc974
   deezer: 2077

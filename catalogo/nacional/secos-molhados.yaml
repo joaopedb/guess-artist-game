@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Secos & Molhados
+revisado: true
+revisar: []
+estreia: 1973
+origem: SP
+formacao: dupla
+genero: Rock
+cor: '#36241c'
+parecidos:
+- rita-lee
+- os-mutantes
+- ney-matogrosso
+- caetano-veloso
+- gilberto-gil
+- belchior
+- elis-regina
+- zeca-baleiro
+- erasmo-carlos
+- marina-lima
+- milton-nascimento
+- marisa-monte
+- gal-costa
+fontes:
+  musicbrainz: 6840dcbe-3aca-4057-8d16-4799c3730e3a
+  deezer: 454333
+faixas:
+- titulo: Sangue latino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/14/58/19145894-ec4d-25e9-5588-6a3d622eb6f9/mzaf_5901387766328686530.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Fala
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/6c/78/b46c780e-44eb-7ded-3ea4-d63f3d4b391c/mzaf_12651249925363258331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Rosa de Hiroshima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/76/81/507681d3-8b48-e9a5-de99-4a240a3e86c2/mzaf_9604353424849168132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Primavera nos dentes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/c0/54/31c05425-d964-9249-1f0d-4f8861afc2dd/mzaf_3885588180319928740.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/5e/71/455e7160-9908-f46b-9287-51387d17ac9a/1200214672355.jpg/600x600bb.jpg
+- titulo: O vira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/30/0b/d4300b94-d141-6703-826f-ca6e0f883262/mzaf_10814676750591296287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/07/b8/5307b8b3-b33b-6529-e4ea-d192137230a2/mzaf_7652883136873648212.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Flores Astrais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/f2/32/b3f2324b-4e2b-c2ed-c9b8-e8d927164cc8/mzaf_4873834885578608784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/52/62/5e/52625e57-6ae1-4de5-202e-ca0aca183aac/5054197661372.jpg/600x600bb.jpg
+- titulo: O Patrão Nosso De Cada Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/9d/b1/9a9db15f-8ea8-e873-d129-205eb6ebb651/mzaf_5196910897336135913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Assim assado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/b9/b0/c0b9b0a1-6d6c-a7e8-cc23-dec23ed89713/mzaf_3685617282714003615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Que Fim Levaram Todas As Flores?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/bf/21/31/bf213161-db69-2d00-9e06-7df5904e69ce/mzaf_12037138941173570003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/de/df/c6/dedfc6f4-e80f-9602-f30b-a3a0c50e302c/23UMGIM86509.rgb.jpg/600x600bb.jpg
+- titulo: Doce e o Amargo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c3/a7/b3/c3a7b33d-df5e-e736-8e55-6d97cc14f2c0/mzaf_9121856075265459453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/de/4a/82de4ac7-969f-3276-6050-2d3c6b0ecf5c/190296864612.jpg/600x600bb.jpg
+- titulo: Mulher barriguda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/65/30/c8653060-bfb4-26c9-4fa6-3d8c3052f49d/mzaf_2713973360302973174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Prece cósmica
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/94/71/a094713d-7e4b-1a53-5993-7ec2b2caf256/mzaf_3105111527492130291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/81/cf/d1/81cfd1ab-7ecb-6525-eb20-22d8dc857766/085365739253.jpg/600x600bb.jpg
+- titulo: Delírio...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/58/0e/80/580e800f-6bef-99f3-7756-3a5bd2f026c5/mzaf_949961010308081270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/de/4a/82de4ac7-969f-3276-6050-2d3c6b0ecf5c/190296864612.jpg/600x600bb.jpg
+- titulo: Tercer Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/78/1b/b9781b18-c82b-6eb0-2e8c-23c4f794b89c/mzaf_3630153475226071482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/a4/04/12a404c4-2666-b508-0ed4-7987f39f4080/5054197661372.jpg/600x600bb.jpg
+- titulo: Angústia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9e/a0/99/9ea09927-3c2a-c964-fdf6-fc4cf1a2ffb3/mzaf_1027223867643911975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/de/4a/82de4ac7-969f-3276-6050-2d3c6b0ecf5c/190296864612.jpg/600x600bb.jpg
+- titulo: Dura Aquilo Que Passar Pelo Tempo Que Durar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/df/52/7a/df527a52-b2d6-7f7b-1afd-018dd9689e25/mzaf_18311428855656361347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/7e/4b/a5/7e4ba58c-5462-5d85-d5c9-b12340e85458/859717511572_cover.jpg/600x600bb.jpg
+- titulo: O hierofante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/ef/fd/4deffdf3-0ea5-f017-477b-628f2b05723a/mzaf_6359991302624040593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/a4/04/12a404c4-2666-b508-0ed4-7987f39f4080/5054197661372.jpg/600x600bb.jpg
+- titulo: Oh! Mulher infiel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/77/ef/3a77ef1e-6f8f-20cf-5fb3-6e955ee3bce3/mzaf_5939313174052440088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/a4/04/12a404c4-2666-b508-0ed4-7987f39f4080/5054197661372.jpg/600x600bb.jpg
+- titulo: Medo mulato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/26/56/ac/2656ac52-796a-0e3a-98af-f65a9b8c6a3c/mzaf_12712554601906770315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/12/a4/04/12a404c4-2666-b508-0ed4-7987f39f4080/5054197661372.jpg/600x600bb.jpg

@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Avril Lavigne
+revisado: true
+revisar: []
+estreia: 1999
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#7f1619'
+parecidos:
+- simple-plan
+- maroon-5
+- paramore
+- p-nk
+- katy-perry
+- the-fray
+- fall-out-boy
+- panic-at-the-disco
+- kelly-clarkson
+- green-day
+- thirty-seconds-to-mars
+- linkin-park
+- miley-cyrus
+- nickelback
+fontes:
+  musicbrainz: 0103c1cc-4a09-4a5d-a344-56ad99a77193
+  deezer: 35
+faixas:
+- titulo: I'm with You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/a5/c4/76a5c401-4f64-fdb0-cf83-1058a32c8816/mzaf_4440992238951181344.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/66/2f/20662f9a-b854-42fc-cae2-724946b2d6ec/196589149114.jpg/600x600bb.jpg
+- titulo: Complicated
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/1b/5d/8b1b5d4f-0cf9-f750-6717-39d57adeb06a/mzaf_7096706761945311416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/1b/28/51/mzi.shvgbjug.jpg/600x600bb.jpg
+- titulo: Nobody's Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/df/8d/8cdf8d40-85f1-eb98-30c1-ef62e8e52bb0/mzaf_13496405021072099308.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/ed/03/6bed032b-c6b7-7aed-bc60-4513d3a38a34/888880785732.jpg/600x600bb.jpg
+- titulo: Sk8er Boi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/5d/cf/e55dcfa0-7512-6287-e89d-741fe71080c7/mzaf_7785083572268777793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/600x600bb.jpg
+- titulo: Girlfriend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/b1/9e/deb19e88-b2dd-d452-2d6c-8f3fc6c30ddb/mzaf_7440013998202786558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/1b/28/51/mzi.shvgbjug.jpg/600x600bb.jpg
+- titulo: When You're Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/57/e6/0557e674-f2ff-833c-51de-a495472524bf/mzaf_12659770412498203923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f0/45/41f04530-b881-6fa6-4da1-6e2001b9fe07/888880378958.jpg/600x600bb.jpg
+- titulo: Losing Grip
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/1b/fb/a31bfbe6-78c5-fca0-a8ca-70a306d060d4/mzaf_7348582930780102917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/600x600bb.jpg
+- titulo: What the Hell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/f8/17/54f8170d-31ca-3b2a-d162-fb2364d8745a/mzaf_3513405866824024565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/ad/07/99ad07aa-4876-45f9-7c52-f15f67cdd790/886443313248.jpg/600x600bb.jpg
+- titulo: Hot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/e8/1d/d6e81d39-696b-59b4-dad9-9d5987987ffd/mzaf_5133610218935685250.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f0/45/41f04530-b881-6fa6-4da1-6e2001b9fe07/888880378958.jpg/600x600bb.jpg
+- titulo: Wish You Were Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/50/48/04504882-3d4e-c2a4-0e9c-b8a0ecbb4398/mzaf_7672185944046378487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/ad/07/99ad07aa-4876-45f9-7c52-f15f67cdd790/886443313248.jpg/600x600bb.jpg
+- titulo: Breakaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/96/c6/ba96c678-7e21-fb28-dba9-9f2570a76b13/mzaf_14245994640033166167.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/66/2f/20662f9a-b854-42fc-cae2-724946b2d6ec/196589149114.jpg/600x600bb.jpg
+- titulo: Keep Holding On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/d9/1e/a5d91edd-1f83-ee47-a95c-9773f65bf8e4/mzaf_15561314868981504768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f0/45/41f04530-b881-6fa6-4da1-6e2001b9fe07/888880378958.jpg/600x600bb.jpg
+- titulo: Knockin' On Heaven's Door (Studio Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/1d/bd/511dbdc2-10c5-8952-c033-b9a77c357bfd/mzaf_7908855559877432432.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ff/39/b6/mzi.amzdojdr.jpg/600x600bb.jpg
+- titulo: Tomorrow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/32/8f/73328f6f-c317-8077-28f1-906160474e97/mzaf_90184435964237536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/600x600bb.jpg
+- titulo: Things I'll Never Say
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/f4/df/63f4df28-4d6f-ab7c-5655-4cb530561d49/mzaf_13408393994115404019.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/2c/f3/322cf324-9ea1-3962-865a-f4f9bf83764d/888880191069.jpg/600x600bb.jpg
+- titulo: Innocence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/9d/9c/049d9c1c-1bf1-ebc9-a793-67ce2599a55c/mzaf_5869862891657100116.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/f0/45/41f04530-b881-6fa6-4da1-6e2001b9fe07/888880378958.jpg/600x600bb.jpg
+- titulo: Take Me Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/da/8a/4eda8a22-0b78-1be6-d48b-551e21efcf09/mzaf_17492207713197322044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/ed/03/6bed032b-c6b7-7aed-bc60-4513d3a38a34/888880785732.jpg/600x600bb.jpg

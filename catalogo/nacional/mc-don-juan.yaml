@@ -1,0 +1,37 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mc Don Juan
+revisado: true
+revisar: []
+estreia: 2018
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#7c4028'
+parecidos:
+- mc-livinho
+- mc-ryan-sp
+- mc-ig
+- mc-meno-k
+- mc-hariel
+fontes:
+  musicbrainz: 8dc9bc1a-de6c-4035-bd23-1246b8a6f468
+  deezer: 8403120
+faixas:
+- titulo: ABC da Vaquejada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/0e/33/ab0e3362-5ff9-52bf-4a03-d6751c88c914/mzaf_3991742232655313264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/96/42/78964222-0b58-9827-ba97-d66e350fa132/8721416456701.png/600x600bb.jpg
+- titulo: Depois do Baile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/c2/07/a5c2076d-389e-8bac-23fd-21599b5144cd/mzaf_8356316561917258918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/0c/65/ec0c65f5-5c45-748f-ffd0-7bb9c9f829e3/196872289510.jpg/600x600bb.jpg
+- titulo: Desacato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/07/92/db/0792db78-78e0-5bbc-472d-1a67da10a2fd/mzaf_4589019435821733736.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/a7/73/b8a77377-0b26-4811-ee2f-e863e2a252ab/cover.jpg/600x600bb.jpg
+- titulo: NUNCA ESQUECIDO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/c7/57/79c7578b-2473-cc92-8e26-cd07701101f6/mzaf_11318029342444442901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/90/4e/81904e81-2966-b819-ce2b-bf1c0b46f703/196874012581.jpg/600x600bb.jpg
+- titulo: Áudio Que Te Entrega
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d6/3b/9a/d63b9adc-0773-a51f-2e21-7b7eaf797fac/mzaf_11712653502765567565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/51/b2/e051b2be-3566-a035-3891-ae6f5c954ae1/22UMGIM21506.rgb.jpg/600x600bb.jpg
+- titulo: Liberdade (Quando o Grave Bate Forte)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/72/16/af7216a0-b534-8fe7-9082-0944a3b593f3/mzaf_9247623390666000709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/78/2a/42/782a4229-d32e-9103-6747-6848bc9fa033/192641619731_Cover.jpg/600x600bb.jpg

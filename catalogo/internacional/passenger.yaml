@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Passenger
+revisado: true
+revisar: []
+estreia: 2007
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#ed8573'
+parecidos:
+- george-ezra
+- tom-odell
+- james-blunt
+- james-bay
+fontes:
+  musicbrainz: 186e216a-2f8a-41a1-935f-8e30c018a8fe
+  deezer: 16398
+faixas:
+- titulo: Let Her Go (Anniversary Edition)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/26/89/2a2689e8-6982-190a-71bd-c76fc0c61c83/mzaf_17804787644508685685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/82/52/1f8252d9-d3f1-3deb-2989-58155494ede4/067003148856.png/600x600bb.jpg
+- titulo: Anywhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/70/00/8770007f-f086-43aa-36bb-7df37ab87a2b/mzaf_17853211622666108503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/0a/e6/bb0ae69f-71b2-22e1-84cd-88c8608a3f3d/859717569955_cover.jpg/600x600bb.jpg
+- titulo: Circles (Anniversary Edition)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/5b/ab/eb5bab3f-3102-c11f-0c97-f550cd68f97e/mzaf_16610700059834854836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/82/52/1f8252d9-d3f1-3deb-2989-58155494ede4/067003148856.png/600x600bb.jpg
+- titulo: All the Little Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/d2/bc/ffd2bc38-6c84-d17c-d680-4ddf0fd00413/mzaf_17743439272194019517.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/6d/17/366d176b-a2a3-756c-6aaf-598e121cd19c/859729877154_cover.jpg/600x600bb.jpg
+- titulo: Survivors
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/62/ed/5962edf7-e2c1-d0e6-8a5e-82f01a587e2f/mzaf_10030297320231933363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/dd/8e/01dd8eec-20eb-0548-8b77-71ee13674ac4/8718857054351.png/600x600bb.jpg
+- titulo: Simple Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ac/e6/90/ace690c4-c182-94e8-18b6-390128dac5e3/mzaf_9566318581543325398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/14/c3/9f/14c39f0d-2ed0-5a98-8e8b-68a2f6b3ff8b/859721683593_cover.jpg/600x600bb.jpg
+- titulo: Boomerang
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/fb/d7/7efbd74c-7144-e3ad-fd14-a92d42eb4245/mzaf_663821505837199931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/d0/04/1bd00499-92ae-244c-6e73-02d669db062e/067003029230.png/600x600bb.jpg
+- titulo: Wild Love (Extended)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/ba/6c/4cba6c64-bac3-a912-d22d-bdaea12db7f6/mzaf_2349447894489510799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/d0/04/1bd00499-92ae-244c-6e73-02d669db062e/067003029230.png/600x600bb.jpg
+- titulo: Hotel California (Cover)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/9b/de/6b9bde4f-c64f-9e32-2443-708b4de6cb23/mzaf_8067420295964859631.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/95/ef/c8/95efc809-25d2-d909-022f-fc7b86568f35/859721589840_cover.jpg/600x600bb.jpg
+- titulo: Fast Car (Cover)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ad/37/dfad3787-25e8-abf8-cdc0-ee1b379ae3ba/mzaf_198860237418514900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/95/ef/c8/95efc809-25d2-d909-022f-fc7b86568f35/859721589840_cover.jpg/600x600bb.jpg
+- titulo: When We Were Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/68/41/8b6841e8-9cbb-9bab-5927-396046e7a56d/mzaf_6327320922489194327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/0a/e6/bb0ae69f-71b2-22e1-84cd-88c8608a3f3d/859717569955_cover.jpg/600x600bb.jpg
+- titulo: Bird in Flight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/b9/90/8bb9902c-560b-2e2e-7725-c52f1bb9681f/mzaf_147528711388888855.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/4b/42/724b42de-72b0-492e-f8d1-a4c93b1e67a6/5065002092144_cover.jpg/600x600bb.jpg
+- titulo: Hell Or High Water
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/13/91/1e/13911e63-1088-2277-1aa7-15b052a7f9c7/mzaf_13534981293415710074.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b8/9c/73/b89c7336-da1b-3eaf-309a-f67b2e02c7a2/8718857054320.png/600x600bb.jpg
+- titulo: Losing My Religion (Cover)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/89/ad/dc89ad6c-aaff-1fee-4ebe-90867b0792fd/mzaf_4706047447468378735.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/95/ef/c8/95efc809-25d2-d909-022f-fc7b86568f35/859721589840_cover.jpg/600x600bb.jpg
+- titulo: Rolling Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/74/80/c17480bb-9ff8-77a6-aece-b17dfe1136e1/mzaf_67945801766510065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/67/06/406706f9-aec0-f074-3c0e-5ee688b9f6fd/9332727029523_cover.jpg/600x600bb.jpg
+- titulo: It Was Gonna Be You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/00/6f/2a006ff9-107e-2f65-4987-10ee8703dce4/mzaf_758431028441323087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/32/df/b732df85-3f2e-1483-279c-cabb519daf1b/067003029278.png/600x600bb.jpg
+- titulo: Why Can't I Change
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/1b/6c/a91b6ce3-35e2-27ba-df9d-c97198d1b68b/mzaf_18098519290520763399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/01/dd/8e/01dd8eec-20eb-0548-8b77-71ee13674ac4/8718857054351.png/600x600bb.jpg

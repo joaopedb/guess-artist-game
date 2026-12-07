@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bruce Springsteen
+revisado: true
+revisar: []
+estreia: 1973
+origem: US
+formacao: solo
+genero: Rock
+cor: '#a2655e'
+parecidos:
+- dire-straits
+- bob-dylan
+- the-rolling-stones
+- rod-stewart
+- fleetwood-mac
+- neil-young
+- elton-john
+- eric-clapton
+- david-bowie
+- queen
+- joe-cocker
+- billy-joel
+fontes:
+  musicbrainz: 70248960-cb53-4ea4-943a-edb18f7d336f
+  deezer: 4762
+faixas:
+- titulo: Streets of Philadelphia (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/db/08/3fdb0881-dabd-eaf8-bcd8-95fbaa895dcb/mzaf_14944344357430117700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/fd/8e/b2fd8ec2-3494-fd9a-b7ad-aacaacea8cde/886447315088.jpg/600x600bb.jpg
+- titulo: Dancing In the Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/c9/91/ecc99192-1c69-6aa0-5b80-35e5545528cb/mzaf_18148738310915598129.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/fd/8e/b2fd8ec2-3494-fd9a-b7ad-aacaacea8cde/886447315088.jpg/600x600bb.jpg
+- titulo: Born in the U.S.A.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/68/bf/0568bf82-02e9-dd99-b3a7-0b4b7a2c2fc9/mzaf_975570673053529263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg
+- titulo: Secret Garden
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/b6/f0/c3b6f050-028a-cd61-02b2-3686b1f9f162/mzaf_16980129460546250628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/fd/8e/b2fd8ec2-3494-fd9a-b7ad-aacaacea8cde/886447315088.jpg/600x600bb.jpg
+- titulo: I'm On Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/fd/13/c0fd13c2-b5de-7641-8876-83e32e562916/mzaf_4663906010691812455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg
+- titulo: Hungry Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/1e/8f/dc1e8fdf-e93f-e5d6-4891-20ed558a0bbd/mzaf_11619378479675004106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/29/8f/ac298fbd-fa23-e8de-09d7-dec9c977f912/074643685429.jpg/600x600bb.jpg
+- titulo: Glory Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/31/da/fc31da0c-5c79-0e5e-fc63-844ee835abc7/mzaf_7277169366754162432.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg
+- titulo: The River
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/ee/cb/9deecb9b-d91f-261e-c501-4fcd4dc3f5e8/mzaf_554852066536103854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/29/8f/ac298fbd-fa23-e8de-09d7-dec9c977f912/074643685429.jpg/600x600bb.jpg
+- titulo: Atlantic City
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/54/12/46541235-dc5b-7ea6-b110-44a260f8e7fe/mzaf_7301093049886859988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/a6/a6/53/a6a65331-d20b-53b5-766a-0c79c78f1e73/886445412307.jpg/600x600bb.jpg
+- titulo: Born to Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/64/14/0e641426-f2ba-95fd-c61d-bc03168a5a1c/mzaf_15664454903423188652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/02/f7/0a02f7a1-ca2a-c0d7-7192-50314971721f/884977157031.jpg/600x600bb.jpg
+- titulo: Tougher Than the Rest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/c3/a2/48c3a22e-3098-e4da-6db6-47e5cd22873c/mzaf_8582777202891085299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/8c/82/e88c82d7-8b6b-8b3d-37c5-bacea31d4dba/074646382226.jpg/600x600bb.jpg
+- titulo: My Hometown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/ee/3c/84ee3c70-6309-ac11-50bf-db25da6513bb/mzaf_8242249742176980529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg
+- titulo: Nightshift
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/ea/7d/20ea7de5-b896-973f-3596-f323e949d8bb/mzaf_12677853543695190273.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ea/bb/1b/eabb1b66-4007-6270-82fb-da7a94a30a15/196589231055.jpg/600x600bb.jpg
+- titulo: A Rainy Night in Soho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/0c/c0/0c0cc0e1-22ea-9aa5-5edb-54ebab74de69/mzaf_5067932303904030538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/8f/3b/288f3b79-2161-9023-213a-812619f474fb/8721416643422.png/600x600bb.jpg
+- titulo: Thunder Road
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/18/b5/3918b543-6684-d355-3bba-20d53961d33c/mzaf_16542914008395016473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/02/f7/0a02f7a1-ca2a-c0d7-7192-50314971721f/884977157031.jpg/600x600bb.jpg
+- titulo: Human Touch
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/4d/65/0f4d65ee-0d30-f86b-541b-af8b1502491c/mzaf_8344143903128716665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/6c/26/596c2606-e279-5349-ac55-9215ebe08b74/074645300023.jpg/600x600bb.jpg
+- titulo: Sad Eyes (Studio Outtake - 1990)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/1a/ee/a01aee66-4639-fe74-d8b6-0b214e771c15/mzaf_3879717797241991177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/54/a8/39/54a83963-2377-feb3-081c-cbc38474b665/886447308295.jpg/600x600bb.jpg
+- titulo: Badlands
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/7c/5c/417c5cce-ba03-600b-a0bd-a8c62c2d8bf3/mzaf_9216074607155963146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/13/4e/b3134ed3-a05d-d3b2-8f96-8cddd067aa32/884977798753.jpg/600x600bb.jpg
+- titulo: I'm Goin' Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/6c/7a/556c7a25-a6d7-38e5-613c-48328f1d89e2/mzaf_9819818827634044750.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/72/68/327268ba-b9dd-b322-2a16-bdd0212df48c/074643865326.jpg/600x600bb.jpg
+- titulo: Brilliant Disguise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/49/ac/0749ac66-6e8c-5c68-918c-902262c1ac6d/mzaf_11604671031260318971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bf/42/60/bf42601d-baf5-8e50-0784-28bc65aa9b80/074644099928.jpg/600x600bb.jpg

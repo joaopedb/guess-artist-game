@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Billy Joel
+revisado: true
+revisar: []
+estreia: 1971
+origem: US
+formacao: solo
+genero: Rock
+cor: '#3e3c3c'
+parecidos:
+- rod-stewart
+- elton-john
+- fleetwood-mac
+- paul-mccartney
+- bruce-springsteen
+- tina-turner
+- joe-cocker
+- the-beach-boys
+fontes:
+  musicbrainz: 64b94289-9474-4d43-8c93-918ccc1920d1
+  deezer: 423
+faixas:
+- titulo: Vienna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/03/e8d203cc-ce97-278b-5abb-c6de33d36d37/mzaf_5153648922176185845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/600x600bb.jpg
+- titulo: Uptown Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/ed/6a/47ed6a89-63aa-12c0-7b13-8c2c086f3f47/mzaf_13314293207054965636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b3/ed/8e/b3ed8eb8-e276-ee92-bf69-fba2865516b6/dj.yjsnvawq.jpg/600x600bb.jpg
+- titulo: Just the Way You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/a8/77/daa877a9-ea6a-5026-1462-708b22ad1419/mzaf_9295306610003421988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/600x600bb.jpg
+- titulo: Piano Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/28/ab/4c28aba2-a801-c7aa-cee8-7db7db820047/mzaf_14489127719744221868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/a8/d9/d6a8d960-404a-0814-6667-29576712d7e6/196589062628.jpg/600x600bb.jpg
+- titulo: My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/76/b2/2976b22c-50c2-5acf-c1b5-eb3903096ffd/mzaf_54673202754025077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/02/07/d60207ae-a49f-8f20-c8e6-d58e794b9ae5/dj.lzzblgca.jpg/600x600bb.jpg
+- titulo: Honesty
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/9e/4f/919e4fcf-741a-75d2-a7ba-8a3354be2ceb/mzaf_14756820871873973153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/02/07/d60207ae-a49f-8f20-c8e6-d58e794b9ae5/dj.lzzblgca.jpg/600x600bb.jpg
+- titulo: We Didn't Start the Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/64/e5/4d64e531-306a-fb74-46d8-fd13698b8737/mzaf_5904011457459969394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/ae/20/eaae20fd-8590-a964-6caf-aedd6a8b2409/dj.xpnohagl.jpg/600x600bb.jpg
+- titulo: The River of Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/4a/93/d24a93f0-9fc0-bb61-5e08-8dc0ae775388/mzaf_16553191718978486193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/53/27/175327c0-3cdc-74b9-7862-22d34b7f20dc/dj.ibpwurgt.jpg/600x600bb.jpg
+- titulo: She's Always a Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/0b/cc/4c0bccdb-4238-60d6-f957-a29183c4ca54/mzaf_13133189800023244548.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/de/8e/83de8ea5-1022-38cc-2f0f-6c5ec45c08bd/886444123815.jpg/600x600bb.jpg
+- titulo: The Longest Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/b5/69/e5b5691f-573f-ba2c-863c-7b760989e623/mzaf_16113540391609872852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/7a/54/f07a54ab-3ebc-6813-e515-86200b8138fc/dj.uthntyfe.jpg/600x600bb.jpg
+- titulo: It's Still Rock and Roll to Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/2a/8c/9c2a8cf6-9ceb-ff3a-6d2c-135b9093f5f1/mzaf_8108876205741432832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/ff/81/4aff8108-ffe2-e9f4-0259-c02264582603/dj.dhbjhnzy.jpg/600x600bb.jpg
+- titulo: Movin' Out (Anthony's Song)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/d5/66/cdd5667a-2cee-c7da-d551-65211d558757/mzaf_15627505723870129713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/600x600bb.jpg
+- titulo: Turn the Lights Back On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/18/12/84181288-e6ed-3327-6b2d-160d8fdc0be9/mzaf_7162496542857009071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/d8/94/20d894d6-cb63-ef35-58a6-5fb708476b87/196871685719.jpg/600x600bb.jpg
+- titulo: This Is the Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/77/ca/2e77caed-c437-55b4-9042-31b4f74b2a4d/mzaf_3645038583036846210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/eb/8d/1deb8d11-8240-09da-5412-a47e4311ba4f/dj.qsmuygjj.jpg/600x600bb.jpg
+- titulo: The Downeaster 'Alexa'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/31/73/b831731a-b98e-5131-d42d-6661f90cc532/mzaf_4643690616748572823.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/7a/54/f07a54ab-3ebc-6813-e515-86200b8138fc/dj.uthntyfe.jpg/600x600bb.jpg
+- titulo: The Stranger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/32/04/c632041e-30b8-acce-82cf-4b1fd49f29fc/mzaf_18109567300140346814.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/83/de/8e/83de8ea5-1022-38cc-2f0f-6c5ec45c08bd/886444123815.jpg/600x600bb.jpg
+- titulo: New York State of Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/77/22/2677221c-2be4-2d89-c7ef-41478a122233/mzaf_5211588923829341321.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/20/9c/8f/209c8fd8-6cdd-6567-74e2-3e62b2803713/888880156822.jpg/600x600bb.jpg
+- titulo: Pressure
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/44/ec/a144eca6-1041-ca5c-7171-a466df6584d4/mzaf_16976856804889018081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/15/b4/7615b45f-428c-e269-a2b5-c02949924a66/886447594681.jpg/600x600bb.jpg
+- titulo: And So It Goes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/c8/0e/7bc80ee9-24fc-bfba-76a2-1fd587ad6df2/mzaf_5041714936321739197.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/7a/54/f07a54ab-3ebc-6813-e515-86200b8138fc/dj.uthntyfe.jpg/600x600bb.jpg
+- titulo: Don't Ask Me Why
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/c9/4d/20c94def-044b-5ffa-a42b-40957981fec0/mzaf_16474252883610101141.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/ff/81/4aff8108-ffe2-e9f4-0259-c02264582603/dj.dhbjhnzy.jpg/600x600bb.jpg

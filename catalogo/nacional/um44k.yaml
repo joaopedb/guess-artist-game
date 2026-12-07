@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: UM44K
+revisado: true
+revisar: []
+estreia: 2019
+origem: RJ
+formacao: banda
+genero: Pop
+cor: '#a9204d'
+parecidos:
+- vitao
+- gaab
+fontes:
+  musicbrainz: d6eb6f88-1963-4517-a4e3-e083b077dc82
+  deezer: 11922823
+faixas:
+- titulo: 4 da manhã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/80/0c/bf800cca-d8db-92de-53b0-68292a9b0ffb/mzaf_12268960257169901282.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/eb/a1/71/eba1715b-d772-047f-34a1-ddf42df47a68/190296967009.jpg/600x600bb.jpg
+- titulo: Grupo bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/1f/38/da1f3806-8259-eb40-eafd-376134a0b50c/mzaf_2101026489988340308.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/38/97/2d/38972d05-36ac-f3b1-7889-c6595e91c4cf/190296884238.jpg/600x600bb.jpg
+- titulo: Solução
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/6b/2b/fe6b2b21-7520-9c0b-e700-ae12198b340f/mzaf_11355716489368216654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e5/73/d2/e573d272-55d3-8abf-ad2a-a052d1b3af03/190296945014.jpg/600x600bb.jpg
+- titulo: Tudo que sonhamos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/4c/ea/7f4cead3-6c05-f670-f991-5f4f2aa98b02/mzaf_14168065051270195968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/38/97/2d/38972d05-36ac-f3b1-7889-c6595e91c4cf/190296884238.jpg/600x600bb.jpg
+- titulo: É só você voltar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/18/d0/5318d02b-5185-11ea-59d4-04be33ec7987/mzaf_4264459469630058195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/98/fb/9e/98fb9e93-9105-f93d-67ad-872e74c6c34f/190296865596.jpg/600x600bb.jpg
+- titulo: Falso amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5c/d6/43/5cd643b4-20a1-178e-a76e-f87ef225d8a2/mzaf_1076261823564938399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0c/f8/1c0cf831-a486-967d-e7fe-aa19d304fa34/190296851186.jpg/600x600bb.jpg
+- titulo: Melhor pensar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/fe/49/04fe49c3-1016-4b4b-812d-d7fe943c3bd4/mzaf_13755045520008578455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/6f/b2/ac6fb2cd-6eec-37dd-5798-51a9523b0d75/190296836411.jpg/600x600bb.jpg
+- titulo: Combate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/3c/fa/9c3cfa93-260d-5b2d-b368-667c7371c101/mzaf_353797390512640366.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/38/97/2d/38972d05-36ac-f3b1-7889-c6595e91c4cf/190296884238.jpg/600x600bb.jpg
+- titulo: Vira a Página
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/26/2d/27262d47-5805-071a-7c74-81112d3bee4e/mzaf_7991594145650556189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/2a/09/eb2a0911-df9d-b7c0-8271-95e40b15a04b/1200220226160.jpg/600x600bb.jpg
+- titulo: Casa Vazia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e5/bb/5e/e5bb5ec0-47c5-b39e-7e92-0c8b200e0d41/mzaf_12238259467517861479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/df/42/4ddf4268-610b-8cee-f4fb-d650ef8adfc3/5054197939808.jpg/600x600bb.jpg
+- titulo: Tardezinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/07/ea/9207ea38-e81a-f35d-75d2-eee02cb34632/mzaf_10854733094187504777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/38/97/2d/38972d05-36ac-f3b1-7889-c6595e91c4cf/190296884238.jpg/600x600bb.jpg
+- titulo: Essa Sofrência
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/1f/bc/e71fbc0f-5a3f-a433-d4be-e9d96136e3f3/mzaf_728551704229519605.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/2a/09/eb2a0911-df9d-b7c0-8271-95e40b15a04b/1200220226160.jpg/600x600bb.jpg
+- titulo: Ludmilla
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/33/3c/06333c3f-7d97-39cb-45ff-2485ded92973/mzaf_15528865141511962101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/2a/09/eb2a0911-df9d-b7c0-8271-95e40b15a04b/1200220226160.jpg/600x600bb.jpg
+- titulo: MTG 4 da Manhã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/5c/75/7a5c7568-4530-6b84-c9ba-e332715a4b5c/mzaf_11690661239702012485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/9f/1f/b69f1fb1-1c80-f1e2-dc4a-2044bfcf859a/5021732460998.jpg/600x600bb.jpg
+- titulo: Que Saudade da Gente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/b3/91/f4b3915d-b68b-5927-5391-40a3a8420db8/mzaf_17926326287585224895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/6c/00/3b6c00cf-a14d-ed26-ba7e-a47c29f735f2/1200220188734.jpg/600x600bb.jpg
+- titulo: Nosso Final
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/c7/67/0cc76765-bc16-f972-ba32-72b5b2506868/mzaf_8315942480798488849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/84/65/2c8465b1-f917-47a1-47c4-e82caa38ed7d/5021732534675.jpg/600x600bb.jpg
+- titulo: AIRBNB
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/81/dd/1481dd6a-15d5-f52a-200f-be7c51c5f3d0/mzaf_107922891124253309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/7c/2f/cc7c2f25-a261-cc88-0c65-89863f97a24e/5021732772237.jpg/600x600bb.jpg
+- titulo: Portões
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/cc/4a/5ecc4a17-69b4-ffdb-d00e-1084653c44bc/mzaf_4125752032753541559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/98/fb/9e/98fb9e93-9105-f93d-67ad-872e74c6c34f/190296865596.jpg/600x600bb.jpg
+- titulo: Carta para Gabi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/fb/28/ecfb2872-9534-0939-a11b-7e7ebbbaf70c/mzaf_17628035591750283944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/84/65/2c8465b1-f917-47a1-47c4-e82caa38ed7d/5021732534675.jpg/600x600bb.jpg

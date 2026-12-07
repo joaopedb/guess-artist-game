@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marcelo Falcao
+revisado: true
+revisar: []
+estreia: 2012
+origem: RJ
+formacao: solo
+genero: Rock
+cor: '#533be4'
+parecidos:
+- o-rappa
+- gabriel-o-pensador
+- natiruts
+- charlie-brown-jr
+- armandinho
+- marcelo-d2
+- planta-e-raiz
+- cidade-negra
+- maskavo
+- emicida
+fontes:
+  musicbrainz: 79c408c0-cd81-44d6-9bc1-2e96222933ec
+  deezer: 4456031
+faixas:
+- titulo: Não Desista Agora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/fd/21/adfd21cc-df4e-76f6-f533-d3cdf8be17a6/mzaf_1470456809413603043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/64/e4/f3/64e4f362-875a-f056-092e-8c0be8558ce5/7891430562670.jpg/600x600bb.jpg
+- titulo: Pesadão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7d/51/c6/7d51c680-fc35-cc0a-9de9-11b6f0bc2a46/mzaf_4274739445151171528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/10/db/6d/10db6da8-dd0e-048f-e102-b62ae86045d1/190296865039.jpg/600x600bb.jpg
+- titulo: Legado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/d7/1b/cbd71b06-5f8b-6704-9795-f164cac9f3ac/mzaf_13586831767726278566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Céu Aberto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/a4/38/bf/a438bf7c-2763-2436-0135-568d810f221c/mzaf_10008430797307105934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/3d/1d/073d1d37-b085-b209-be63-79f59100b132/190296797828.jpg/600x600bb.jpg
+- titulo: Hoje eu decidi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/61/23/7761233c-e1b6-0b01-5974-06456b460e3f/mzaf_11635631693570541090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/bb/4a/51bb4a9f-0969-bbe6-35bf-59a443806f36/190296885143.jpg/600x600bb.jpg
+- titulo: Sexta-Feira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dc/4d/ba/dc4dba15-4466-7b27-f49c-aeb941ea4778/mzaf_6634333879856772893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/1a/1c/561a1c8a-ed0d-8e49-735a-df738a4931d9/190296805653.jpg/600x600bb.jpg
+- titulo: Refletir (Resista)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/bf/2e/7fbf2e75-cddc-01ea-a72d-205dcf43caf7/mzaf_790114160917871925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/14/a6/ef14a6cb-145d-8057-dc65-48e61ea0a34b/23UMGIM73131.rgb.jpg/600x600bb.jpg
+- titulo: Voar, flutuar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/b8/b2/89b8b24e-a61c-1668-480f-1d72b667d6d6/mzaf_14658987124436423849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/bb/4a/51bb4a9f-0969-bbe6-35bf-59a443806f36/190296885143.jpg/600x600bb.jpg
+- titulo: Quando você olhar pra mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/02/f9/a902f9de-564b-a8b7-7bfa-c6c94494997b/mzaf_14686002570957218265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/bb/4a/51bb4a9f-0969-bbe6-35bf-59a443806f36/190296885143.jpg/600x600bb.jpg
+- titulo: Mais leve que o ar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/06/32/4f063204-df96-10d5-89ea-a82bf60f3589/mzaf_8875435974628207256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/bb/4a/51bb4a9f-0969-bbe6-35bf-59a443806f36/190296885143.jpg/600x600bb.jpg
+- titulo: A Neblina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/93/97/b193970f-8b00-3cd1-a5f5-01cde5ddf0fc/mzaf_13296963503905600510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Saudade Corrói
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/4d/0d/834d0d37-cdc3-fdb4-dba9-dc5b0cfef79c/mzaf_12876562549580138333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Vitória
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b1/bd/85/b1bd857a-6771-70a1-7bde-acd5b7d90ed4/mzaf_1092434253966432406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/eb/f3/47/ebf34762-0ba8-2fb1-2eaa-076a23911b84/23UM1IM13186.rgb.jpg/600x600bb.jpg
+- titulo: Crença & Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/58/0c/58580c2d-b4ed-7124-4292-e56dd50245c4/mzaf_16407343498632818709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Senhor fazei de mim (Um instrumento de tua paz)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/a8/3d/30a83d36-bfa1-ecaa-ce3f-93d41e161884/mzaf_16083115616521486720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/51/bb/4a/51bb4a9f-0969-bbe6-35bf-59a443806f36/190296885143.jpg/600x600bb.jpg
+- titulo: Fela Kuti
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/fd/6f/05fd6fdf-5387-db5b-3966-8adb2b0a0308/mzaf_106218960544528690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Falcão E Lobo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/9a/27/b39a2746-6026-f852-e884-58e3733d6721/mzaf_5671036275813573757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Nunca Esquecer Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/f8/00/7ff80052-ee52-6855-c82f-173db42a6a87/mzaf_17204285805124831135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Chora Não
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/80/d6/a180d6c2-ace2-ad09-2285-47dcb7c12018/mzaf_9790387274554356975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg
+- titulo: Visitantes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/9e/5d/7f9e5d3a-78a7-4cdb-5353-119086238356/mzaf_7246785721649455460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5a/81/a65a8193-8304-788b-9403-b4b5a655803e/25UM1IM74485.rgb.jpg/600x600bb.jpg

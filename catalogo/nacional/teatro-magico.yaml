@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Teatro Mágico
+revisado: true
+revisar: []
+estreia: 2003
+origem: SP
+formacao: banda
+genero: MPB
+cor: '#3f1914'
+parecidos:
+- nando-reis
+- tiago-iorc
+- ana-canas
+- silva
+fontes:
+  musicbrainz: 978531ce-8deb-4b27-9ada-991fa6f24065
+  deezer: 5638523
+faixas:
+- titulo: Você Me Bagunça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/fc/78/70fc78f7-fffe-f7dc-4c12-4a7918b533b3/mzaf_11367763955961789997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/e0/65/63e06561-cc98-d113-52fd-bb29a6586a11/194171963186.jpg/600x600bb.jpg
+- titulo: É ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/c5/a3/9dc5a34e-35ae-5d9b-acd7-464a48f82ba1/mzaf_7221419435670849431.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/c8/31/f5/c831f561-595f-6070-434e-bd155a7b9bba/7898934833558.jpg/600x600bb.jpg
+- titulo: Pra Ser Nós Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/02/2c/bb/022cbbee-207c-ee81-dd90-0dc016bef211/mzaf_9222237270720546580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/b5/46/0ab54622-0845-9281-659a-aad448218160/1963621488475_cover.jpg/600x600bb.jpg
+- titulo: Ana e o Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/66/36/3a663634-2d8c-5579-76aa-c9e70863d0dd/mzaf_12791443329415117204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e7/51/b1/e751b12d-9207-9a9c-7633-ac120cdf5d0d/190394736026.jpg/600x600bb.jpg
+- titulo: O Anjo Mais Velho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/af/a3/35afa373-38fd-5a9d-741b-66e34ebce2bf/mzaf_3957706023493104041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e7/51/b1/e751b12d-9207-9a9c-7633-ac120cdf5d0d/190394736026.jpg/600x600bb.jpg
+- titulo: Camalear
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/0f/42/b10f42d1-53ca-00b6-8440-0811b02aa5e0/mzaf_14594194857576750846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/83/b8/5c83b83d-c1b5-6b73-bfac-e3a7d55f7cd1/1963622052545_cover.jpg/600x600bb.jpg
+- titulo: Laço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a0/9b/f0/a09bf0ea-db46-e07f-c1f5-591de2825588/mzaf_12264379344429406007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/8a/6d/3b8a6deb-ed0e-bc1d-e5e3-34b637d4b178/198000980627.jpg/600x600bb.jpg
+- titulo: Quando a Fé Ruge
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ca/ba/6c/caba6cc6-033f-9c62-c4ed-abe8ba086b20/mzaf_1271637122413861612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d3/c5/f3/d3c5f349-f930-fe83-1c8e-b6efa30a1eb1/194171962455.jpg/600x600bb.jpg
+- titulo: Realejo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/0b/23/ec0b2329-20bf-c8d8-dbc3-0cd946013547/mzaf_8408655612903762430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e7/51/b1/e751b12d-9207-9a9c-7633-ac120cdf5d0d/190394736026.jpg/600x600bb.jpg
+- titulo: Feito rio (fora do leito)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/5e/fd/335efdab-6bcf-b030-c11e-4ab5d49d0fe8/mzaf_8552733384127534225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/1d/2b/a51d2b6a-6565-bdb1-4c30-6bc9add4165e/1963624484283_cover.png/600x600bb.jpg
+- titulo: A Pedra Mais Alta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/ba/f0/9bbaf017-947f-91cd-535d-c160c3db6902/mzaf_9341360681852765292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e7/51/b1/e751b12d-9207-9a9c-7633-ac120cdf5d0d/190394736026.jpg/600x600bb.jpg
+- titulo: Eu Não Sei Na Verdade Quem Eu Sou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/2f/6b/832f6b0b-8099-c7fd-3447-6bde0be3977e/mzaf_6342444357477920814.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/e8/f9/32e8f9fe-0f13-147d-8cda-f6b915d3411b/194171962448.jpg/600x600bb.jpg
+- titulo: Camarada D'água
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/82/91/c68291fe-4ba8-7a51-0d44-ea4f5907ad27/mzaf_13782131744286527081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/e7/51/b1/e751b12d-9207-9a9c-7633-ac120cdf5d0d/190394736026.jpg/600x600bb.jpg
+- titulo: A vida se revela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/ea/10/12ea10fc-d595-13e4-baca-490de9a9cf28/mzaf_14490085012017837840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/98/1c/e4981ce1-ed66-412c-761f-3db91921563e/1963624554054_cover.png/600x600bb.jpg
+- titulo: Almaflor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/61/ee/13/61ee1362-0781-5e65-3159-3ac01c9ae032/mzaf_11357018754482766076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/d3/2e/afd32e70-124c-e59b-e047-090c2812ec3c/198000961459.jpg/600x600bb.jpg
+- titulo: Luzente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/3c/d0/c83cd03b-1311-414c-a48c-5f1385ec672e/mzaf_1409084516866574261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/83/b8/5c83b83d-c1b5-6b73-bfac-e3a7d55f7cd1/1963622052545_cover.jpg/600x600bb.jpg
+- titulo: Partilha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/3e/34/1b3e3432-2f1f-896c-67e9-49eab0783734/mzaf_16317366669035525821.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/45/da/1e/45da1ebb-b90e-9b8d-c7ea-d6e25b0b87df/7898582351701.jpg/600x600bb.jpg
+- titulo: Refúgio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/df/2a/29/df2a297e-aa50-c714-4121-214520b80a65/mzaf_18037882204214400564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/10/12/b5/1012b57f-4400-a22e-8a57-4c60f38cd4a1/0.jpg/600x600bb.jpg
+- titulo: Cinza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/96/53/d6965324-5752-d8ed-c52c-841864db5492/mzaf_4068696194495933291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d7/2f/b9/d72fb93f-b79d-45e7-7edf-c1383ee7a236/198002941459.jpg/600x600bb.jpg

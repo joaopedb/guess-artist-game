@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Psirico
+revisado: true
+revisar: []
+estreia: 2006
+origem: BA
+formacao: banda
+genero: Pagode/Samba
+cor: '#354c8a'
+parecidos:
+- leo-santana
+- harmonia-do-samba
+- e-o-tchan
+fontes:
+  musicbrainz: e2fe8dd2-c3f4-4ffe-973c-a3ac3a33aaa7
+  deezer: 1116539
+faixas:
+- titulo: Parabéns
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/12/df/e012dffa-bc69-d076-0347-7709854dcc8e/mzaf_2403624646150450451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ea/24/db/ea24db22-ed8d-b22d-6250-db939bddf04f/886448052005.jpg/600x600bb.jpg
+- titulo: Elas Gostam (Popa da Bunda)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/ce/c7/d0cec7bc-dbd0-d6a3-e988-c4d64ff41b0a/mzaf_7599466395876160936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/f4/db/f9f4dba8-5f7e-5a68-d47b-eadce1bcb057/0.jpg/600x600bb.jpg
+- titulo: Baby Volta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/e0/c8/a9e0c8e2-13e2-c05a-3324-bdee7073d852/mzaf_5918399858084613036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/53/65/70536591-bdc4-a6c0-085d-3be9fc7a73c9/0.jpg/600x600bb.jpg
+- titulo: Lepo Lepo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/24/59/94245911-235a-9c7b-4f80-3d784d152332/mzaf_14753632485404139203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/74/29/d1/7429d1a2-9b3d-72ce-4a03-77900a5e09f8/7891430011475.jpg/600x600bb.jpg
+- titulo: Príncipe Malvado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/81/73/638173c6-22e1-2be4-79ca-3bc1e2f8600c/mzaf_3808536213759647617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/41/93/6741932d-4ba9-c314-843c-969296056595/0.jpg/600x600bb.jpg
+- titulo: SOLINHO QUE VICIA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/41/1e/25411e41-1345-5d81-e15b-903928d636b3/mzaf_6649761514272665334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/8b/35/788b352f-4773-14f7-5a31-3eae2927086b/cover.jpg/600x600bb.jpg
+- titulo: Cavaquinho Descaradinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/23/9d/79239d20-eb3c-3e82-d11f-98546dff8834/mzaf_8654753887167117373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/5e/12/cc5e12ad-e6f5-6901-b07c-ada4ff1c1877/0.jpg/600x600bb.jpg
+- titulo: Quando Toca o Pagode
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/18/26/56182656-dd7f-602b-6027-00b598ad0b00/mzaf_15973332923498192259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/2d/61/a72d61de-22a7-a649-12aa-d1e354327c32/0.jpg/600x600bb.jpg
+- titulo: Uisminofay, Não Fui de Ninguém, Sacode
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/9b/7b/179b7bf1-b9ad-2021-5d61-9b424baac610/mzaf_11404717455630867936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/33/67/5d336717-d4e2-236c-48ae-2e78bbb5e93b/0.jpg/600x600bb.jpg
+- titulo: Quebra Requebra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/40/39/fd4039de-1679-0052-e691-95e142485bd7/mzaf_4915531920218195935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/b6/1d/59b61d61-a506-8676-51e0-7c8985d61013/0.jpg/600x600bb.jpg
+- titulo: Inclinadinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/9b/87/599b872c-d6df-b498-fa52-14ac6c091477/mzaf_15057994362730317201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/45/66/9a4566dd-0116-072b-47e2-0f9479837335/0.jpg/600x600bb.jpg
+- titulo: Jogação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/d8/0e/6cd80e8e-ecf2-09fe-55b9-0cc8d4068c06/mzaf_3538798678592050901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1c/e2/78/1ce2787c-8716-afef-dd0b-bd040ce0e492/190296838774.jpg/600x600bb.jpg
+- titulo: Bate Gira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/75/e6/c975e645-71d5-180a-e5a8-c34e9638339d/mzaf_13266091799030076345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/5e/12/cc5e12ad-e6f5-6901-b07c-ada4ff1c1877/0.jpg/600x600bb.jpg
+- titulo: Toda Boa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/20/0c/f6200c7d-6453-4172-aa69-4f2d7d150ee4/mzaf_4975552515041301706.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/f2/f8/bcf2f87a-de4d-38dd-bf35-77d45e33d6af/0.jpg/600x600bb.jpg
+- titulo: Calma, Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/52/48/bc5248f6-ee11-bc80-2a45-a8bd8c5b497a/mzaf_11219599249358942251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/e1/f0/88e1f010-9481-92c2-1d58-a61e20ffca4b/0.jpg/600x600bb.jpg
+- titulo: Semáforo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/a4/ec/d3a4ec15-e059-74b0-1cc3-d6972b3ac481/mzaf_3109069205980763638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/d0/ad/99d0ad2b-0f32-37c7-373d-2ab664b19a35/0.jpg/600x600bb.jpg
+- titulo: Marinheiro Só / Nega do Balaio Grande / O Facão Bateu Embaixo / Se Essa Mulher Fosse Minha / Cada Macaco no Seu
+    Galho / Sereia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ec/de/e7ecdee5-f254-13cc-71b7-557f1b669dc0/mzaf_17498290092098318049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/46/2f/1d462fa6-2017-702a-d9f8-cb5877af2fc1/0.jpg/600x600bb.jpg

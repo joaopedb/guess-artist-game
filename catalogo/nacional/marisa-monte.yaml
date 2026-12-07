@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marisa Monte
+revisado: true
+revisar: []
+estreia: 1991
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#f4e32d'
+parecidos:
+- adriana-calcanhotto
+- caetano-veloso
+- gilberto-gil
+- djavan
+- gal-costa
+- vanessa-da-mata
+- ney-matogrosso
+- zeca-baleiro
+- zelia-duncan
+- maria-gadu
+- milton-nascimento
+- maria-bethania
+- tribalistas
+- ana-carolina
+- elis-regina
+fontes:
+  musicbrainz: f81f19b9-c76e-43ac-8656-bb56071785fb
+  deezer: 13523
+faixas:
+- titulo: Depois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/03/87/0f038706-2857-c185-f1c0-19d5d187b8a4/mzaf_8696258238394708298.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/40/35/fd40356c-1a79-14ac-a10d-879012623901/195081542355.jpg/600x600bb.jpg
+- titulo: Ainda Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/a8/55/8ba85546-3fba-987f-4964-895bb802ec6b/mzaf_4415067841006287882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/40/35/fd40356c-1a79-14ac-a10d-879012623901/195081542355.jpg/600x600bb.jpg
+- titulo: Vilarejo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/6e/07/c56e0773-959f-2a2a-adb1-981d090bdc27/mzaf_14966265010285412820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/66/58/46/665846f8-4262-6437-010c-0a6a510ff0f3/195081543482.jpg/600x600bb.jpg
+- titulo: Beija Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/41/6d/53416d23-1663-4b46-b1f9-948f43946e36/mzaf_16169507539802230081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/85/35/a0853513-70a2-d47a-72c2-61bac4a4992b/195081551227.jpg/600x600bb.jpg
+- titulo: Feliz, Alegre e Forte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/74/f9/9674f9e3-8f69-9f76-4829-03e0e2b42e28/mzaf_13681407507289277766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/22/60/c522600d-0478-eb04-f6c7-32e0c247d378/886449314768.jpg/600x600bb.jpg
+- titulo: Pra Você Guardei o Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/ba/8d/a7ba8dbc-c646-7719-1c38-33295982966c/mzaf_11158235070584085873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/d7/4f/28d74f12-40c0-2c48-c9d7-c27b6adfc730/0.jpg/600x600bb.jpg
+- titulo: Totalmente Seu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/91/95/f691957f-1f1e-4197-957d-48f0b5dbe103/mzaf_4071706377105049011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/22/60/c522600d-0478-eb04-f6c7-32e0c247d378/886449314768.jpg/600x600bb.jpg
+- titulo: Pra Melhorar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/11/fc/0f11fc3b-2e29-cac9-2976-d54e8dc5e7a2/mzaf_16918393919923426198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/22/60/c522600d-0478-eb04-f6c7-32e0c247d378/886449314768.jpg/600x600bb.jpg
+- titulo: Ainda Lembro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/fd/70/0efd7089-b26d-7831-d341-d82f9c2349b5/mzaf_664072527465894717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/85/35/a0853513-70a2-d47a-72c2-61bac4a4992b/195081551227.jpg/600x600bb.jpg
+- titulo: Era Óbvio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/81/b8/d881b82e-0e6d-dc41-1ae6-5c37af4a6939/mzaf_3101303719659539639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/40/35/fd40356c-1a79-14ac-a10d-879012623901/195081542355.jpg/600x600bb.jpg
+- titulo: Infinito Particular
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/c2/df/06c2df2e-230c-7e6a-e7e1-9c8d51e914a8/mzaf_15520148019824433878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/66/58/46/665846f8-4262-6437-010c-0a6a510ff0f3/195081543482.jpg/600x600bb.jpg
+- titulo: Pra Ser Sincero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/a9/d5/31a9d5fe-72d6-b4dd-6c23-4f43dea87516/mzaf_11610760589168633955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/66/58/46/665846f8-4262-6437-010c-0a6a510ff0f3/195081543482.jpg/600x600bb.jpg
+- titulo: Pelo Tempo Que Durar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/e3/b7/33e3b718-e6b0-ad76-7f70-0806688dbdbf/mzaf_2419315049247400261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/66/58/46/665846f8-4262-6437-010c-0a6a510ff0f3/195081543482.jpg/600x600bb.jpg
+- titulo: Não É Fácil (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/54/eb/6754ebb1-99c7-b514-dc30-3c2fec71f88b/mzaf_4156305082235811269.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/f2/f5/71f2f501-0941-b439-1e55-d956a7cc6e43/195081556666.jpg/600x600bb.jpg
+- titulo: Eu Sei (Na Mira)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/b6/da/8fb6daa3-f5ba-6ae8-d3f7-957faa88ab8e/mzaf_224247408533666652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a0/85/35/a0853513-70a2-d47a-72c2-61bac4a4992b/195081551227.jpg/600x600bb.jpg
+- titulo: Gentileza (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/36/19/d53619c4-5fa5-ca65-57da-e6cc0166af29/mzaf_8038505468300120225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/f2/f5/71f2f501-0941-b439-1e55-d956a7cc6e43/195081556666.jpg/600x600bb.jpg
+- titulo: O Que Me Importa (2004 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/81/24/49812448-f62f-eb32-8746-e56588263cf9/mzaf_18054707561708175222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/f2/f5/71f2f501-0941-b439-1e55-d956a7cc6e43/195081556666.jpg/600x600bb.jpg

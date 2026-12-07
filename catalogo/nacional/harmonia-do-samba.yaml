@@ -1,0 +1,56 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Harmonia do Samba
+revisado: true
+revisar: []
+estreia: 2000
+origem: BA
+formacao: banda
+genero: Axé
+cor: '#1a3675'
+parecidos:
+- psirico
+- e-o-tchan
+- leo-santana
+fontes:
+  musicbrainz: 8febb6a7-b10a-4923-82b0-a5a5b989c518
+  deezer: 211084
+faixas:
+- titulo: Tá Solteira, Mas Não Tá Sozinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/94/ab/b4/94abb4f6-fd35-f969-40bb-8942c40d329e/mzaf_4613418004544240882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/ba/ff/87baffa3-0731-4f08-e4ab-c95c1e5f210a/21UMGIM03550.rgb.jpg/600x600bb.jpg
+- titulo: Nossa Paradinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/35/d8/9435d8aa-1120-5f33-052b-3ce95d8f8e93/mzaf_7596617722694149983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ff/bc/14/mzi.zcvlpbqi.jpg/600x600bb.jpg
+- titulo: O Rodo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/23/05/4d2305e4-a0ce-1484-4567-565df19043ce/mzaf_2672717511498710006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ff/bc/14/mzi.zcvlpbqi.jpg/600x600bb.jpg
+- titulo: Daquele Jeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/6d/57/096d577d-693b-386b-ae27-32801beba72b/mzaf_10331615457579852434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/67/bd/60/67bd6052-9fc2-ee55-4500-006d629140e3/8023353023542.png/600x600bb.jpg
+- titulo: Meus Sentimentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/53/e5/66/53e566ce-8b5a-202f-9d85-41fabbe0e952/mzaf_8329325278732582981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/0c/f3/690cf31c-ce61-4708-fbd7-7d95db2b7ef3/mzi.nswlgjsi.jpg/600x600bb.jpg
+- titulo: Te Desejo (Minha Inha)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/6f/98/296f9849-e41b-870a-ac2e-f00232aecc49/mzaf_5444312340169884348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ff/bc/14/mzi.zcvlpbqi.jpg/600x600bb.jpg
+- titulo: Momentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c2/7f/aa/c27faa81-49bb-e67c-4222-d66d0d3b4bf4/mzaf_11553832203853432526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/67/e9/4a/67e94a3b-560b-5656-9229-c4f0fa049a4d/dj.cojlgocf.jpg/600x600bb.jpg
+- titulo: Zoeira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/37/e7/aa37e735-ff7a-29d7-f0b5-aeecb6b0cb7e/mzaf_12654583846899319903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ff/bc/14/mzi.zcvlpbqi.jpg/600x600bb.jpg
+- titulo: Swing Sangue Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/1a/b9/cb1ab921-bec0-e566-718e-ae9dfe5cb513/mzaf_6097575946078471989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/cd/3d/6a/cd3d6adf-b8b1-f367-d9a2-00d7432d1874/888831088615.jpg/600x600bb.jpg
+- titulo: Joga O Laço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/77/d9/e4/77d9e498-01c7-dc90-6b76-ee553229e4c7/mzaf_4724684674567073516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bc/9c/72/bc9c72d7-8ff2-caac-abc2-5d9beff95049/20UMGIM32698.rgb.jpg/600x600bb.jpg
+- titulo: Samba-Merengue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/cc/1d/71cc1d17-7fee-bd96-a6d6-10dc0f02d4ec/mzaf_7938589596793185679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/cd/3d/6a/cd3d6adf-b8b1-f367-d9a2-00d7432d1874/888831088615.jpg/600x600bb.jpg
+- titulo: Peneira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/b4/29/4ab429f9-f8f2-08e3-4af6-48d76f7768a8/mzaf_10860427887075179389.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/20/7d/0b/mzi.bdpwpwuw.jpg/600x600bb.jpg
+- titulo: Deslizando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/71/1c/5d/711c5d44-cdd1-b4b1-10e4-6c145853ea03/mzaf_14226890123684608912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a2/95/02/mzi.mbrtnmzh.jpg/600x600bb.jpg

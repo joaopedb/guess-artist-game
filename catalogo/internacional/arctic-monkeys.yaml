@@ -4,8 +4,19 @@ revisar: []
 estreia: 2004
 origem: GB
 formacao: banda
+genero: Indie/Alternativo
 cor: '#252c2d'
-parecidos: []
+parecidos:
+- the-strokes
+- franz-ferdinand
+- kasabian
+- the-black-keys
+- oasis
+- the-killers
+- radiohead
+- the-kooks
+- the-white-stripes
+- kings-of-leon
 fontes:
   musicbrainz: ada7a83c-e3e1-40f1-93f9-3e73dbc9298a
   deezer: 1182

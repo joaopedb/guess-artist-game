@@ -4,11 +4,20 @@ revisar: []
 estreia: 2016
 origem: US
 formacao: solo
+genero: Pop
 cor: '#bb9899'
 parecidos:
 - sabrina-carpenter
 - taylor-swift
+- conan-gray
+- madison-beer
+- tate-mcrae
+- harry-styles
+- girl-in-red
+- zara-larsson
+- louis-tomlinson
 - billie-eilish
+- dove-cameron
 fontes:
   musicbrainz: 6925db17-f35e-42f3-a4eb-84ee6bf5d4b0
   deezer: 11152580

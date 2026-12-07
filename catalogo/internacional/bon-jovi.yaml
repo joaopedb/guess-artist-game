@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bon Jovi
+revisado: true
+revisar: []
+estreia: 1984
+origem: US
+formacao: banda
+genero: Rock
+cor: '#ed1b3c'
+parecidos:
+- aerosmith
+- kiss
+- guns-n-roses
+- van-halen
+- scorpions
+- queen
+fontes:
+  musicbrainz: 5dcdb5eb-cb72-4e6e-9e63-b7bace604965
+  deezer: 637
+faixas:
+- titulo: Livin' On A Prayer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/21/dd/b921dd04-16b2-ac16-c848-9b43b44a4880/mzaf_8082971053956070223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/a8/1e/5fa81eae-6514-1d56-b352-8e3b243c65ec/24UMGIM99102.rgb.jpg/600x600bb.jpg
+- titulo: Always
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/8a/de/cf8adec9-48f4-eb82-b842-f86b7b227317/mzaf_16179737682157436334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9a/ed/d0/9aedd0b6-e815-9f20-19b8-58b93fa9b1d0/06UMGIM04503.rgb.jpg/600x600bb.jpg
+- titulo: It's My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/4c/b6/374cb6b3-1390-b8d5-eb28-702fa32d20ad/mzaf_8791835277619319579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/96/b3/3c96b3cb-59c0-9641-cfad-a33346ab87f9/24UMGIM83177.rgb.jpg/600x600bb.jpg
+- titulo: You Give Love A Bad Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/3f/80/153f8055-1bc2-d175-a256-0551a72e1300/mzaf_7956543147956949979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/40/16/3e/40163e24-6985-b785-d4ea-cbae07d74812/06UMGIM05422.rgb.jpg/600x600bb.jpg
+- titulo: Misunderstood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/38/3e/f0383e73-e63e-6438-2526-5ae5541ff563/mzaf_16946652174341069153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d7/cb/eb/d7cbebd7-5fd8-1ae1-dccb-f953b8ba78b0/00602547083432.rgb.jpg/600x600bb.jpg
+- titulo: Bed Of Roses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/08/c5/8508c531-39f6-bcb5-d645-e447da5d4762/mzaf_9918215604809050335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/2b/c8/552bc84d-14d6-23b0-f4ec-dc2b8fd7bd53/14UMGIM44516.rgb.jpg/600x600bb.jpg
+- titulo: I'll Be There For You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/34/28/b7342808-6d0e-8243-14e6-41f94d451ba6/mzaf_1609102338410084672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f4/50/c6f4505e-d0a2-30fa-50e2-f0c407a5e234/14UMGIM23221.rgb.jpg/600x600bb.jpg
+- titulo: These Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/58/8f/7d588f54-9dac-39a0-9131-c6cf4a58a5b9/mzaf_16387245405389389080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/42/c7/95/42c7950c-2d27-8f50-97fe-63ae66cbe3fe/14UMGIM44518.rgb.jpg/600x600bb.jpg
+- titulo: Wanted Dead Or Alive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/b5/4d/22b54dbb-990a-9180-9c2a-3d0bdcd2915b/mzaf_10481915121631539104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/96/b3/3c96b3cb-59c0-9641-cfad-a33346ab87f9/24UMGIM83177.rgb.jpg/600x600bb.jpg
+- titulo: Never Say Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/ac/c7/fbacc735-a043-5816-eade-bbfe641a7539/mzaf_14495295760922281549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/40/16/3e/40163e24-6985-b785-d4ea-cbae07d74812/06UMGIM05422.rgb.jpg/600x600bb.jpg
+- titulo: Runaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/96/d3/1696d3bc-84e8-4ee2-bd40-fe6f5507400a/mzaf_18233498331080095001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/57/18/2b5718ef-b55e-f980-0d95-941952a186a8/14UMGIM44514.rgb.jpg/600x600bb.jpg
+- titulo: Have A Nice Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/87/9d/d2879d02-5770-d4da-bfbc-613de921fbec/mzaf_15500040733775166001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/0e/cc/0a0eccf7-796c-d2ea-a7de-83905c4d16c5/06UMGIM13565.rgb.jpg/600x600bb.jpg
+- titulo: This Ain't A Love Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/7c/6d/8c7c6dbe-90ea-8157-97ce-a0d608d20a72/mzaf_332458794418139915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/42/c7/95/42c7950c-2d27-8f50-97fe-63ae66cbe3fe/14UMGIM44518.rgb.jpg/600x600bb.jpg
+- titulo: Born To Be My Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/2d/99/6d2d99fe-e22b-94b4-cbfd-eb52d5f9c3c4/mzaf_9110725787362727529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/9a/2e/569a2ef7-65ed-6d9a-ba9e-23d517a7a167/12UMGIM59639.rgb.jpg/600x600bb.jpg
+- titulo: Now Or Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/c0/bc/5fc0bce8-c512-ae2b-9e4b-dd3042034f2f/mzaf_7016070699892797186.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/74/59/eb7459ea-c99b-9076-a512-813c42da7cba/199350047862.jpg/600x600bb.jpg
+- titulo: Someday I'll Be Saturday Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/07/1c/a0071c00-f736-15be-2952-29d22bc22b15/mzaf_1095195280585853064.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9a/ed/d0/9aedd0b6-e815-9f20-19b8-58b93fa9b1d0/06UMGIM04503.rgb.jpg/600x600bb.jpg
+- titulo: In These Arms
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/4f/fa/e44ffa88-62a3-c66b-5823-284727da3c08/mzaf_5985426996890014552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/2b/c8/552bc84d-14d6-23b0-f4ec-dc2b8fd7bd53/14UMGIM44516.rgb.jpg/600x600bb.jpg
+- titulo: Thank You For Loving Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/40/10/85401087-3101-7894-cfc4-b61e2d6579dd/mzaf_1153363824887064874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/ad/05/d5ad0586-8108-8da1-6017-3e915f26ad0b/14UMGIM44520.rgb.jpg/600x600bb.jpg
+- titulo: Keep The Faith
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/1c/2c/411c2ca7-56bf-ed14-4bff-f17415e788f2/mzaf_16042746704727686809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/2b/c8/552bc84d-14d6-23b0-f4ec-dc2b8fd7bd53/14UMGIM44516.rgb.jpg/600x600bb.jpg
+- titulo: Bad Medicine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/f4/4d/1af44d2d-a4f9-fdd9-7834-4f2e17d31549/mzaf_3420574919819390757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c6/f4/50/c6f4505e-d0a2-30fa-50e2-f0c407a5e234/14UMGIM23221.rgb.jpg/600x600bb.jpg

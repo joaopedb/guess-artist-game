@@ -40,11 +40,14 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
    | **Nacional:** Estado | mesmo estado | mesma região | — |
    | **Internacional:** País | mesmo país | mesmo continente | — |
    | Formação (solo / dupla / banda) | igual | — | — |
+   | Gênero (um principal, lista fechada por Modo) | igual | — | — |
    | Parecidos (ver abaixo) | — | — | — |
 
    **Parecidos** mede quantos passos separam o palpite do secreto na **Rede de semelhança**: ligações de "artistas relacionados" do Deezer (até 20 por artista), restritas ao catálogo do Modo, nos dois sentidos, congeladas e revisadas na curadoria. 🔥 Quente = 1 passo · 🌡️ Morno = 2 passos · ❄️ Frio = 3 ou mais (ou sem ligação). Usa cores e ícones de temperatura, distintos do verde/amarelo/cinza, porque indica proximidade e não acerto.
 
-   Descartadas: Popularidade, Discografia (difícil de curar), Integrantes (ambígua), Gênero (o ouvido já revela parte e se sobrepõe ao Parecidos) e Status (quase sempre igual). O grid foi enxugado depois de comparar com o Artistle, que já tem grid com "quente/frio" sem áudio.
+   **Gênero** (adicionado em 2026-12-04, revertendo o descarte anterior): com o catálogo passando de 250 artistas por Modo e o Trecho reduzido a 1,5s, quem não reconhece o som precisa de uma pista de estilo. Um gênero principal por artista, de uma lista fechada por Modo (`app/shared/generos.json`). Nacional: Sertanejo, Pagode/Samba, MPB, Rock, Pop, Funk, Rap, Forró/Piseiro, Axé, Reggae. Internacional: Pop, Rock, Metal, Hip-hop, R&B/Soul, Eletrônica, Latina, Indie/Alternativo, Country, K-pop. **Só verde ou cinza**: gêneros vizinhos não contam como próximos. Sugerido pela curadoria a partir dos gêneros dos álbuns no Deezer (o "Pop" do Deezer pesa menos, porque é o padrão deles) e sempre revisado.
+
+   Descartadas: Popularidade, Discografia (difícil de curar), Integrantes (ambígua) e Status (quase sempre igual). O grid foi enxugado depois de comparar com o Artistle, que já tem grid com "quente/frio" sem áudio.
 8. **Nome é o rótulo da linha**, não uma coluna de pista. O resumo compartilhável mostra 4 quadrados por linha.
 9. **Artista palpitável ≠ Artista sorteável.** O autocomplete aceita qualquer artista com as colunas preenchidas; só os que também têm 8 faixas com preview podem ser o secreto.
 10. **Cada nome de artista é um artista independente.** Carreira solo e grupo anterior são artistas distintos, cada um com sua Estreia, Origem e Formação (Rita Lee ≠ Os Mutantes; Michael Jackson ≠ Jackson 5).
@@ -84,8 +87,8 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
   - `POST /api/palpite` com `{modo, desafio, artista}` ou `{modo, desafio, pular: true}` → nova linha, próxima faixa e, se terminou, a revelação.
 - **Sessão**: ID aleatório em cookie `HttpOnly`/`Secure`/`SameSite`; no D1, cada partida guarda (sessão, data, modo, desafio, palpites, status). O limite de 8 tentativas fica no código; o limite por IP é uma regra de rate limiting do Cloudflare.
 - **Virada do dia com partida aberta**: a partida continua até terminar, presa ao dia em que começou; ao recarregar a página, o jogo passa para o dia novo.
-- **"X% acertaram hoje"** e média de tentativas do desafio aparecem na revelação.
-- **Retenção**: partidas com mais de 90 dias são apagadas por uma rotina mensal; fica só um resumo agregado por desafio (jogaram, acertaram, média).
+- **"X% acertaram hoje"** e média de tentativas do desafio aparecem na revelação. A média conta só quem acertou; com menos de 5 partidas terminadas, o card diz "Você está entre os primeiros a jogar este desafio hoje" em vez da porcentagem (100% com 1 jogador engana).
+- **Retenção**: partidas com mais de 90 dias são apagadas por uma rotina mensal; fica só um resumo agregado por desafio (jogaram, acertaram, média). O resumo é somado no momento em que cada partida termina (tabela `resumos`), então não depende das partidas guardadas. Como o Cloudflare Pages não roda tarefas agendadas, a limpeza é o comando `limpar` da curadoria, agendado no GitHub Actions (fase 8).
 
 - **Curadoria em Python**: `buscar` (monta o YAML inicial: MusicBrainz → estreia, origem, formação; Deezer → top 20 e parecidos; iTunes → faixas com preview, sem feat./ao vivo/remix) → revisão humana e commit → `validar` (também no CI) → `publicar` (catálogo e distâncias para o D1). Lista inicial: ranking de artistas do Deezer no Brasil (Nacional) e artistas da playlist Top Mundial do Deezer, sem os brasileiros (Internacional), ajustada à mão (os rankings por gênero do Deezer vêm localizados no Brasil).
 - **Deezer no lugar do Last.fm** (decidido em 2026-12-03): a API do Last.fm passou a exigir assinatura do Last.fm Pro para criar e usar chaves; a API pública do Deezer é gratuita, não exige chave e reflete melhor o público brasileiro. Custo aceito: no máximo 20 relacionados por artista (Rede de semelhança mais esparsa). O áudio continua sendo o preview da Apple (as URLs de preview do Deezer expiram).

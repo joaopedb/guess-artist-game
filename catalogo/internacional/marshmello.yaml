@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marshmello
+revisado: true
+revisar: []
+estreia: 2015
+origem: US
+formacao: solo
+genero: Eletrônica
+cor: '#da5946'
+parecidos:
+- the-chainsmokers
+- galantis
+- martin-garrix
+- david-guetta
+- r3hab
+- clean-bandit
+- jonas-blue
+- bebe-rexha
+- alesso
+- kygo
+- anne-marie
+- avicii
+fontes:
+  musicbrainz: 301b45a4-b8b9-410e-8344-4b4eaf96691a
+  deezer: 7890702
+faixas:
+- titulo: Sou Musa do Verão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/9d/8c/349d8cab-b393-07eb-0746-97f0526fcc06/mzaf_6246314357402182635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/d6/0d/8cd60d33-b5f6-def8-ff9e-8ed3b6d688fd/196871519281.jpg/600x600bb.jpg
+- titulo: El Merengue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/40/03/da4003ff-7c95-1076-0899-741cd73a129c/mzaf_2996196455565072170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/95/96/ab/9596ab7c-86fc-2331-55c2-aad731dc95ec/196589880208.jpg/600x600bb.jpg
+- titulo: Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/48/a7/9d48a72f-98da-4bd6-961b-b4ce7d231bfe/mzaf_3256157696428180951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/be/33/7ebe3370-959a-94f7-77e2-c9e7fea9a4ed/859716988917_cover.jpg/600x600bb.jpg
+- titulo: Leave Before You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/8e/ae/9f8eaef0-869e-0a0d-9564-2d9905793db3/mzaf_12582689791317318881.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/8a/aa/fa8aaa12-b439-2dd4-1d6a-2dba1ab01f7f/00602438369973_Cover.jpg/600x600bb.jpg
+- titulo: Be Kind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/ad/78/33ad78d8-8f5e-a781-8029-69d89cdd4722/mzaf_9889145056546209949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/2b/a5/692ba508-052c-81e0-2cbb-9e7ce6a4dce5/00602507352844_Cover.jpg/600x600bb.jpg
+- titulo: Come & Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/80/95/3780957b-4180-3ea2-ea15-d48a5b3bb0ba/mzaf_4689983440939425430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/b1/1e/39b11eef-4709-bf53-2b5b-7954d2782496/20UMGIM58296.rgb.jpg/600x600bb.jpg
+- titulo: Numb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/33/50/5f335061-9183-8483-90fe-6a88d0be8ebe/mzaf_12382531130618297876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/89/cc/b889ccdd-ce21-16ce-beab-15c9d8fd1a51/196589226488.jpg/600x600bb.jpg
+- titulo: Slow Motion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/a3/50/fda350f2-e70c-ae40-419b-daaea95e64c2/mzaf_16220623266628101112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/6c/cc/356ccceb-c850-e128-ae98-41850e056ddf/25UMGIM02040.rgb.jpg/600x600bb.jpg
+- titulo: Miles On It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/69/9c/54699c10-8c8f-341f-c0c1-87896d57ef30/mzaf_2502721757329413472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/5e/2d/165e2ddb-c596-8565-d86a-6231b4a911a6/196872075496.jpg/600x600bb.jpg
+- titulo: Water
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/34/d1/da34d1e0-3c10-c29d-0b4b-0845b5540855/mzaf_8202795913702843588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d6/83/24/d6832411-cf74-46dd-b125-f65a3f015d11/196871628358.jpg/600x600bb.jpg
+- titulo: Everyday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/70/34/94703454-3850-0750-c73f-65303b6cb805/mzaf_11392754973922360885.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/be/5a/b4be5a33-d7e7-463d-b5b6-ca7550184dff/735119028767_Cover.jpg/600x600bb.jpg
+- titulo: Dreaming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/37/f9/a737f951-d6b6-b03a-c15e-07d193ac3ed2/mzaf_14174826297215364144.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/ee/45/e2ee4531-253c-b936-2028-43ad71512a54/196871357180.jpg/600x600bb.jpg
+- titulo: OK Not To Be OK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/79/a2/9879a22a-57ae-392d-13a6-ac23424e1f9c/mzaf_16039150481358680461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/a1/89/e4a18982-147e-0490-ddfa-2737c04c8e43/20UMGIM74443.rgb.jpg/600x600bb.jpg
+- titulo: Happier (Stripped)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/19/da/2419da51-8323-976e-478c-a03672d20380/mzaf_18083432910787594719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9a/1a/fe/9a1afee1-e3ed-b85f-cee3-3f74b45e5272/cover.jpg/600x600bb.jpg
+- titulo: Hollow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/78/6a/99786ae4-7ed9-3a19-76dd-c30a1fffcf8c/mzaf_7327956274992524081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/cd/58/6acd584f-0355-461f-4e93-a5fc4172c902/26UM1IM02861.rgb.jpg/600x600bb.jpg
+- titulo: Spotlight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/ab/e6/11abe666-0752-ee0f-33e1-6280c62fa019/mzaf_17605451179268559926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/19/ee/1d19eef3-586b-9204-f299-82361c8fe115/859724749470_Cover.jpg/600x600bb.jpg
+- titulo: Save My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/5a/3f/e15a3f42-a91e-1696-fe82-84e490ab40d8/mzaf_12282664328097041848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/82/fe/e082fe63-8c16-804d-d12e-2102e18632bc/25UMGIM77366.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Planta E Raiz
+revisado: true
+revisar: []
+estreia: 1998
+origem: SP
+formacao: banda
+genero: Reggae
+cor: '#6fa951'
+parecidos:
+- natiruts
+- chimarruts
+- maskavo
+- armandinho
+fontes:
+  musicbrainz: null
+  deezer: 315031
+faixas:
+- titulo: Com Certeza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/25/63/30256328-1fe8-a389-90ce-40812285ddf4/mzaf_17667715901957048034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Aquele Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/7e/96/f97e96ff-522f-9e13-4579-ec66267983a3/mzaf_6460033359086106702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: A Dois Passos Do Paraíso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/b5/21/48b521fd-d7d3-4d74-e6fe-ab47a3eaae70/mzaf_15224566236604071735.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/13/e6/ac13e68a-0f53-b867-ae27-e4397becb0e3/25UMGIM82210.rgb.jpg/600x600bb.jpg
+- titulo: Filme de Romance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/44/ed/ca/44edca66-5322-80a1-d27a-6923e4925182/mzaf_4121714470758700385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6a/d8/01/6ad8011f-ddc9-c3a9-77dc-1c163a0ae596/0.jpg/600x600bb.jpg
+- titulo: Dia Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/29/d7/11/29d71142-2cce-f932-8209-30017d4c253a/mzaf_10933844873537048378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/12/fd/30/12fd30ae-660f-92bf-4026-5e6220189c5c/0.jpg/600x600bb.jpg
+- titulo: Pra Poucos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/45/c0/b945c09e-f617-1d95-c649-134899e9e2ff/mzaf_5702247894444094456.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Rasta Business
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d5/d2/54/d5d25415-05cc-66e3-3045-e0a483834832/mzaf_14749298873303251771.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/ba/88/4bba88f7-ee5e-6e22-88dd-f3b9408e78c4/0.jpg/600x600bb.jpg
+- titulo: Vamos Fugir (Gimme Your Love)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/22/c1/df22c10e-17e4-0c05-245e-37457dc3056e/mzaf_1375913332127844895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: De Você Só Quero Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/e6/be/45e6be16-49c9-281a-4b10-f9d53848b11e/mzaf_2093423265413358255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Tô No Barato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/1b/5f/571b5fa0-b19b-fb82-a90d-27f3d289d1d0/mzaf_3266038488606489549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/13/e6/ac13e68a-0f53-b867-ae27-e4397becb0e3/25UMGIM82210.rgb.jpg/600x600bb.jpg
+- titulo: Só Agradece
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/2e/37/602e375a-6cb3-e99a-8c26-d5d54167cfd1/mzaf_15726686601782663162.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/c5/ac/88c5ac9e-c6fd-dc9b-5780-21df8e597199/0.jpg/600x600bb.jpg
+- titulo: Voz Do Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/0e/50/5e0e50fd-893d-b6d8-050f-7ba0ce6f384f/mzaf_4038102398669272566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Amor e Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/cd/79/fbcd79a5-e352-53ca-ccad-ab1065ceb094/mzaf_13148176566751956160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/23/96/ac23960d-6863-07cd-90b5-5bd6c2003f8b/729105266820_Cover.jpg/600x600bb.jpg
+- titulo: A Planta Que Brota Da Terra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/a7/8f/04a78fa6-bc63-e178-9f0f-bca61248e2ac/mzaf_8921094519328193797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Mulher de Fases
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/2c/1b/372c1be0-b859-85b4-7921-a107ed05d0c6/mzaf_18136123556093012248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/2f/28/5c2f287e-3074-5cb2-60d0-e1c811267de6/198704238604_Cover.jpg/600x600bb.jpg
+- titulo: Cante A Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/b8/47/84b84769-a6d7-8585-1821-5d3d1aed5ecb/mzaf_13901677443110003407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/9f/d1/369fd1d8-8425-ee10-bd97-02f6d10556c3/655857713735_Cover.jpg/600x600bb.jpg
+- titulo: Difícil De Perdoar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/51/b1/9d51b11e-1496-4e3b-7ddb-beb1122ff3f8/mzaf_15371138121276335268.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9d/0a/6b/9d0a6bfd-7842-6008-b5a2-712aa699fd42/06UMGIM32014.rgb.jpg/600x600bb.jpg
+- titulo: Passa a Bola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/99/b4/5c99b4e9-e1c3-95c9-2a4f-5653d87afc71/mzaf_295653520448989809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/1f/07/851f079b-06f0-041f-7638-34483f43aefb/198704063282_Cover.jpg/600x600bb.jpg
+- titulo: Peace in the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/1e/f2/bb1ef28d-bb2a-906f-e2a8-a5876b345da5/mzaf_13937906783674227735.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/52/bf/cb/52bfcbeb-4c91-4efe-3330-f459eca9d461/0.jpg/600x600bb.jpg

@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Amy Winehouse
+revisado: true
+revisar: []
+estreia: 2003
+origem: GB
+formacao: solo
+genero: R&B/Soul
+cor: '#676253'
+parecidos:
+- sting
+- aretha-franklin
+- lenny-kravitz
+- stevie-wonder
+- prince
+- james-brown
+- marvin-gaye
+- alicia-keys
+fontes:
+  musicbrainz: dfe9a7c4-8cf2-47f4-9dcb-d233c2b86ec3
+  deezer: 9052
+faixas:
+- titulo: Back To Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/0b/1f/710b1fcd-6670-0334-462b-cc69aa1bdaa0/mzaf_11461186367480841655.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/cd/6c/11/cd6c11b3-6300-0a29-d211-855847ed2c8c/00602547505040.rgb.jpg/600x600bb.jpg
+- titulo: Rehab
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/6e/c3/d46ec306-7dae-3f52-02c9-86b7c84a8f33/mzaf_9679547428483928372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cf/3f/09/cf3f0994-980d-d8ed-088d-ae89af256b73/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: You Know I'm No Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/9c/5a/b89c5aa9-5433-68c8-38d1-75fd85862ffb/mzaf_17195324683878243507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: Tears Dry On Their Own
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/45/6c/7f456c1c-dff7-38fd-69e1-2b6e53e515fc/mzaf_15394469072363643138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/c7/70/5ec7700c-e3d8-7ef3-118b-f0d3af87e650/00602517458383.rgb.jpg/600x600bb.jpg
+- titulo: Love Is A Losing Game
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/a7/95/7fa795ad-e3ce-7f0a-e0b5-abefc99db5c6/mzaf_8043863505583913601.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: Me & Mr Jones
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/7a/43/9b7a4333-0f7c-3d26-3921-84ce1f9c7068/mzaf_17712095447170395343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/c7/70/5ec7700c-e3d8-7ef3-118b-f0d3af87e650/00602517458383.rgb.jpg/600x600bb.jpg
+- titulo: He Can Only Hold Her
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/02/87/890287f7-12fd-5f91-5ae2-3665dc8cebc0/mzaf_1644681193364109018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: Wake Up Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/5b/3e/765b3e4b-f733-880a-565e-2e17402f80f2/mzaf_10595148639519694595.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: Stronger Than Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b7/f0/31b7f0bf-f801-7028-a60a-db7efa53e849/mzaf_7777676706676508472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/6f/ad/756fad44-4db8-bf8a-c645-6b689c138668/15UMGIM53725.rgb.jpg/600x600bb.jpg
+- titulo: Cupid (Deluxe Edition Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/4c/a2/eb4ca252-ff43-5f68-8089-44aab763c58a/mzaf_7818955964347739210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/de/b8/92deb80d-066f-3dc1-4645-43121cb45879/13UAAIM81406.rgb.jpg/600x600bb.jpg
+- titulo: Just Friends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/e2/e3/2ae2e3dd-651a-fdaf-3418-3f605e3c090a/mzaf_17029952469233369338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cb/78/a6/cb78a663-f04e-ca5d-65b4-6bd6616db9c2/20UM1IM15210.rgb.jpg/600x600bb.jpg
+- titulo: You Sent Me Flying / Cherry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/ed/86/90ed8674-ddc6-abbe-2b87-aab7bf669b73/mzaf_13952949592349136285.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/65/65/1e/65651e8e-51b0-9297-37ab-9a5c204aa72e/15UMGIM31140.rgb.jpg/600x600bb.jpg
+- titulo: Some Unholy War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/7c/98/4f7c9810-eff4-cd01-a4f7-06be45909e79/mzaf_5718745609670022368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: The Girl From Ipanema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/3e/1a/1a3e1af9-cd64-6b25-dfde-07ab073d468c/mzaf_15892471367999308755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/72/7d/ec727d2b-fd16-e9ac-141a-878c1d460e28/00602527920542.rgb.jpg/600x600bb.jpg
+- titulo: Addicted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/33/5b/a1335bf4-4089-a927-b40b-e4b5acd7731e/mzaf_9327604299575343244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5a/72/3f/5a723fec-965d-3483-89f8-d66b79f88419/15UMGIM24224.rgb.jpg/600x600bb.jpg
+- titulo: You're Wondering Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/8d/2d/328d2d43-fc4e-78cf-1cc8-b232f32a0898/mzaf_3561918511967005030.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/de/b8/92deb80d-066f-3dc1-4645-43121cb45879/13UAAIM81406.rgb.jpg/600x600bb.jpg
+- titulo: What Is It About Men
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/36/06/b13606b1-f3dd-8111-3d80-a18c9767a8f5/mzaf_11457683374274045009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/6f/ad/756fad44-4db8-bf8a-c645-6b689c138668/15UMGIM53725.rgb.jpg/600x600bb.jpg
+- titulo: Monkey Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/73/d9/f673d97e-b993-6d03-6de0-16e4c2cd3077/mzaf_14418067534681558264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5e/c7/70/5ec7700c-e3d8-7ef3-118b-f0d3af87e650/00602517458383.rgb.jpg/600x600bb.jpg

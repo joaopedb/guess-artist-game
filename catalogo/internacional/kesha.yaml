@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kesha
+revisado: true
+revisar: []
+estreia: 2009
+origem: US
+formacao: solo
+genero: Pop
+cor: '#98715b'
+parecidos:
+- demi-lovato
+- lady-gaga
+- katy-perry
+- charli-xcx
+- miley-cyrus
+- bebe-rexha
+- selena-gomez
+- tove-lo
+- britney-spears
+- ellie-goulding
+- halsey
+- rihanna
+- zara-larsson
+- meghan-trainor
+- taylor-swift
+- rita-ora
+fontes:
+  musicbrainz: fab34286-b8e1-4879-bce3-194e1358fbd2
+  deezer: 280627
+faixas:
+- titulo: TiK ToK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/99/55/d6995507-6a80-8b62-72a0-21a914a48eea/mzaf_14378600983604314702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/05/fe/4705fe88-5de2-fc40-3e7a-b77b7fc2e432/884977397390.jpg/600x600bb.jpg
+- titulo: Timber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d9/56/61d95679-bdac-4000-098e-8a56f61bfaab/mzaf_7998422178907458225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/c5/af/1bc5af7d-ba57-a2a2-02ce-5a07c1a1074b/886444305686.jpg/600x600bb.jpg
+- titulo: Die Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/dd/70/10dd70f3-94c9-6f55-8ff0-f8fa74a0a8ac/mzaf_434546084163338957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/e4/44/52e44453-abd4-6a0d-195e-7e339dea4525/886443748880.jpg/600x600bb.jpg
+- titulo: Blow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/9f/1d/769f1d9d-721f-ea9b-01e6-16f5bdf5c0e5/mzaf_10982444985465091259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/22/55/f322552f-2e17-4361-9d4a-ea38441477ba/884977859713.jpg/600x600bb.jpg
+- titulo: We R Who We R
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/17/8e/16178ec3-9629-3cd0-2aed-41999a7a8904/mzaf_14096400257668513837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/22/55/f322552f-2e17-4361-9d4a-ea38441477ba/884977859713.jpg/600x600bb.jpg
+- titulo: Your Love Is My Drug
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/8e/1d/118e1d8c-0219-6d87-3d12-fe5cda932c6f/mzaf_489811067806918436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/d2/a7/92d2a780-3aa9-8b58-b753-62e4175dd2ec/884977451856.jpg/600x600bb.jpg
+- titulo: Take It Off
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/7d/20/f77d207a-727d-b9ab-9fc8-cfd8fe6b2f62/mzaf_9817143154814121100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/d2/a7/92d2a780-3aa9-8b58-b753-62e4175dd2ec/884977451856.jpg/600x600bb.jpg
+- titulo: Cannibal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/38/c1/1138c10d-2ee2-752c-612b-7a6fca4b97c5/mzaf_12259147093681372496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/22/55/f322552f-2e17-4361-9d4a-ea38441477ba/884977859713.jpg/600x600bb.jpg
+- titulo: C'Mon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/86/6d/e6866d39-e593-acc5-7b1b-21ba05802204/mzaf_11731116176808425164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/e4/44/52e44453-abd4-6a0d-195e-7e339dea4525/886443748880.jpg/600x600bb.jpg
+- titulo: Praying
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/29/ea/ff29ea0f-c2e0-96d6-e77f-14beba0316ac/mzaf_13876357312451239109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/2d/0f/702d0f1c-ed6f-85d7-0bd1-3db443e17997/886446601212.jpg/600x600bb.jpg
+- titulo: Backstabber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/ac/2b/49ac2bd5-8633-779e-5018-fe113caab9fd/mzaf_3881329730418216994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/d2/a7/92d2a780-3aa9-8b58-b753-62e4175dd2ec/884977451856.jpg/600x600bb.jpg
+- titulo: THE ONE.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/6c/21/956c21cd-d8e5-dc10-cd9d-8c8c993343ec/mzaf_16326535231007853955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/b2/07/17b2079f-8599-a125-fffd-1cf1c26814c0/5034644564371.jpg/600x600bb.jpg
+- titulo: This Is Me (From the Greatest Showman)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/5d/06/a55d0695-5f55-7ea9-753e-db1faa51ce62/mzaf_5718371415317765667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/65/fe/2f65fed3-57a9-00d8-bdad-44393719a460/075679879523.jpg/600x600bb.jpg
+- titulo: JOYRIDE.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/5c/28/605c28a0-df61-624e-4022-9805ad85d5d7/mzaf_16401280977557331615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/c6/91/c9c691ad-4529-285e-7ebc-eb1819b94f48/8721093562207.jpg/600x600bb.jpg
+- titulo: Grow A Pear
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/51/c0/3351c0bd-9318-da00-c237-a26b60d3ce7d/mzaf_5746672404491984986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/03/57/e803574d-5bd5-cbfd-9aa9-c129c7f997d5/196873767659.jpg/600x600bb.jpg

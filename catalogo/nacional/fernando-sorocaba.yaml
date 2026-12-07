@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fernando & Sorocaba
+revisado: true
+revisar: []
+estreia: 2013
+origem: PR
+formacao: dupla
+genero: Sertanejo
+cor: '#946c70'
+parecidos:
+- joao-bosco-vinicius
+- marcos-belutti
+- humberto-ronaldo
+- munhoz-mariano
+- israel-rodolffo
+- george-henrique-rodrigo
+- henrique-diego
+- maria-cecilia-rodolfo
+- bruninho-davi
+- thaeme-thiago
+- fred-gustavo
+- cleber-cauan
+- ze-neto-cristiano
+- diego-arnaldo
+- hugo-guilherme
+fontes:
+  musicbrainz: 462b0b27-7213-439e-8b12-693c332d4a87
+  deezer: 1264687
+faixas:
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Deixa Eu Amar Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b3/6c/01/b36c0182-546c-c547-6a75-57c879cbc62b/mzaf_13757076297450945338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/5e/aa/b85eaa7c-1192-b4a5-3f7e-8db4817163f1/197338299357.jpg/600x600bb.jpg
+- titulo: Só Não Divulga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/a0/03/7ea00381-8c36-5856-f4f7-3132431d99cc/mzaf_17168325144558770210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/35/f5/72/35f572e1-6256-537b-4373-97fa965568f2/886449083954.jpg/600x600bb.jpg
+- titulo: Bala de Prata
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/d0/d9/b7d0d9af-990e-67fd-0a5a-a5bebbf0239d/mzaf_10651636102276930936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music82/v4/35/c1/d7/35c1d770-a331-3c1f-3c03-5ae160785abc/886446484624.jpg/600x600bb.jpg
+- titulo: 'Fazendinha Sessions #5: Procura-se'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/27/72/ba27727c-b3a2-bd67-decf-371aa3549130/mzaf_14309794837618325212.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/70/9b/04709b3f-c2ed-29f0-e877-15cd7d244b87/5021732549983.jpg/600x600bb.jpg
+- titulo: Amor da Despedida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/ae/41/6fae4195-e93c-b483-67be-761c3f977c71/mzaf_9607939937930923167.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/0c/2d/420c2d5e-7e9e-db2b-0737-1491811c99a1/886448765127.jpg/600x600bb.jpg
+- titulo: Amor Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/0a/0b/840a0bcc-f855-7656-f790-c4279742ef13/mzaf_4175616829562970191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/ad/59/6ead59f8-0181-70f4-5bd6-55caaa6010a6/886447783283.jpg/600x600bb.jpg
+- titulo: A Galera Do Chapéu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/ed/74/a5ed747b-007a-3ea6-bb39-778480d42d7c/mzaf_8199310407157956863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/16/a4/f116a48c-86d7-2e61-73ea-70d2e352531b/197338536322.jpg/600x600bb.jpg
+- titulo: Noite Enluarada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/eb/5f/8b/eb5f8bc1-0a33-d88d-b4f7-20986997738e/mzaf_6917470101159275306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e5/b3/57/e5b3571a-5864-dffa-5051-96c073ce0cd6/602517637566.jpg/600x600bb.jpg
+- titulo: Lembrança Nossa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/f1/9d/d9f19df3-1375-423e-2199-b441b1b0f2cf/mzaf_60654706965450133.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/71/11/1f711186-dbbc-f778-be83-4970b6d95526/7901055900594.jpg/600x600bb.jpg
+- titulo: Cancelado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/fb/54/f3fb5496-03af-4073-e916-0189a881688a/mzaf_11420256233816832384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/c1/25/11c12570-2188-bf9e-087c-8e98bc6b4c8a/197338774663.jpg/600x600bb.jpg
+- titulo: O Que Cê Vai Fazer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/c9/9a/cfc99a4a-e2b5-b7bf-fe36-901d7e029276/mzaf_15947547074341153412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b7/eb/95/b7eb95b5-fd3a-1e0b-3e7f-50e69f87d5ee/886446483269.jpg/600x600bb.jpg
+- titulo: Preciso Te Encontrar / Tá Faltando Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ee/19/ef/ee19efb6-6192-1cef-ee12-f4d19a484618/mzaf_8941719608209101979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/6c/fa/b06cfa42-b326-a270-125a-92858bde6709/190296333934.jpg/600x600bb.jpg
+- titulo: Fui Dando Porrada / Apaixonado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/53/08/6f/53086f77-8387-cc37-e995-8dcbcd64f0a4/mzaf_15464002029999272585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/6c/fa/b06cfa42-b326-a270-125a-92858bde6709/190296333934.jpg/600x600bb.jpg
+- titulo: As Mina Pira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/19/b4/b6/19b4b6df-ff56-61df-c2d5-06a7a798d167/mzaf_13330599089381084674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/95/79/c6957973-5316-5688-0b09-a5e3c95724b2/886446514482.jpg/600x600bb.jpg
+- titulo: Toque de Mágica / Sufocado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/54/23/02/54230232-f4b1-99c8-bb84-009d8f247399/mzaf_2662495952274901236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/6c/fa/b06cfa42-b326-a270-125a-92858bde6709/190296333934.jpg/600x600bb.jpg
+- titulo: Bobeia Pra Ver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/74/35/9c/74359c46-f61f-bd98-0bd2-0e183502cea9/mzaf_7557636419994163387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/eb/96/da/eb96dabc-b674-8e81-4915-633abbb77194/886446514291.jpg/600x600bb.jpg
+- titulo: É Tenso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ce/99/bd/ce99bdf9-d859-765c-4081-681e9a6ab256/mzaf_5805113932445196289.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/3e/59/1c3e59d8-8d94-8f6c-ad42-774484e1b55e/886446483078.jpg/600x600bb.jpg
+- titulo: Solidão / Desculpe Mas Eu Vou Chorar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2e/58/e8/2e58e83c-811c-493e-99d5-07ed37108de2/mzaf_11956634741070821148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/6c/fa/b06cfa42-b326-a270-125a-92858bde6709/190296333934.jpg/600x600bb.jpg

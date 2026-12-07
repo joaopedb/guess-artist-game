@@ -4,8 +4,21 @@ revisar: []
 estreia: 2013
 origem: RJ
 formacao: solo
+genero: Pop
 cor: '#3d1c13'
-parecidos: []
+parecidos:
+- gloria-groove
+- pabllo-vittar
+- luisa-sonza
+- iza
+- lexa
+- preta-gil
+- priscilla
+- giulia-be
+- marina-sena
+- vitao
+- liniker
+- manu-gavassi
 fontes:
   musicbrainz: d606b860-cc03-4959-a3fd-3a24bccf2560
   deezer: 4390053

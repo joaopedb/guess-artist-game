@@ -1,0 +1,50 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Travis Scott
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#404041'
+parecidos:
+- drake
+- rae-sremmurd
+- kanye-west
+fontes:
+  musicbrainz: e4a51f17-a57b-47b1-b37b-f552d0f8e9e6
+  deezer: 4495513
+faixas:
+- titulo: goosebumps
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/d4/18/69d418ca-8790-5c6d-6481-9bb3e4ac53dd/mzaf_6238661952056577429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/4d/f8/584df880-b51d-e404-351d-2707de11360e/886449020263.jpg/600x600bb.jpg
+- titulo: BUTTERFLY EFFECT
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/c7/32/46c7320a-5a79-5edd-a447-4be6246dfa76/mzaf_15930848296096645653.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/66/90/306690d4-2a29-402e-e406-6b319ce7731a/886447227169.jpg/600x600bb.jpg
+- titulo: THE SCOTTS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/2b/81/d52b81f5-7d4e-7dd6-a753-c2d2117dd5ce/mzaf_1149351768590173214.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/54/44/05544410-9588-3d78-6986-c951a30ae414/886448429968.jpg/600x600bb.jpg
+- titulo: Trance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/6f/2a/886f2a7b-a194-0fb9-b0e2-dde0217964a9/mzaf_7200683661267769869.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/73/1b/a9/731ba9ea-ad8f-3a60-2fdd-39c04ab0588d/22UM1IM40166.rgb.jpg/600x600bb.jpg
+- titulo: I KNOW ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/3b/e0/d33be054-39b3-ead8-1448-80a417ffd91c/mzaf_4205329156642207021.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/4f/94/7d4f9468-56e1-3a2d-7186-c8088170ef58/196871341899.jpg/600x600bb.jpg
+- titulo: MY EYES
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/76/e9/4176e90d-47e4-13a0-67ec-97817b7a16ff/mzaf_14857437957415099642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/ef/34/41ef343c-49e6-2c63-1f31-df71041d6a64/00888072093300.rgb.jpg/600x600bb.jpg
+- titulo: Antidote
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/58/43/875843d7-4725-12ab-26c8-f909a7dc5188/mzaf_6375379465114836886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/fb/f1/6dfbf17d-4032-f585-35ad-f3f9b6859cd9/886445460421.jpg/600x600bb.jpg
+- titulo: 4X4
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/90/f9/b090f988-61f9-e095-7304-eea75cd559c0/mzaf_14343970471271352909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/f9/54/17f954b3-1957-6994-a8a3-879dac41c1c3/196872779868.jpg/600x600bb.jpg
+- titulo: YOSEMITE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/01/e4/9c01e4d1-08eb-2988-717b-89216a6491f9/mzaf_1401007185924005358.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/66/90/306690d4-2a29-402e-e406-6b319ce7731a/886447227169.jpg/600x600bb.jpg
+- titulo: sdp interlude
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/14/ab/a414abcc-6fc8-f290-6323-3659a29b624c/mzaf_11474226209569107603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b8/e5/27/b8e527c8-aaf4-c7b7-5562-c479458ed7d9/886446092645.jpg/600x600bb.jpg
+- titulo: Power is Power
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/bc/e6/59bce6c8-fdcd-6d5a-d9d9-2228dd4f3581/mzaf_16850998571656134206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/28/5c/c2285ce6-2a18-bd39-6649-00255013b33a/886447653814.jpg/600x600bb.jpg

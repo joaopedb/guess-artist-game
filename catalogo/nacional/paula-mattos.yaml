@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Paula Mattos
+revisado: true
+revisar: []
+estreia: 2015
+origem: MS
+formacao: solo
+genero: Sertanejo
+cor: '#122c57'
+parecidos:
+- naiara-azevedo
+- lucas-lucco
+- maiara-maraisa
+- yasmin-santos
+- felipe-araujo
+- gustavo-mioto
+- bruninho-davi
+- marcos-belutti
+- matheus-kauan
+- lauana-prado
+- thaeme-thiago
+- luiza-maurilio
+- henrique-diego
+- diego-victor-hugo
+- israel-rodolffo
+fontes:
+  musicbrainz: 584f5f2d-f6a2-4dc9-9b82-61810398edfc
+  deezer: 4664074
+faixas:
+- titulo: Nosso cupido foi Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/f9/fe/8ff9fe4b-ec33-7165-576f-469eb5910539/mzaf_10232596944995380953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cd/50/99/cd509994-b93b-c9bb-a67a-70342a8e2b06/190296909719.jpg/600x600bb.jpg
+- titulo: Rosa amarela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/11/f1/2c11f14c-058a-3bc2-ccee-d13f5a98a328/mzaf_8606279413978872724.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c0/d8/19/c0d819e8-ff39-b375-ca00-e9cd6c9b7535/825646019670.jpg/600x600bb.jpg
+- titulo: Como Faz com Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/1b/2d/801b2d74-e129-18da-b9c9-361192af7865/mzaf_14973491201156439158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/0d/52/1d0d5235-8dfc-9131-541b-81ecca4e8d79/1200214260859.jpg/600x600bb.jpg
+- titulo: Alcoolicamente Estável
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/10/66/89106626-5c67-5118-c5db-a01de7595e63/mzaf_14103544060085564777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/e2/59/e7e25954-3a18-d2cf-31d6-124e388d5c43/cover.jpg/600x600bb.jpg
+- titulo: A vida pede
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/38/ba/d838ba27-c34d-5e42-39d2-08feca4c6713/mzaf_15631896176011053959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/75/ae/5e/75ae5e36-6c6d-fc25-e6a2-02ef0fe2cde1/190296827815.jpg/600x600bb.jpg
+- titulo: Lugar Inusitado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7e/44/63/7e4463a9-e7ee-ae28-5ff5-7ff1c831507d/mzaf_4944359022871147972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5d/ca/bb/5dcabb4b-2259-3ef5-3f73-b2a3ecd2300e/cover.jpg/600x600bb.jpg
+- titulo: Que sorte a nossa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/79/52/7a7952c3-4505-204c-9cee-1da644f646de/mzaf_5196279950076713661.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/21/92/632192b4-f72b-9440-db16-ccc2546a8012/190296885204.jpg/600x600bb.jpg
+- titulo: Pra Ficar com Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/cc/74/82/cc7482fc-274a-8718-1bb3-6b3893798586/mzaf_9401023344896973273.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/48/f0/91/48f091e2-334c-0e97-ae72-7eb91858ca1f/197077120554_cover.jpg/600x600bb.jpg
+- titulo: Coisa de ex
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/11/91/88/11918862-8cdf-e636-af08-4def00a86bb1/mzaf_13966088099524351414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/fa/dc/99/fadc9951-7ade-9902-0d25-dedb95a35abe/190296986130.jpg/600x600bb.jpg
+- titulo: Farol fechado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/e3/35/efe3350e-da56-e94b-e1da-d00a8cb13f11/mzaf_13377842707226816840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c0/d8/19/c0d819e8-ff39-b375-ca00-e9cd6c9b7535/825646019670.jpg/600x600bb.jpg
+- titulo: 30 anos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/fb/94/9dfb9430-82ff-ad59-37ca-6b65ff16a0ac/mzaf_8488999358115858338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c0/d8/19/c0d819e8-ff39-b375-ca00-e9cd6c9b7535/825646019670.jpg/600x600bb.jpg
+- titulo: Você tem Tudo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/54/f2/6b/54f26bde-a0f9-d5d4-b51e-901781f40d0f/mzaf_17933033214961115612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/47/22/6147229c-e88d-3583-7077-2fe592e5a8e4/190296815904.jpg/600x600bb.jpg
+- titulo: Me Leva pra Casa / Agarrada em Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/89/36/ea/8936ea93-2bb7-6d0a-6639-b7f84c41bae3/mzaf_13497706783941276485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/ee/2f/22ee2fac-ca9b-a72e-9ac6-dee9d3863ea3/0.jpg/600x600bb.jpg
+- titulo: As butequera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/54/f9/cc/54f9cca6-29ad-cf28-105d-168bba4dd78e/mzaf_8782226711042248476.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e5/c7/a8/e5c7a867-eb3f-e978-2ea7-9ea56b2f1c60/5059460030558.jpg/600x600bb.jpg
+- titulo: Só fica
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/4c/fd/1b4cfd33-5a97-52e8-6899-53fe8a6238f9/mzaf_3241812201742131055.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/21/92/632192b4-f72b-9440-db16-ccc2546a8012/190296885204.jpg/600x600bb.jpg
+- titulo: Tem que ser agora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/43/37/ed4337ef-bb9c-a8d0-8daf-437dea2e451f/mzaf_4825994910168285477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c0/d8/19/c0d819e8-ff39-b375-ca00-e9cd6c9b7535/825646019670.jpg/600x600bb.jpg
+- titulo: Pros outros
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/30/c5/3d30c55f-26fb-58a9-846f-c1810812d337/mzaf_14380763530414330798.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/c0/d8/19/c0d819e8-ff39-b375-ca00-e9cd6c9b7535/825646019670.jpg/600x600bb.jpg
+- titulo: Tudo de Novo / Faz Mais uma Vez Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/35/dc/d6/35dcd6a6-9494-0776-6e44-b896194233d8/mzaf_6849140695623459591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/ee/2f/22ee2fac-ca9b-a72e-9ac6-dee9d3863ea3/0.jpg/600x600bb.jpg
+- titulo: Namorando Bloqueia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/f5/65/c1f56570-f19f-6f8e-7752-46282b9d1225/mzaf_11516973725436988121.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/a6/b8/bea6b806-9d22-19bb-d9cf-c7d1a1ab39a8/0.jpg/600x600bb.jpg
+- titulo: Aprendi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a9/cd/a1/a9cda1fa-6e71-aa99-aeb5-cc59159720ca/mzaf_9914915242775511894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d1/9a/0b/d19a0b59-d1a1-6792-b059-3fbb68878e3f/0.jpg/600x600bb.jpg

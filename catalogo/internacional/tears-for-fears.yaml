@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tears for Fears
+revisado: true
+revisar: []
+estreia: 1981
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#c1bfbe'
+parecidos:
+- simple-minds
+- duran-duran
+- inxs
+- a-ha
+- eurythmics
+- pet-shop-boys
+- david-bowie
+- the-police
+- the-cure
+- depeche-mode
+- billy-idol
+- genesis
+fontes:
+  musicbrainz: 7c7f9c94-dee8-4903-892b-6cf44652e2de
+  deezer: 1192
+faixas:
+- titulo: Everybody Wants To Rule The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/f5/79/f5f579ce-7bcc-05f9-b612-ecea3977388a/mzaf_5028454210013281347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/97/cb/3897cb85-279f-6698-0158-ad3f73937050/14UMGIM37917.rgb.jpg/600x600bb.jpg
+- titulo: Woman In Chains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/17/55/16175549-e2a7-751e-f469-57bd96c0db5c/mzaf_15684273100883178560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/89/80/be8980e1-36d4-48a2-24eb-70c903c41b6f/24CRGIM43206.rgb.jpg/600x600bb.jpg
+- titulo: Head Over Heels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6e/b2/ea6eb2e1-1cb5-deb2-4078-3d30e54c6a88/mzaf_13919421690829679224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/97/cb/3897cb85-279f-6698-0158-ad3f73937050/14UMGIM37917.rgb.jpg/600x600bb.jpg
+- titulo: Shout
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/41/43/744143ae-afad-8380-106e-1c1bc48922e4/14UMGIM34762.rgb.jpg/600x600bb.jpg
+- titulo: Advice For The Young At Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/82/9b/6c829b68-ed91-d8e7-8e63-eee67ecda28c/mzaf_6278479955062138503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/75/a4/be75a4a4-9186-5bd9-850b-60b530ea70b0/17UM1IM32575.rgb.jpg/600x600bb.jpg
+- titulo: Break It Down Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/2a/e8/072ae8bf-3489-20d1-ecf9-2ebaa1a0530d/mzaf_10253517679752183807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/b8/8d/52b88da7-37ef-5246-4c71-d85d83217196/00731451487521.rgb.jpg/600x600bb.jpg
+- titulo: Sowing The Seeds Of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/95/85/5695856c-c670-6381-e5ab-1f83148e8c28/mzaf_158004505910703820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7d/c5/26/7dc52696-9a6e-df05-643a-c55fe977e46e/16UMGIM53663.rgb.jpg/600x600bb.jpg
+- titulo: Mad World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/13/ce/6c13cee6-b9fe-c605-6030-1b3f8e58d6a0/mzaf_16895626596729548593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/11/70/e4117029-44e0-6e5f-4afe-3099a5e55c7f/13UAAIM59453.rgb.jpg/600x600bb.jpg
+- titulo: Pale Shelter (2nd Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/bd/fb/abbdfba8-e395-5454-487e-caaee81b8167/mzaf_2426255930366268902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/11/70/e4117029-44e0-6e5f-4afe-3099a5e55c7f/13UAAIM59453.rgb.jpg/600x600bb.jpg
+- titulo: Goodnight Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/a2/48/03a24848-bd37-14df-6ac1-917e53de6756/mzaf_11182899810147019963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/b8/8d/52b88da7-37ef-5246-4c71-d85d83217196/00731451487521.rgb.jpg/600x600bb.jpg
+- titulo: Rule The World (Everybody)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/0d/2a/040d2af6-e003-79b1-f6bf-303b6c3bfba7/mzaf_13814092577709045229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/4f/30/074f3067-96d5-9cae-b194-f4980ec53959/23UM1IM22404.rgb.jpg/600x600bb.jpg
+- titulo: Change
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/f9/bc/ddf9bc72-b0ca-246d-03c1-001bfab8db70/mzaf_6954501746853082129.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/11/70/e4117029-44e0-6e5f-4afe-3099a5e55c7f/13UAAIM59453.rgb.jpg/600x600bb.jpg
+- titulo: Until I Drown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/a4/35/72a43552-21d0-9657-a5e6-b5e11b51c30f/mzaf_8261979294950178492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/fc/63/52fc6390-0603-92e4-e068-bf1145729808/886446633381.jpg/600x600bb.jpg
+- titulo: The Working Hour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/22/96/ba229613-6a58-3f2c-8e85-e12df03551a8/mzaf_10495226061894812402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/52/e5/6952e5e6-c723-f8ee-59c7-434d38292117/14UMGIM37794.rgb.jpg/600x600bb.jpg
+- titulo: Raoul and the Kings of Spain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/44/c8/2f44c835-b50b-12ce-b327-664cb6084d62/mzaf_15626916790825745938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/fc/63/52fc6390-0603-92e4-e068-bf1145729808/886446633381.jpg/600x600bb.jpg
+- titulo: Famous Last Words
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b4/4f/45b44fcb-b91e-cf5b-6cc1-8d89250ed6d2/mzaf_1678155512896030512.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/9d/53/ad9d5321-05d4-f057-7e1d-2c777a3a8dbd/20UMGIM68874.rgb.jpg/600x600bb.jpg
+- titulo: Break The Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/85/6f/7e856f8b-b9c5-b369-527c-1d208b453157/mzaf_15469021875932742174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/89/80/be8980e1-36d4-48a2-24eb-70c903c41b6f/24CRGIM43206.rgb.jpg/600x600bb.jpg
+- titulo: Badman’s Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/2b/f4/892bf414-0204-b6c8-84e0-89e3a29e7ca2/mzaf_13168637078070241717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/89/80/be8980e1-36d4-48a2-24eb-70c903c41b6f/24CRGIM43206.rgb.jpg/600x600bb.jpg
+- titulo: Elemental
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/ce/21/61ce2126-eab0-f6aa-9d65-8a1ef8d674b1/mzaf_10440308656818764198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/52/b8/8d/52b88da7-37ef-5246-4c71-d85d83217196/00731451487521.rgb.jpg/600x600bb.jpg
+- titulo: The Tipping Point
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/81/68/41816888-1d80-ef5c-d420-1d7b703ce670/mzaf_2960402522194732375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/41/de/9a/41de9a7c-bb86-7510-3bc4-d0907911c9c3/21CRGIM29855.rgb.jpg/600x600bb.jpg

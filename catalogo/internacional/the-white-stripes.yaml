@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The White Stripes
+revisado: true
+revisar: []
+estreia: 1998
+origem: US
+formacao: dupla
+genero: Indie/Alternativo
+cor: '#ed3625'
+parecidos:
+- the-black-keys
+- queens-of-the-stone-age
+- franz-ferdinand
+fontes:
+  musicbrainz: 11ae9fbb-f3d7-4a47-936f-4c0a04d3b3b5
+  deezer: 636
+faixas:
+- titulo: Seven Nation Army
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/2d/58/fe2d587f-6344-3fb3-43f7-d318a6253dcc/mzaf_16825320951570507954.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg
+- titulo: Fell In Love With a Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/b1/ee40b1db-34d8-20d8-9a05-1b656b6e6791/mzaf_4026031449973141715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/fb/1d/1cfb1dec-aa4c-1cd7-da73-9d8b27e0ac41/886448798040.jpg/600x600bb.jpg
+- titulo: The Hardest Button to Button
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/cc/e9/2ecce9d5-e0e4-a012-8bc0-b0edf2ceef98/mzaf_18105085568924620367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg
+- titulo: Blue Orchid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/20/52/56205267-45aa-20ac-9c68-c4c320919e23/mzaf_2691603784181146282.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/9c/f1/6f9cf14a-9a03-7dca-5969-787c928a71bd/886448800347.jpg/600x600bb.jpg
+- titulo: Icky Thump
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/9d/6a/c39d6a76-edba-a05a-4cc3-2919bf7b3394/mzaf_9706903147828424453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/f2/64/bef264da-3fb5-f4e9-a044-5b3655063ab9/886448800996.jpg/600x600bb.jpg
+- titulo: I Just Don't Know What to Do With Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/9c/be/cb9cbe59-2076-df05-670d-25e2eafacb0e/mzaf_12376129330330505626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg
+- titulo: Ball and Biscuit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/2d/8d/5e2d8dfa-a976-0226-663c-de23d6e90bd3/mzaf_403098401987107434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg
+- titulo: Black Math
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/8e/ef/f68eef37-a712-f117-bac3-0bffe4012e43/mzaf_4132865021134205778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/600x600bb.jpg
+- titulo: Dead Leaves and the Dirty Ground
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/5e/a8/885ea83d-6752-788b-017d-d7794e6649f9/mzaf_17706033161622232268.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/23/9d/bd/239dbd17-c96b-d881-9c22-41c2d88cc511/TWS_DeadLeaves.jpg/600x600bb.jpg
+- titulo: Apple Blossom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/f7/20/fff72089-df72-14c9-ce44-a2ce2bed4e3e/mzaf_18419239129510274911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music42/v4/44/a7/b6/44a7b684-e4be-f1ec-648a-f9c0c13505b6/886446022987.jpg/600x600bb.jpg
+- titulo: Girl, You Have No Faith In Medicine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/82/91/01829100-06b6-0824-1a6c-007c146cd9df/mzaf_17181403658411767757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/600x600bb.jpg
+- titulo: Jolene
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/77/df/5477dfd3-2b62-5cbb-407e-70c8b20b7939/mzaf_3547239948160588619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/47/95/8f479515-7f88-a228-cb3b-101b80117c0a/886448916390.jpg/600x600bb.jpg
+- titulo: Catch Hell Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/9d/34/719d342a-c995-2d34-cda3-c61bef9a11fd/mzaf_15562011027734429100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/f2/64/bef264da-3fb5-f4e9-a044-5b3655063ab9/886448800996.jpg/600x600bb.jpg
+- titulo: St. James Infirmary Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/81/25/428125a4-9702-69e8-b2d3-75c1c61b2bda/mzaf_6754673462176542930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/90/46/1d9046de-601a-d625-ebfa-1719cdd9654d/886448797531.jpg/600x600bb.jpg
+- titulo: In The Cold, Cold Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/08/dd/b008dda9-8e1e-f5fa-6945-bd52706a64f5/mzaf_4790638825985356740.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/600x600bb.jpg
+- titulo: The Air Near My Fingers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/ca/2e/64ca2e5f-7bb9-37d1-93bf-8e6233a699eb/mzaf_7111120067884941052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/600x600bb.jpg
+- titulo: Offend In Every Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/58/4c/49584c36-74fc-7800-0e93-a3d52f094c7c/mzaf_7576437008466623995.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/fb/1d/1cfb1dec-aa4c-1cd7-da73-9d8b27e0ac41/886448798040.jpg/600x600bb.jpg
+- titulo: My Doorbell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/0e/9a/7c0e9a68-4f85-0f5c-2030-049f407d82ef/mzaf_7228079824863738911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/9c/f1/6f9cf14a-9a03-7dca-5969-787c928a71bd/886448800347.jpg/600x600bb.jpg
+- titulo: Hotel Yorba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/0e/ee/c00eeecc-4c52-979d-7115-10b6aae40d12/mzaf_9856203301759969216.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/48/b5/b9/48b5b90e-ba1e-08ff-1217-9e479afdad5d/196589901750.jpg/600x600bb.jpg
+- titulo: Hypnotize
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/7f/da/697fda6f-26a2-0947-cf55-04c48d139eb9/mzaf_8025645384596476458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/07/25/09/0725098a-09f4-f240-e551-94384a590371/886448799009.jpg/600x600bb.jpg

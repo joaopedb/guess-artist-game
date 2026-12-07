@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nirvana
+revisado: true
+revisar: []
+estreia: 1988
+origem: US
+formacao: banda
+genero: Rock
+cor: '#0ba8c6'
+parecidos:
+- red-hot-chili-peppers
+- foo-fighters
+- blur
+- pearl-jam
+- the-cranberries
+- guns-n-roses
+- green-day
+- muse
+- aerosmith
+- the-white-stripes
+- metallica
+- queen
+- ac-dc
+- r-e-m
+fontes:
+  musicbrainz: 5b11f4ce-a62d-471e-81fc-a69a8278c7da
+  deezer: 415
+faixas:
+- titulo: Smells Like Teen Spirit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/44/8e/f3448ec9-0637-5596-0591-64967a1b91e0/mzaf_48309923359714877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/03/d2/3203d294-c0a0-a016-ddcb-508a093aa0b0/11UMGIM26899.rgb.jpg/600x600bb.jpg
+- titulo: Come As You Are
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/54/99/4b549963-4a1e-ab99-915d-f060b5bdbe84/mzaf_3078953124005510849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/58/c2/7b58c21a-2b51-2bb2-e59a-9bb9b96ad8c3/00602567924166.rgb.jpg/600x600bb.jpg
+- titulo: Lithium
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/26/3a/10263abf-e10b-1b19-282f-2cfe1e160bb0/mzaf_13537127778296504562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: In Bloom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/9a/0a/409a0a80-3fd0-86b0-d589-7110ff25544a/mzaf_11533153560921851722.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/58/c2/7b58c21a-2b51-2bb2-e59a-9bb9b96ad8c3/00602567924166.rgb.jpg/600x600bb.jpg
+- titulo: Heart-Shaped Box
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/17/bc/7417bce6-a944-94cc-91c0-748b15847192/mzaf_856435119434994570.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/98/8b/8c988bfe-3f1e-9b32-d14c-b401e307b0c4/23UMGIM88513.rgb.jpg/600x600bb.jpg
+- titulo: Something In The Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/db/bd/7cdbbd76-280a-9e39-e831-c53995daf5eb/mzaf_903273155050442208.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/53/5d/5c535d31-9c80-c752-3ea3-887615eb7d51/21UM1IM09416.rgb.jpg/600x600bb.jpg
+- titulo: You Know You're Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/20/6e/c5206e30-a552-0de6-ab5b-cf96fad39f1f/mzaf_15041934182999846779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/58/c2/7b58c21a-2b51-2bb2-e59a-9bb9b96ad8c3/00602567924166.rgb.jpg/600x600bb.jpg
+- titulo: Rape Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/13/a5/4713a59e-4c6b-6795-9d40-322b75cea257/mzaf_12106351193364039307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/20/03/e32003a4-99bc-1c70-40ba-001882f35dba/00602537526840.rgb.jpg/600x600bb.jpg
+- titulo: Breed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/50/66/56506651-6799-6452-fe7c-5461d388b71c/mzaf_640409494128433896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: Polly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/0b/87/5b0b8701-b7f3-a8e6-4940-de86a5bf9245/mzaf_7743924693910666459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: Drain You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/11/0b/92110bb1-3412-8819-cc91-72ef7a24b221/mzaf_7218167161077612123.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: Dumb
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/7b/d4/2a7bd4c1-70a1-5c41-5e11-fb8c61e5caf3/mzaf_12831409827828410534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/24/33/462433f9-ee74-2d60-4538-859826a7bed7/00720642472729.rgb.jpg/600x600bb.jpg
+- titulo: About A Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/c3/53/abc3530f-b20e-d2fd-5a65-850d55a63cc7/mzaf_1500446081507195602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/fc/61/71fc6147-fa50-2e25-4e42-db8b45e345ab/Nirvana_Bleach_20th_1425px.jpg/600x600bb.jpg
+- titulo: Lounge Act
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/53/9c/aa539c91-ae3a-dca4-46e1-ca92b829fbb0/mzaf_803783493949505546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/03/d2/3203d294-c0a0-a016-ddcb-508a093aa0b0/11UMGIM26899.rgb.jpg/600x600bb.jpg
+- titulo: All Apologies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/ee/f3/a6eef3d1-eaf8-6df5-e5ea-90dc35479d96/mzaf_6271522583779091323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/46/24/33/462433f9-ee74-2d60-4538-859826a7bed7/00720642472729.rgb.jpg/600x600bb.jpg
+- titulo: Territorial Pissings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/23/01/bf2301dd-33fb-6938-dd7c-e1bb96e7bb72/mzaf_4708219920098301783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: Stay Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/04/9e/68049ef3-f6fb-b444-78cc-ed4a5e4fdd82/mzaf_11423533045884058284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: On A Plain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/80/2f/3d802f94-7206-caca-1338-520e0ed9ba90/mzaf_14682969157588617929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/fd/b9/95fdb9b2-6d2b-92a6-97f2-51c1a6d77f1a/00602527874609.rgb.jpg/600x600bb.jpg
+- titulo: Serve The Servants
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/af/8c/d1af8c3b-ce65-1656-e11d-12b502db353c/mzaf_6028930735779922119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1a/6e/9f/1a6e9fe4-8fd1-eaee-f406-58b874c8576b/19UMGIM59921.rgb.jpg/600x600bb.jpg
+- titulo: Aneurysm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/91/5d/57915db4-0796-571a-18ae-45524f6b89a8/mzaf_12086932200480173935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fc/f9/6e/fcf96ec5-8505-ef9e-0c06-c4fdbb1ed73b/00602527829463.rgb.jpg/600x600bb.jpg

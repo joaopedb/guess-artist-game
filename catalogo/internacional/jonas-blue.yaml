@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jonas Blue
+revisado: true
+revisar: []
+estreia: 2015
+origem: GB
+formacao: solo
+genero: Eletrônica
+cor: '#a16387'
+parecidos:
+- david-guetta
+- clean-bandit
+- calvin-harris
+- robin-schulz
+- galantis
+- avicii
+- tiesto
+- martin-garrix
+- r3hab
+- lost-frequencies
+- kygo
+- alesso
+- the-chainsmokers
+- marshmello
+fontes:
+  musicbrainz: 17678771-5799-4017-851a-319f25b6948d
+  deezer: 5306539
+faixas:
+- titulo: Perfect Strangers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/de/7f/d9de7f2d-654a-e075-8199-01c6dd44f7ab/mzaf_10392303584595191332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ad/64/a4/ad64a4da-e3ba-7b01-891a-9c9befa50e05/23UM1IM61829.rgb.jpg/600x600bb.jpg
+- titulo: Edge of Desire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/37/97/4037978b-5c2d-ae91-ed93-080261da797a/mzaf_3961243570996996424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/24/2b/d7242bff-ffaa-42f7-6790-a6e7c0b0811d/826194698799.png/600x600bb.jpg
+- titulo: Ritual
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/54/d8/3f54d850-1b7b-5589-cc06-8fa07fff0124/mzaf_1257025730824259381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/82/d3/a182d334-9334-027b-73c8-80c37adcf71a/19UMGIM40908.rgb.jpg/600x600bb.jpg
+- titulo: Mama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/47/8e/ee478e7a-b0ac-f7b3-43d6-02766a9a7bfd/mzaf_4860788747944074938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/a7/93/ffa7930f-1c18-c030-2f1b-47f9441a616a/00602557718577.rgb.jpg/600x600bb.jpg
+- titulo: By Your Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/80/c0/2c80c0ba-8eb3-9a1d-7ef3-c57a78f92610/mzaf_8357031957883277575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2a/69/a6/2a69a607-e194-8bac-7c2b-e08f22f7f835/16UMGIM69628.rgb.jpg/600x600bb.jpg
+- titulo: Crying On The Dancefloor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/94/c7/7f94c798-4a68-bd14-c192-10b6549428d5/mzaf_3960681695280929572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/cf/e8/70cfe831-fe95-df9f-be41-5b1548370ac3/196589958174.jpg/600x600bb.jpg
+- titulo: Polaroid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/e8/f6/fbe8f6dd-cceb-9334-b2c9-b8f12ec9492e/mzaf_17251839995207663697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/1f/9f/041f9f57-7f73-5656-bf70-e59d3d80a78b/18UMGIM57678.rgb.jpg/600x600bb.jpg
+- titulo: I See Love (From Hotel Transylvania 3)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/01/c1/0801c12f-1bb2-4d30-d366-14f92d6cc754/mzaf_13408577811825352750.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6c/97/c5/6c97c564-66f4-3952-4bf7-dce83445d1f7/18UMGIM38208.rgb.jpg/600x600bb.jpg
+- titulo: What I Like About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/37/b7/b237b7cf-86e8-3385-a560-06037547320f/mzaf_17107828187009260964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/1a/74/6c1a74f1-0a28-bffa-2e78-53d3ffb4674b/00602577585524.rgb.jpg/600x600bb.jpg
+- titulo: Alien
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/20/39/4d203908-52a4-8865-c914-56c55284ed6c/mzaf_11691727381136437360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/98/e6/e598e6e3-b08c-e1e9-9be4-cc713863de87/00050087388492.rgb.jpg/600x600bb.jpg
+- titulo: Hearts Ain't Gonna Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/7e/23/127e23ef-62d2-812a-8260-7ed1b300ea14/mzaf_8826770232071346032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5d/78/b2/5d78b2e7-47ab-6025-f398-d28a31743c11/00602567235903.rgb.jpg/600x600bb.jpg
+- titulo: Hear Me Say
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/01/17/e4011711-b5d0-5a9d-d648-5d4a7b8e641c/mzaf_11969842234460797159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/83/ae/c783ae1a-7609-cf3f-0939-58a5b8195aa2/21UMGIM54987.rgb.jpg/600x600bb.jpg
+- titulo: Back & Forth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/70/68/987068b1-447b-abf7-cdbd-b0e1cd239199/mzaf_6138746444170765830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cc/fd/5c/ccfd5cef-31c1-665f-a04e-12f70f15e082/886447293829.jpg/600x600bb.jpg
+- titulo: Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/62/f5/f162f5ff-0044-5a59-7813-044530686569/mzaf_10624503155685176492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/80/c5/f080c567-40f5-dade-2575-32665f8834d2/826194715090.png/600x600bb.jpg
+- titulo: Don’t Wake Me Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/ec/04/3bec0441-8334-7852-b705-f911d4a2a2ec/mzaf_2535553535241798450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/ff/8f/5fff8f70-9789-41a2-e5e2-db391b0cfa11/21UM1IM44646.rgb.jpg/600x600bb.jpg
+- titulo: Finally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/3a/89/8c3a8906-6610-c027-3be4-8424293ac4b3/mzaf_11857640649280904092.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fb/42/6c/fb426c31-c87e-b86d-0268-c579a2daa9e2/22UM1IM42973.rgb.jpg/600x600bb.jpg
+- titulo: Weekends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/54/76/5b5476c3-3460-b8d2-c30e-eea623abdbf6/mzaf_1360053843712390514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/9d/22/f89d2212-a795-5cb0-4ebf-329a5c0b0986/23UMGIM80158.rgb.jpg/600x600bb.jpg
+- titulo: Girl 2.0
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/17/6e/1d176e1a-be91-57d7-1948-c2a9f446ab51/mzaf_936829886445842915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/0b/2a/e50b2a58-b7f4-c7fc-8b5c-ea4914084369/826194715014.png/600x600bb.jpg
+- titulo: Rest Of My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/16/0b/da160b22-d7c5-a968-e12a-5a3011c0fe59/mzaf_17057926548703296596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/56/d6/22/56d62210-3045-74cb-cb79-d068e2833575/24UMGIM19013.rgb.jpg/600x600bb.jpg
+- titulo: Something Stupid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/0a/73/040a736b-696e-9de1-1073-c3223a504ef3/mzaf_15166328036782746087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/6a/00/7b6a0060-7d26-d2a3-7850-7c875358fa3c/21UMGIM00544.rgb.jpg/600x600bb.jpg

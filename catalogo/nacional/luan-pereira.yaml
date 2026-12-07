@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Luan Pereira
+revisado: true
+revisar: []
+estreia: 2022
+origem: SP
+formacao: solo
+genero: Sertanejo
+cor: '#b35627'
+parecidos:
+- guilherme-benuto
+- humberto-ronaldo
+- diego-victor-hugo
+- israel-rodolffo
+- ana-castela
+- felipe-e-rodrigo
+- hugo-guilherme
+- clayton-romario
+fontes:
+  musicbrainz: e43f8926-29db-481e-a4d9-04e45c0aeccb
+  deezer: 122123672
+faixas:
+- titulo: 10 SEGUNDOS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/40/69/374069f7-1e64-0ac5-033d-074a1a6702f9/mzaf_7568591068505639882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/70/53/f57053e9-927f-5bec-4c6a-40e0f0f1be64/196874100226.jpg/600x600bb.jpg
+- titulo: NÃO ERA LOVE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/ad/0f/a2ad0fbe-e2ac-af49-d0ce-3c4aec233397/mzaf_7308562146570537374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/f2/7d/bbf27d12-97e9-25e6-39b4-df5324fcf2bc/196873025056.jpg/600x600bb.jpg
+- titulo: FALTA DE QUÊ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/05/4c/ff054c61-9651-089f-bd8d-7b7bef2dd99e/mzaf_11205786794666483201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/55/0a/4e550aa0-f41c-b31c-ca88-fb82a3469cb2/7891430896676.jpg/600x600bb.jpg
+- titulo: Saveiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/98/9e/11989e0e-375e-d867-842c-c19fe1a30076/mzaf_4560880823775424143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/5b/90/705b9084-bee2-af29-410d-fda338332349/196872246544.jpg/600x600bb.jpg
+- titulo: SENTA PRO COUNTRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/78/76/dd7876ec-7c7d-b1bc-2007-917f0f47a574/mzaf_4067001444484249518.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/43/d2/dc43d2f2-befa-3e6c-e387-1ec7280295f2/196874365458.jpg/600x600bb.jpg
+- titulo: MOLETOM
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/e5/1c/4ce51c33-4dea-0b32-5853-b6cca0e92b13/mzaf_5068536643810603158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/8a/41/b38a4107-8796-1f52-f959-6c7b71128e45/7891430872670.jpg/600x600bb.jpg
+- titulo: NUNCA ESQUECIDO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/c7/57/79c7578b-2473-cc92-8e26-cd07701101f6/mzaf_11318029342444442901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/90/4e/81904e81-2966-b819-ce2b-bf1c0b46f703/196874012581.jpg/600x600bb.jpg
+- titulo: Exigente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/dd/13/b7dd1341-47f7-3689-1e70-3562f7d68de7/mzaf_14301069366364443246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/4c/34/754c3432-ea3d-c80e-cb15-77881e0cb872/5064158214707_cover.jpg/600x600bb.jpg
+- titulo: Roça Em Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/45/36/ed453699-fe46-410c-238b-9436cb53ef18/mzaf_5466282110544167778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/59/8c/e2598cc9-1259-be2b-1319-6a9ad4789a05/7891430735975.jpg/600x600bb.jpg
+- titulo: EU SOU SENTIMENTO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/db/1f/9cdb1fd4-8cda-25a0-88e1-a4458c59ae89/mzaf_10394449591575247264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/bb/04/80bb0498-3aae-d29e-4c2d-84b41b00ed33/196872137446.jpg/600x600bb.jpg
+- titulo: DEPOIS DO RODEIO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/f0/ca/2ff0ca3d-e689-d5a6-6119-8a617377b2f6/mzaf_8628889060695112514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/72/d2/7372d2e9-f6c5-904f-156e-d6bc9b84ae47/196872418668.jpg/600x600bb.jpg
+- titulo: Senta No Fazendeiro 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/9d/0e/5b9d0e29-58c6-57d4-f8db-9ec507eceea5/mzaf_7729605773763878283.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/c5/70/74c5700f-3664-76d7-54b2-8255c53b472b/26UMGIM41192.rgb.jpg/600x600bb.jpg
+- titulo: DENTRO DA HILUX
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/45/43/0445430c-1523-9bc5-e50e-e22ae5d5c158/mzaf_17850697759151394214.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8e/43/ce/8e43ce0e-ea22-67a7-0357-afd5c059f05c/7891430872878.jpg/600x600bb.jpg
+- titulo: HILUX 2.0
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/95/f8/4a95f899-94d3-a2a4-8429-8e179cfa1102/mzaf_4330862799703300865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/25/26/dc252698-d1aa-3ecb-9db0-e8c75aafd029/196874566183.jpg/600x600bb.jpg
+- titulo: Pirulito Vermelho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/8f/6a/e18f6acb-c7fd-49aa-2ba7-31d2438b6ef4/mzaf_10623384311757536035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/dd/35/2bdd3543-1edd-22bb-4246-dcdcfbc59bad/196871215114.jpg/600x600bb.jpg
+- titulo: Alto Padrão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/ef/10/70ef100c-3c66-dd77-b2ed-86acaa2b7e20/mzaf_10773517982150929348.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/fe/c2/fafec28b-e164-996e-1f96-95156bcb18ca/0.jpg/600x600bb.jpg
+- titulo: Silverado (AgroPlay Verão)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/da/6b/03/da6b03fc-e6a4-0439-3f5c-984b3ab30e34/mzaf_1354684940768823628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ae/f9/3e/aef93ee4-f096-52af-840e-14fa907d6251/8721056538300.png/600x600bb.jpg
+- titulo: PEDACIN DO COUNTRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/b0/d6/86b0d6d6-a1f9-6b8f-fbbf-54f97cdf3631/mzaf_8975665159711716225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/2c/17/302c1775-d297-9443-7f12-ee525493119c/196874525074.jpg/600x600bb.jpg

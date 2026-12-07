@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Elis Regina
+revisado: true
+revisar: []
+estreia: 1961
+origem: RS
+formacao: solo
+genero: MPB
+cor: '#2b333d'
+parecidos:
+- gal-costa
+- caetano-veloso
+- gilberto-gil
+- toquinho
+- maria-bethania
+- milton-nascimento
+- vinicius-de-moraes
+- djavan
+- ney-matogrosso
+- gonzaguinha
+fontes:
+  musicbrainz: e9e85a54-074c-4d29-a886-bcaaa9d44f9f
+  deezer: 15827
+faixas:
+- titulo: Como Nossos Pais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/52/46/9a524602-0b48-12e6-fdb7-41abd2fb7840/mzaf_5182268160979002809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/2f/6b/d62f6b7f-2f49-dd65-0728-bfbd8658aad8/16UMGIM81684.rgb.jpg/600x600bb.jpg
+- titulo: Águas De Março
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/3a/6d/c53a6d25-0a8f-6290-24c5-3d8da15ad76b/mzaf_6643237540122083588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/46/e1/d646e142-3379-29c9-8a5b-63bed0577752/06UMGIM53833.rgb.jpg/600x600bb.jpg
+- titulo: Maria, Maria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2f/4e/e2/2f4ee299-eb05-fe69-2af8-2602a11fe096/mzaf_15255651356825346461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/4f/6e/74/4f6e7468-6a55-cb62-1d10-0b7b121cb05a/190296980282.jpg/600x600bb.jpg
+- titulo: Tiro Ao Álvaro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/07/d0/9207d0df-fdf2-f7f0-201c-f2a8853aa7d1/mzaf_4866723877782072809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/67/3c/69673cf7-4ed5-7798-e36d-52789c0adba1/13ULAIM50530.rgb.jpg/600x600bb.jpg
+- titulo: O bêbado e a equilibrista
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/4a/63/ec4a63a9-7b20-6e23-9246-be7b98db0be3/mzaf_12718129889555991151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4e/ea/f7/4eeaf7bf-2c85-2d75-ec42-91201ab86fcb/dj.yswllmbg.jpg/600x600bb.jpg
+- titulo: Alô, alô marciano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a4/26/2a/a4262a2f-7d29-a1bf-8873-0fc225445296/mzaf_13473671229578401140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/b1/2b/b2/b12bb2ed-bada-e17c-f01d-cc90fe84de84/190296982071.jpg/600x600bb.jpg
+- titulo: Romaria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/3b/5e/6f3b5ef0-b96f-4395-55bc-6ee7d1dc48b6/mzaf_14191372617623334799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/63/55/f2/6355f244-36b9-7401-6fd4-478ca270578c/00042283206021.rgb.jpg/600x600bb.jpg
+- titulo: Madalena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ae/66/7d/ae667dc9-153f-49da-87a0-013e97c1daae/mzaf_2730198149314329196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/6b/11/076b1143-6513-8be6-c2ab-abcbe23fc11a/07UMGIM15919.rgb.jpg/600x600bb.jpg
+- titulo: Só Tinha De Ser Com Voce (Com Tom)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/d1/72/a9d172e7-b8ac-e40a-00a8-a7cfd06084bf/mzaf_12068528012776934399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Velha Roupa Colorida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/f6/77/4df677fa-e6d3-71f0-63c6-7ce034f559c0/mzaf_7840208566608078764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/53/03/e2530336-1301-d225-e91a-5500a4fe46fd/18UMGIM35639.rgb.jpg/600x600bb.jpg
+- titulo: Casa No Campo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/05/81/ae058152-3ba3-6cc7-02ac-066a2dd539e0/mzaf_1102744686402524490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/46/e1/d646e142-3379-29c9-8a5b-63bed0577752/06UMGIM53833.rgb.jpg/600x600bb.jpg
+- titulo: Fascinaçao
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/b9/bd/aeb9bda5-b07f-29bb-e416-71e5e20a9774/mzaf_5335758096641115374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/53/03/e2530336-1301-d225-e91a-5500a4fe46fd/18UMGIM35639.rgb.jpg/600x600bb.jpg
+- titulo: Vou Deitar E Rolar (Quaquaraquaqua)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/34/b9/b134b9a9-acb7-9cd6-9ecc-9590a51a24ea/mzaf_376313434680110612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/43/41/f9434116-11a4-9bc4-07cc-09f5a43e8c71/06UMGIM45418.rgb.jpg/600x600bb.jpg
+- titulo: Atras Da Porta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/0b/fc/e10bfc77-9a83-5bfe-5bff-2ae807a05530/mzaf_2627811230624923564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d6/46/e1/d646e142-3379-29c9-8a5b-63bed0577752/06UMGIM53833.rgb.jpg/600x600bb.jpg
+- titulo: Corcovado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/24/0b/25240b05-22a1-f0dd-2e25-a31a70dc28d3/mzaf_7309994071332096931.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: Para Lennon e McCartney
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/f2/db/27f2dbf2-5570-d651-783c-159650de88ca/mzaf_3365011459369615666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/07/90/440790a4-d773-6088-1335-99bcde18d917/0.jpg/600x600bb.jpg
+- titulo: Brigas Nunca Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/8b/74/e88b74cb-62c0-8c3a-1e5a-1a70e2b42f05/mzaf_17060008124014365829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/6e/0c/f16e0cca-3d7a-bd6c-6695-846b583c53b4/18UMGIM64810.rgb.jpg/600x600bb.jpg
+- titulo: As Curvas Da Estrada De Santos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/00/1b/ab001b58-23cd-74f4-8b4f-4335fc0db0ed/mzaf_7525432543614955424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/71/96/fb7196fa-6bca-bea0-1b9f-29bdb1b196ee/06UMGIM11912.rgb.jpg/600x600bb.jpg
+- titulo: Aprendendo A Jogar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/21/52/6b215200-29d3-862d-68c7-d7785a660169/mzaf_16586315744156523935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/19/56/581956d9-fdb0-7173-b61f-dbcc7a9420d8/14ULAIM03798.rgb.jpg/600x600bb.jpg
+- titulo: Se Eu Quiser Falar Com Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/69/bf/4169bfd6-9dae-d35b-1743-ceee55274085/mzaf_10675860073947579139.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/58/19/56/581956d9-fdb0-7173-b61f-dbcc7a9420d8/14ULAIM03798.rgb.jpg/600x600bb.jpg

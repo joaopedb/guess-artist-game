@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Flo Rida
+revisado: true
+revisar: []
+estreia: 2007
+origem: US
+formacao: solo
+genero: Eletrônica
+cor: '#b8171a'
+parecidos:
+- pitbull
+- jason-derulo
+- david-guetta
+- rihanna
+- usher
+- timbaland
+- black-eyed-peas
+- calvin-harris
+- avicii
+- clean-bandit
+- steve-aoki
+fontes:
+  musicbrainz: 4593d49a-7f67-46ba-9ec0-126bd676286f
+  deezer: 64333
+faixas:
+- titulo: Good Feeling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/b6/da/4fb6da82-106a-6356-ea3a-8c509cdc6078/mzaf_5983308122310391177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/6f/37/3c6f378c-c580-ca27-5308-c6ce47bb953a/075679953728.jpg/600x600bb.jpg
+- titulo: Whistle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/b7/f6/45b7f6b7-09ab-913d-a13f-ead22039a708/mzaf_13057173187947537148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9e/96/d6/9e96d69a-d601-418d-7ae9-17526f0ff428/075679961389.jpg/600x600bb.jpg
+- titulo: I Cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/f9/e8/20f9e8b0-f6f8-dff4-b39d-bb282c742bec/mzaf_7789849293757278910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/87/3f/04873fda-a44c-1581-745a-35ebf53b0074/075679971685.jpg/600x600bb.jpg
+- titulo: My House
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/5e/f1/b65ef1d9-f040-cf34-cc4f-204a9c4f1730/mzaf_6904926973601899576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a9/aa/d0/a9aad0bb-e8a3-768f-8555-4b644a17553e/075679930903.jpg/600x600bb.jpg
+- titulo: Low
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/8e/64/b38e64fe-81b4-353a-0912-e849792bd7d5/mzaf_3197818180611327662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/42/a0/1442a084-36ea-09a0-ff87-d5aea0cc19f8/mzi.ktgesuhn.jpg/600x600bb.jpg
+- titulo: Turn Around (5,4,3,2,1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/cc/02/7fcc02be-f2d0-d427-1825-cc79b302abef/mzaf_215142269475543344.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/cd/2f/cdcd2f66-4b3c-6320-29b1-7f8b910903fa/mzi.vvttyvcb.jpg/600x600bb.jpg
+- titulo: Floats Your Boat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/b2/16/b4b21644-44bc-e2fb-b5ab-34e82b223a9c/mzaf_207244750366822937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/1c/c3/961cc364-c03d-ede0-d695-504cb6a854cb/810134798731.png/600x600bb.jpg
+- titulo: Let It Roll
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/76/52/717652c6-37e4-8c02-43d5-fa9d1e2b1459/mzaf_10347851390917777447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/87/3f/04873fda-a44c-1581-745a-35ebf53b0074/075679971685.jpg/600x600bb.jpg
+- titulo: Borracho Y Loco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/4d/e6/3a4de604-7716-36e8-5977-6652b6a02c5a/mzaf_7405415000255341549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/78/61/9d786144-04ec-84ae-c833-12abc864debc/199350650420.jpg/600x600bb.jpg
+- titulo: High Heels - Party Down Under Extended Workout
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/61/d1/a161d1f7-d1c8-bbe8-2a52-40decbf65663/mzaf_1080215259945812515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/cd/a8/26cda8f5-9e95-8f10-4bca-462b7dd50c02/810134791992.png/600x600bb.jpg
+- titulo: Once in a Lifetime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/52/fd/7b52fd00-03b5-5454-344f-171359d1f948/mzaf_1757663996433078496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a9/aa/d0/a9aad0bb-e8a3-768f-8555-4b644a17553e/075679930903.jpg/600x600bb.jpg
+- titulo: Cake (Challenge Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/df/43/f8df43e5-dd62-9431-b86d-f96fe84dcd4b/mzaf_7218133416351931729.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/4b/60/074b6017-73fe-4f9d-b147-ffdaa2cc07e8/075679902870.jpg/600x600bb.jpg
+- titulo: Sweet Sensation
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/fb/19/2cfb1997-1847-0b52-37a1-07e6299ceafe/mzaf_10440014174850723497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/03/8e/96038e60-3da6-5a07-e365-9b92f25ba775/075679875129.jpg/600x600bb.jpg
+- titulo: How I Feel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/a5/e8/7ca5e8fe-2f1d-7835-4e73-42e4c86fa683/mzaf_10756126563290524767.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1f/dc/6b/1fdc6ba3-7ec9-00d6-8d78-7d6a688bf255/075679947505.jpg/600x600bb.jpg
+- titulo: Do Si Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/0a/31/430a3159-8531-1b4d-b7f0-2b4a74d9704e/mzaf_15875307455512559198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/be/c9/fabec92b-3dd0-dafe-3a20-a7606d7c9a24/810134791701.png/600x600bb.jpg
+- titulo: When I Grow Up (Young, Wild, & Free)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/dc/9a/86dc9a2a-c8ed-ac87-c45a-a10309f396f3/mzaf_2168460308596015045.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/f3/2e/8df32e7d-177d-544c-2627-0f61a9985681/810134799714.png/600x600bb.jpg
+- titulo: Ms. Hangover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/b9/6b/c0b96bcb-fd3f-f075-2afc-d4260fedd2d8/mzaf_275238429080120153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/f9/d3/02f9d3c2-fac8-73ba-82a2-bdd89160f8d1/mzi.rhxlrorf.jpg/600x600bb.jpg
+- titulo: No Bad Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/f8/6a/4ef86a5d-c7d0-4cf5-1c37-ea5717772212/mzaf_12652265474786973336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/c6/e3/c3c6e377-7dbe-fd8a-be3a-29f1582c0992/8720923316690.png/600x600bb.jpg

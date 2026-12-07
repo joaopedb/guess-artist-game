@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Eric Clapton
+revisado: true
+revisar: []
+estreia: 1970
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#6e6d7b'
+parecidos:
+- joe-cocker
+- the-rolling-stones
+- fleetwood-mac
+- bob-dylan
+- rod-stewart
+- dire-straits
+fontes:
+  musicbrainz: 618b6900-0618-4f1e-b835-bccb17f84294
+  deezer: 192
+faixas:
+- titulo: Cocaine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/d2/dd/0dd2ddfa-58de-1798-a516-25b4824c5240/mzaf_7588347850943583600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/91/ca/9191caea-f687-12a5-a377-b5563b3cc1a0/00731452188120.rgb.jpg/600x600bb.jpg
+- titulo: Change the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/a6/e4/1da6e415-eb2c-5236-072b-4270bda847dd/mzaf_8750502140774397636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/a8/99/b4a89922-4b67-104e-f85c-d6d478303e65/93624755364.jpg/600x600bb.jpg
+- titulo: Tears in Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/81/82/4f8182af-b89c-2387-38bc-8c7b763abb9d/mzaf_15332995935747955996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/8b/d8/528bd887-f2c7-3e59-a100-b517e064d908/603497909032.jpg/600x600bb.jpg
+- titulo: Wonderful Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/25/88/b0258805-a882-5353-52f6-bc674e6a89dc/mzaf_2298561989738990856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/8b/8e/e68b8eb1-ddce-3332-4e66-5a15ccc04d6f/00600753407301.rgb.jpg/600x600bb.jpg
+- titulo: Ten Long Years
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/50/08/c450084d-4711-d7f2-7e96-322a214584e7/mzaf_2461669527487321529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4a/72/f94a72c5-24af-a6ed-5446-34431abca479/197188649494.jpg/600x600bb.jpg
+- titulo: Bad Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/d3/c7/0cd3c7ff-848b-5e56-48d8-95decd64fb29/mzaf_4057777439383689361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/95/ec/bc/95ecbc4a-f884-dd3f-d015-6e15031bc40b/75992607469.jpg/600x600bb.jpg
+- titulo: My Father's Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a4/4f/c0a44fc6-ceea-f72f-ba23-d62969a1463c/mzaf_3542026523732678344.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bd/c1/3d/bdc13d88-1ce4-6cdd-3ebf-c2b9a187d46a/93624657767.jpg/600x600bb.jpg
+- titulo: I Shot The Sheriff
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/25/ea/4f25eaeb-6c20-df20-8585-37cd60d7712e/mzaf_11292069142765633040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/23/7c/1b237c63-e97a-126e-52c4-1fa49e955486/00731452930521.rgb.jpg/600x600bb.jpg
+- titulo: Riding With the King
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/88/b2/b088b29c-e39f-845a-1951-c8e4c9d39377/mzaf_4695507957649220462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4a/72/f94a72c5-24af-a6ed-5446-34431abca479/197188649494.jpg/600x600bb.jpg
+- titulo: Love Comes to Everyone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/09/34/690934f5-28af-0932-fbfb-4cf6929ab154/mzaf_2429745872918838925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7c/5b/72/7c5b72bb-9111-7652-eb7c-40e9dc74cb57/93624953562.jpg/600x600bb.jpg
+- titulo: It's Probably Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/ef/cd/f2efcd29-ca1c-73a6-1552-08299c813a88/mzaf_16659217995033224134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/69/4d/bb694df8-31dc-1055-1e90-6aa1cf75ccfb/22UM1IM41199.rgb.jpg/600x600bb.jpg
+- titulo: Three O'Clock Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/78/bf/0d78bf48-d3e2-0aea-0f43-fac9b0c20382/mzaf_15736273981994801311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4a/72/f94a72c5-24af-a6ed-5446-34431abca479/197188649494.jpg/600x600bb.jpg
+- titulo: The Thrill Is Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/b4/fc/6ab4fc05-3b02-84b1-44c1-5605ce777feb/mzaf_14444346885096784464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/5d/05/995d0592-8ddf-7b47-2796-7f8aa9241b1e/198704957109_Cover.jpg/600x600bb.jpg
+- titulo: Lay Down Sally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/f8/57/66f8577c-2ab3-8edf-6493-2dea44906171/mzaf_14164524037926516550.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/8b/8e/e68b8eb1-ddce-3332-4e66-5a15ccc04d6f/00600753407301.rgb.jpg/600x600bb.jpg
+- titulo: Autumn Leaves
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/2b/dd/672bdd85-7c3e-30bf-74a1-e93a952d451b/mzaf_15575560079463424849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5f/69/5e/mzi.swqfczge.jpg/600x600bb.jpg
+- titulo: Help the Poor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/99/3c/5f993cac-07f5-67e1-54eb-272ca1a37ceb/mzaf_14347629497164544865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/4a/72/f94a72c5-24af-a6ed-5446-34431abca479/197188649494.jpg/600x600bb.jpg
+- titulo: Knockin' On Heaven's Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/ae/cf/f8aecfd6-c7af-f63c-6062-00d93cff518c/mzaf_14818597344774350756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/69/90/4b699054-3241-d351-c3b5-60e57788ba9b/00602498299630.rgb.jpg/600x600bb.jpg
+- titulo: Roll On (Bonus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/be/a0/99bea038-f823-f20c-63d0-53140ecdcbb5/mzaf_5797402367777857450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/d5/a6/06d5a691-4b95-4f3a-2f49-13518eb8a465/885288040906.jpg/600x600bb.jpg
+- titulo: Key to the Highway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/34/84/4734848e-b81c-ff20-fbf3-ece1edd2ecc5/mzaf_210996282185403007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/fd/ca/1dfdca0c-5ea1-b73c-e065-cae47fedbbf3/21UMGIM77202.rgb.jpg/600x600bb.jpg

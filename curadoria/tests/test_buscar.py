@@ -135,3 +135,63 @@ def test_monta_rascunho_nao_revisado_com_avisos():
     assert dados["revisar"] == ["formação: confirmar"]
     assert dados["cor"] == "#aabbcc" and dados["fontes"] == {"deezer": 1}
     assert list(dados)[0] == "nome"
+
+
+# genero: gênero mais frequente nos álbuns do Deezer, convertido para a lista fechada do Modo
+from whosing_curadoria.buscar import genero  # noqa: E402
+
+ROCK, POP, SERTANEJO, RAP_FUNK_BR, AXE_FORRO, METAL, JAZZ = 152, 132, 80, 472, 76, 464, 129
+
+
+def test_genero_mais_frequente_nos_albuns():
+    assert genero([ROCK, ROCK, POP], "nacional") == ("Rock", None)
+
+
+def test_mesmo_id_vira_generos_diferentes_por_modo():
+    assert genero([METAL], "nacional") == ("Rock", None)
+    assert genero([METAL], "internacional") == ("Metal", None)
+
+
+def test_generos_ambiguos_do_deezer_pedem_revisao():
+    valor, aviso = genero([RAP_FUNK_BR], "nacional")
+    assert valor == "Funk" and "Rap" in aviso
+    valor, aviso = genero([AXE_FORRO], "nacional")
+    assert valor == "Forró/Piseiro" and "Axé" in aviso
+
+
+def test_empate_pede_revisao():
+    valor, aviso = genero([ROCK, SERTANEJO], "nacional")
+    assert valor in ("Rock", "Sertanejo") and "empate" in aviso
+
+
+def test_genero_fora_da_lista_ou_sem_albuns_fica_vazio_para_revisao():
+    assert genero([JAZZ], "nacional")[0] is None
+    assert genero([], "internacional")[0] is None
+    assert genero([-1, 0], "internacional")[0] is None
+
+
+def test_validar_exige_genero_da_lista_do_modo():
+    from whosing_curadoria.validar import validar
+    geo = {"regiaoDaUf": {"DF": "Centro-Oeste"}, "paises": {}}
+    base = {"nome": "Legião Urbana", "estreia": 1985, "origem": "DF", "formacao": "banda"}
+    generos = {"nacional": ["Rock"], "internacional": ["Metal"]}
+    assert validar([("nacional", "legiao-urbana", {**base, "genero": "Rock"})], geo, generos) == []
+    assert validar([("nacional", "legiao-urbana", {**base, "genero": "Metal"})], geo, generos) == [
+        "nacional/legiao-urbana: genero 'Metal' não está na lista do Modo (generos.json)"]
+
+
+MPB, SOUL_FUNK = 78, 169
+
+
+def test_pop_e_o_padrao_do_deezer_e_pesa_menos():
+    # Caetano no Deezer: 43 álbuns "Pop", 39 "MPB" → MPB
+    assert genero([POP] * 43 + [MPB] * 39, "nacional") == ("MPB", None)
+    # Capital Inicial: 20 "Pop", 10 "Rock" → Rock
+    assert genero([POP] * 20 + [ROCK] * 10, "nacional")[0] == "Rock"
+    # Jota Quest: 74 "Pop", 3 "Rock" → Pop de verdade
+    assert genero([POP] * 74 + [ROCK] * 3, "nacional") == ("Pop", None)
+
+
+def test_disputa_apertada_pede_revisao():
+    valor, aviso = genero([POP] * 40 + [SOUL_FUNK] * 14, "nacional")  # Anitta
+    assert valor == "Pop" and aviso

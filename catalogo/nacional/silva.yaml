@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Silva
+revisado: true
+revisar: []
+estreia: 2011
+origem: ES
+formacao: solo
+genero: MPB
+cor: '#d7d84b'
+parecidos:
+- maria-gadu
+- vanessa-da-mata
+- tiago-iorc
+- liniker
+fontes:
+  musicbrainz: 3ef9936f-9f5a-45f8-a80d-73684e4f2ef2
+  deezer: 68030
+faixas:
+- titulo: Preciso Dizer Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/94/5b/22/945b2299-7108-c410-c871-13c72a1807c1/mzaf_14432413677448675508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e0/ac/fe/e0acfe02-a89b-d091-e250-2c2cc140e6e4/7891430801878.jpg/600x600bb.jpg
+- titulo: A Cor É Rosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cb/16/b4/cb16b49b-cbd6-c556-f415-17db1f0e4d1e/mzaf_7983565717539912665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dc/43/bf/dc43bfcf-62fb-cd83-cb82-4468a2768dec/7891430266479.jpg/600x600bb.jpg
+- titulo: Beija Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/d1/b2/2ad1b214-82b8-69ea-3140-02f3b42be570/mzaf_8411697855041646461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Fica Tudo Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e4/de/dae4deb7-d6b4-9f15-0384-12262e3b60bd/mzaf_8994564578418067712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/f9/84/13f984f1-4c00-07be-f86f-c953c7410617/7891430275075.jpg/600x600bb.jpg
+- titulo: Um Pôr do Sol Na Praia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/64/31/ad64311a-41d0-ee77-73bd-2e11c2ebf1eb/mzaf_11525851622599014739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8c/2a/86/8c2a8629-6a13-16b8-88fb-e526670cf000/7891430397876.jpg/600x600bb.jpg
+- titulo: Ainda Lembro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/22/e9/b922e9b9-9d66-0447-6b83-af970e22fb7c/mzaf_13072266828779032316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Não Vá Embora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/8d/b5/d08db546-f5d8-777f-d2f0-74b23e1d07b7/mzaf_2245627009098943732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Te Vi Na Rua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/06/db/5e06dbd6-0dad-31bd-1f53-2c6078e259df/mzaf_14292909918602306291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/f9/81/60f9813d-634e-5508-3c46-2f77378274d1/8445162559744.jpg/600x600bb.jpg
+- titulo: SUDAMÉRICA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/2c/8e/832c8e8f-050a-acd5-3f08-bfc9a1220431/mzaf_14535522718275685766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/03/4e/39034e4e-4672-831c-efcc-1b551def3543/196874201312.jpg/600x600bb.jpg
+- titulo: Infinito Particular
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/39/e6/e939e678-f1d9-2e67-09fd-7c4625b16099/mzaf_15349592773385172846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Feliz e Ponto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/71/fb/6c71fbc2-5f74-165a-6f60-ed93555138c0/mzaf_12386179509156400593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/c6/27/e8/c627e89a-bd1d-e63d-8b5d-42d3e5a9f2bd/mzm.oskpwhpx.jpg/600x600bb.jpg
+- titulo: Duas da Tarde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/c9/ac/2bc9ac58-c38a-0ae9-dfbf-79d604210771/mzaf_6137460332659692876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/06/1a/be/061abe75-a54e-e867-8318-745a48e0ff5e/7891430462925.jpg/600x600bb.jpg
+- titulo: VIRÁ
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/7a/c4/8f7ac4aa-762e-8333-de60-b42f9036cff7/mzaf_15892471150649507247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/35/36/703536cc-ab39-acf9-76ee-140f550fb305/196873609232.jpg/600x600bb.jpg
+- titulo: Noturna (Nada de Novo na Noite)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/8f/01/9a8f01ac-135f-8d80-02c7-ac07bb8edaee/mzaf_607909768548239441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/aa/65/c2/aa65c2b1-bde7-dd28-5441-2607603269e7/7891430220471.jpg/600x600bb.jpg
+- titulo: Brisa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7e/ff/16/7eff1696-08c3-1f5c-5932-225f3ca3c1fe/mzaf_8471579120603484264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ed/f9/8f/edf98f86-759d-9cf7-e903-7623efd7c4b5/7891430337872.jpg/600x600bb.jpg
+- titulo: Não É Fácil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/9d/58/209d5847-163b-0788-f6da-9a8cba9d7752/mzaf_13202886392913549574.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Um Girassol da Cor do Seu Cabelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ab/c1/69/abc169f6-151c-2231-2445-3487351b0490/mzaf_2975749834167610792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/d2/e4/62/d2e46251-580e-293b-e945-8679c7b9cbeb/7891430025977.jpg/600x600bb.jpg
+- titulo: Tudo Que Eu Quero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/a6/50/62a6506a-4ac0-17b1-e91a-00fee493ed37/mzaf_3360208592690279652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b3/c1/98/b3c19804-6ab7-7ba8-06c0-0e769e6fe776/7891430835170.jpg/600x600bb.jpg
+- titulo: Eu Sei (Na Mira)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/30/11/d330113d-9992-d480-d0e2-96f9f555cf92/mzaf_8679392572604023694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a8/53/82/a8538231-8eb6-7632-0a93-436e050f54d8/7891430445423.jpg/600x600bb.jpg
+- titulo: Copo D'Água
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/fa/7f/c9fa7fc8-df4b-6037-1c23-33c546153db7/mzaf_2184576566429462313.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/75/e5/6875e57b-305c-4c13-dc41-25e44b1a77d3/196873077666.jpg/600x600bb.jpg

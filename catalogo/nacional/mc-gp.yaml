@@ -1,0 +1,26 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mc GP
+revisado: true
+revisar: []
+estreia: 2018
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#301313'
+parecidos:
+- mc-ig
+- mc-ryan-sp
+- mc-jvila
+fontes:
+  musicbrainz: ac52fb1c-8a43-4e3c-9b66-a8686ab27f9e
+  deezer: 8314106
+faixas:
+- titulo: Nada Pra Fazer (Casa das P*)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/60/c9/bb60c99a-aa11-112f-ad4e-afb05c2eeb1c/mzaf_13886884924924107408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/c7/df/cfc7df80-cd15-5755-1d26-b23cbd73eeae/1200214882686.jpg/600x600bb.jpg
+- titulo: Vamo Pra Rua?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/a3/e7/afa3e7ac-2877-c992-1e78-5e6ec99a6fa3/mzaf_17909244331734064515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/8e/53/548e532d-14fa-59ee-d91e-8a34f5725a5e/cover.jpg/600x600bb.jpg
+- titulo: Presentinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/9a/c5/ff9ac5fe-e019-f7af-064e-9742dd03cd69/mzaf_10521709224981426044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/2a/40/ee2a40b8-c47b-d002-9bc1-7a411f62fad7/5026854776385.jpg/600x600bb.jpg

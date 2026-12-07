@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Billy Idol
+revisado: true
+revisar: []
+estreia: 1981
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#b51b20'
+parecidos:
+- inxs
+- simple-minds
+- queen
+- duran-duran
+- david-bowie
+- tears-for-fears
+- aerosmith
+- genesis
+- toto
+- the-police
+- zz-top
+- eurythmics
+- the-cure
+fontes:
+  musicbrainz: 47c8f88b-987a-4b64-9175-2b1b57809727
+  deezer: 2111
+faixas:
+- titulo: Eyes Without A Face
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/4d/9b/614d9b3d-82c6-2183-a489-d56df126f690/mzaf_7787246035851715094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/05/fe/1805fea9-58d8-502a-573b-5711473bd5e4/13UABIM74015.rgb.jpg/600x600bb.jpg
+- titulo: Rebel Yell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/3b/be/723bbe8b-a347-712e-5a75-46b89a140a5d/mzaf_5830844999738001223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/05/fe/1805fea9-58d8-502a-573b-5711473bd5e4/13UABIM74015.rgb.jpg/600x600bb.jpg
+- titulo: White Wedding (Pt. 1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/71/c1/4071c193-d942-a31f-32ea-baa9190d722e/mzaf_11895013747858560304.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/77/f4/3a77f4d5-3c8b-64f0-3667-72ff4c60ae36/23UMGIM49816.rgb.jpg/600x600bb.jpg
+- titulo: Dancing With Myself (Long Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/37/11/1037116d-4b5d-991c-57dc-9d14ad4c4855/mzaf_18134520394259778213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8f/53/d08f535b-f04d-e683-476a-835efc05bf74/13UABIM74016.rgb.jpg/600x600bb.jpg
+- titulo: Flesh For Fantasy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7c/4a/ad7c4a6e-6229-fb25-d426-64c4612ac98c/mzaf_6202704857458805679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1a/b8/fa/1ab8fa92-6d29-7290-4ba7-f3174df1afe7/00602567862864.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Sixteen (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/ed/da/89edda72-c88c-a0a1-3d35-6a1adc47cd97/mzaf_18144262912348231691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8f/53/d08f535b-f04d-e683-476a-835efc05bf74/13UABIM74016.rgb.jpg/600x600bb.jpg
+- titulo: Bitter Taste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/85/5c/41855c6e-f3c8-e453-e93c-1cdca54bc28c/mzaf_8454165754744165163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/d1/c9/6fd1c94f-657b-69e5-ea27-078d0bfafbb7/4050538714104.jpg/600x600bb.jpg
+- titulo: Mony Mony
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/1c/d0/521cd065-f76d-92b8-9c58-8f27d0703484/mzaf_17244875834147974889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/37/68/ce/3768cee9-c33d-2444-7470-d4b1a364c12c/05099996889251.jpg/600x600bb.jpg
+- titulo: Cradle Of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/8a/aa/4f8aaa66-3804-c59e-2f9d-8f7ab3918d36/mzaf_1717764512610569325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8f/53/d08f535b-f04d-e683-476a-835efc05bf74/13UABIM74016.rgb.jpg/600x600bb.jpg
+- titulo: Save Me Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/85/39/fa853967-4d44-1c99-fd5a-d1ab97c69145/mzaf_14023974054769470544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b1/9b/7b/b19b7b7a-d90a-101f-ddc3-948145532c4b/5060186924304.jpg/600x600bb.jpg
+- titulo: L.A. Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/cd/43/67cd431e-6109-d8f2-e778-23a153e8ff1a/mzaf_14324537534871584383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/1d/78/fd1d785a-182c-0e0b-7a4e-38aa44a07382/13UABIM57452.rgb.jpg/600x600bb.jpg
+- titulo: Scream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/8c/16/7a/8c167aed-9e7c-324a-ac44-41b6a6a06b5e/mzaf_6757244484098985978.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5b/05/8a/5b058a33-f3ed-148b-e35f-5aa053401d65/5414939521874.jpg/600x600bb.jpg
+- titulo: Daytime Drama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/e4/58/7de458da-f2cb-f3b4-3fea-7601c7a09701/mzaf_12444379424273834943.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/05/fe/1805fea9-58d8-502a-573b-5711473bd5e4/13UABIM74015.rgb.jpg/600x600bb.jpg
+- titulo: To Be A Lover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/61/c6/7361c6a7-542b-81b2-2c47-2a7ad18785fa/mzaf_8612570442536459938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8f/53/d08f535b-f04d-e683-476a-835efc05bf74/13UABIM74016.rgb.jpg/600x600bb.jpg
+- titulo: Hot In The City (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/ba/e1/38bae1e1-3f8a-6a1a-d11f-2155c17a0e75/mzaf_2211585290858328653.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/1d/78/fd1d785a-182c-0e0b-7a4e-38aa44a07382/13UABIM57452.rgb.jpg/600x600bb.jpg
+- titulo: Blue Highway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/b8/eb/9cb8ebb2-8cb7-183f-3bb0-064e1a5c5ba5/mzaf_3546429726931448482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9c/bb/c8/9cbbc833-c06c-9362-ba76-b6f20d119343/24UMGIM00501.rgb.jpg/600x600bb.jpg
+- titulo: Catch My Fall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/23/47/bb2347d9-6f02-8814-c053-9613d01dd768/mzaf_17457504065349210663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1a/b8/fa/1ab8fa92-6d29-7290-4ba7-f3174df1afe7/00602567862864.rgb.jpg/600x600bb.jpg
+- titulo: Shock To The System
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/a0/46/97a046f8-28c2-5bec-b907-fa80f06f265d/mzaf_17509880941824689626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/8f/53/d08f535b-f04d-e683-476a-835efc05bf74/13UABIM74016.rgb.jpg/600x600bb.jpg
+- titulo: (Do Not) Stand In The Shadows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/99/b1/bd99b198-7ddb-3988-58ca-9cad6aae31f2/mzaf_3958284876907683526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/18/05/fe/1805fea9-58d8-502a-573b-5711473bd5e4/13UABIM74015.rgb.jpg/600x600bb.jpg

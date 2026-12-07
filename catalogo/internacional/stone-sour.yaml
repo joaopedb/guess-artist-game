@@ -1,0 +1,60 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Stone Sour
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: banda
+genero: Rock
+cor: '#282119'
+parecidos:
+- disturbed
+- avenged-sevenfold
+- five-finger-death-punch
+- papa-roach
+fontes:
+  musicbrainz: 4ca783b7-5bf7-4348-b494-46680660050f
+  deezer: 3701
+faixas:
+- titulo: Through Glass
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/db/9f/f4db9fb7-2ca5-32d2-5b43-46ddb20ee8a7/mzaf_7404793054051110861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/98/cf/ba98cf49-1c5f-55c7-8de2-3439db403ded/mzi.ylpzeish.jpg/600x600bb.jpg
+- titulo: 'Song #3'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/0e/56/d70e56d8-dfb3-0a5f-f927-cf54ed184c3c/mzaf_14161230379407233570.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/59/21/785921da-750c-25b7-b52a-0cf55311d8bb/016861745431.jpg/600x600bb.jpg
+- titulo: Tired
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/ce/11/eace11d2-ab9b-8c22-8ad7-cf541d676b77/mzaf_9988311100417106539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/0e/02/eb0e02c9-cbd7-3cf6-29d5-f2814da60a48/016861766399.jpg/600x600bb.jpg
+- titulo: Taciturn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/f0/22/39f0228e-bd7d-3983-66ef-d2b94516ecdd/mzaf_12256076484381696372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/0e/02/eb0e02c9-cbd7-3cf6-29d5-f2814da60a48/016861766399.jpg/600x600bb.jpg
+- titulo: Get Inside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/8b/a6/b28ba692-e60e-bf44-4b28-f768136cf2bf/mzaf_8264909806956419676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/dc/83/1d/mzi.jefcntbq.jpg/600x600bb.jpg
+- titulo: Gone Sovereign
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/da/b1/8fdab189-b8b3-aa29-7b30-e7502446c8cb/mzaf_7014876224081833709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/eb/0e/02/eb0e02c9-cbd7-3cf6-29d5-f2814da60a48/016861766399.jpg/600x600bb.jpg
+- titulo: Say You'll Haunt Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/a3/19/73a31921-009d-d55a-13e5-2a6ddcece01d/mzaf_11194728369815756725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c4/f1/2c/mzi.amffqlao.jpg/600x600bb.jpg
+- titulo: Zzyzx Rd.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/37/80/03378016-ee01-c1c6-6130-7dccfc1f6bc6/mzaf_11604769138708076446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/98/cf/ba98cf49-1c5f-55c7-8de2-3439db403ded/mzi.ylpzeish.jpg/600x600bb.jpg
+- titulo: Hesitate
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/83/0b/38830bee-c368-9b07-0a10-2587cb445364/mzaf_12606314388093674399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/b6/25/56b6251f-c605-173a-1e63-183ae53524de/mzi.mkvzgnuq.jpg/600x600bb.jpg
+- titulo: Imperfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/fb/99/aafb993d-06b1-52f1-6a88-4c70fc472ba1/mzaf_10244667243673011285.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/b6/25/56b6251f-c605-173a-1e63-183ae53524de/mzi.mkvzgnuq.jpg/600x600bb.jpg
+- titulo: Do Me a Favor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/23/77/d02377f4-b052-5e89-8350-2f1ba46a3d8d/mzaf_18124703962954506592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/6f/84/d26f84e9-fe5e-ffa9-afa8-88a626b6c5bd/016861762599.jpg/600x600bb.jpg
+- titulo: Inhale
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/13/90/6a139001-bf7e-a293-ec8b-27bdcee5e95a/mzaf_7047255786175132516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/d7/4c/6f/d74c6f81-17f5-a707-a7fa-4daf212273d9/dj.anvvkvge.jpg/600x600bb.jpg
+- titulo: The Conflagration
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/83/b8/8583b811-bcf2-ca5c-1e38-9aa0998dfd68/mzaf_11308147629415099083.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/6f/84/d26f84e9-fe5e-ffa9-afa8-88a626b6c5bd/016861762599.jpg/600x600bb.jpg
+- titulo: Made of Scars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/50/0d/ec500dfd-0073-cce1-650a-cb7ae6a8ce15/mzaf_18066315995264177980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/98/cf/ba98cf49-1c5f-55c7-8de2-3439db403ded/mzi.ylpzeish.jpg/600x600bb.jpg

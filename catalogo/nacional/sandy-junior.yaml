@@ -1,0 +1,28 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Sandy & Junior
+revisado: true
+revisar: []
+estreia: 1991
+origem: SP
+formacao: dupla
+genero: Pop
+cor: '#a58474'
+parecidos:
+- wanessa-camargo
+- rouge
+- kelly-key
+- roupa-nova
+- tiago-iorc
+fontes:
+  musicbrainz: 548346cc-51ee-414c-90cf-ff7f047059f0
+  deezer: 315054
+faixas:
+- titulo: Desperdiçou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/57/c1/2057c191-5c37-8711-9d1e-6cdef273efc7/mzaf_284030998711634098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5d/fe/0b/5dfe0bbf-fe52-bbd4-ae20-c30057f2f0b7/18UMGIM67338.rgb.jpg/600x600bb.jpg
+- titulo: Nada É Por Acaso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/86/4c/97864ca7-e93a-1526-2dca-e66f8d78f388/mzaf_18211835789670229993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/86/66/9f/86669f7f-4007-89c6-1534-8131c9b25c47/16UMGIM35949.rgb.jpg/600x600bb.jpg
+- titulo: Estranho Jeito De Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/95/51/7895518b-99f3-01fb-6ffd-9c74390dc1b6/mzaf_17133759894019443558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/da/96/7b/da967b18-50b1-e37b-f2bd-a3a36df1c525/00602527882871.rgb.jpg/600x600bb.jpg

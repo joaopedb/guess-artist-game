@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: James Blunt
+revisado: true
+revisar: []
+estreia: 2004
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#59403b'
+parecidos:
+- ed-sheeran
+- p-nk
+- coldplay
+- train
+- rag-n-bone-man
+- robbie-williams
+- george-ezra
+- jason-mraz
+- snow-patrol
+- keane
+- lewis-capaldi
+- onerepublic
+- the-script
+fontes:
+  musicbrainz: ebee61b4-bbdd-4087-9bcb-d5aa099088ec
+  deezer: 287
+faixas:
+- titulo: Same Mistake
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/0e/80/ab0e801c-5315-1695-ea5b-f581ee3e0a1a/mzaf_13489279579922153325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/600x600bb.jpg
+- titulo: '1973'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/3f/5d/dd3f5d01-7a84-e0f3-0628-c59e7ea54111/mzaf_16331800611048253626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/600x600bb.jpg
+- titulo: Carry You Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/d0/45/36d045fd-cd06-840f-4e78-c82579ba1df3/mzaf_1372699988675389443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/0e/ed/d10eed7e-aa05-0244-9b74-ccb9fccbad0c/075678969850.jpg/600x600bb.jpg
+- titulo: High
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/2c/c8/f52cc84b-2b71-bad2-5d6a-5050c1351916/mzaf_12701329628526194407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b6/a7/50/b6a75009-7eb8-5dc0-124c-047fca47c0d1/075678375224.jpg/600x600bb.jpg
+- titulo: Goodbye My Lover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/77/9b/f6779b52-0eb7-d121-ec78-07acf1ec28fd/mzaf_229797650747460196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/6a/df/546adf67-a6df-5fd9-eb6c-394cdf18df34/075678375224.jpg/600x600bb.jpg
+- titulo: Monsters
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/4f/04/1c4f04fb-2c01-3a21-5b8e-ab23805dd72e/mzaf_12481849574505498719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/7e/9f/eb7e9f7e-8fed-7e65-d8f1-4a23303b9b2b/190295361280.jpg/600x600bb.jpg
+- titulo: Tastes Like Summer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/7f/2c/ec7f2c9e-be64-7639-981e-29772e4cad16/mzaf_1883695210176803950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/d5/2b/d9d52bef-8ff3-f8e7-7003-fb933b3fa6ff/1200214704469.jpg/600x600bb.jpg
+- titulo: Wisemen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/49/85/9a49856e-2a55-b461-b03e-a8d53041bd9b/mzaf_6314732216109008197.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/4b/2a/6a4b2a0f-f145-10a5-24d5-66a94a9d25fc/190296575747.jpg/600x600bb.jpg
+- titulo: Stay the Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/82/27/5d82274b-2932-22b0-92c1-12a2cdd9d894/mzaf_7898922721058485338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/08/ae/9508ae11-8a08-2908-2a83-f989f50b64de/075678833038.jpg/600x600bb.jpg
+- titulo: Hey, People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/65/1d/08651d00-6e60-8da5-1f39-85a9d86bc81f/mzaf_10884518342418503201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/600x600bb.jpg
+- titulo: Tears and Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/d3/97/21d397d2-6761-7b16-4a59-cfee9a3db2b9/mzaf_10123319584815301425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/6a/df/546adf67-a6df-5fd9-eb6c-394cdf18df34/075678375224.jpg/600x600bb.jpg
+- titulo: Another Year
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/62/46/76624602-6e51-a481-9bd3-c068f1c28949/mzaf_4952453089018943595.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/5e/b1/375eb118-1625-93c3-4191-2829e7daa3b5/1200220258451.jpg/600x600bb.jpg
+- titulo: So Far Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/d0/12/c1d0129c-2ed4-f635-95ff-816262d165ac/mzaf_10586012771381514951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b8/a3/c4/b8a3c49b-8b19-2b21-e3ae-569238be5d07/075678924354.jpg/600x600bb.jpg
+- titulo: Circles
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/47/e7/c247e71e-62f9-bba4-2bb8-32eebe1603bb/mzaf_538069470934348477.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/600x600bb.jpg
+- titulo: Bonfire Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/d2/de/acd2deeb-2a80-305a-81c0-89e10123e0c2/mzaf_14426372010071933540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/41/5a/08/415a0823-e306-5517-6519-e853e57674f3/dj.nvfcsxtp.jpg/600x600bb.jpg
+- titulo: Face the Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/c8/f9/12c8f91f-bc11-39f4-8692-a9c7e3d37d58/mzaf_9180939043720223491.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/41/5a/08/415a0823-e306-5517-6519-e853e57674f3/dj.nvfcsxtp.jpg/600x600bb.jpg
+- titulo: Always Hate Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/5a/27/2f5a2704-71d5-8a3b-f03a-ba7adb5e6910/mzaf_13616641018122232738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/41/5a/08/415a0823-e306-5517-6519-e853e57674f3/dj.nvfcsxtp.jpg/600x600bb.jpg
+- titulo: Calling out Your Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/61/d7/4661d765-c1ed-0661-c61c-eda74867fbcf/mzaf_13062718375308030913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/95/08/ae/9508ae11-8a08-2908-2a83-f989f50b64de/075678833038.jpg/600x600bb.jpg

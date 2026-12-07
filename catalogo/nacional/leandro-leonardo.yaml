@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Leandro & Leonardo
+revisado: true
+revisar: []
+estreia: 1986
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#de913c'
+parecidos:
+- zeze-di-camargo-luciano
+- chitaozinho-xororo
+- leonardo
+- bruno-marrone
+fontes:
+  musicbrainz: c1139317-02cf-4310-8722-93a095f5b1fa
+  deezer: 67644
+faixas:
+- titulo: Um Sonhador
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/e9/14/8be9145b-c7fa-235e-0c3a-cbbccf4ec92e/mzaf_8171798518700465536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/1c/79/mzi.dshyjuil.jpg/600x600bb.jpg
+- titulo: Pense em mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/aa/02/2aaa024a-ff5e-0f85-5363-b25928f6d86b/mzaf_879351464823440408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/db/35/4e/dj.tntiitag.jpg/600x600bb.jpg
+- titulo: Horizonte azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/b2/57/68b257ad-52fb-d2a9-4ea0-ba234651f031/mzaf_4577435950069268345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/c6/9a/62c69a94-6331-68cd-ff9f-d514db1290b4/5059460455832.jpg/600x600bb.jpg
+- titulo: É por você que canto (The Sound of Silence)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/a2/fa/5da2fade-4ef4-74e6-85d0-c33037ba162c/mzaf_275622921660308157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/f9/5a/89/dj.xcgkomjl.jpg/600x600bb.jpg
+- titulo: Sublime renuncia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/7b/2d/1c7b2d48-96f0-2572-e271-928a1967ce0f/mzaf_12044320654057673848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/e2/81/7b/dj.bnnicurh.jpg/600x600bb.jpg
+- titulo: Não aprendi a dizer adeus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/64/71/b96471dd-df50-2326-4305-ded0460dc22f/mzaf_10393272863116865909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/48/55/3d/dj.vgspzero.jpg/600x600bb.jpg
+- titulo: Eu juro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/9d/60/7b9d6021-929b-868e-f671-fe7c89a17614/mzaf_13228796450911371625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/4c/39/20/dj.upquowfk.jpg/600x600bb.jpg
+- titulo: Rumo à Goiânia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/25/bc/8725bccb-056a-614a-5626-5b3c616d20c0/mzaf_10752525353683309464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/56/f8/d2/mzi.hmkjesbm.jpg/600x600bb.jpg
+- titulo: Não olhe assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/bd/91/c8bd91bd-556a-20b7-bea9-4d462ca786e0/mzaf_891517096668704387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/48/55/3d/dj.vgspzero.jpg/600x600bb.jpg
+- titulo: Rei do gado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/47/bd/7347bddd-a4ef-eeb6-3418-db532b8f5a00/mzaf_5491322411281872040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/72/5c/dd/725cdd8a-64c8-8035-176c-5670ce361494/dj.vxraftbg.jpg/600x600bb.jpg
+- titulo: Talismã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/2d/f4/e32df4c1-a4dd-c856-6d5e-cfefec67a924/mzaf_8763629364707083408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/db/35/4e/dj.tntiitag.jpg/600x600bb.jpg
+- titulo: Cumade e Cumpade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/ce/bb/cbcebbe9-ef1c-5f42-18a8-f9990ab11f02/mzaf_2580798883985788359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/1c/79/mzi.dshyjuil.jpg/600x600bb.jpg
+- titulo: Solidão Por Perto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/95/6e/f5956ee2-6279-54e9-2468-063c7141bdcc/mzaf_6779001348765107686.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/1c/79/mzi.dshyjuil.jpg/600x600bb.jpg
+- titulo: Deu Medo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/8c/05/018c0568-df10-f111-c47a-63874b67b8de/mzaf_14887439956548599284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/1c/79/mzi.dshyjuil.jpg/600x600bb.jpg
+- titulo: Doce mistério
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/0f/ec/720fece5-bb53-4c17-8973-b6f783def328/mzaf_6690133380350069897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m01/d09/h10/s06.tunahkkj.jpg/600x600bb.jpg
+- titulo: Solidão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/b2/64/2ab26418-0188-41dd-476e-deb320ec4a01/mzaf_5489978543712432673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/dc/05/bb/dc05bb48-355f-a89f-a054-cbb70529c54d/825646019045.jpg/600x600bb.jpg
+- titulo: Esta noite foi maravilhosa (Wonderful Tonight)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/a6/50/99a6503c-e5d3-d8b5-5034-4b3e773d487f/mzaf_2238647971429529085.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/0a/ba/fc0abafd-cf51-fe57-2305-a8e06e057409/090317941561.jpg/600x600bb.jpg
+- titulo: Amor Dividido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/68/20/00682075-34d6-1225-bd53-82c0e17851dd/mzaf_3395582650278409583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a0/1c/79/mzi.dshyjuil.jpg/600x600bb.jpg
+- titulo: Onde foi que eu errei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/a4/6b/7fa46bb2-3c6c-89e6-59c3-7ec1f8d99aaa/mzaf_9921451211338854326.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m09/d13/h21/mzi.kylklkut.jpg/600x600bb.jpg
+- titulo: Fui dando porrada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/5e/2d/045e2df2-fd0e-e290-1ad6-ebe3bb94feb4/mzaf_978864774454768793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/4c/39/20/dj.upquowfk.jpg/600x600bb.jpg

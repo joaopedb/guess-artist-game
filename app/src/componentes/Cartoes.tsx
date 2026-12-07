@@ -1,7 +1,8 @@
 import {
-  ArrowRightIcon, ConfettiIcon, ListChecksIcon, MicrophoneStageIcon, PauseIcon, PlayCircleIcon, PlayIcon, ShareNetworkIcon, SmileySadIcon, SquaresFourIcon,
+  ArrowRightIcon, ConfettiIcon, ListChecksIcon, MicrophoneStageIcon, PauseIcon, PlayCircleIcon, PlayIcon, ShareNetworkIcon, SmileySadIcon, SquaresFourIcon, UsersThreeIcon,
 } from "@phosphor-icons/react";
 import type { EstadoDesafio } from "../../shared/api";
+import type { Numeros as TNumeros } from "../../shared/numeros";
 import { TENTATIVAS, TRECHO_DURACAO_S } from "../../shared/partida";
 import type { Modo } from "../../shared/tipos";
 import type { Player } from "../hooks/usePlayer";
@@ -42,6 +43,10 @@ export function Revelacao({ desafio, player, proximo, onProximo }: { desafio: Es
           );
         })}
       </div>
+      <p className={s.global}>
+        <UsersThreeIcon weight="bold" aria-hidden />
+        {textoDosNumeros(r.numeros)}
+      </p>
       <div className={s.rodape}>
         <Botao primario onClick={onProximo}>
           {proximo === "resumo" ? (
@@ -57,6 +62,13 @@ export function Revelacao({ desafio, player, proximo, onProximo }: { desafio: Es
       </div>
     </>
   );
+}
+
+/** "X% acertaram hoje · média de N tentativas"; com poucas pessoas, só diz que é dos primeiros. */
+function textoDosNumeros(n: TNumeros): string {
+  if (n.poucos) return "Você está entre os primeiros a jogar este desafio hoje";
+  const media = n.mediaTentativas === null ? "" : ` · média de ${n.mediaTentativas.toLocaleString("pt-BR")} tentativas`;
+  return `${n.porcentagem}% acertaram hoje${media}`;
 }
 
 export function Numeros({ e, minha }: { e: TEstatisticas; minha?: number }) {
@@ -132,7 +144,7 @@ export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void
         <div className={s.passo}>
           <SquaresFourIcon weight="fill" size={26} aria-hidden />
           <div>
-            <b>Leia as pistas.</b> Estreia, {modo === "nacional" ? "Estado" : "País"}, Formação e Parecidos comparam seu palpite com o artista secreto.
+            <b>Leia as pistas.</b> Estreia, {modo === "nacional" ? "Estado" : "País"}, Formação, Gênero e Parecidos comparam seu palpite com o artista secreto.
             <div className={s.legenda}>
               {ex("exato", "Igual")}
               {ex("proximo", "Perto")}

@@ -4,14 +4,28 @@ revisar: []
 estreia: 2010
 origem: US
 formacao: solo
+genero: Pop
 cor: '#023552'
 parecidos:
 - maroon-5
+- charlie-puth
 - rihanna
+- katy-perry
 - ed-sheeran
+- alicia-keys
+- sia
+- p-nk
+- justin-bieber
 - beyonce
+- justin-timberlake
+- john-legend
+- miley-cyrus
+- mark-ronson
 - adele
+- sam-smith
 - michael-jackson
+- clean-bandit
+- ellie-goulding
 - lady-gaga
 fontes:
   musicbrainz: afb680f2-b6eb-4cd7-a70b-a63b25c763d5

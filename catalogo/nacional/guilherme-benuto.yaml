@@ -1,0 +1,44 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Guilherme & Benuto
+revisado: true
+revisar: []
+estreia: 2025
+origem: SP
+formacao: dupla
+genero: Sertanejo
+cor: '#412e28'
+parecidos:
+- israel-rodolffo
+- diego-victor-hugo
+- hugo-guilherme
+- humberto-ronaldo
+- cleber-cauan
+- clayton-romario
+- diego-arnaldo
+- icaro-e-gilmar
+- george-henrique-rodrigo
+- murilo-huff
+- ze-neto-cristiano
+- joao-bosco-vinicius
+fontes:
+  musicbrainz: 3b3d349f-c0b3-47fc-9139-83e77fb71caa
+  deezer: 61145262
+faixas:
+- titulo: Duas Três
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2a/3f/c8/2a3fc8af-ba8a-6ea6-86fe-daa9d7d61957/mzaf_8572184618845982191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/b5/31/bab531b2-50dd-a2df-b23f-2499e473dd77/196589871060.jpg/600x600bb.jpg
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Pretinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/0f/b6/850fb613-bcbf-e0a3-2474-be0ab37f6cd0/mzaf_16865500907240663667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/50/b1/be50b135-bc1b-73a4-3d3c-70ec02ee82a3/0.jpg/600x600bb.jpg
+- titulo: Eu Queria Ser Peão (Agroplay Verão 2)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/61/9d/55619d52-ea0f-3335-1781-6250b8527154/mzaf_8034829404449502731.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/d5/ae/02d5ae0d-9511-9a88-3f0b-0cd1e2644dec/8721093842002.png/600x600bb.jpg
+- titulo: MTG Manda Um Oi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/c1/85/90c185cd-f135-e63e-b8bb-cd757f1ddf7f/mzaf_2486968260646947439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/61/50/8b61501a-c37c-ac75-b2d7-67a8c7a27fdd/196872279108.jpg/600x600bb.jpg
+- titulo: MTG Flor Que Se Cheira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/22/d0/1e22d03a-d5f9-3d9d-37f0-17ddd45679f1/mzaf_806581177382729124.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/0a/66/210a664b-7140-1afa-c663-b494d4eb538d/196872514070.jpg/600x600bb.jpg

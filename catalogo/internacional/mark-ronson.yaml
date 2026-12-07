@@ -1,0 +1,53 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mark Ronson
+revisado: true
+revisar: []
+estreia: 2003
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#b1895f'
+parecidos: []
+fontes:
+  musicbrainz: c3c82bdc-d9e7-4836-9746-c24ead47ca19
+  deezer: 13204
+faixas:
+- titulo: Suzanne
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/a8/f2/0da8f264-93a2-08f6-640c-6f645138da05/mzaf_15975819113903345682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/b4/85/76b48552-61e2-ded1-29f7-4454889aa249/196873194448.jpg/600x600bb.jpg
+- titulo: 'Michael Jackson x Mark Ronson: Diamonds are Invincible'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/41/86/11418648-b3f0-36ab-e7da-abaeba039b58/mzaf_9078324219484873183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/81/71/37817158-6cd8-61cd-b7d8-ec09a9c520cf/886447287187.jpg/600x600bb.jpg
+- titulo: Happy Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a9/9a/cf/a99acfe6-6912-f0b7-b043-951213a633ad/mzaf_519705626134005257.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/da/bf/84dabf3a-0c71-889b-5137-3ef6d2e741c8/886447969809.jpg/600x600bb.jpg
+- titulo: What Was I Made For? (Epilogue) (Instrumental Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/d2/21/36d22138-c408-45ca-e39b-a43c76f0bee8/mzaf_1580698995189890267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/97/d7/40/97d7407a-ca2e-a44c-0b83-77b67e37c0fa/794043216510.jpg/600x600bb.jpg
+- titulo: Making A Fire (Mark Ronson Re-Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/2f/21/702f214c-b26d-a0de-066e-fb36c5b428bd/mzaf_8522535093348006021.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/45/37/b1453794-fafd-e14d-6530-8833b72cd51c/886449357512.jpg/600x600bb.jpg
+- titulo: Then There Were Two
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/84/f9/3184f9aa-675c-dccf-3353-1c4e7c21ec3d/mzaf_7298627831992890001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/ac/63/c9ac6351-0140-1e19-6de3-f7f2ae6db706/886448082064.jpg/600x600bb.jpg
+- titulo: Somebody to Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/b2/37/7cb23709-f791-8e3f-da79-b15287dd8da5/mzaf_13704792302713813149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f2/1d/ee/mzi.vnngtzry.jpg/600x600bb.jpg
+- titulo: I Want to See the Bright Lights Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d7/a3/fc/d7a3fc0f-5892-79c7-8918-5656061100f1/mzaf_10678674618043353449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/59/b0/6d/59b06d1c-2d4a-0081-e2f9-b784479912fc/886448487067.jpg/600x600bb.jpg
+- titulo: These Walls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/a1/70/7ba170ef-2347-07c2-1d9e-cffb96882506/mzaf_14248208322955478119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/85/00/db850052-2c80-e2aa-680b-cf740a505782/5400863011185_cover.jpg/600x600bb.jpg
+- titulo: Hey Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/7f/8d/447f8d0f-9887-cab8-792f-e27ac9eabd32/mzaf_5815942745554669676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/62/e9/dc/62e9dc5c-c245-a619-4c1f-3576e35e8ddd/mzi.cgkrcdrh.jpg/600x600bb.jpg
+- titulo: Can't Help Falling in Love (From the Original Motion Picture Soundtrack ELVIS) DELUXE EDITION (Bonus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/77/bd/0a77bdd4-0042-455d-a741-293d146a7013/mzaf_12177951844482346690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f9/1d/fe/f91dfe0c-d921-e67f-2aa2-f746ba13ca08/196589721105.jpg/600x600bb.jpg
+- titulo: The Night Last Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/60/09/76600963-ba9f-32ff-e009-c7de13e98fac/mzaf_2892527910196210201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f2/1d/ee/mzi.vnngtzry.jpg/600x600bb.jpg
+- titulo: Bird Calling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/74/17/2f/74172f52-716e-9803-00fd-c10d8e00aa02/mzaf_10050060480607472646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e3/df/86/e3df86b3-42ab-2404-d27b-640136778072/197187977130.jpg/600x600bb.jpg

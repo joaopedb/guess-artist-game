@@ -1,0 +1,65 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Neil Young
+revisado: true
+revisar: []
+estreia: 1968
+origem: CA
+formacao: solo
+genero: Rock
+cor: '#e7d2a4'
+parecidos:
+- bob-dylan
+- the-rolling-stones
+- bruce-springsteen
+- fleetwood-mac
+- eric-clapton
+- the-who
+fontes:
+  musicbrainz: 75167b8b-44e4-407b-9d35-effe87b223cf
+  deezer: 1379
+faixas:
+- titulo: Heart of Gold (2009 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/7a/8d/f87a8d65-e804-2530-be75-66a5c49539c1/mzaf_2822679759160215635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/4b/c4/e04bc4e6-9d3a-0bab-c953-f139c72fd337/093624924722.jpg/600x600bb.jpg
+- titulo: Harvest Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/60/df/ba60df57-27f2-777b-c159-67ff58b578b1/mzaf_6899832247827597206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/2b/57/ad2b57c5-78cf-741f-3f60-b61ecfcd5d00/s07.myunuhwl.jpg/600x600bb.jpg
+- titulo: Rockin' in the Free World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/77/45/407745ef-b783-3e30-7bb7-92ece355db0a/mzaf_18336215302472154619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/5f/36/645f3612-b2ba-8cf1-c814-cb9d3a2216c5/dj.lmxzvmtb.jpg/600x600bb.jpg
+- titulo: Old Man (2009 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/ec/5c/97ec5cc2-846f-c579-1b6a-3b94a519d1bc/mzaf_10476094718101135464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/4b/c4/e04bc4e6-9d3a-0bab-c953-f139c72fd337/093624924722.jpg/600x600bb.jpg
+- titulo: Boxcar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/49/01/b34901ba-6e65-929a-5261-133df50740bc/mzaf_12631269328901373183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/a0/1d/45a01db8-262e-625a-f22e-81405515d09b/054391435309.jpg/600x600bb.jpg
+- titulo: White Line
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/65/66/3b6566cd-f196-dcbb-e0b9-f110baf3a6d3/mzaf_9290983153798866311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5b/1f/aa/5b1faade-c605-e3bc-df63-92183610f500/093624898658.jpg/600x600bb.jpg
+- titulo: Hey Hey, My My (Into the Black)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/c2/85/67c2852a-787a-482f-7832-62c20004056c/mzaf_9690905650164182671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/91/1f/a9/mzi.vrppnoha.jpg/600x600bb.jpg
+- titulo: Down by the River
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/b1/94/76b194e0-cd33-0977-94ff-f849982cc8f9/mzaf_13441713352791943535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/45/41/4d45414c-6364-51cf-2874-7c8aa755caaa/mzi.oetoyyot.jpg/600x600bb.jpg
+- titulo: Ohio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/91/a2/cd91a29f-f6b3-049b-9ffe-1fcc7fbd4d01/mzaf_2996338357718235650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/3a/5c/393a5c10-6223-911b-8b40-1896ab2a2d6a/093624882435.jpg/600x600bb.jpg
+- titulo: Like a Hurricane (2003 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/b3/5e/7fb35ef8-7d4e-f496-6975-0bdb448cacf7/mzaf_5595701558008676626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/45/41/4d45414c-6364-51cf-2874-7c8aa755caaa/mzi.oetoyyot.jpg/600x600bb.jpg
+- titulo: Peace and Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/86/88/5886882f-bd4f-5872-68e5-348868a64407/mzaf_5561622816061148622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/48/11/5e481192-4bbc-48fd-878e-b1519cba7cdb/dj.vqsylssp.jpg/600x600bb.jpg
+- titulo: After the Gold Rush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/97/b2/5997b290-296c-2926-d149-02363c432433/mzaf_3232995450577580018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/fc/66/fefc6699-cf1f-8974-7b69-8c17f5911f01/093624884255.jpg/600x600bb.jpg
+- titulo: Cowgirl in the Sand
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/09/b7/1a/09b71a07-f33b-f437-be30-00c1eadd5c0b/mzaf_11565655409480900002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ea/85/01/ea850193-ec7c-3666-63c6-d097abf4915e/616892100942.jpg/600x600bb.jpg
+- titulo: Southern Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/97/b1/f697b1cc-4899-fce7-41a9-207d66446b36/mzaf_15465314304217905490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/9f/0a/889f0afc-ca89-5968-ef83-ab07f7184eb6/093624924753.jpg/600x600bb.jpg
+- titulo: Only Love Can Break Your Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/3d/b4/403db4f6-207c-7c4f-43a2-eaf2a0e85b76/mzaf_2920230330450197309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/9f/0a/889f0afc-ca89-5968-ef83-ab07f7184eb6/093624924753.jpg/600x600bb.jpg

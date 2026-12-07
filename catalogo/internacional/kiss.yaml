@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: KISS
+revisado: true
+revisar: []
+estreia: 1974
+origem: US
+formacao: banda
+genero: Rock
+cor: '#957e76'
+parecidos:
+- van-halen
+- scorpions
+- aerosmith
+- motley-crue
+- deep-purple
+- ozzy-osbourne
+- ac-dc
+- guns-n-roses
+- bon-jovi
+fontes:
+  musicbrainz: e1f1e33e-2e4c-4d43-b91b-7064068d3283
+  deezer: 67
+faixas:
+- titulo: I Was Made For Lovin' You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/1c/cc/5c1cccf8-ea06-941a-e0d2-ba47f862615c/mzaf_9488134484286442851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/92/7f/5c/927f5c6f-e24a-8db5-e165-38d8b9314d8d/14UMGIM16041.rgb.jpg/600x600bb.jpg
+- titulo: Rock And Roll All Nite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/a4/fa/eda4fa44-69fe-8abb-4854-3532e5ff0591/mzaf_3344072737322144049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/30/13/8830132d-6c34-2243-5ce7-65f157549f9a/06UMGIM04504.rgb.jpg/600x600bb.jpg
+- titulo: Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/d7/9c/98d79cf4-e707-1d8a-3219-39892e0b40ff/mzaf_14341948778690257901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/30/54/a33054b1-d501-b7ea-5eb3-3ed36201c4ba/06UMGIM15802.rgb.jpg/600x600bb.jpg
+- titulo: Detroit Rock City (Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/46/36/504636d4-746d-f93a-7199-004f2586dd88/mzaf_4094694997196378531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/30/54/a33054b1-d501-b7ea-5eb3-3ed36201c4ba/06UMGIM15802.rgb.jpg/600x600bb.jpg
+- titulo: We Are One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/b8/a7/a7b8a7a3-5193-fc95-02dd-5165751c9d71/mzaf_16198634644388733522.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/21/e9/0621e953-cd5b-1708-6c3a-7d8466a61bfb/00602547090218.rgb.jpg/600x600bb.jpg
+- titulo: I Love It Loud (2022 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/a6/b7/51a6b756-56c0-3fda-c820-f9cda696f6b1/mzaf_11280095833375328398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/54/bd/cd/54bdcdc7-6ac8-e555-a641-e5994614edca/22UMGIM88224.rgb.jpg/600x600bb.jpg
+- titulo: Heaven's On Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/92/b2/0092b262-4f62-a248-fad1-0690529f6574/mzaf_16747736585938435168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/e8/19/dae8194f-24bf-708e-7cc7-f330df508695/00602537855636.rgb.jpg/600x600bb.jpg
+- titulo: Love Gun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/ed/3a/a5ed3a33-ebbb-4c95-a4ce-0691988e3f11/mzaf_2056623981564860437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/4e/09/4f4e09f3-43eb-ea9a-8e4a-dbd4553d2b3d/00602547058072.rgb.jpg/600x600bb.jpg
+- titulo: Lick It Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/24/f4/4e24f45b-586c-424a-f189-f668488e4dda/mzaf_11245792153440488051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/3f/e2/063fe20f-6ce8-7139-cb39-cd45ad061ee8/14UMGIM16100.rgb.jpg/600x600bb.jpg
+- titulo: Psycho Circus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/2c/d8/ae2cd87d-de8a-417e-1953-829e067e5222/mzaf_16030724040120419972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/21/e9/0621e953-cd5b-1708-6c3a-7d8466a61bfb/00602547090218.rgb.jpg/600x600bb.jpg
+- titulo: Crazy Crazy Nights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/75/94/7d75949b-1639-2e1e-449d-3a8c6a79c9da/mzaf_10257882549002949499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0d/6d/97/0d6d977c-ce4a-e1c3-630d-a7b077dcfc94/17UMGIM95980.rgb.jpg/600x600bb.jpg
+- titulo: I Still Love You (2022 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/96/3d/01963d7a-e360-58ef-c506-83caa3cd4b2b/mzaf_2842441200276598179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/54/bd/cd/54bdcdc7-6ac8-e555-a641-e5994614edca/22UMGIM88224.rgb.jpg/600x600bb.jpg
+- titulo: Sure Know Something
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/4d/ce/704dce36-c8d2-eda0-02b6-4532cf33340a/mzaf_13955522140952250485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9e/7d/24/9e7d2438-784c-3236-2fa4-19c69348e9ae/00602547064790.rgb.jpg/600x600bb.jpg
+- titulo: God Gave Rock 'N' Roll To You II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/46/9f/6e469fad-dc47-dc30-07c4-4ad296e2090b/mzaf_18177743157176160075.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0d/6d/97/0d6d977c-ce4a-e1c3-630d-a7b077dcfc94/17UMGIM95980.rgb.jpg/600x600bb.jpg
+- titulo: Hard Luck Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/58/94/9958947c-f361-1b6b-6cd1-81d599f3e88f/mzaf_14831132552498464743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/a8/9f/faa89f48-a3cc-ea94-2630-c52012110c69/06UMGIM02301.rgb.jpg/600x600bb.jpg
+- titulo: Beth (2021 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/01/d6/fb01d612-e905-0ee3-402f-8f1124d529d6/mzaf_16231687156972582631.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2c/41/ae/2c41ae90-a3ad-f279-fa55-84aa30cd6360/14UMGIM16027.rgb.jpg/600x600bb.jpg
+- titulo: War Machine (2022 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/6b/c8/896bc857-0590-4170-6860-45a57b27e36a/mzaf_7564710694504884341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3d/fc/7e/3dfc7ef9-e987-fc4f-36c5-2b0fadca43be/14UMGIM23156.rgb.jpg/600x600bb.jpg
+- titulo: Nothing Can Keep Me From You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/e7/27/cee72723-d60f-1506-2527-da2d1a73b937/mzaf_9217757126164282776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a5/a4/94/a5a494ce-dceb-99ab-f7c7-8e37ea659c33/06UMGIM01128.rgb.jpg/600x600bb.jpg
+- titulo: Shout It Out Loud
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/92/af/a292aff2-de1f-35db-4645-b661f10672a9/mzaf_13684105741348027232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/5d/63/c85d6376-14d2-9d1b-ecc4-66ef72bc60f2/21UM1IM20057.rgb.jpg/600x600bb.jpg

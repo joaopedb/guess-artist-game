@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Creedence Clearwater Revival
+revisado: true
+revisar: []
+estreia: 1968
+origem: US
+formacao: banda
+genero: Rock
+cor: '#4d221f'
+parecidos:
+- the-rolling-stones
+- the-doors
+- jimi-hendrix
+- the-who
+- eric-clapton
+- lynyrd-skynyrd
+- joe-cocker
+- bob-dylan
+- neil-young
+fontes:
+  musicbrainz: 109958eb-a335-4c5e-907e-597ff4c6af46
+  deezer: 2468
+faixas:
+- titulo: Have You Ever Seen The Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/2d/d5/a42dd551-fc21-e3ca-2340-20157ecd53ca/mzaf_7523998944840910586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/47/ba/a147ba91-31cd-ef4d-d785-040036d14598/12CMGIM34362.rgb.jpg/600x600bb.jpg
+- titulo: Fortunate Son
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/cf/9b/88cf9b97-7928-2224-fe4d-50a547f11108/mzaf_12339983999995871857.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/1b/da/291bda3c-1743-c65c-41a6-f22a88936136/14CMGIM00939.rgb.jpg/600x600bb.jpg
+- titulo: Proud Mary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/26/a4/a326a431-d71a-f3ce-7b5e-87dfea60859f/mzaf_10622825217218642309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/39/6d/79396d4f-53bc-4614-d3e8-b5d42ec4be33/14CMGIM00710.rgb.jpg/600x600bb.jpg
+- titulo: Bad Moon Rising (Remastered 1985)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/cc/0e/38cc0ecd-6362-406c-a436-cda02b1b2ec6/mzaf_14867378299499617461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/16/20/881620df-9161-61e8-2295-99c6740871b8/00888072355972.rgb.jpg/600x600bb.jpg
+- titulo: I Heard It Through The Grapevine (Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/a9/2e/01a92e3f-36a6-622a-47e3-37fe48bbc13a/mzaf_17935991410280776406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg
+- titulo: Long As I Can See The Light
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/80/22/1a80225a-f3ca-52d7-cccc-843285572855/mzaf_13365353462066016440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg
+- titulo: Run Through The Jungle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/f1/b1/acf1b175-d6b1-7059-6557-8acfd1f72e50/mzaf_12597321556406976899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg
+- titulo: Green River (Remastered 1985)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/ba/e7/6dbae7e6-2600-9353-62a3-0992ccd36643/mzaf_5561667069468572089.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/14/e9/9f/14e99f75-9e2c-f480-6a7d-f1653e8e1b7a/00888072314214.rgb.jpg/600x600bb.jpg
+- titulo: Who'll Stop The Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/c0/bb/04c0bb3f-3379-256c-4b0b-78bb2b575bb1/mzaf_5447190104148202413.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg
+- titulo: Hey Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/3b/3a/9c3b3a7f-92dd-2fa6-d47b-f480652597a5/mzaf_1179787554351645435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/93/81/fb938141-0ec9-ff80-3b57-3d3d0979e4b3/00888072356085.rgb.jpg/600x600bb.jpg
+- titulo: Born On The Bayou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/eb/72/76eb7256-f2a4-b88f-3939-713f0c339557/mzaf_10649790218785332711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/39/6d/79396d4f-53bc-4614-d3e8-b5d42ec4be33/14CMGIM00710.rgb.jpg/600x600bb.jpg
+- titulo: Down On The Corner
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/fb/aa/cdfbaabe-17de-d472-b7bb-7b3fb2eb6777/mzaf_9244117333788264654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/1b/da/291bda3c-1743-c65c-41a6-f22a88936136/14CMGIM00939.rgb.jpg/600x600bb.jpg
+- titulo: Lookin' Out My Back Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/51/03/af510340-f768-11f4-6e9b-e256a823f054/mzaf_4733199938052298118.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg
+- titulo: Lodi (Remastered 1985)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/80/ee/f680ee4a-0979-3e67-100d-743756e971af/mzaf_16525659366894039689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/88/16/20/881620df-9161-61e8-2295-99c6740871b8/00888072355972.rgb.jpg/600x600bb.jpg
+- titulo: Susie Q (Pt. 2)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/01/12/c5011228-d248-6a33-3ac0-8d7f06464bc3/mzaf_17973825844154155591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/47/ba/a147ba91-31cd-ef4d-d785-040036d14598/12CMGIM34362.rgb.jpg/600x600bb.jpg
+- titulo: I Put A Spell On You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/96/98/429698f3-82c5-0125-8e62-07d2d4af5bdc/mzaf_10680627116486060050.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d8/c5/a8d8c5d8-98e3-b07d-76c6-b87448a24be4/14CMGIM00708.rgb.jpg/600x600bb.jpg
+- titulo: Up Around The Bend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/62/4e/bb624e4d-074d-bfd0-9b9f-f4fe083f0f24/mzaf_15696765577021817057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/47/ba/a147ba91-31cd-ef4d-d785-040036d14598/12CMGIM34362.rgb.jpg/600x600bb.jpg
+- titulo: Suzie Q
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/54/9e/38549ed3-5010-7fcb-456b-cda590a04a38/mzaf_14946660008437986270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d8/c5/a8d8c5d8-98e3-b07d-76c6-b87448a24be4/14CMGIM00708.rgb.jpg/600x600bb.jpg
+- titulo: Travelin' Band
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/ad/eb/c2adeb31-2e2e-7571-49be-b4acfe91421e/mzaf_16811207691736715881.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/81/ca/f381ca2b-0779-4102-2c64-8b2563eedb96/00888072355996.rgb.jpg/600x600bb.jpg

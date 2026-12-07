@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: My Chemical Romance
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#0f1f2a'
+parecidos:
+- fall-out-boy
+- panic-at-the-disco
+- paramore
+- green-day
+- good-charlotte
+- blink-182
+- simple-plan
+fontes:
+  musicbrainz: c07f0676-9143-4217-8a9f-4c26bd636f13
+  deezer: 599
+faixas:
+- titulo: Helena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/99/77/0c99772f-b8e0-e2c2-9e9c-df202e06d08e/mzaf_18362908824438910741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/600x600bb.jpg
+- titulo: Welcome to the Black Parade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/b7/31/43b7319f-a7d5-bf19-e84e-104dd8b1fff2/mzaf_13858174737944209864.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: Teenagers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/aa/c2/03aac2fd-7e7a-7018-90ce-68d7efd4be58/mzaf_17804372790914928370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: I Don't Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/35/5c/ed355ca4-7946-7aab-040c-4735c548d124/mzaf_14075160413113197356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: The Ghost of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/00/a8/d400a8a9-2007-ad7c-3f81-25bebb02c2b2/mzaf_16664691703319416685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/600x600bb.jpg
+- titulo: Famous Last Words
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/dc/bd/c4dcbd9f-5ec4-a07f-bf1a-c59baac0ff92/mzaf_8290830663760411985.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: Na Na Na (Na Na Na Na Na Na Na Na Na)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/8f/9a/b78f9a42-cd77-02cb-c43f-8ab422f1f9bf/mzaf_17053669844348025808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/71/1e/b9/mzi.abvgmgsk.jpg/600x600bb.jpg
+- titulo: Disenchanted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/06/a2/bd06a29e-49c3-ba8d-e026-089c1781f005/mzaf_17268618099182045203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: SING
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/26/5d/93265d19-b7c9-a1bb-9d25-51faf0ba0a7c/mzaf_10109190839301688733.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/d6/05/61/d60561a5-8c82-2db1-bdde-84e582aa2a9b/093624917717.jpg/600x600bb.jpg
+- titulo: Mama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/b0/1e/cdb01ec9-3008-0785-a53c-53dbf2642215/mzaf_2449288417085264437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/16/a8/95/mzi.bocpuzsr.jpg/600x600bb.jpg
+- titulo: Thank You for the Venom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/36/91/343691ea-e727-9247-947e-97692f591f05/mzaf_18031425392309927867.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/600x600bb.jpg
+- titulo: The Sharpest Lives
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/b2/60/63b260bf-0397-9a3c-ec73-b21b008cad7d/mzaf_15546490496790138755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/65/fd/17/65fd1766-59c4-020c-a924-e643d5d1b201/093624916963.jpg/600x600bb.jpg
+- titulo: Dead!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/e1/2e/03e12efe-2ef7-1942-2cdf-d2ee38b0cc61/mzaf_198454200296549896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/ac/69/7eac6998-7fa4-f1ab-9601-e8b791c736fa/mzi.fbpszunc.jpg/600x600bb.jpg
+- titulo: Cancer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/f5/30/8ff53059-de0b-1b72-2110-f918b86b32aa/mzaf_4128339707023713878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg
+- titulo: This Is How I Disappear
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/7b/65/2f7b65e9-36c5-968e-3ce3-c707688d3c0c/mzaf_16490416621463570408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/ac/69/7eac6998-7fa4-f1ab-9601-e8b791c736fa/mzi.fbpszunc.jpg/600x600bb.jpg
+- titulo: Cemetery Drive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/15/7a/cd157a25-e228-da29-8849-97e1c0e06e14/mzaf_4525365197734229009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/64/b2/72/64b2726f-6be7-bb6f-0882-4590aa7ae1e5/dj.ckfzdlrh.jpg/600x600bb.jpg
+- titulo: To the End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/0f/d1/dc0fd14c-1db5-2a45-093d-1e6933456b92/mzaf_5815856167501189060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/42/58/f7/4258f7bb-eb5b-62b8-573d-6200df0fe3e1/093624917731.jpg/600x600bb.jpg
+- titulo: The End.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/6c/cc/456ccc03-149c-a67a-c56a-b48f3789645c/mzaf_12669939601243690673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/99/8a/56998a1c-efe7-fdf0-2b1d-e2da88d8df52/093624917724.jpg/600x600bb.jpg

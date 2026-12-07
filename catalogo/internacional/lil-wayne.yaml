@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lil Wayne
+revisado: true
+revisar: []
+estreia: 1999
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#2b2621'
+parecidos:
+- meek-mill
+- wiz-khalifa
+- big-sean
+- tyga
+fontes:
+  musicbrainz: ac9a487a-d9d2-4f27-bb23-0f4686488345
+  deezer: 74309
+faixas:
+- titulo: Lollipop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/60/72/316072cd-a837-bf5c-68c6-fafc0f0158b0/mzaf_12544192684132814551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a6/46/05/a646052d-87a9-a3f5-7d60-43f2e6badc35/08UMGIM03985.rgb.jpg/600x600bb.jpg
+- titulo: Forever (Explicit Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/90/ba/1590ba4e-4ece-ce55-8112-67e037a41a00/mzaf_12505302275485919893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b2/eb/92/b2eb92ce-84f7-9ccd-709f-063c30de71c3/00602527307749.rgb.jpg/600x600bb.jpg
+- titulo: Sucker for Pain (with Logic, Ty Dolla $ign & X Ambassadors)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/5b/3b/f75b3b87-dffa-7401-7cf2-7e599d232ae7/mzaf_3446054766661894606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ea/7b/3a/ea7b3a69-b589-603a-037c-b161f328afb1/075679910462.jpg/600x600bb.jpg
+- titulo: A Milli (Album Version Explicit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/e7/83/f7e78318-65d9-7b8e-cbeb-f2e5ab80076c/mzaf_2797028050074940036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/6c/dc/f96cdc5c-09fe-06b6-4629-be4afeb71cca/08UMGIM15512.rgb.jpg/600x600bb.jpg
+- titulo: Mrs. Officer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/4b/92/594b92f7-2386-de11-22c0-7fce555445ee/mzaf_11037098386562347968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/44/73/3d/44733df2-be1f-77e7-9cb8-432d12a29087/08UMGIM22864.rgb.jpg/600x600bb.jpg
+- titulo: Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/6f/78/096f783f-4d71-219e-e13f-67db0b66803d/mzaf_17152697173552075947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/98/22/cd982219-c777-d1dc-0ece-a05c45e89b66/13UMGIM25909.rgb.jpg/600x600bb.jpg
+- titulo: Let It All Work Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/2b/77/f02b77c4-66f3-1cc8-33c8-2c878d793269/mzaf_13731456529903978229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/63/9f/2b639f6c-3b9d-f5e6-1ea7-0799ad3c5ff0/20UMGIM81628.rgb.jpg/600x600bb.jpg
+- titulo: Mirror
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/4d/90/4d4d909e-ef50-541e-8181-f3ee344f3324/mzaf_1863139165308336335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/93/77/579377d8-2320-379c-1957-bb8b7b50bc30/23UMGIM34401.rgb.jpg/600x600bb.jpg
+- titulo: She Will
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/db/80/99db803a-71fd-6eb8-d827-7ec1220fbcd8/mzaf_2338381909278716519.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/2d/c9/172dc94f-65f7-c8bd-5e62-1930d5015942/11UMGIM26414.rgb.jpg/600x600bb.jpg
+- titulo: How To Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/e6/d4/abe6d4de-fad4-ad82-859e-8a01ca30fb4b/mzaf_13759134444301498349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/74/e5/6a74e5c4-398e-90e9-0b2e-ec96d780316e/21UMGIM75384.rgb.jpg/600x600bb.jpg
+- titulo: Scared of the Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/8b/59/888b5940-5449-714c-125f-596d59cd6ebd/mzaf_16113784326477266274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/30/2c/4b302cb6-7a14-5464-4e97-0577e9d0be49/18UMGIM82277.rgb.jpg/600x600bb.jpg
+- titulo: 6 Foot 7 Foot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/12/f6/b312f6fa-9c62-b530-8d92-2adc0a7e5987/mzaf_6428564456766767209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/93/77/579377d8-2320-379c-1957-bb8b7b50bc30/23UMGIM34401.rgb.jpg/600x600bb.jpg
+- titulo: Make It Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/8f/82/258f8264-690d-d6bc-aa72-dde26d5cd343/mzaf_14155472814893458487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/fe/16/0bfe1605-b891-ff37-7881-1dd02b0d8cdf/702.jpg/600x600bb.jpg
+- titulo: Right Above It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/c0/f6/c3c0f6c0-d4cb-879e-d730-2187a8853f19/mzaf_1078388071696822919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d7/49/09/d7490964-6020-ce79-74b5-02ad0f1a57de/10UMGIM24994.rgb.jpg/600x600bb.jpg
+- titulo: Drop The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/84/3d/75843d6f-14c4-722b-633c-abb1ea828a8d/mzaf_1146431942120286754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/79/48/34/7948341b-73cd-6a2e-47fb-49c75098ba6b/09UMGIM47363.rgb.jpg/600x600bb.jpg
+- titulo: 'Annihilate (Spider-Man: Across the Spider-Verse)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/c7/c5/6dc7c5a8-3158-3aa0-a781-aa80dd2729c4/mzaf_8558431323749392291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/ca/6b/c9ca6b51-87a9-4a13-d37f-24535687023d/23UMGIM63882.rgb.jpg/600x600bb.jpg
+- titulo: Love Is Like
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/52/90/69529083-bacb-556b-440b-712b64ef519b/mzaf_12920447170201218780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/69/c4/9769c478-dcb8-989b-13e6-8e81743128fc/25UM1IM20112.rgb.jpg/600x600bb.jpg
+- titulo: Mr. Carter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/40/a7/9440a71c-3697-dd1d-1f3e-7a05c00bf3fc/mzaf_18237530492470779364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/6c/dc/f96cdc5c-09fe-06b6-4629-be4afeb71cca/08UMGIM15512.rgb.jpg/600x600bb.jpg
+- titulo: Uproar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/aa/da/f7aada56-03fb-b4f5-bd5b-325236c96057/mzaf_6868523469460373096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/63/9f/2b639f6c-3b9d-f5e6-1ea7-0799ad3c5ff0/20UMGIM81628.rgb.jpg/600x600bb.jpg

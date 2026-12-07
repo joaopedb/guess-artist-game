@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lobão
+revisado: true
+revisar: []
+estreia: 1984
+origem: RJ
+formacao: solo
+genero: Rock
+cor: '#ad5442'
+parecidos:
+- ira
+- titas
+- os-paralamas-do-sucesso
+- barao-vermelho
+- biquini-cavadao
+- capital-inicial
+- engenheiros-do-hawaii
+- legiao-urbana
+- nenhum-de-nos
+- ultraje-a-rigor
+- kid-abelha
+- pato-fu
+- lulu-santos
+- rpm
+fontes:
+  musicbrainz: 7e3f7bff-eb80-40a9-a335-956d74bee54c
+  deezer: 752296
+faixas:
+- titulo: Me Chama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/80/51/da805119-7d81-5682-28ae-9eb7d1b54685/mzaf_6171845391892743612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5c/11/1f/mzi.sxwafbgd.jpg/600x600bb.jpg
+- titulo: Essa Noite, Não (Marcha a Ré em Paquetá)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/70/86/697086c8-dd9c-b66f-b473-2e3927a01600/mzaf_1769693242761031211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fc/d0/f1/fcd0f1d4-de9d-95a9-3503-50f95b8753ed/886970613224.jpg/600x600bb.jpg
+- titulo: Blá Blá Blá... Eu Te Amo (Rádio Blá)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/b3/b1/68b3b158-0b9e-ee65-2733-ebed8efd7f53/mzaf_3938246526817288034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/86/f9/35/mzi.ocjbyyia.jpg/600x600bb.jpg
+- titulo: Vida Bandida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bd/af/20/bdaf20ab-bbbb-df28-fef3-c1fd676612c0/mzaf_1743981880609918336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3b/4b/02/3b4b0219-2213-f2b3-e19f-7eff8b79fae6/886443682184.jpg/600x600bb.jpg
+- titulo: Por Tudo Que For
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/0f/b6/b50fb66f-86d1-845d-ea17-8446ac6d5cea/mzaf_8571230254258831375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5c/11/1f/mzi.sxwafbgd.jpg/600x600bb.jpg
+- titulo: Revanche
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/90/9a/54909a0f-d9ed-1579-a133-8346d461c3c3/mzaf_13599759291135526364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fb/c5/39/fbc5395d-c8a1-1543-6343-2efb5a6627bb/196589205537.jpg/600x600bb.jpg
+- titulo: Vou Te Levar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/ad/d1/43add163-ca60-ca57-518e-1f408848a7e3/mzaf_15554564032060620001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/60/de/3960de75-8b1f-1979-ce60-a767b1981fba/196872194098.jpg/600x600bb.jpg
+- titulo: Décadence Avec Élégance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/24/12/312412f0-5502-a730-d0e0-d4299cb50bcb/mzaf_5266307363363270974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5c/11/1f/mzi.sxwafbgd.jpg/600x600bb.jpg
+- titulo: A Queda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/7b/29/9a7b2903-d61b-5cd7-8d44-e9e58b61a46a/mzaf_2274845300606233953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fc/d0/f1/fcd0f1d4-de9d-95a9-3503-50f95b8753ed/886970613224.jpg/600x600bb.jpg
+- titulo: Vida Louca Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/5b/e5/885be5e6-b84a-f2ae-58c3-5ff9b73b46f1/mzaf_5635995435825292732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/8a/29/818a2914-c164-3d71-6f6f-ab8d3f9d7693/1175.jpg/600x600bb.jpg
+- titulo: Noite e Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/b5/b5/4ab5b5c0-fd0f-77fa-c6b1-7f129116371c/mzaf_10675420600472004888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/60/de/3960de75-8b1f-1979-ce60-a767b1981fba/196872194098.jpg/600x600bb.jpg
+- titulo: Corações Psicodélicos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/af/a9/cbafa94c-e9b8-2501-ce91-9aab319d86d4/mzaf_10404591064408523955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5c/11/1f/mzi.sxwafbgd.jpg/600x600bb.jpg
+- titulo: Chorando no Campo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/6c/6c/496c6ca8-b353-44ed-870b-a9251d6048a3/mzaf_1319837702536296486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3b/4b/02/3b4b0219-2213-f2b3-e19f-7eff8b79fae6/886443682184.jpg/600x600bb.jpg
+- titulo: Rádio Blá (Blá Blá Blá...Eu Te Amo) (Deluxe Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/f0/0f/96f00f56-a2a2-3fe5-c4ce-e373332fb49c/mzaf_11307450132687275450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/ea/cd/34eacd9f-bd88-365f-6393-87cb109aadd1/269082.jpg/600x600bb.jpg
+- titulo: Canos Silenciosos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/df/d3/2cdfd3ad-cf0c-5c6f-84bc-4c18aab5b2b5/mzaf_14630620886495892511.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fb/c5/39/fbc5395d-c8a1-1543-6343-2efb5a6627bb/196589205537.jpg/600x600bb.jpg
+- titulo: Pra Onde Você Vai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/57/02/b7570286-c473-61cd-0ad4-ec3f00375930/mzaf_10203557794538649254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/60/de/3960de75-8b1f-1979-ce60-a767b1981fba/196872194098.jpg/600x600bb.jpg
+- titulo: El Desdichado II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/d6/79/7ad6792c-7dda-fde1-ac34-48cb3aeae35e/mzaf_8022871584240883847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fc/d0/f1/fcd0f1d4-de9d-95a9-3503-50f95b8753ed/886970613224.jpg/600x600bb.jpg
+- titulo: Você e a Noite Escura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/4b/97/e64b97fc-8830-d2e6-a559-563d8fc96ac8/mzaf_16381685616939954187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/60/de/3960de75-8b1f-1979-ce60-a767b1981fba/196872194098.jpg/600x600bb.jpg
+- titulo: A Vida é Doce
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ad/65/05/ad6505e1-7ecc-7744-c9cb-820a1aca0fb9/mzaf_18141588009373320329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/2b/9f/a42b9f40-4619-6a37-a400-4688a0d9a8b7/0.jpg/600x600bb.jpg
+- titulo: Na Hora do Almoço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/14/b5/7514b544-18f7-0652-4c2d-813892df23af/mzaf_4281426723401865861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/f6/44/60f64479-f571-678a-2566-65bfed32509f/cover.jpg/600x600bb.jpg

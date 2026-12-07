@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Maria Gadú
+revisado: true
+revisar: []
+estreia: 2009
+origem: SP
+formacao: solo
+genero: MPB
+cor: '#2e3321'
+parecidos:
+- vanessa-da-mata
+- ana-canas
+- adriana-calcanhotto
+- zeca-baleiro
+- zelia-duncan
+- marisa-monte
+- silva
+- tribalistas
+- lenine
+- ana-carolina
+- djavan
+- jorge-vercillo
+- caetano-veloso
+fontes:
+  musicbrainz: 0ce85418-ebcc-4dea-96f0-6ab43e661cb2
+  deezer: 446167
+faixas:
+- titulo: Oração Ao Tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/a4/ed/f4a4ed8a-ab14-32b9-0f35-b9f45d978a00/mzaf_10767245662492435812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/92/a4/d3/mzi.xlgbuuon.jpg/600x600bb.jpg
+- titulo: Dona Cila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/e9/26/f3e9262e-93f8-eefb-81d9-d5526f33c9a0/mzaf_850507294552607795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c3/4c/a6/mzi.fqgxgxds.jpg/600x600bb.jpg
+- titulo: Mais Que a Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/93/a5/3993a5cb-8613-551f-93fe-1c8effc3d211/mzaf_17677014210098025319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/75/08/68750835-a3e7-7b78-38e6-8cebabacde37/7891430270827.jpg/600x600bb.jpg
+- titulo: Shimbalaiê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/5e/6f/315e6fde-afb7-14f6-9855-6cbc941e3c76/mzaf_12015174708536946921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Mais uma Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/da/37/c1da3761-ac36-99d4-875a-e3b7411988a6/mzaf_16794412656160660229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/0f/0a/af/0f0aaf13-ce0c-242a-03bd-a479276d5356/886443969964.jpg/600x600bb.jpg
+- titulo: Bela Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/69/9e/5c699ed9-53f4-c3de-6190-04a37192fe0d/mzaf_13333831700748234948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Linda Rosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/28/c4/7128c419-4255-1c9a-4b24-056ef1a36686/mzaf_12376161402553737583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Um amor puro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9c/c8/7d/9cc87d51-c2b6-c035-c721-a3a48f3e59b6/mzaf_4181768544194848795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f4/d6/35/f4d635a7-b4dd-4e7c-74f5-9805c5dec7a6/190296905865.jpg/600x600bb.jpg
+- titulo: Tudo Diferente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/7a/4c/1d7a4c24-14fb-8171-6f2c-fae3d7207ce4/mzaf_12150075081078796716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Quase Sem Querer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/87/5b/54875be8-7bc3-3359-6968-06494e2adc4a/mzaf_13111846185557124533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c3/4c/a6/mzi.fqgxgxds.jpg/600x600bb.jpg
+- titulo: Em Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/8b/30/7e8b3027-9b84-02f3-0a16-d60afa3e0218/mzaf_1714895693239968797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/75/08/68750835-a3e7-7b78-38e6-8cebabacde37/7891430270827.jpg/600x600bb.jpg
+- titulo: Lamento Sertanejo (Forró do Dominguinhos)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/d8/18/99d81869-660c-1831-561e-756795c12661/mzaf_4437759493253185356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/75/08/68750835-a3e7-7b78-38e6-8cebabacde37/7891430270827.jpg/600x600bb.jpg
+- titulo: Amor de Índio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/d5/aa/ced5aa8f-a080-4131-fe31-a0c4d86f3776/mzaf_8374726972676489033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/92/a4/d3/mzi.xlgbuuon.jpg/600x600bb.jpg
+- titulo: Ne Me Quitte Pas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/54/29/335429aa-a02d-ecde-13b9-7cefd62c82d7/mzaf_7350503055232065097.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: A História de Lily Braun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/7d/1c/5f7d1c59-3150-cbb8-25ba-f5838a87b27b/mzaf_17187297013678126352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c3/4c/a6/mzi.fqgxgxds.jpg/600x600bb.jpg
+- titulo: Laranja
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/80/f9/9d80f949-9d84-2449-d38d-e4ef8f13b8dc/mzaf_14168321904684849869.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Linha Tênue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/f6/e7/b1f6e736-cf86-1c94-a655-3296215289f7/mzaf_9084924265197340644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/92/a4/d3/mzi.xlgbuuon.jpg/600x600bb.jpg
+- titulo: Altar Particular
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/98/f5/4d98f56c-3c15-0fbf-fb33-56c934a0e86d/mzaf_14914847784991840342.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: Encontro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/2a/7f/f52a7f01-08e8-bdd6-a8b1-f475216a5766/mzaf_15556168357758158870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/e5/2a/afe52a58-80c0-2bf1-5ec7-3c73e7539f8a/mzi.nbtxjyow.jpg/600x600bb.jpg
+- titulo: No Escuro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/a8/19/a3a81945-43cb-cbc0-d7e7-cffce09569c7/mzaf_6023463529908414056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/37/65/0c/37650cdf-e41f-0fde-abbc-5678cc301691/00602567903758.rgb.jpg/600x600bb.jpg

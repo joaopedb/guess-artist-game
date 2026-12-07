@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Beach Boys
+revisado: true
+revisar: []
+estreia: 1962
+origem: US
+formacao: banda
+genero: Rock
+cor: '#f3c802'
+parecidos:
+- elvis-presley
+- bob-dylan
+- paul-mccartney
+- john-lennon
+fontes:
+  musicbrainz: ebfc1398-8d96-47e3-82c3-f782abcdb13d
+  deezer: 2179
+faixas:
+- titulo: Wouldn't It Be Nice (Remastered 1999)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/56/6f/12566f76-c9e1-bb59-6116-a5965a2e47c4/mzaf_1080471060258684420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/600x600bb.jpg
+- titulo: California Dreamin' (Remastered 2007)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/3e/9d/783e9d57-6e1e-be56-fbff-0caec2d78a3a/mzaf_12896813427621232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/4c/e8/e24ce893-2a13-e594-ff37-4506949230ea/13UABIM37061.rgb.jpg/600x600bb.jpg
+- titulo: Kokomo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/ea/a0/d5eaa0ce-4786-1ca2-b917-1e974e010dd7/mzaf_9383843694080055440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/55/61/cd5561db-4425-e245-18f9-c63e467766a9/13UABIM35559.rgb.jpg/600x600bb.jpg
+- titulo: Surfin' U.S.A. (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/79/a9/3479a9e8-d01b-0f1a-fc2f-3ec876b04808/mzaf_2183123274094781408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/41/66/fa416692-acf6-8b2c-af74-245ab6335ead/14ULAIM03759.rgb.jpg/600x600bb.jpg
+- titulo: Good Vibrations (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/7f/1d/547f1daa-b936-e989-e7fb-a8ca69ea5d8a/mzaf_8063806027396860006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/600x600bb.jpg
+- titulo: I Get Around (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/1d/35/871d35c8-9183-9357-890c-da1a8db08acf/mzaf_1095451347084151761.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/06/ef/90/06ef90a8-82d3-b367-78b4-051e41bc079b/13ULAIM48947.rgb.jpg/600x600bb.jpg
+- titulo: Don't Worry Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/d0/d7/17d0d75c-88f1-f81b-6417-2b9a5e77adc5/mzaf_9925102343053375143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/4b/46/5a4b466b-22a8-f1d5-973b-e48dabe45c4c/13UABIM53601.rgb.jpg/600x600bb.jpg
+- titulo: Barbara Ann (Single Version / Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/c7/e1/5bc7e194-a861-11cc-5b9c-a5b671b75f20/mzaf_11957843010476382465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/55/61/cd5561db-4425-e245-18f9-c63e467766a9/13UABIM35559.rgb.jpg/600x600bb.jpg
+- titulo: God Only Knows (Mono)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/53/d6/0853d649-9e61-ff80-4c81-a6659160c331/mzaf_17338024329306304927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/85/d9/f485d9dc-97e3-7422-7688-55a44d64d431/13UABIM03512.rgb.jpg/600x600bb.jpg
+- titulo: California Girls (Stereo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/6c/d3/3b6cd363-095d-fcb1-2cfb-7496867d3bf3/mzaf_3581105646514903617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/6c/bb/1a6cbbe1-e435-4c5f-fa2e-e3c07c433ead/13UABIM03828.rgb.jpg/600x600bb.jpg
+- titulo: Fun, Fun, Fun (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/78/51/47785159-c6ab-39c3-9e5a-289bb4b511b0/mzaf_3013954822345768892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fa/41/66/fa416692-acf6-8b2c-af74-245ab6335ead/14ULAIM03759.rgb.jpg/600x600bb.jpg
+- titulo: Darlin' (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/1c/d4/401cd440-c3b0-7ca6-ed4b-1e40c16ddf08/mzaf_14203662094769892424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e7/23/02/e7230264-d5a9-a3b0-9eee-c6af522781fb/13UABIM59247.rgb.jpg/600x600bb.jpg
+- titulo: Do It Again (Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/92/81/48928108-caa8-8df5-aa7b-51278921412a/mzaf_16370590571207020208.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/55/61/cd5561db-4425-e245-18f9-c63e467766a9/13UABIM35559.rgb.jpg/600x600bb.jpg
+- titulo: Sloop John B (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/46/6a/fc466aa8-953a-d0bf-2678-93efd5f6afb1/mzaf_7721212581977051534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/b1/01/efb101e2-4781-ade9-4c21-731de0e4a787/26UMGIM24796.rgb.jpg/600x600bb.jpg
+- titulo: That's Not Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/5c/ff/a05cff82-388c-cd5d-c7ca-274ab04d197d/mzaf_5687658645125694947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/22/97/d422973f-c3ff-0600-2b6b-a22f7c0cf0f9/16UMGIM17479.rgb.jpg/600x600bb.jpg
+- titulo: Little Saint Nick
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/28/c8/9e28c852-8813-a91d-71d2-5dc1d8115d35/mzaf_4815692049331671563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/c1/1c/60c11c1d-9e17-9f16-778d-d6c58162ca6f/13UADIM60806.rgb.jpg/600x600bb.jpg
+- titulo: Surfin' Safari (Mono/Remastered 2001)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/31/d3/ab31d333-9a03-ebfd-9dac-36036e7c2fb9/mzaf_18054523058242008471.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/63/1b/40631b35-9cd6-8258-b5e5-b9da68c4b404/13UABIM27137.rgb.jpg/600x600bb.jpg
+- titulo: Don't Talk (Put Your Head On My Shoulder)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/3e/5f/7e3e5f39-b5dc-a1a1-2235-ef64eec41129/mzaf_16460430880318537513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/22/97/d422973f-c3ff-0600-2b6b-a22f7c0cf0f9/16UMGIM17479.rgb.jpg/600x600bb.jpg
+- titulo: Caroline, No
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/e9/96/74e99692-121e-0aad-c878-872aabf2b418/mzaf_7177054335798268988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/22/97/d422973f-c3ff-0600-2b6b-a22f7c0cf0f9/16UMGIM17479.rgb.jpg/600x600bb.jpg

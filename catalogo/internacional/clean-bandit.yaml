@@ -1,0 +1,67 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Clean Bandit
+revisado: true
+revisar: []
+estreia: 2012
+origem: GB
+formacao: banda
+genero: Eletrônica
+cor: '#23242a'
+parecidos:
+- jonas-blue
+- david-guetta
+- ellie-goulding
+- robin-schulz
+- rita-ora
+- anne-marie
+- calvin-harris
+- galantis
+- dua-lipa
+- bebe-rexha
+- marshmello
+- avicii
+- kygo
+- sam-smith
+fontes:
+  musicbrainz: dacc2d64-7e59-42a8-87a9-10c53919aff2
+  deezer: 1000956
+faixas:
+- titulo: Real Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/91/a1/b991a11d-edcc-4b76-ad48-e23a21a9aee7/mzaf_3093690273842829781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/e3/8b/db/e38bdbd6-1f31-35b5-6b2b-6be12f9d6470/825646195015.jpg/600x600bb.jpg
+- titulo: Cry Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/b8/b6/6bb8b6c3-8097-d1d0-757a-8621766d2e58/mzaf_11123908446490202552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/90/e0/8a90e0af-23c2-a6fd-c26c-6939cecf4081/196872490299.jpg/600x600bb.jpg
+- titulo: How Will I Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/aa/8d/22aa8df2-4c7e-1b8c-b7fa-76a29828ff67/mzaf_13402701333884493027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/05/f0/f2/05f0f2a6-1b37-fdf2-5361-32bb26e2f27f/886449482412.jpg/600x600bb.jpg
+- titulo: Company
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/d6/7b/f7d67bb5-87a0-7b5b-a7c1-09d8d272254d/mzaf_8193430706301694435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/bd/98/a4bd981b-488e-a340-e4d0-eca39a939cd2/885288359732.jpg/600x600bb.jpg
+- titulo: Tell Me Where U Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/a4/30/39a430d9-3192-c1e6-01c9-ed117a475820/mzaf_11714499745538474648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/15/d8/6915d8d7-fcf9-9951-eb3c-3f9f8fdc62c9/196873115597.jpg/600x600bb.jpg
+- titulo: Believe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/87/c6/4887c6d3-df27-a10f-fa4c-943197bf2133/mzaf_5957779070133872705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/3a/bd/b23abd89-96de-d223-1f42-b5a09d0cb015/3777103.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Hurt You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/ab/0e/abab0e02-f982-0dd1-5848-060ea1a0d6ef/mzaf_16605108193512943913.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/49/55/fb49559a-47c5-97a6-8b6e-85be51aad624/820233499491.jpg/600x600bb.jpg
+- titulo: 2s n 3s
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/6c/a1/0e6ca1a1-a884-f136-a396-2caa28e2c848/mzaf_7839920693158273805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/26/b5/2d26b5f6-b38b-d4b2-7bb0-5e43ddb10d16/24UM1IM23193.rgb.jpg/600x600bb.jpg
+- titulo: Disconnect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/22/e7/1a22e7c1-b2ab-2634-41f2-e0a572bf0fa5/mzaf_2792336425618208592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/86/60/08/8660088c-09ea-5cde-bf4f-9087280fa642/190295775094.jpg/600x600bb.jpg
+- titulo: Mar Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/44/fe/c944fe1b-d6d9-4a37-22fe-e58c055ed21a/mzaf_138661153968090485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/3d/cf/ea3dcf9b-102c-5e41-3f12-4086137c036b/5021732423283.jpg/600x600bb.jpg
+- titulo: Stronger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/74/14/d0741404-992f-eb2c-f443-91168126b3f0/mzaf_2057377768431578481.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/7a/80/02/7a8002e3-bac3-e020-26b3-dfa1e56945ec/825646102815.jpg/600x600bb.jpg
+- titulo: Don't Leave Me Lonely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/6b/a7/2d6ba791-f9c4-532a-e503-1052483feabc/mzaf_5476947972488599228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d3/e9/37/d3e937ba-174c-979a-e1c9-d961fe05e812/5054197392733.jpg/600x600bb.jpg
+- titulo: La Dolce Vita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/0a/d2/2e0ad20f-a235-dd6d-41c5-12e3aada7146/mzaf_4784519446336712069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/9b/33/f59b33c9-add4-3997-0808-7e7a2a447e98/885288688832.jpg/600x600bb.jpg

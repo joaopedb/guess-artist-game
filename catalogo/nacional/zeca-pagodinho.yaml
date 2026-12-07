@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Zeca Pagodinho
+revisado: true
+revisar: []
+estreia: 1986
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#ae5e29'
+parecidos:
+- beth-carvalho
+- arlindo-cruz
+- diogo-nogueira
+- martinho-da-vila
+- alcione
+fontes:
+  musicbrainz: 7d3d9d52-a44f-4ba1-a080-cf64698912c0
+  deezer: 188053
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: Mais Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/d6/5f/00d65fef-0625-6903-a78e-0e7559193373/mzaf_12430364377322210136.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/42/d7/49/42d74959-0138-e3d0-4306-0a42714950a5/19UMGIM74583.rgb.jpg/600x600bb.jpg
+- titulo: Verdade / Uma Prova De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/08/50/0f0850e8-dce8-4b10-b090-e1b50fd56477/mzaf_7670871608986960626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/d1/87/53d187ca-7e68-cefa-9e43-110d7035962e/00602537106936.rgb.jpg/600x600bb.jpg
+- titulo: Sonho Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/3b/b2/0f3bb2ca-f972-45b8-e0ac-665caf0f697b/mzaf_10452286910820465279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/c9/a9/a6c9a9a7-ad37-855e-723c-d8a3a8122aa0/00602557243970.rgb.jpg/600x600bb.jpg
+- titulo: Água Da Minha Sede
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/9c/eb/a29ceb61-b57a-5bb8-ed7e-64699784ffd4/mzaf_14003237405157804392.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/48/ea/b3/48eab32b-1812-c18f-b283-7ec4aff80dc9/06UMGIM54697.rgb.jpg/600x600bb.jpg
+- titulo: Seu Balancê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/fb/61/23fb610e-00de-cace-3930-fb1e96c5d971/mzaf_14593767543385388450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8f/a4/4b/8fa44b44-27ce-8415-cf93-1a27a1fb97b9/20UMGIM82517.rgb.jpg/600x600bb.jpg
+- titulo: Deixa A Vida Me Levar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/fb/55/f8fb557e-d680-e624-b052-b8be218efcd3/mzaf_620997159584194937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/8a/54/ec8a5434-b521-adf8-9b2f-312611c8f03e/18UMGIM36570.rgb.jpg/600x600bb.jpg
+- titulo: Camarão Que Dorme a Onda Leva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/95/b9/de95b990-a59a-1aab-2c5e-cbfa3376329a/mzaf_13905519331474622632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/fd/c8/eafdc884-07e5-31a5-75aa-9650bfaed8fe/24UMGIM51366.rgb.jpg/600x600bb.jpg
+- titulo: Poder da Criação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/b2/19/6fb219a8-6afc-ad78-16a9-3f42bb51873d/mzaf_766504478119693882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/e0/71/c1/e071c1c7-c6d6-4d5e-2c1b-af46c7cf5f3f/0.jpg/600x600bb.jpg
+- titulo: Verdade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/4a/44/5e4a44d5-9026-81b7-8eab-2740cc903611/mzaf_17794293060695790154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/23/42/fd2342a1-cadd-2954-2d65-df7aa174c2ff/18UMGIM75369.rgb.jpg/600x600bb.jpg
+- titulo: Bate no Peito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/99/cb/e599cbc7-0ed7-4361-4409-363ebadde09e/mzaf_2530108498410489529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/e4/45/55e445e7-9918-ecbf-2562-f5b141b977ef/196874413746.jpg/600x600bb.jpg
+- titulo: Ser Humano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/29/b1/2f29b1f2-4d3b-7df6-94b5-bf7672ef4597/mzaf_10662117057208615548.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/c3/5a/70c35a87-2401-ca36-f98f-a6d93383331f/16UMGIM01070.rgb.jpg/600x600bb.jpg
+- titulo: Minha Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/78/bb/0378bb7d-1516-c56c-ed3d-2e23aa5dea47/mzaf_6366239278723650147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8f/a4/4b/8fa44b44-27ce-8415-cf93-1a27a1fb97b9/20UMGIM82517.rgb.jpg/600x600bb.jpg
+- titulo: Dor de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/36/8d/dc368d74-a74b-b99d-ec30-279806487066/mzaf_7456938906463440324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/8a/bb/bb/8abbbb01-b105-7230-e36d-b72e792bf969/886445282849.jpg/600x600bb.jpg
+- titulo: Jura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/54/e6/3a54e617-de05-ec9a-5384-f74b9bee15cd/mzaf_8514077063255045393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/48/ea/b3/48eab32b-1812-c18f-b283-7ec4aff80dc9/06UMGIM54697.rgb.jpg/600x600bb.jpg
+- titulo: Faixa Amarela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/a5/d3/91a5d31c-1b1e-6e52-4016-bc5bbf626bb6/mzaf_18245796039903216209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a0/c4/d2/a0c4d224-755b-61c0-151f-e0f916058ee5/00731453650329.rgb.jpg/600x600bb.jpg
+- titulo: Spc
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/eb/35/c6eb3590-3d00-8ba2-a688-ae5f850ce91d/mzaf_14822927905936257737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/51/40/85514013-4640-7f94-1e67-e190b2ae5c42/889845600879.jpg/600x600bb.jpg
+- titulo: Uma Prova De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/c0/8a/59c08a38-09a1-59e1-26c8-47c2b5edb604/mzaf_15863803650412325990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/23/42/fd2342a1-cadd-2954-2d65-df7aa174c2ff/18UMGIM75369.rgb.jpg/600x600bb.jpg
+- titulo: Vai Vadiar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/52/27/08522759-16f2-cde5-01e9-9fa3bab57aac/mzaf_10376434433630364677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9e/01/a3/9e01a328-c4e6-c85c-d179-1a2c1524f187/15UMGIM52580.rgb.jpg/600x600bb.jpg

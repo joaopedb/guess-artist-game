@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Niall Horan
+revisado: true
+revisar: []
+estreia: 2016
+origem: IE
+formacao: solo
+genero: Pop
+cor: '#fbc44d'
+parecidos:
+- louis-tomlinson
+- shawn-mendes
+- taylor-swift
+- one-direction
+- anne-marie
+- lewis-capaldi
+- alessia-cara
+- charlie-puth
+- zayn
+- james-arthur
+- the-script
+fontes:
+  musicbrainz: 55e6074f-ef78-4ec3-8fff-bd1b8cc8c14a
+  deezer: 4794264
+faixas:
+- titulo: Drive Safe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/89/c1/2489c19e-7b8a-3b73-9dc0-7251d671d66f/mzaf_8885641424002597162.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3d/18/443d1823-4db7-83a1-d3de-76467448cd71/196874020562.jpg/600x600bb.jpg
+- titulo: This Town
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/38/2f/8e382fcf-1ad7-6759-a96f-19c2636d92ee/mzaf_15043317794986950957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/59/a6/2c/59a62cc3-a587-94c2-6622-2c8ed6d891dc/16UMGIM68281.rgb.jpg/600x600bb.jpg
+- titulo: Slow Hands
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/36/d1/a636d180-b591-8d12-8fa8-66794059b2bb/mzaf_9415746620384380247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/08/10/95/08109549-84e9-cbf5-db6e-cc5a67240845/17UMGIM94431.rgb.jpg/600x600bb.jpg
+- titulo: Too Much To Ask
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/12/a4/8612a488-be09-b37b-0edb-7709a58362a7/mzaf_16824622467791081496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/20/f8/a4/20f8a4c3-e1ff-9c3b-804f-fc73b1eec06a/00602567118435.rgb.jpg/600x600bb.jpg
+- titulo: Nice To Meet Ya
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/de/49/f8de4905-af20-827c-397c-8068ff8dfe8a/mzaf_11608227828019971131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/78/f6/5f78f67f-9172-98f2-a427-de1c9e586593/19UMGIM80850.rgb.jpg/600x600bb.jpg
+- titulo: Our Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/a9/99/15a999c3-1dd9-75be-8b97-ee9018e8cac8/mzaf_13029689687739053365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/2e/dd/152edd89-0c10-46af-dc38-084615675110/190296670121.jpg/600x600bb.jpg
+- titulo: On The Loose
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/ea/f4/b8eaf40c-2843-fa1f-c93f-6303e5272b32/mzaf_13781433889849692319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f9/dd/0e/f9dd0ef5-d692-31fe-7981-151dd1e7f293/17UM1IM29530.rgb.jpg/600x600bb.jpg
+- titulo: Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d2/ad/64d2adba-7aff-c782-f858-558d13bad3c5/mzaf_4136244921432991741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/c3/86/81c38674-b743-245f-d840-9b585ca81e48/23UMGIM00778.rgb.jpg/600x600bb.jpg
+- titulo: You Could Start A Cult (Encore Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/4d/e2/614de28b-5d38-1216-bc27-a8070215afdd/mzaf_1367697111971797002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/9f/49/fc9f49cc-d58a-4f73-aac7-300a0b872359/23UM1IM13520.rgb.jpg/600x600bb.jpg
+- titulo: End of an Era
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/86/47/038647ba-3102-7045-5738-903981782ec7/mzaf_16427719058166665533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/9b/34/c19b3440-5049-0238-8229-095a4018f283/26UMGIM21495.rgb.jpg/600x600bb.jpg
+- titulo: No Judgement
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/5d/2d/cf5d2de6-65f9-466c-6f6c-16bc3e3beaa0/mzaf_2964485678028983172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/600x600bb.jpg
+- titulo: Tastes So Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/b5/25/87b52506-2758-5736-9553-67b8b7cfc4c6/mzaf_2622912351792315079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/9b/34/c19b3440-5049-0238-8229-095a4018f283/26UMGIM21495.rgb.jpg/600x600bb.jpg
+- titulo: Baby Now That I Found You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/46/86/26468657-8540-58b6-e044-b6b071f48f8a/mzaf_13883614245913905163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/ab/11/3aab11bf-8d7e-432c-58c1-682363035be5/26UMGIM96140.rgb.jpg/600x600bb.jpg
+- titulo: Dinner Party
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/20/89/062089ca-bde4-c969-d54d-cf0277822441/mzaf_279359676441755712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/25/18/1a251875-6f6d-75eb-4dbb-683020851088/26UMGIM21495.rgb.jpg/600x600bb.jpg
+- titulo: Little More Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f8/fe/07f8fe60-2c37-a4d5-7ce6-1a7240b3d964/mzaf_16039361273950957858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/9b/34/c19b3440-5049-0238-8229-095a4018f283/26UMGIM21495.rgb.jpg/600x600bb.jpg
+- titulo: Black And White
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/9f/c1/719fc194-7c2f-4084-c914-5d3c63300118/mzaf_10707724403792177475.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/600x600bb.jpg
+- titulo: Monochromatic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/11/2f/33112f73-23ed-02a4-4f43-d644c0653d54/mzaf_2636563072042148266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/25/18/1a251875-6f6d-75eb-4dbb-683020851088/26UMGIM21495.rgb.jpg/600x600bb.jpg
+- titulo: Meltdown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/69/88/0969886b-4c37-74bd-2c92-b5df08934857/mzaf_8904460817108402053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/81/c3/86/81c38674-b743-245f-d840-9b585ca81e48/23UMGIM00778.rgb.jpg/600x600bb.jpg
+- titulo: Heartbreak Weather
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/a6/48/3ba648be-06b2-9668-a328-c5d092996e35/mzaf_6541667671516754675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/600x600bb.jpg
+- titulo: Everywhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/53/84/16538457-67d1-39ff-e45b-c35a93a60e50/mzaf_7413415819028719909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/600x600bb.jpg

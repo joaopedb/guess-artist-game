@@ -1,0 +1,43 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Diego & Arnaldo
+revisado: true
+revisar: []
+estreia: 2019
+origem: SP
+formacao: dupla
+genero: Sertanejo
+cor: '#301816'
+parecidos:
+- humberto-ronaldo
+- cleber-cauan
+- clayton-romario
+- joao-bosco-vinicius
+- hugo-guilherme
+- ph-e-michel
+- israel-rodolffo
+- diego-victor-hugo
+- guilherme-benuto
+- george-henrique-rodrigo
+- fred-fabricio
+- fernando-sorocaba
+- jefferson-moraes
+- icaro-e-gilmar
+fontes:
+  musicbrainz: d2d6b12d-fa8a-4e70-bcde-bbfd2cb9aa0d
+  deezer: 10989694
+faixas:
+- titulo: Vai Ter Rodeio Normal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/82/d8/df82d88e-2bb1-dbc9-fe50-fafe273cf78c/mzaf_10195335543276371838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/65/39/416539ab-9167-2c82-f6e0-ca5cac202c66/196874386408.jpg/600x600bb.jpg
+- titulo: Se Eu Te Procurar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/ea/fb/09eafb28-a63d-3b17-8e52-836280d2abc8/mzaf_11940433122575647596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/42/06/834206c5-624b-5889-4f3f-8430e8043d16/886446955735.jpg/600x600bb.jpg
+- titulo: Sofri em Dobro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/48/c3/e848c3b1-3c00-f0b3-fb2d-5dcfe3bd10a1/mzaf_15839148311466060098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/e7/bb/3ae7bb28-acaa-4d81-faa2-ca42a40740ba/196874830482.jpg/600x600bb.jpg
+- titulo: Sempre Seu Homem / Não Acredito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/9f/2a/809f2a9c-611b-91de-0c8f-16e78169e59a/mzaf_5669073400122876829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/42/06/834206c5-624b-5889-4f3f-8430e8043d16/886446955735.jpg/600x600bb.jpg
+- titulo: Não Precisa Perdão / Preciso Amar de Novo / Quero Provar que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/6e/43/406e4315-c00e-91c0-0498-41a73b237bad/mzaf_3927968916804428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/42/06/834206c5-624b-5889-4f3f-8430e8043d16/886446955735.jpg/600x600bb.jpg

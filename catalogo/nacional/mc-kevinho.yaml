@@ -1,0 +1,44 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: MC Kevinho
+revisado: true
+revisar: []
+estreia: 2015
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#1fc1cf'
+parecidos:
+- dennis
+- pedro-sampaio
+- mc-livinho
+fontes:
+  musicbrainz: null
+  deezer: 5237400
+faixas:
+- titulo: O Grave Bater
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/23/51/98235134-f3ff-e1a7-0a27-ccefd30b5e95/mzaf_1584100301487140757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3a/a1/a9/3aa1a923-7fc6-89e7-0e51-05a4a875763d/195081140001.jpg/600x600bb.jpg
+- titulo: Olha a Explosão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/de/b0/c0deb00b-4d41-b546-0c15-3ba2e77e6205/mzaf_14168657712279509149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/5a/63/755a631a-b49a-6f5f-991c-c161200ab011/195081887593.jpg/600x600bb.jpg
+- titulo: Uma nora pra cada dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/84/38/0684386f-ea2a-45f5-3091-9b3103edc014/mzaf_14100817478218661052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/74/25/717425e4-59ac-f99c-edc0-25ee56ce945f/190296867651.jpg/600x600bb.jpg
+- titulo: Tumbalatum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/a9/f5/e1a9f56b-ff44-6a24-fae7-f0b7e1d52862/mzaf_8928899104067678499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bb/16/3c/bb163c4a-c16a-336a-e064-23f6c0e2fcba/645789145742.jpg/600x600bb.jpg
+- titulo: Rabiola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/f2/86/28f286da-1265-bb4b-2789-2c6c0b1f6ded/mzaf_15534322175738738099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/95/d6/7a/95d67ace-5983-8132-fc22-94ef39311182/793150891535.jpg/600x600bb.jpg
+- titulo: Ta Tum Tum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5d/b1/c0/5db1c021-39ad-67f1-392d-efa75e5a4495/mzaf_6441953175768584994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3b/71/b1/3b71b1d6-3b61-5840-e13a-3965debc6dd6/cf00a397-9cfc-4b1a-9378-9495c2c0ef0d.jpg/600x600bb.jpg
+- titulo: Turutum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/d7/ce/9ad7ce1e-db62-9c73-f292-213d16acee5e/mzaf_5971003734590570990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ad/b6/d4/adb6d434-0b72-92cd-e7c6-91179e7e6029/195081887005.jpg/600x600bb.jpg
+- titulo: Papum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/84/22/588422be-d119-3501-5b4f-81c6dd694047/mzaf_2188143001593788627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/d3/18/a7d31823-d50b-4e9a-6467-8fb65c4b3550/616576575646.jpg/600x600bb.jpg
+- titulo: Tô Apaixonado Nessa Mina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/a9/94/eca9944b-13b5-75d9-646e-bb0cadb2a9ea/mzaf_11711990079815156251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fb/62/4c/fb624c6f-8adc-3569-54d5-ebb91e37be3d/195081140193.jpg/600x600bb.jpg

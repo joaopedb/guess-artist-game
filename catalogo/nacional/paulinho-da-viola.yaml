@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Paulinho da Viola
+revisado: true
+revisar: []
+estreia: 1966
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#441918'
+parecidos:
+- beth-carvalho
+- martinho-da-vila
+- alcione
+- zeca-pagodinho
+fontes:
+  musicbrainz: 087fc778-c1ed-4f32-bff7-19f8eeba9e57
+  deezer: 12459
+faixas:
+- titulo: Canta, Canta Minha Gente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/90/cd/fa90cd1b-0fb7-f7da-b32e-4968f7ce4248/mzaf_9279859681036696227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/9f/35/619f3508-f018-a287-0872-82c023079d27/0.jpg/600x600bb.jpg
+- titulo: Foi Um Rio Que Passou Em Minha Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/1c/57/c91c57f1-2600-b49c-9faf-ffc32a1a7f73/mzaf_10483532438041561754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/72/88/9f/72889fd1-c7fd-c19e-c4a0-5facdae7f6dd/14UMGIM17848.rgb.jpg/600x600bb.jpg
+- titulo: Timoneiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/37/86/0f378621-edaa-def8-57d1-ff96d279046b/mzaf_6902289979532827937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/30/72/41/mzi.psztudtp.jpg/600x600bb.jpg
+- titulo: Coração Leviano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/d3/4e/8fd34ef0-c8aa-0026-eb14-7c32459ebe68/mzaf_8653178674302839480.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/67/85/bc/6785bca9-d675-27d3-0644-1f180b7be4e9/00602537864997.rgb.jpg/600x600bb.jpg
+- titulo: No Pagode Do Vavá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/86/12/f7861285-8c27-7f6f-14ed-7f391410905a/mzaf_7623375285496823306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/61/bf/9f/61bf9f91-6de5-e954-6415-32b1f9dbd1fe/00724385250859.jpg/600x600bb.jpg
+- titulo: Argumento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/a0/0a/9ea00a94-4f8f-7a19-ca3f-75ad27274dde/mzaf_16960011042786669026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c1/c6/60/c1c660c2-fe78-0d37-9f77-e2b98490b348/05099946477156.jpg/600x600bb.jpg
+- titulo: Dança Da Solidão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/f0/51/d5f051e8-9369-ada4-1056-d3e87a6a6844/mzaf_15623999494494176776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/61/bf/9f/61bf9f91-6de5-e954-6415-32b1f9dbd1fe/00724385250859.jpg/600x600bb.jpg
+- titulo: Nervos De Aço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/98/86/6198861b-1ebf-276a-f433-2ce528912cfc/mzaf_15165728620343389905.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/85/bb/9485bb0f-b51a-569f-a7b7-09e15f5a1336/00602537816385.rgb.jpg/600x600bb.jpg
+- titulo: Quem É do Mar Não Enjoa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/9b/f2/4d9bf254-dd7e-b0dc-cc57-48c04a54cf3c/mzaf_15159643334140646385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/9f/35/619f3508-f018-a287-0872-82c023079d27/0.jpg/600x600bb.jpg
+- titulo: Para Não Contrariar Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/58/67/e25867f1-3a55-bf78-f12f-cf91a333326d/mzaf_4849474080542030861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/72/88/9f/72889fd1-c7fd-c19e-c4a0-5facdae7f6dd/14UMGIM17848.rgb.jpg/600x600bb.jpg
+- titulo: Jurar Com Lágrimas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e2/66/81/e2668139-ac54-3ca8-fe5f-95368c640673/mzaf_13703178184772793605.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c1/c6/60/c1c660c2-fe78-0d37-9f77-e2b98490b348/05099946477156.jpg/600x600bb.jpg
+- titulo: Perdoa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/a5/17/f6a517c0-b38d-0552-adb4-dcbf864991f7/mzaf_15452710880530367876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/49/67/88/4967882d-eb1a-3e32-9377-52df038049e2/05099969653858.jpg/600x600bb.jpg
+- titulo: Miudinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/cb/56/7fcb5694-a581-ec2a-e220-53d81cd5e59d/mzaf_13121153180283153125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/67/85/bc/6785bca9-d675-27d3-0644-1f180b7be4e9/00602537864997.rgb.jpg/600x600bb.jpg
+- titulo: Bêbadosamba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/8e/98/998e983f-b636-97d3-9cd0-98a287325ab0/mzaf_8815742552986778971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/30/72/41/mzi.psztudtp.jpg/600x600bb.jpg
+- titulo: Guardei Minha Viola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/66/54/b3665467-b4ec-4a2b-46a7-e463d4e312e0/mzaf_17877800849243506802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/83/84/98/838498bc-5625-3999-62db-b8515e0a1f18/00602537864850.rgb.jpg/600x600bb.jpg
+- titulo: Meu Mundo É Hoje (Eu Sou Assim)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/52/83/58/528358ad-94e4-d7bc-691b-90f729587161/mzaf_15273988418394768863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/49/67/88/4967882d-eb1a-3e32-9377-52df038049e2/05099969653858.jpg/600x600bb.jpg
+- titulo: Sinal Fechado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/1b/5e/6c1b5ee0-e57c-f15c-859f-e8dcbacc84f4/mzaf_12431122768499886130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3c/6c/7c/3c6c7cd5-eabe-0b16-ce29-cf1456b656e4/00724359825359.jpg/600x600bb.jpg
+- titulo: Sentimentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/fc/96/befc96f6-94e9-9c6e-7f3f-a68289affa0e/mzaf_6372587426836878125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f8/08/ad/mzi.zhpcizyy.jpg/600x600bb.jpg
+- titulo: Maioria Sem Nenhum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/42/c9/99/42c99943-1936-868d-bcaa-9e01adabd411/mzaf_15114725662101267142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/fa/43/e2/fa43e2ff-b603-a4fe-28fd-07bc138c2ee4/7891430064976.jpg/600x600bb.jpg

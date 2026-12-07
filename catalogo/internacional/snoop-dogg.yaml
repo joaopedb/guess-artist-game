@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Snoop Dogg
+revisado: true
+revisar: []
+estreia: 1993
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#15b2dc'
+parecidos:
+- 2pac
+- the-notorious-b-i-g
+- dr-dre
+- 50-cent
+fontes:
+  musicbrainz: f90e8b26-9e52-4669-a5c9-e28529c47894
+  deezer: 3
+faixas:
+- titulo: Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/08/6b/a6086b6f-8a36-aa0f-49b6-c4cc97131fc5/mzaf_11032437260343163592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bc/f9/55/bcf95544-ac2e-836b-52c1-1d8981021ed0/00094633904453.jpg/600x600bb.jpg
+- titulo: Nuthin' But A "G" Thang
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/97/72/bc9772df-87cb-3365-72ec-0e0f6749c609/mzaf_7750869326903744255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/5c/49/595c49ca-20af-1a27-3716-fe1fe481c45e/617513535860_cover.jpg/600x600bb.jpg
+- titulo: Drop It Like It's Hot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/21/c0/f621c02a-f760-d2e8-67d0-58a687d8efe6/mzaf_7458417529431332625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/57/89/04/5789043b-a61d-ab07-045e-94930b7744d5/00602498641712.rgb.jpg/600x600bb.jpg
+- titulo: Who Am I (What’s My Name)?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/6a/e1/766ae182-0d66-b421-d809-a07d15e874d2/mzaf_6437760214089931451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/5c/49/595c49ca-20af-1a27-3716-fe1fe481c45e/617513535860_cover.jpg/600x600bb.jpg
+- titulo: Sensual Seduction
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/38/05/0c38057f-da04-8796-54a2-b5ac4cc8dce6/mzaf_8526879189748371193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9f/e0/8b/9fe08b20-92d8-b517-7323-1f4a84ae64c7/00602517549630.rgb.jpg/600x600bb.jpg
+- titulo: Gin and Juice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/0a/9e/340a9e1d-9098-d2b6-13f6-7fe61175f9ec/mzaf_14925469110985813367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/5c/49/595c49ca-20af-1a27-3716-fe1fe481c45e/617513535860_cover.jpg/600x600bb.jpg
+- titulo: Leave That Dogg Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/a4/5c/45a45c09-b282-340b-1b2b-f93659eef755/mzaf_3501301781166939861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/0a/7d/c00a7d6b-4b50-f617-a978-9de17ddec25f/656465176004_cover.jpg/600x600bb.jpg
+- titulo: H.O.U.S.E
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/ab/4b/67ab4b29-d64d-78e6-cc6b-23d1edfa7df1/mzaf_3773721470746813166.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/86/cf/e386cf6e-f3a8-feab-0862-fa8a72d070c6/1534932.jpg/600x600bb.jpg
+- titulo: Signs
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/3a/74/4e3a7465-93df-a7e9-5355-ed24af6a431c/mzaf_5679706488469128474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/75/27/a3752707-e88a-cf93-423f-c6134156962a/00075021034518.rgb.jpg/600x600bb.jpg
+- titulo: Gunz N Smoke
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/9d/e0/139de0c9-16f4-2a8b-5d51-f6e7512edc45/mzaf_705429037125145809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/3c/70/a63c70ea-5d1a-927e-2894-86d8fdf22ec1/24UM1IM14753.rgb.jpg/600x600bb.jpg
+- titulo: GRACIAS X TODO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/34/2d/6e342dc9-7308-b7e0-5afc-755bf987ee4e/mzaf_13588776844227091977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/f1/47/d8f147ed-a477-bce4-6755-fc5ea0ec04b6/26UM1IM50688.rgb.jpg/600x600bb.jpg
+- titulo: Vato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e2/97/6fe2972e-130a-c1a8-838d-1181c6ae496c/mzaf_18151112466811815198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/75/15/70/751570ef-d8b5-c4fb-26d9-501a492c0d3d/00602517133952.rgb.jpg/600x600bb.jpg
+- titulo: My Family (from "The Addams Family")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/a0/1a/89a01a91-cbb3-c3a2-1799-aacfc8ed9002/mzaf_9193468641244550980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/89/ea/c4/89eac4fe-5f1e-209e-e4a7-830052e1d2b3/190296878138.jpg/600x600bb.jpg
+- titulo: Boss' Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/cb/8a/13cb8a32-a961-4daa-e50d-e8ae8f245852/mzaf_15217219663362725690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/75/15/70/751570ef-d8b5-c4fb-26d9-501a492c0d3d/00602517133952.rgb.jpg/600x600bb.jpg
+- titulo: Last Dance With Mary Jane
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/cd/c4/41cdc48a-0917-2958-e2d5-3de1c3d2c0cd/mzaf_16206162451478447346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/12/7a/86127a21-c793-e798-1154-c6f522abaa59/24UM1IM37000.rgb.jpg/600x600bb.jpg

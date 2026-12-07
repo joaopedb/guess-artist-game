@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: NX Zero
+revisado: true
+revisar: []
+estreia: 2004
+origem: SP
+formacao: dupla
+genero: Rock
+cor: '#959835'
+parecidos:
+- cpm-22
+- detonautas
+- charlie-brown-jr
+- pitty
+fontes:
+  musicbrainz: cacb7214-2881-44f3-9dfc-053e22449acb
+  deezer: 1209354
+faixas:
+- titulo: Razões E Emoções
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/c0/2e/59c02e86-3474-07ff-8d13-e7a478d22f11/mzaf_4642889056966916359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f6/18/26/f6182684-7c5e-cc2e-5380-df3f91fa46bb/00602547993236.rgb.jpg/600x600bb.jpg
+- titulo: Cedo Ou Tarde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/e4/87/97e48747-ed94-af19-cd73-eaa6beeb14a8/mzaf_5985719889849561685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/9f/05/1d9f05d8-abba-9648-0e2e-16de883079a2/23UM1IM58748.rgb.jpg/600x600bb.jpg
+- titulo: Além De Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/d7/e2/97d7e221-a38d-0891-c852-602e73559ce4/mzaf_13420275141287968838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f6/18/26/f6182684-7c5e-cc2e-5380-df3f91fa46bb/00602547993236.rgb.jpg/600x600bb.jpg
+- titulo: Onde Estiver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/34/ea/dd34ea1c-d611-5fbb-12f5-aaf3afb7a063/mzaf_5526009453783709500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3d/04/f9/3d04f96f-6854-1cf4-cec7-a5a30eacee01/11UMGIM26906.rgb.jpg/600x600bb.jpg
+- titulo: Só Rezo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b7/04/1c/b7041cd2-1c92-1a5a-d895-5632c4af2a1c/mzaf_6450657736014013469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/14/9d/13149dc5-9138-8475-58a2-f3623079dad6/00602527245317.rgb.jpg/600x600bb.jpg
+- titulo: Ligação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/f2/b9/5ff2b9bc-623a-be21-97b6-a02131827bd6/mzaf_9132321983512343066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/22/6e/54226e26-edbb-b083-489a-8b8bd616c675/12UMGIM46882.rgb.jpg/600x600bb.jpg
+- titulo: Cartas Pra Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/f0/7c/c3f07cf1-73a8-c7ba-df56-bd9601da933b/mzaf_8939816433623195618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/e1/15/61e11527-7e5d-3ed1-6d67-a320cd8c2bb5/08UMGIM11957.rgb.jpg/600x600bb.jpg
+- titulo: Daqui Pra Frente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/be/77/05be773f-4710-6063-b0ba-93420ae9b713/mzaf_6069255103785134540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/e1/15/61e11527-7e5d-3ed1-6d67-a320cd8c2bb5/08UMGIM11957.rgb.jpg/600x600bb.jpg
+- titulo: Hoje O Céu Abriu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/32/ac/e732ac71-2f80-bc0a-6e5d-7be06ec602bd/mzaf_9745282663846382638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/ff/1e/c2ff1e5a-a800-9a29-d048-486b49251ae4/00602537068272.rgb.jpg/600x600bb.jpg
+- titulo: Pela Última Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/87/b8/0a87b899-7b4c-e42d-7b69-4ba6dbe7e805/mzaf_18251149533501007950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f6/18/26/f6182684-7c5e-cc2e-5380-df3f91fa46bb/00602547993236.rgb.jpg/600x600bb.jpg
+- titulo: Espero A Minha Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3e/b2/5e/3eb25e09-ddcf-0015-0127-336fdf7e0ad5/mzaf_5506016386373640270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/14/9d/13149dc5-9138-8475-58a2-f3623079dad6/00602527245317.rgb.jpg/600x600bb.jpg
+- titulo: Bem Ou Mal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/4b/81/c84b810b-fef5-f553-c970-bc7a07ef567a/mzaf_10299435740912733689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/61/e1/15/61e11527-7e5d-3ed1-6d67-a320cd8c2bb5/08UMGIM11957.rgb.jpg/600x600bb.jpg
+- titulo: A Melhor Parte De Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/de/6b/3dde6b0c-b329-c181-47ab-2f98d636b079/mzaf_15467616998257922356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3d/04/f9/3d04f96f-6854-1cf4-cec7-a5a30eacee01/11UMGIM26906.rgb.jpg/600x600bb.jpg
+- titulo: Silêncio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/dd/58/b4dd587c-1aff-de6c-40f6-c5c1542eb950/mzaf_4682500722104330563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/f3/ae/c7f3ae85-c2bf-6725-c95b-c625b442c8cd/7898324328268.jpg/600x600bb.jpg
+- titulo: Meu Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/15/45/fa154511-ac9f-36ee-869e-94787bd625d5/mzaf_876592933380842714.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/9a/6e/65/9a6e650c-1e00-0105-de13-1130cc581c84/7898324311529.jpg/600x600bb.jpg
+- titulo: Fração de Segundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/0e/73/960e7320-cf02-d842-76ac-f50d620b3d37/mzaf_12915548701750246419.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/22/4e/b4/224eb43f-ea49-670a-c7e3-b0cb016e430b/7898324312564.jpg/600x600bb.jpg
+- titulo: Tudo Em Seu Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/15/c5/7d/15c57d3a-2483-1c1e-a653-81129bb8fd0e/mzaf_7138984451367427645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/14/9d/13149dc5-9138-8475-58a2-f3623079dad6/00602527245317.rgb.jpg/600x600bb.jpg
+- titulo: Insubstituível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/b8/d2/adb8d2dd-11a6-8489-5edd-e8407ab6c973/mzaf_9257738187461910774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/14/9d/13149dc5-9138-8475-58a2-f3623079dad6/00602527245317.rgb.jpg/600x600bb.jpg
+- titulo: Apenas Mais Uma De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/1b/4b/5b1b4b5d-26ff-3bd9-78b7-fddbb329c179/mzaf_2591698882850017682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4e/c1/b5/4ec1b5d7-0589-d4c6-738c-75253f8c2df6/08UMGIM04270.rgb.jpg/600x600bb.jpg

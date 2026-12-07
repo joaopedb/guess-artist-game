@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Kooks
+revisado: true
+revisar: []
+estreia: 2003
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#3d3433'
+parecidos:
+- the-killers
+- kasabian
+fontes:
+  musicbrainz: f82f3a3e-29c2-42ca-b589-bc5dc210fa9e
+  deezer: 4337
+faixas:
+- titulo: Naive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/a6/38/5ea638ea-e9ec-cc61-d33c-e6b579cd6687/mzaf_10947671666500034620.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/23/b6/cd23b66b-02bb-a1dc-5d38-ff6b24f0729e/13UABIM73974.rgb.jpg/600x600bb.jpg
+- titulo: She Moves In Her Own Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/c7/e2/46c7e219-9a5c-310f-6a77-bdbce6d144ca/mzaf_10734657445554167579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/ca/50/d0ca50f0-4ad1-590f-9c0c-f83051496b1b/17UMGIM81124.rgb.jpg/600x600bb.jpg
+- titulo: Bad Habit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/8a/c3/7d8ac352-71e7-9db7-c814-6cf45b6f07a6/mzaf_14709844326706858566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c5/75/e1c575d5-a629-7607-8a5e-ebda6759d150/14UMGIM13407.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Emotion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/72/3b/01723b03-75ef-bc59-da6b-190d6e4baa89/mzaf_7250698682940763083.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e1/c5/75/e1c575d5-a629-7607-8a5e-ebda6759d150/14UMGIM13407.rgb.jpg/600x600bb.jpg
+- titulo: Always Where I Need To Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/06/69/75066975-b440-f6a2-c7e9-9e59ae47de10/mzaf_10720365064148627725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/5e/ae/fc5eaee3-d5cd-d65e-ddfe-1b0c035016d6/13UABIM49143.rgb.jpg/600x600bb.jpg
+- titulo: Seaside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/16/69/3d16698c-4b8e-dc46-ed1d-739a8ea229ec/mzaf_13958979106679844012.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/23/b6/cd23b66b-02bb-a1dc-5d38-ff6b24f0729e/13UABIM73974.rgb.jpg/600x600bb.jpg
+- titulo: Ooh La
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/e3/c9/cbe3c9cf-8f12-5b12-9c17-6ef992d53e5e/mzaf_2145030654316432007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b3/87/76/b3877633-c1d5-e39a-ee99-0132d5cd3794/13UABIM53563.rgb.jpg/600x600bb.jpg
+- titulo: Sway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/a3/82/61a382b9-3faa-8def-34a1-5cc49fe74ec9/mzaf_13985216643155693621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/5e/ae/fc5eaee3-d5cd-d65e-ddfe-1b0c035016d6/13UABIM49143.rgb.jpg/600x600bb.jpg
+- titulo: Junk Of The Heart (Happy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/fc/03/a6fc0341-b5a2-39a1-8593-bc830e4444df/mzaf_1347946609481696185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/23/f8/76/23f87663-0294-beea-95d7-2ce995b9f4a4/17UMGIM02248.rgb.jpg/600x600bb.jpg
+- titulo: Taking Pictures Of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/e0/9e/fde09e1e-0794-eb80-2297-50ebe1696580/mzaf_12575631397836104629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6c/83/0c/6c830c56-c140-b59a-bb19-8926b125a507/13UABIM58103.rgb.jpg/600x600bb.jpg
+- titulo: Sofa Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/66/e7/6c66e7bb-cd11-3aa8-f27d-90e7160f85b7/mzaf_11759189219109657324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/23/b6/cd23b66b-02bb-a1dc-5d38-ff6b24f0729e/13UABIM73974.rgb.jpg/600x600bb.jpg
+- titulo: Gap
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/33/4f/8c334f14-e2c5-3384-3001-8b9b325175c8/mzaf_2034565917643716316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/5e/ae/fc5eaee3-d5cd-d65e-ddfe-1b0c035016d6/13UABIM49143.rgb.jpg/600x600bb.jpg
+- titulo: Connection
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/25/12/c1251296-a70b-2deb-1f35-be8afdf3ed8a/mzaf_5559537805261900865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/86/3b/5d863ba7-2565-f764-8a5b-6fa4717ce381/5056167168409.jpg/600x600bb.jpg
+- titulo: Chicken Bone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/b4/bc/69b4bc43-cd5f-6f42-88f2-0e2b135e8dbd/mzaf_8827888832027427671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/e0/bd/8de0bdb3-2949-baf1-0f4b-0ece1678eb1c/5056167106708.jpg/600x600bb.jpg
+- titulo: See The Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/36/9b/51369bf4-8485-c10a-9fb8-ad3503f666c2/mzaf_4676189502374481743.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/f3/64/c2f364a3-7edc-ed88-0041-7c22342c3d0f/15UMGIM27975.rgb.jpg/600x600bb.jpg
+- titulo: Around Town
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/d2/0d/3cd20d60-7518-4b9b-9be4-17952b92062c/mzaf_2501631880544880955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/6a/93/5a6a9364-a7b3-1a05-3cd3-20df63049f1f/00602547613158.rgb.jpg/600x600bb.jpg
+- titulo: Shine On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/29/30/1b293097-96fc-2670-e0f4-8e1567f800dc/mzaf_17297932633948637675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/e5/b1/2be5b19b-bb5f-6bee-50e1-ca581a11c69f/13UABIM51192.rgb.jpg/600x600bb.jpg
+- titulo: No Pressure
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/61/a1/8f61a12a-aaa9-0497-8fc0-379ded426a2a/mzaf_12197479465468181279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/e0/bd/8de0bdb3-2949-baf1-0f4b-0ece1678eb1c/5056167106708.jpg/600x600bb.jpg
+- titulo: Believe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/a8/dc/16a8dc4a-94c3-a0a2-7b6d-ac12094382ae/mzaf_14488385550726197842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/e0/bd/8de0bdb3-2949-baf1-0f4b-0ece1678eb1c/5056167106708.jpg/600x600bb.jpg
+- titulo: Do You Wanna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/6e/52/996e521a-4e7d-b2a9-1ccb-d8f7eae25976/mzaf_14729316939565395215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/f3/64/c2f364a3-7edc-ed88-0041-7c22342c3d0f/15UMGIM27975.rgb.jpg/600x600bb.jpg

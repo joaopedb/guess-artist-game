@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Martin Solveig
+revisado: true
+revisar: []
+estreia: 2000
+origem: FR
+formacao: solo
+genero: Eletrônica
+cor: '#01acf2'
+parecidos:
+- bob-sinclar
+- david-guetta
+- calvin-harris
+- avicii
+- robin-schulz
+- tiesto
+- galantis
+fontes:
+  musicbrainz: 06db73fd-57e2-4a6f-bcd3-699fb7bb7af4
+  deezer: 2046
+faixas:
+- titulo: Hello (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/bd/8f/b5bd8ff1-2162-1fb9-8b90-9a0d2bbfb9f0/mzaf_18268832682839755100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/eb/fc/72ebfc0f-ee26-d9f2-46f9-502bd093cbe0/4099964061468.jpg/600x600bb.jpg
+- titulo: All Day And Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/79/d0/aa79d005-d209-a623-a254-9430272919a0/mzaf_222878850625349439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/52/0e/b7520e4d-0f37-68bd-d80d-56ee076d3019/19UMGIM24221.rgb.jpg/600x600bb.jpg
+- titulo: All Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/fe/67/c1fe67c1-3059-9b27-652b-aad8f0411585/mzaf_13325584145254165059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6e/ef/c4/6eefc47f-0121-6961-ff88-5ff9e33fe957/00602557729979.rgb.jpg/600x600bb.jpg
+- titulo: Do It Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/cf/21/12cf21af-c262-561c-138c-836db515796a/mzaf_6814992781883132248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/90/0f/6a900fff-3f12-0c58-8ecc-e9ca1e02944e/00602547947147.rgb.jpg/600x600bb.jpg
+- titulo: Intoxicated
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/bf/89/4abf89aa-f296-8612-5c67-aab683adcd45/mzaf_16496036218224667996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/6a/c0/f96ac0fd-955b-4c6a-eafa-4b19de3466f8/4099964025088.jpg/600x600bb.jpg
+- titulo: Juliet & Romeo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/d8/88/31d888d4-4ece-cb3f-c10e-4691a6134543/mzaf_11263502483889302365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/da/2d/ca/da2dcaf6-40a6-ef9d-9dbb-a037358e0b26/19UM1IM01703.rgb.jpg/600x600bb.jpg
+- titulo: +1 (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/82/9f/30829f33-075e-56b6-14ad-681bf865c3b3/mzaf_1499378139430761363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/14/16/40141609-6f85-236a-3f0c-9b86261914e8/4099964027143.jpg/600x600bb.jpg
+- titulo: My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/fd/22/cdfd22e0-f79c-e88c-13f2-43833647799e/mzaf_12134651024942506416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/78/d5/5f/78d55fe3-1ac6-3a90-649b-24133c41c225/00602567816263.rgb.jpg/600x600bb.jpg
+- titulo: Now Or Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/32/ab/9232ab02-9376-f7d9-c44e-f34720db3c25/mzaf_9940210601604121819.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8b/b5/66/8bb5663c-7da9-8f95-71ee-f50f954b1635/23UMGIM01350.rgb.jpg/600x600bb.jpg
+- titulo: Lonely Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/5c/f3/595cf3db-b6dd-13be-c66a-c19152053a18/mzaf_10146286428736739149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0b/5e/0d/0b5e0da9-6697-f20b-f0b4-1c42edd54877/22UMGIM50215.rgb.jpg/600x600bb.jpg
+- titulo: Tequila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/a0/17/a0a01784-c06b-ad5a-1ca6-d8ba1d97efdc/mzaf_15365681396682812694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/00/a4/0700a4ed-e7ad-b4b4-5829-fc71ee545e1b/20UMGIM03060.rgb.jpg/600x600bb.jpg
+- titulo: The Night Out (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/f9/d4/40f9d4b9-5e18-5e73-af31-1b155a1e91d6/mzaf_11381183479188127073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b9/9b/bb/b99bbb92-8d1d-1bd5-75db-89a64fa44c39/075679961792.jpg/600x600bb.jpg
+- titulo: No Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/45/4d/d3454de4-92ae-4a87-8f23-cc16f04eed1f/mzaf_8809350829493739122.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/57/14/da/5714da74-6dab-cce9-9dc4-3ca99960515e/190295194291.jpg/600x600bb.jpg
+- titulo: Ready 2 Go (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/0b/95/f30b95ae-c34e-4da3-4fd3-b976601a0596/mzaf_18132203400924079982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a5/87/56/mzi.rvaukxzz.jpg/600x600bb.jpg
+- titulo: Hey Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ff/3d/20/ff3d20ec-345e-5ec0-f1e5-f3454130df9b/mzaf_10565869490798211378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/54/c3/1454c35e-06d0-0c0e-51d8-225507276261/4099964008890.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Work
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/13/f6/0c13f609-a18d-e2b8-7e94-571b44dc31b1/mzaf_7527543994614501765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/47/61/5147615c-a60d-a1f1-80b1-d6631a45f55c/23UM1IM06472.rgb.jpg/600x600bb.jpg
+- titulo: Allo Allo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/3b/bd/3a3bbd70-3376-5cef-9acc-9bf29e4210ce/mzaf_17003918651397439307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/26/65/ab2665f0-52f6-cf26-79b7-b053fd52718e/23UMGIM28892.rgb.jpg/600x600bb.jpg
+- titulo: Believe (Martin Solveig Vocal Dub)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/47/42/544742c2-cb5c-0df2-db69-09eefc7808c7/mzaf_10997514675613591368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/fe/ae/72feae40-d8f1-64d8-628e-8db590fe9e2c/4250330590924.png/600x600bb.jpg
+- titulo: I Want You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/9d/45/8c9d459a-513c-e815-52e0-e4367e0d1ae6/mzaf_9740142507392814309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/2c/2c/392c2c71-7a5a-aacc-4138-323677080f47/4099964001532.jpg/600x600bb.jpg

@@ -37,6 +37,8 @@ python3 -m venv .venv
 .venv/bin/python -m whosing_curadoria validar     # confere o catálogo
 .venv/bin/python -m whosing_curadoria publicar    # catálogo → D1 local
 .venv/bin/python -m whosing_curadoria sortear     # Desafios dos próximos 30 dias → D1 local
+.venv/bin/python -m whosing_curadoria limpar      # apaga partidas com mais de 90 dias (resumos ficam)
+.venv/bin/python -m whosing_curadoria verificar-previews  # testa as faixas dos próximos 7 dias e troca as quebradas
 ```
 
 Formato do catálogo em [`catalogo/README.md`](catalogo/README.md).

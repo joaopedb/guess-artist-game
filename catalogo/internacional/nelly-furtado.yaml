@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nelly Furtado
+revisado: true
+revisar: []
+estreia: 1999
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#bda587'
+parecidos:
+- christina-aguilera
+- rihanna
+- jennifer-lopez
+- madonna
+- gwen-stefani
+- fergie
+- ellie-goulding
+- beyonce
+- jessie-j
+- the-pussycat-dolls
+- dua-lipa
+- katy-perry
+- justin-timberlake
+- rita-ora
+- maroon-5
+- kylie-minogue
+- p-nk
+- black-eyed-peas
+- sia
+fontes:
+  musicbrainz: 13655113-cd16-4b43-9dca-cadbbf26ee05
+  deezer: 133
+faixas:
+- titulo: Promiscuous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/23/6c/0c236c5b-f7d5-d456-a93b-bd3fea76a648/mzaf_13377905902209352667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8b/8e/c0/8b8ec049-05ca-a165-c3cb-943d80964734/00602517089426.rgb.jpg/600x600bb.jpg
+- titulo: Maneater
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/a1/12/28a11253-216f-bd03-4a9a-b64d92ec5fb7/mzaf_4476127170752265606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/20/f2/be/20f2be1f-716d-a2df-913e-1aff99c08619/06UMGIM31170.rgb.jpg/600x600bb.jpg
+- titulo: I'm Like A Bird
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/21/ad/dd21ad5d-5f7e-4729-dd0f-df3d92ec0876/mzaf_6557599232555509022.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/57/ec/ec57ec5c-2e97-f1c2-6e7f-07ef713c08e3/20UMGIM71421.rgb.jpg/600x600bb.jpg
+- titulo: All Good Things (Come To An End)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/d5/c4/61d5c478-7566-1933-9f33-fd40aa7d1a77/mzaf_8803452973041222911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ca/2b/43ca2b1f-bca9-159e-8af8-284adb6e2d56/00602517023949.rgb.jpg/600x600bb.jpg
+- titulo: Give It To Me 2025
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/a6/bc/97a6bc05-9b5f-ae53-d4b6-fa2695e9fa50/mzaf_11076779231230085233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/3e/2a/213e2a23-ff79-f034-3734-278b7d4961aa/25UMGIM83928.rgb.jpg/600x600bb.jpg
+- titulo: Turn Off The Light
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/8e/9d/008e9de8-f9ab-33f7-c6d7-e2d8fad2bf37/mzaf_250445938089389540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/57/ec/ec57ec5c-2e97-f1c2-6e7f-07ef713c08e3/20UMGIM71421.rgb.jpg/600x600bb.jpg
+- titulo: Try
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/66/d3/5666d349-874e-c26c-491b-3e2dc64e2d7d/mzaf_1495828839838966410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/d6/18/a8d61868-83f0-9f99-f254-3b90d4f3645d/19UMGIM37095.rgb.jpg/600x600bb.jpg
+- titulo: ELECTRIC CIRCUS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/ff/6f/c5ff6f02-e3c9-8c64-539e-8487e2f6b8a0/mzaf_14861307160450767054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/fc/aa/ecfcaa42-23c5-79d7-210d-2c488b736bcc/823375173076_Cover.jpg/600x600bb.jpg
+- titulo: Love Bites
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/0d/c5/be0dc5ed-d8fa-4324-c6a8-5ffa718d8469/mzaf_4889613786681173429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/f9/2c/36f92c22-2d02-4649-75ae-1783ec365d4a/24UMGIM66519.rgb.jpg/600x600bb.jpg
+- titulo: Do It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/18/64/da186473-112e-c42c-0e23-30e3b2000163/mzaf_1558628941657931957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/ed/db/57eddb75-0e05-1da9-ce67-188644c19f60/00602517516922.rgb.jpg/600x600bb.jpg
+- titulo: FADED
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/22/62/e3226240-9e7e-223d-f089-93d5aa4b8a63/mzaf_15539496593069288521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/77/04/9c/77049c69-cb5c-5482-a812-eb88989bbdad/25UM1IM73653.rgb.jpg/600x600bb.jpg
+- titulo: Keep Going Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/24/a5/d124a558-31e4-5197-cd26-6758d86cf0dd/mzaf_679070565953481288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/f0/2f/78f02ffe-1e62-9f2a-6a64-3f51b15d5280/23UMGIM99205.rgb.jpg/600x600bb.jpg
+- titulo: Torture of the Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/67/ea/d667ea51-176f-c774-b242-0342fb690198/mzaf_6951289177981726604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/26/50/7c2650b8-c71b-8207-6b65-20aba45f85af/196874410424.jpg/600x600bb.jpg
+- titulo: Waiting For The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/40/0a/a3400aea-65d6-bb8f-6491-7e597faf0aa0/mzaf_12606316265677225621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/a3/e4/67a3e473-20fb-0a9f-5399-39ad914cb9a0/00602537139811.rgb.jpg/600x600bb.jpg
+- titulo: Big Hoops (Bigger The Better)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/f3/54/05f35471-ea76-c819-73e0-c6e5d03706c8/mzaf_3634706451929174938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/a3/e4/67a3e473-20fb-0a9f-5399-39ad914cb9a0/00602537139811.rgb.jpg/600x600bb.jpg
+- titulo: Glow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/6a/49/a06a493c-e43c-1128-2b96-49f2e4ba63e2/mzaf_15990203834242693863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ca/2b/43ca2b1f-bca9-159e-8af8-284adb6e2d56/00602517023949.rgb.jpg/600x600bb.jpg
+- titulo: Spirit Indestructible
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/0e/e5/e30ee52b-1839-0098-21d7-e21850c84788/mzaf_13811320862499490461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/a3/e4/67a3e473-20fb-0a9f-5399-39ad914cb9a0/00602537139811.rgb.jpg/600x600bb.jpg
+- titulo: Showtime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/4d/21/204d21c8-8843-06e8-14a8-b85dce7b6659/mzaf_14553939963932709510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/57/ed/db/57eddb75-0e05-1da9-ce67-188644c19f60/00602517516922.rgb.jpg/600x600bb.jpg
+- titulo: Wait For You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/6d/35/e16d35f8-f870-bb25-2297-606523079c23/mzaf_4302491851799580602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/ca/2b/43ca2b1f-bca9-159e-8af8-284adb6e2d56/00602517023949.rgb.jpg/600x600bb.jpg

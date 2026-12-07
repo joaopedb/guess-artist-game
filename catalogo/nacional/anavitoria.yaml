@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Anavitória
+revisado: true
+revisar: []
+estreia: 2015
+origem: TO
+formacao: dupla
+genero: Pop
+cor: '#da902a'
+parecidos:
+- tiago-iorc
+- melim
+- silva
+- maria-gadu
+- ana-vilela
+- vanessa-da-mata
+- manu-gavassi
+fontes:
+  musicbrainz: 7bb68d31-2d82-4a1c-82e7-4ae3d122e5d9
+  deezer: 7765128
+faixas:
+- titulo: Lisboa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/b0/a3/e9b0a30d-b4d7-4f5f-042d-19d501e57e09/mzaf_12028114666676859239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/e0/d5/bae0d516-bc08-c369-0f6c-a7bec70526b9/192641618611_Cover.jpg/600x600bb.jpg
+- titulo: Pupila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/5f/fc/f65ffcad-19bb-2d55-3d8e-e54c1230d53e/mzaf_6765024619469496506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/a4/95/39a495b0-ea65-9e37-b3ae-01df87a460c0/19UMGIM52977.rgb.jpg/600x600bb.jpg
+- titulo: Trevo (Tu)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/dc/9c/a8/dc9ca832-21dc-4eb6-8292-407e1f13f3ec/mzaf_12679987758000891483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/cd/b4/13cdb427-8b1b-6ed1-aa0d-654bdf3fd644/00602567140092.rgb.jpg/600x600bb.jpg
+- titulo: Partilhar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/d9/d4/46d9d4c7-b89d-e035-07f9-d77c1ff115dd/mzaf_1261541606541357860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/61/41/ae6141c0-0c4f-e9d8-52e0-973da7e834c3/8429006657339.jpg/600x600bb.jpg
+- titulo: Geleira do tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4a/3b/8d/4a3b8dbc-dd24-f49c-e8ec-de850a3e0f21/mzaf_480035938378304532.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ba/55/9b/ba559b4b-aaaf-7add-4e7a-329901bccf3e/192641839061_Cover.jpg/600x600bb.jpg
+- titulo: Ai, Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/d0/fb/f0d0fb54-16a5-f957-6ef6-48c4cf527785/mzaf_2306477240044194817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/6a/a4/026aa478-a974-7269-32c9-dbdde7639450/18UMGIM46939.rgb.jpg/600x600bb.jpg
+- titulo: Fica
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/e1/85/c8e18512-6feb-99c9-2d24-933e1d7ba0e9/mzaf_12321398920055336562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e6/0a/1d/e60a1dda-af18-bc3f-6880-ce76d8409290/17UMGIM93978.rgb.jpg/600x600bb.jpg
+- titulo: Amarelo, azul e branco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/75/8e/7e758e7f-ea99-d7d5-8f23-591f2aeebda5/mzaf_4877824807723008420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/e0/d5/bae0d516-bc08-c369-0f6c-a7bec70526b9/192641618611_Cover.jpg/600x600bb.jpg
+- titulo: Porque Eu Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/aa/c1/ffaac1ee-0fc1-1186-0d8b-749927d96cbf/mzaf_10073411290238123318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/6a/a4/026aa478-a974-7269-32c9-dbdde7639450/18UMGIM46939.rgb.jpg/600x600bb.jpg
+- titulo: Agora Eu Quero Ir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/90/ef/eb90efc5-1b29-7aaf-94a3-157c170e8705/mzaf_6980608639609385971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/43/94/8a4394b9-ffb9-edc2-d029-4959f6154268/00602557148039_Cover.jpg/600x600bb.jpg
+- titulo: Singular
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/3d/1d/5e3d1dd9-0857-f15a-5ace-930608d0e3fb/mzaf_11757557145490321573.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e0/10/60/e010602a-482d-9605-2d71-17673fecbb11/646809681363_Cover.jpg/600x600bb.jpg
+- titulo: Tenta acreditar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/bf/7d/49bf7d93-2f24-ca10-f1d5-6ee103ad0662/mzaf_17638373009763118385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/e0/d5/bae0d516-bc08-c369-0f6c-a7bec70526b9/192641618611_Cover.jpg/600x600bb.jpg
+- titulo: Cor De Marte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/25/e9/6c25e95c-2ce4-781f-38dd-fab2fd78b907/mzaf_9641073666982774612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/43/94/8a4394b9-ffb9-edc2-d029-4959f6154268/00602557148039_Cover.jpg/600x600bb.jpg
+- titulo: Água-viva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/54/36/ca5436b6-1f42-8a2a-f415-746b2fdddbc2/mzaf_2501405794721347018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/49/bc/1949bc98-60fb-bac1-0d9b-54096ed4fde3/198704283932_Cover.jpg/600x600bb.jpg
+- titulo: Dói Sem Tanto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/ea/51/5eea51c1-01c4-7aac-e213-f1bdec61294d/mzaf_10426716289166957944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/02/6a/a4/026aa478-a974-7269-32c9-dbdde7639450/18UMGIM46939.rgb.jpg/600x600bb.jpg
+- titulo: universo de coisas que eu desconheço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/9a/e7/f29ae70c-bc45-7e59-20ca-f86d92484971/mzaf_12896980811452065589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/36/91/f9369157-1b4a-47bd-3ea2-f92fe16aa14f/196922258893_Cover.jpg/600x600bb.jpg
+- titulo: Explodir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/1a/5f/6a1a5fef-6adc-8b24-011c-ea1c7fe9a038/mzaf_2111350987257548378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/e0/d5/bae0d516-bc08-c369-0f6c-a7bec70526b9/192641618611_Cover.jpg/600x600bb.jpg
+- titulo: Ter o coração no chão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/65/99/c06599c9-6141-5c15-51fa-e47e49e00bb4/mzaf_15264034767941983390.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/49/bc/1949bc98-60fb-bac1-0d9b-54096ed4fde3/198704283932_Cover.jpg/600x600bb.jpg
+- titulo: Dengo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/b7/77/c1b7774d-ecbf-b34f-9b87-aa37c5cd6483/mzaf_2110567082564584989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/43/94/8a4394b9-ffb9-edc2-d029-4959f6154268/00602557148039_Cover.jpg/600x600bb.jpg

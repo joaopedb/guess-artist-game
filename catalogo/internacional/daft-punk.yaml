@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Daft Punk
+revisado: true
+revisar: []
+estreia: 1994
+origem: FR
+formacao: dupla
+genero: Eletrônica
+cor: '#9ca0a5'
+parecidos:
+- calvin-harris
+- bob-sinclar
+- martin-solveig
+fontes:
+  musicbrainz: 056e4f3e-d505-4dad-8ec1-d04f521cbb56
+  deezer: 27
+faixas:
+- titulo: One More Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: Around the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a5/d7/4ca5d77c-d5d9-efeb-9838-600f5b60bde8/mzaf_7271503176898847087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/34/8d/c7/348dc71c-d75e-9baf-671a-994e9e74b018/dj.pimdxdmf.jpg/600x600bb.jpg
+- titulo: Harder, Better, Faster, Stronger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/a4/4e/8da44e8f-9705-6182-686c-332714c54671/mzaf_17406318046701183138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: Something About Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/e9/76/56e976a3-1f3f-43ae-a303-1a93224bb30b/mzaf_5526839077869110026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6f/23/ec/6f23ec98-cae2-e1c1-5c9d-7c8c7b26e298/724354764554.jpg/600x600bb.jpg
+- titulo: Digital Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/43/5b/df435bbf-129a-ec94-cebb-8c83e3a261e2/mzaf_13417326183095861767.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: Giorgio by Moroder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/06/62/df066260-84b2-afd6-8ac2-42ce1db00900/mzaf_7704112998481229652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg
+- titulo: Da Funk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/45/46/df4546dd-275f-7b5d-68a9-86683d1aa0fc/mzaf_17760800316570153885.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/01/31/7b/01317ba8-da22-b66b-9c9f-1f6d2fbfcf43/724389399554.jpg/600x600bb.jpg
+- titulo: Give Life Back to Music
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/20/87/f12087fe-44df-d6fa-9fc6-5cd87d56cfef/mzaf_17737854447914578103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg
+- titulo: Technologic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d7/f8/0cd7f8b1-fc0a-982b-3647-d13c0d3c1398/mzaf_9818228377083366345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/83/55/eb8355a8-bbf2-be7c-24a0-1794f18c6018/0724356356252_1401x1401_300dpi.tif/600x600bb.jpg
+- titulo: End of Line
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/59/8d/2d598dbf-bbde-4cb6-65d9-46595ff38be3/mzaf_13537401481047404027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/8c/1c/ad8c1cf2-e8d9-8bdd-13cc-7532736484a3/20UM1IM11916.rgb.jpg/600x600bb.jpg
+- titulo: Voyager
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: Robot Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/81/4b/75/814b75f1-fa31-a2f0-0bee-6413c56fffb0/mzaf_15401684242150190266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/4c/79/e2/4c79e254-f596-6c75-6006-ab3881a3c0a5/0724386833051_1400x1400_300dpi.jpg/600x600bb.jpg
+- titulo: Aerodynamic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/ab/8f/0eab8f87-87db-9501-110a-ad681b23ca0f/mzaf_16233060439128880755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: Within
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/78/88/fa7888a1-34dd-b775-f49e-f74c092da621/mzaf_8383593994878622113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg
+- titulo: Around the World / Harder, Better, Faster, Stronger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e3/12/1c/e3121c91-b9f0-283a-f8fc-71f98abe546f/mzaf_8098902688250865969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/3a/2d/96/3a2d96cf-d4e9-220b-a428-5f4acad0f303/5099951425951_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: Face to Face
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/7e/7e/ab7e7e17-1803-4bb9-ff55-e3e8409925ca/mzaf_13376909038790853248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/4a/77/fd4a77db-0ebc-d043-41a2-f32fa1bb0fb4/dj.qrikkdwj.jpg/600x600bb.jpg
+- titulo: The Game of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/68/74/696874eb-0abc-b92b-56a2-c78c4a7113aa/mzaf_17278107372138790000.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg
+- titulo: The Son of Flynn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/99/37/fe9937a3-f4e2-8b4e-f09f-1f989e54d687/mzaf_4599092661055626586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/8c/1c/ad8c1cf2-e8d9-8bdd-13cc-7532736484a3/20UM1IM11916.rgb.jpg/600x600bb.jpg
+- titulo: Beyond
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/e4/7d/88e47d2d-501f-648f-f9ad-bb0ace6acb97/mzaf_13983793705772739593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e8/43/5f/e8435ffa-b6b9-b171-40ab-4ff3959ab661/886443919266.jpg/600x600bb.jpg

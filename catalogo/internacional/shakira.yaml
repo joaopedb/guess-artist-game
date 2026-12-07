@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Shakira
+revisado: true
+revisar: []
+estreia: 1991
+origem: CO
+formacao: solo
+genero: Latina
+cor: '#9badbb'
+parecidos:
+- ricky-martin
+- enrique-iglesias
+- jennifer-lopez
+- nelly-furtado
+- pitbull
+- karol-g
+- maluma
+- camila-cabello
+fontes:
+  musicbrainz: bf24ca37-25f4-4e34-9aec-460b94364cfc
+  deezer: 160
+faixas:
+- titulo: Dai Dai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/7a/bc/567abc01-853d-946a-a47d-e75cb69b5b13/mzaf_345300859410957179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/49/8d/61498ded-f0dc-227d-cd1d-2051b5d9f195/196874328590.jpg/600x600bb.jpg
+- titulo: Choka Choka
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/18/2e/d5182e35-98dc-0003-cff9-f86d6b35b313/mzaf_8125193483942375110.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a2/28/f8a228ad-011a-295e-3924-bf29c34420d9/26UMGIM41894.rgb.jpg/600x600bb.jpg
+- titulo: GIRL LIKE ME
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/db/57/6a/db576a9d-39b8-0be9-b8bb-e8e8ae82fefa/mzaf_11670141034884588159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/09/3a/f9093a7b-b78d-e7f4-9a65-c008a36e922e/886449063857.jpg/600x600bb.jpg
+- titulo: Zoo (From "Zootopia 2")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/80/c1/4e80c137-3efd-8051-6a8b-47831fccb1db/mzaf_17520220544889564927.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/81/de/be81deb3-7c91-bdcc-1092-61bf7a56fe0a/25UM1IM51403.rgb.jpg/600x600bb.jpg
+- titulo: Whenever, Wherever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/db/c9/03dbc935-12c2-4922-51ff-76170883753a/mzaf_13989672290091509449.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/4b/ff/c54bffa0-2333-1a55-e67e-a9c640e06f6f/mzi.hwxgzhsl.jpg/600x600bb.jpg
+- titulo: Beautiful Liar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/3e/d6/6d3ed60a-237e-dbc9-6ae3-48b3290d7a8f/mzaf_265596976878523593.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/b2/b2/47b2b26b-5abd-0953-6688-7dfff80508ec/mzi.sozuruch.jpg/600x600bb.jpg
+- titulo: 'Shakira: Bzrp Music Sessions, Vol. 53/66'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/0a/ad/010aad31-e4e8-0e0b-ff0c-a60fb1e88a2e/mzaf_7160223173554222430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/54/f1/1454f160-c956-7727-46dc-5101bb109494/197187714988.jpg/600x600bb.jpg
+- titulo: Soltera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/36/cb/d736cb76-6e87-68e3-c2e8-e00f22fc0fcb/mzaf_4880378414778728327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/e4/a5/cbe4a5ca-085e-e3ef-eda5-d521ee55bb4b/196872485844.jpg/600x600bb.jpg
+- titulo: AGUA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/25/25/68252528-b966-9c70-2b3c-a4d397c522f2/mzaf_71869784811297307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/30/88/51308852-2879-70b1-6028-a5a589a692c9/196874698495.jpg/600x600bb.jpg
+- titulo: La tortura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/e3/97/75e39742-b8e3-3616-7a14-9d6a71f8eae1/mzaf_1115289710187553590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/18/1d/6f181d45-8041-cbdc-2c79-bc7374d01207/196872648560.jpg/600x600bb.jpg
+- titulo: Clandestino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/53/dd/b953dd89-f605-80c8-8ea6-1963e61f87bd/mzaf_15754516316179468373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/7c/a1/927ca1c3-fdda-de97-5e20-ca5be6b9baad/886447117767.jpg/600x600bb.jpg
+- titulo: Estoy Aquí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/1a/e6/e61ae6dc-71a0-c343-5e2a-b674afe5a454/mzaf_6838942877118141285.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/94/18/5e/94185e72-fc57-d3ad-51f6-485b8e188c21/dj.abqorqzf.jpg/600x600bb.jpg
+- titulo: Hips Don't Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/b5/40/e8b5406a-87c4-6338-a07f-1239cf88b20c/mzaf_5223833334474778680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/b8/cf/e3/b8cfe36c-bcd9-79c9-3a86-ce6ebff3f7b0/dj.lwdfjtpz.jpg/600x600bb.jpg
+- titulo: DON'T YOU WORRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/71/69/ee716969-5306-652f-e34b-c3c84881814d/mzaf_8883394412938746971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/d3/af/00d3af07-4932-0b60-72f9-2411623cc62a/196589007094.jpg/600x600bb.jpg
+- titulo: La Bicicleta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/a9/79/0fa97997-ca73-fb37-bb51-095d8463ef6f/mzaf_14762169277651482027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/9f/7f/609f7f34-c239-73e8-32da-96fd5f2cba77/886446480060.jpg/600x600bb.jpg
+- titulo: Te Felicito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/ef/71/ddef71e5-6112-4791-1d76-77d4b413bb47/mzaf_18040360802867676286.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ad/9c/9a/ad9c9abb-0c5e-c6e5-609b-fa0d5f940ac6/196589072511.jpg/600x600bb.jpg
+- titulo: Monotonía
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/88/f8/2688f8d6-3f24-c274-43c5-e23537b2f7df/mzaf_13655615723478094525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6f/74/78/6f747846-365e-473b-1cfc-d91d9489afae/196589534989.jpg/600x600bb.jpg
+- titulo: She Wolf
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/f2/e1/7af2e169-2536-5f1f-a21e-fccc8ca76f11/mzaf_2228399971126578468.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/51/e4/1a/mzi.hvpbrkmc.jpg/600x600bb.jpg
+- titulo: La La La
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/94/22/4794229e-5b15-463d-b56b-b542e2139a97/mzaf_14246639115630982961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/0c/c3/f10cc366-059c-6676-0d25-0220677175fd/886444584371.jpg/600x600bb.jpg

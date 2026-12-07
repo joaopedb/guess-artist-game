@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cássia Eller
+revisado: true
+revisar: []
+estreia: 1990
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#282a2a'
+parecidos:
+- cazuza
+- nando-reis
+- rita-lee
+- os-paralamas-do-sucesso
+- barao-vermelho
+- frejat
+- lulu-santos
+- pato-fu
+- lobao
+- zeca-baleiro
+- titas
+- skank
+- marina-lima
+- zelia-duncan
+- kid-abelha
+fontes:
+  musicbrainz: b3b9eb0c-d0b4-4570-b816-4e05e308b444
+  deezer: 13576
+faixas:
+- titulo: Malandragem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/8b/45/778b45b9-9a4b-fe3c-686b-f2788c15cfda/mzaf_11597985920336874604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/55/3d/8e/553d8ebb-2134-1e7f-4eb2-3a43f5ad3e19/00602547148766.rgb.jpg/600x600bb.jpg
+- titulo: Palavras Ao Vento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/05/19/ba05197a-37b5-af53-116c-9f35030f54af/mzaf_12443906982350958378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/52/7d/db527dbd-5aed-c47d-6fc0-41fad6aaf78e/06UMGIM60029.rgb.jpg/600x600bb.jpg
+- titulo: O Segundo Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/3c/87/873c87d4-4fa8-3b9f-399b-ea2bb8904160/mzaf_17151123284792950580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/4e/63/714e63bb-5735-57be-c9e9-20da75e289f7/15UMGIM21723.rgb.jpg/600x600bb.jpg
+- titulo: Vento No Litoral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/c9/48/6dc94846-c475-5be9-0eaf-5539a3df9795/mzaf_8220028729639408679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/a2/2e/d6a22e06-63db-3b2f-9fd7-be9c805ece0c/15UMGIM54671.rgb.jpg/600x600bb.jpg
+- titulo: Lanterna Dos Afogados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/36/ab/2436ab61-e824-b42a-1317-6ca73d56b1cd/mzaf_3209253458953610909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/55/3d/8e/553d8ebb-2134-1e7f-4eb2-3a43f5ad3e19/00602547148766.rgb.jpg/600x600bb.jpg
+- titulo: All Star
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8a/8c/21/8a8c21dc-417a-cad6-6c43-1108c7123258/mzaf_79025157292782619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/79/54/ea7954c6-0284-d9e5-ad90-b9b3ff52c388/00602537271528.rgb.jpg/600x600bb.jpg
+- titulo: E.C.T.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/e2/21/a6e221f8-b249-3ef2-3396-f05bb77a0b5b/mzaf_3977447923081143877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/55/3d/8e/553d8ebb-2134-1e7f-4eb2-3a43f5ad3e19/00602547148766.rgb.jpg/600x600bb.jpg
+- titulo: No Recreio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f3/f0/1c/f3f01c11-16d3-2ca3-79ca-8d98c5c61e14/mzaf_4443969209163611909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/0a/f4/560af464-848b-3e85-b9d7-da70ab24ce9b/15UMGIM56997.rgb.jpg/600x600bb.jpg
+- titulo: Gatas Extraordinárias
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/a9/9d/63a99d66-08b8-c0fb-1835-059392341e51/mzaf_2550636261227561048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/52/7d/db527dbd-5aed-c47d-6fc0-41fad6aaf78e/06UMGIM60029.rgb.jpg/600x600bb.jpg
+- titulo: As Coisas Tão Mais Lindas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/59/d7/7659d72f-c614-1aa3-1ff6-7412fb607957/mzaf_3940145782831537435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/52/7d/db527dbd-5aed-c47d-6fc0-41fad6aaf78e/06UMGIM60029.rgb.jpg/600x600bb.jpg
+- titulo: Não Deixe O Samba Morrer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d1/03/c7/d103c735-fc0d-c869-2d69-cda1b3be903c/mzaf_1291362936394380499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/8c/1f/ce8c1f0a-7c5a-9d9a-d835-0ecdc49ec10b/17UM1IM21395.rgb.jpg/600x600bb.jpg
+- titulo: Partners
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/f8/f2/cff8f208-041e-8311-b980-b8e21b7a5696/mzaf_18294840087594330318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/55/3d/8e/553d8ebb-2134-1e7f-4eb2-3a43f5ad3e19/00602547148766.rgb.jpg/600x600bb.jpg
+- titulo: Pro Dia Nascer Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/29/7b/8c297be2-4d51-5cc6-3d72-5e69168360f2/mzaf_2556764791579067196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8a/a6/8e8aa6b0-46f9-becf-bbcd-24c3a94502da/00602547148780.rgb.jpg/600x600bb.jpg
+- titulo: O Meu Mundo Ficaria Completo (Com Você)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/8e/44/4d8e44b2-16a4-967a-eb3c-f7a911e53789/mzaf_10232637229800428372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/1c/36/381c366c-08ca-e228-caf5-c1969bb2e924/00602557992878.rgb.jpg/600x600bb.jpg
+- titulo: Preciso Dizer Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/ea/7d/47ea7d0d-0eca-4567-b023-c2042167a7ca/mzaf_2011887376368107831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/8a/a6/8e8aa6b0-46f9-becf-bbcd-24c3a94502da/00602547148780.rgb.jpg/600x600bb.jpg
+- titulo: Por Enquanto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b2/2c/0c/b22c0c88-36b2-254a-d1f5-baf3f7a6d94a/mzaf_11447216697502781150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fe/97/06/fe970664-2d6f-bde3-1496-054d8dbdc938/00042284692625.rgb.jpg/600x600bb.jpg
+- titulo: Eles
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/05/d9/c705d9af-7824-e4e0-3a8d-e77878c62236/mzaf_17640769416337165948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bc/d8/75/bcd87533-8008-0e32-5ba5-9df24a2ddcd8/00602547148728.rgb.jpg/600x600bb.jpg
+- titulo: Mapa Do Meu Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/f7/b6/f7f7b6c5-d152-00e8-4820-73920b1e838b/mzaf_7326679674640357677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/52/7d/db527dbd-5aed-c47d-6fc0-41fad6aaf78e/06UMGIM60029.rgb.jpg/600x600bb.jpg
+- titulo: A Cuca Te Pega
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/9c/d1/c19cd12f-d810-016c-0e17-df037d0ccba4/mzaf_14538727506620668936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/8c/1f/ce8c1f0a-7c5a-9d9a-d835-0ecdc49ec10b/17UM1IM21395.rgb.jpg/600x600bb.jpg
+- titulo: Um Branco, Um Xis, Um Zero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/c5/a0/a7c5a005-1d55-f273-8b75-ef93f8685362/mzaf_4292317413273190738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/52/7d/db527dbd-5aed-c47d-6fc0-41fad6aaf78e/06UMGIM60029.rgb.jpg/600x600bb.jpg

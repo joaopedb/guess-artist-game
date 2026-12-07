@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Zé Vaqueiro
+revisado: true
+revisar: []
+estreia: 2019
+origem: PE
+formacao: solo
+genero: Forró/Piseiro
+cor: '#17355a'
+parecidos:
+- nattan
+- xand-aviao
+- wesley-safadao
+- rey-vaqueiro
+fontes:
+  musicbrainz: d1932f3e-e9fd-4c84-a005-78a1125e9be2
+  deezer: 68221232
+faixas:
+- titulo: Flash (Minha Mente) ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/b8/a1/b1b8a158-7f9a-7776-0d4f-8c6009d5cdd1/mzaf_17387353110909167213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/ba/82/6fba821c-28c0-1e0e-0b14-95c0d423e082/1200220233007.jpg/600x600bb.jpg
+- titulo: ABC da Vaquejada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/0e/33/ab0e3362-5ff9-52bf-4a03-d6751c88c914/mzaf_3991742232655313264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/96/42/78964222-0b58-9827-ba97-d66e350fa132/8721416456701.png/600x600bb.jpg
+- titulo: Traidor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/96/59/709659ef-4d2d-ef79-cce0-40f0cca3b1db/mzaf_699010498510391571.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/d8/cc/31d8cc1a-c6d0-f510-4e16-962174aae636/cover.jpg/600x600bb.jpg
+- titulo: DNA do Mato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/77/49/53774933-225d-a448-c2f1-b20c84f155e7/mzaf_9167293156570568598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/b6/5d/7cb65db1-247e-961e-ce12-b0356ebb2be9/cover.jpg/600x600bb.jpg
+- titulo: Eu Tenho Medo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/12/78/6d127810-39a5-818a-b93b-44d04b875c5c/mzaf_804752344481999767.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/68/ce/7968ce7e-8e48-7407-4f72-1745bdde746a/886449228553.jpg/600x600bb.jpg
+- titulo: Coladin (Minha Deusa)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1d/48/68/1d486832-fd3f-bc9e-a557-caddeb8f6cdc/mzaf_1527079393027016457.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bb/44/f7/bb44f7e4-14cb-4283-ba8b-90958799c129/196871160186.jpg/600x600bb.jpg
+- titulo: Qualidade de Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/fb/e5/56fbe595-7a5b-625e-c17f-260cb3778455/mzaf_4084778715482063362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/56/69/ef5669cc-3ecd-4394-5923-4bdd8326201d/196872825404.jpg/600x600bb.jpg
+- titulo: O Que É Amor Pra Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/37/42/7a3742ea-25a5-9c95-873e-0c49162689b7/mzaf_8675114652389258976.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/b1/de/1bb1de45-0132-5963-4c86-79288d50d86c/196873806587.jpg/600x600bb.jpg
+- titulo: Meu Mel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/0b/5e/a30b5e43-252e-4219-0f3d-ee895564e995/mzaf_8228588474634190018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/68/ce/7968ce7e-8e48-7407-4f72-1745bdde746a/886449228553.jpg/600x600bb.jpg
+- titulo: Cangote
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/65/97/4d6597d3-38e3-987e-fdb7-dad1db983d28/mzaf_9609938245869451114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/68/ce/7968ce7e-8e48-7407-4f72-1745bdde746a/886449228553.jpg/600x600bb.jpg
+- titulo: Volta Comigo BB
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/73/ce/ee73ce53-5b28-fcdb-dd50-10ad1c931ad4/mzaf_16016719800835500364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/1b/f0/9f1bf003-0f36-d43d-7b8e-93efa170a44f/886449228188.jpg/600x600bb.jpg
+- titulo: Superação Digital
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/37/a7/09/37a70993-d586-ea20-d117-069407189e1b/mzaf_17250688542318448332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/90/99/0a9099ca-7792-f2b2-ccfa-6af67c6d8c2e/7891430592974.jpg/600x600bb.jpg
+- titulo: Galega
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/3e/72/f73e7264-878e-246b-3abf-ffe148c4093f/mzaf_1636586709933513016.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/7b/77/2f7b77da-8142-3324-9a90-bd6407847f21/cover.jpg/600x600bb.jpg
+- titulo: Cena de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/62/92/ee62920c-43a6-3d74-b062-35b4a156806e/mzaf_13729375821606162313.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/73/8e/e1738eec-db78-bea5-5133-efefff708372/886449457496.jpg/600x600bb.jpg
+- titulo: Que Pancada de Mulher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/9a/69/329a697f-4f70-0920-fe35-512dafca5a87/mzaf_17318697572382672919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/77/85/747785a2-915e-a133-9d39-84b170d79d5b/cover.jpg/600x600bb.jpg
+- titulo: Meu Eu em Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/c1/52/c9c1520e-13f2-914e-3cfb-55322a468122/mzaf_3451140088049689622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b0/56/c6/b056c691-e264-e160-4e89-8f9bf86b9e06/196871749411.jpg/600x600bb.jpg
+- titulo: Letícia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/30/bc/bd30bc8f-20e2-73f1-e5dd-c1a6af7159c1/mzaf_2003138512172316247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/68/ce/7968ce7e-8e48-7407-4f72-1745bdde746a/886449228553.jpg/600x600bb.jpg

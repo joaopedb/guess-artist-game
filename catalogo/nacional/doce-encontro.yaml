@@ -1,0 +1,49 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Doce Encontro
+revisado: true
+revisar: []
+estreia: 1998
+origem: SP
+formacao: banda
+genero: Pagode/Samba
+cor: '#b09489'
+parecidos:
+- pique-novo
+- pixote
+- pericles
+- grupo-clareou
+- mumuzinho
+- imaginasamba
+- rodriguinho
+- sorriso-maroto
+- os-travessos
+- jeito-moleque
+- bom-gosto
+fontes:
+  musicbrainz: 3d8d37d4-d80d-45f6-99a9-067a58e815f4
+  deezer: 533912
+faixas:
+- titulo: Temperatura Alta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/66/aa/f166aaba-edf6-b7dc-34ae-d08eee299d6a/mzaf_10328080742659603191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/af/12/6caf12cf-910f-68c4-8bf3-562fd3200647/26UMGIM24254.rgb.jpg/600x600bb.jpg
+- titulo: Sem Razão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/9b/93/2a9b9376-742b-24ff-30f6-415b96995034/mzaf_8755373661646400288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/a1/63/c4a1631b-722c-053c-cec4-9eb56f26d17f/Cover.jpg/600x600bb.jpg
+- titulo: Guerra, Amor E Paz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/4d/d0/4d4dd06a-4bf0-4f22-46bf-529b9a9604aa/mzaf_8966787443623812332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/c6/d8/cec6d833-9245-11de-9b9e-ed09f69ebbef/24UMGIM77582.rgb.jpg/600x600bb.jpg
+- titulo: Alucinado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/14/a6/79/14a6790f-f033-e42b-bb61-7a2b7922c06c/mzaf_12890614144768092169.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e7/4c/c6/e74cc655-5dde-4e48-0795-ac4c8e60c78a/23UMGIM88147.rgb.jpg/600x600bb.jpg
+- titulo: Me Apaixonei pela Pessoa Errada / Pra Não Pensar em Você / Vem pra Ficar Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/55/11/cf551179-5730-16b7-0448-29b41e1216c4/mzaf_10531080419784579503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/d8/01/f4d80161-6f66-53b0-83c3-a02fa4cb293c/0.jpg/600x600bb.jpg
+- titulo: Um sinal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/56/35/ce/5635cef0-2b02-c762-bc29-1c9c0eaccaef/mzaf_8723293228927622179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2f/27/b1/2f27b196-533c-e227-0e44-86d7da36cb34/0.jpg/600x600bb.jpg
+- titulo: Esperando Aviões
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/c3/43/56c3436c-033f-9002-3795-733428668f7e/mzaf_5496875860223057748.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/a1/63/c4a1631b-722c-053c-cec4-9eb56f26d17f/Cover.jpg/600x600bb.jpg
+- titulo: Sem Hora Marcada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/2d/19/b62d19d5-85f6-5cf6-2ed4-b11e9f61f11e/mzaf_16273083081165467747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/ff/a9/cbffa9eb-739a-5074-2b55-a95699ab4c3c/24UMGIM26232.rgb.jpg/600x600bb.jpg

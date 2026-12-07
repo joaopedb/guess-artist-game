@@ -1,0 +1,63 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Yasmin Santos
+revisado: true
+revisar: []
+estreia: 2018
+origem: SP
+formacao: solo
+genero: Sertanejo
+cor: '#684136'
+parecidos:
+- felipe-araujo
+- lauana-prado
+- maiara-maraisa
+- naiara-azevedo
+- diego-victor-hugo
+- israel-rodolffo
+- matheus-kauan
+- marcos-belutti
+- guilherme-benuto
+- murilo-huff
+- ze-neto-cristiano
+- cleber-cauan
+- paula-mattos
+- gustavo-mioto
+- luiza-maurilio
+- thaeme-thiago
+fontes:
+  musicbrainz: ee52e959-629f-4da3-ad6d-45620f358bc4
+  deezer: 13515845
+faixas:
+- titulo: Saudade Nível Hard
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/df/10/d9df1049-66e0-4e27-8ccb-d1779d47707f/mzaf_8821976673269092849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/7a/9d/637a9d6a-1394-da54-5846-d8e8712b8dbf/886446960326.jpg/600x600bb.jpg
+- titulo: Principalmente Pessoas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/17/cb/ea17cb36-99f7-4353-f152-cb2aeb11481e/mzaf_10459210226381557605.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/05/98/1705989e-8a43-d2ab-1eee-e8583fbcf4e3/196871283489.jpg/600x600bb.jpg
+- titulo: Cuidado Que Eu Te Supero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8f/d8/cd/8fd8cdb1-5d6c-20bc-ebd0-400504f0d817/mzaf_3324396387566539963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/a8/97/25a8974f-d493-9c0e-01ac-15e5e5080150/886448599890.jpg/600x600bb.jpg
+- titulo: Abstinência
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/16/dd/45/16dd4549-2c01-b2c7-1191-db628b473310/mzaf_7418055101181259071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7d/47/59/7d4759ae-bd97-883d-9afc-f0943741a9be/886448603986.jpg/600x600bb.jpg
+- titulo: Dói Saber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/d3/5a/ccd35ac1-446c-bcba-19f6-087c916842d1/mzaf_11815296521362041915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/fd/81/e3fd8180-1315-93e4-40a3-e805fc1e078d/196589293312.jpg/600x600bb.jpg
+- titulo: Evidências
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/3d/19/643d1931-a0ad-0416-bdb3-11aa37d7d498/mzaf_10120834285569515429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3f/f7/b0/3ff7b0c5-1c9d-8c24-5b24-409ba23e6e8f/886447629321.jpg/600x600bb.jpg
+- titulo: Sofro Onde Eu Quiser
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/9d/90/7d9d9054-25a0-7483-e903-f734c90c66cc/mzaf_12614024656656639791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/9c/c4/ad9cc493-3dc1-dc44-c442-e489919d5139/886447558522.jpg/600x600bb.jpg
+- titulo: Pronta pra Trair
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/24/92/512492b8-cec7-c021-de6a-bd59945e33ba/mzaf_5430345558786625056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5a/11/55/5a11559e-4529-63bb-ea10-aedba238df76/886446960333.jpg/600x600bb.jpg
+- titulo: Fio de cabelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e7/4f/4d/e74f4d7a-489f-82fc-512a-9a198d06a7a9/mzaf_13927538393175962966.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/40/d1/7f/40d17f3e-69b3-09e2-4478-ccf6756694cd/196589545497.jpg/600x600bb.jpg
+- titulo: Manda Áudio (Filtr Collab)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/df/50/70df50f2-a970-e3aa-070a-dafcd478bd85/mzaf_3431327913592772009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/a8/bb/bba8bbc3-cbac-d014-a8e4-14ae3f2a8f2d/196874440728.jpg/600x600bb.jpg
+- titulo: Que Amiga é Essa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9d/a9/c3/9da9c336-b7e3-5829-114e-9a4535f08967/mzaf_17125575560229864591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/0b/6c/100b6cc3-1784-3a9b-c0b2-3810d5bd46f7/886449084029.jpg/600x600bb.jpg

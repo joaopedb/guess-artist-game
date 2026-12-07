@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jackson 5
+revisado: true
+revisar: []
+estreia: 1969
+origem: US
+formacao: banda
+genero: R&B/Soul
+cor: '#2d2516'
+parecidos:
+- marvin-gaye
+- stevie-wonder
+- the-temptations
+- diana-ross
+- james-brown
+- earth-wind-fire
+- aretha-franklin
+- kool-the-gang
+- barry-white
+fontes:
+  musicbrainz: null
+  deezer: 75332
+faixas:
+- titulo: I Want You Back
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/5d/fc/b95dfc1f-6249-7c4f-ccf6-413550452932/mzaf_16158924015496633869.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/01/63/180163fe-62de-ca9d-9b81-6838a92435b9/19UMGIM38506.rgb.jpg/600x600bb.jpg
+- titulo: Who's Loving You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/c0/20/06c020bc-eb15-92e8-bf10-12c5da61c646/mzaf_1654292408811033425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/5d/6d/dc5d6d8e-61dc-401b-80a6-c2a745fe048a/08UMGIM28826.rgb.jpg/600x600bb.jpg
+- titulo: I'll Be There
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/9f/a7/159fa7f9-d0be-c272-1e63-d74f73742414/mzaf_5439739566866322728.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/98/df/1c98df22-1307-1f87-8327-1ca7a3707286/00602547026118.rgb.jpg/600x600bb.jpg
+- titulo: Never Can Say Goodbye (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/94/10/f094109a-3f33-0fc7-144f-84ff98f4350e/mzaf_9285887814471714388.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/18/8c/6a188cd2-3e60-8116-2183-fb51f9b5fea0/09UMGIM27654.rgb.jpg/600x600bb.jpg
+- titulo: Santa Claus Is Coming To Town
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/2c/f1/a52cf1a9-ba42-beb9-7dc3-8479b2ef4999/mzaf_15601335297301817617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/600x600bb.jpg
+- titulo: I Saw Mommy Kissing Santa Claus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/b1/cd/4fb1cdb7-34d7-564b-f61b-d43554b0b743/mzaf_259890747453004779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/fb/1f/1afb1f34-62f8-42f3-7289-98b83236d1ff/06UMGIM06187.rgb.jpg/600x600bb.jpg
+- titulo: The Love You Save
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/d6/b4/7ed6b4fc-118b-510c-ebc9-0f10562af59f/mzaf_12567047850936302878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/38/70/cb3870c2-1a9b-9310-e218-9d0f5a5e98f5/06UMGIM05267.rgb.jpg/600x600bb.jpg
+- titulo: ABC (Stripped Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/74/8d/0d748d9b-d2f8-c694-1cb0-c1041bf27819/mzaf_10315761595066087390.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/84/87/c18487ab-ad78-e383-a883-ce8deb812df9/00602527146706.rgb.jpg/600x600bb.jpg
+- titulo: Who's Lovin' You (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3f/b7/e9/3fb7e9b4-b320-d3db-2528-d75bb0b9fa9e/mzaf_17312760802506076657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d3/04/82/d3048264-0dd5-f772-e1e9-22583a8bf973/09UMGIM33379.rgb.jpg/600x600bb.jpg
+- titulo: 'The Jackson 5 Medley: I Want You Back / ABC / The Love You Save (Immortal Version)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/71/c5/6171c5fc-1a61-ccc8-17bd-69a1c36ac93d/mzaf_14479272178924763049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/44/cd/cf/44cdcf68-4032-dc81-814d-c2fe296fd7d5/dj.xitmdtyw.jpg/600x600bb.jpg
+- titulo: Dancing Machine (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/8f/15/d88f1513-6377-90a9-02b8-2e55211b2779/mzaf_5580481998707750501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/18/8c/6a188cd2-3e60-8116-2183-fb51f9b5fea0/09UMGIM27654.rgb.jpg/600x600bb.jpg
+- titulo: Ready Or Not (Here I Come)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/f2/64/ddf26482-86bd-bebd-fd0b-6c8937dff94f/mzaf_10496782479223451508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/98/df/1c98df22-1307-1f87-8327-1ca7a3707286/00602547026118.rgb.jpg/600x600bb.jpg
+- titulo: Someday At Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/25/c3/3025c373-040c-a4b8-d258-46a20315440e/mzaf_12959081372032313386.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/600x600bb.jpg
+- titulo: Stand!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/05/35/43053532-1c5d-42d0-ee2d-793568154eaa/mzaf_9778979404917391964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/5d/6d/dc5d6d8e-61dc-401b-80a6-c2a745fe048a/08UMGIM28826.rgb.jpg/600x600bb.jpg
+- titulo: Big Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/60/e8/4b60e868-0bd3-00cd-d087-d54119f3130a/mzaf_2205617115269234259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5e/70/9c/mzi.zitopblq.jpg/600x600bb.jpg
+- titulo: Little Bitty Pretty One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/2b/ba/6a2bba66-ff9d-6a9c-cc43-76417d725deb/mzaf_4368219722592977689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1a/9b/82/1a9b8223-afdc-7da0-907b-dfcd171cc41d/00602547026187.rgb.jpg/600x600bb.jpg
+- titulo: Frosty The Snowman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/62/94/b46294fb-da79-f5de-9780-150da2d029e0/mzaf_12643363103582329004.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/600x600bb.jpg
+- titulo: Hallelujah Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/94/5f/27945f25-7d39-a267-26e2-02ba7c6756ba/mzaf_3392475489170914408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bc/26/a8/bc26a8a8-b91f-0677-2f47-93a3645c5add/00602547026200.rgb.jpg/600x600bb.jpg
+- titulo: All I Do Is Think Of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/32/98/a03298f1-4509-c187-dcd6-de0678d34d4e/mzaf_167920658830430244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/1c/e7/991ce7d7-d721-1b03-c282-17e8142f57f6/00602547026248.rgb.jpg/600x600bb.jpg
+- titulo: It's Your Thing (Soulsation! Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/fe/a7/6afea773-6340-edf4-f4f3-6eb9558c23f6/mzaf_5150998078361989159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ec/29/9f/ec299f34-5ae9-0daf-38e9-9e27d45ef56c/00602527197159.rgb.jpg/600x600bb.jpg

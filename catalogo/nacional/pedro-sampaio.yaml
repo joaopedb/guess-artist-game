@@ -1,0 +1,59 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: PEDRO SAMPAIO
+revisado: true
+revisar: []
+estreia: 2019
+origem: RJ
+formacao: solo
+genero: Funk
+cor: '#da8154'
+parecidos:
+- dennis
+- lexa
+- pocah
+- mc-kevinho
+- melody
+- luisa-sonza
+fontes:
+  musicbrainz: 796bc8a9-efd1-43e8-bacf-5eba68835928
+  deezer: 50633822
+faixas:
+- titulo: BATE COXA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/55/12/01551201-83df-1f35-223c-a532470e605a/mzaf_3517127978069050529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/eb/b2/89ebb256-fcc0-c379-f013-4f5ade0351f7/196874987421.jpg/600x600bb.jpg
+- titulo: Joga Pra Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/c2/e8/60c2e82d-1645-90a2-439b-f16455567a49/mzaf_6565388888928230422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/5b/3a/365b3a5b-1f79-db2a-ffb6-fcb57239a245/23UM1IM58141.rgb.jpg/600x600bb.jpg
+- titulo: BOTA UM FUNK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/24/4d/26244db3-af09-ed1f-3a5a-b2cf959fbd6e/mzaf_6452644563332516304.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/c9/4e/d1c94e41-a6e8-f79c-1d7e-e3e75cb64707/5021732746658.jpg/600x600bb.jpg
+- titulo: SEQUÊNCIA STRIPTEASE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/70/31/4570316f-6ad4-47c1-13e1-ea51f7cb7d4b/mzaf_4267821150843476824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/27/0d/0a270d83-087c-3384-9f6c-757a56645642/5021732579676.jpg/600x600bb.jpg
+- titulo: POCPOC
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/de/87/16de8725-a401-fe6c-71ab-b0ee046240d1/mzaf_9889111967575248162.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/81/22/37/8122377f-10af-fa96-e8c5-f16f793442de/5054197835780.jpg/600x600bb.jpg
+- titulo: CAVALINHO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/90/f9/7f90f936-8c64-82e1-a3d9-7e9630536857/mzaf_1332892391581080389.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/60/67/cd60672b-2f79-137c-b789-ef19c0a7cdda/5054197960727.jpg/600x600bb.jpg
+- titulo: NO CHÃO NOVINHA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/99/d1/5399d11e-9641-eee9-ac3e-d542fa1c5b7e/mzaf_9475323285067766625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c6/80/9a/c6809a85-a9b0-3dcb-10d4-5da063a44ee5/190296503658.jpg/600x600bb.jpg
+- titulo: ATENÇÃO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/9c/6e/469c6ed5-11a5-6a19-3c34-7ab45dcb4d9e/mzaf_1085967812957869409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/d8/e5/25d8e5e0-ba84-c2cd-a640-6cece1206345/190296503351.jpg/600x600bb.jpg
+- titulo: SENTADÃO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/7c/8d/047c8d0f-f2ef-d53c-cea4-78aaed1c8686/mzaf_7546428953245964294.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9a/53/54/9a53544d-59c4-c9b3-91a3-920037b83ad7/190296853296.jpg/600x600bb.jpg
+- titulo: DANÇARINA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/65/66/5e6566a6-0f6d-2552-99db-77b98fd19f08/mzaf_9887341635874343885.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/d8/e5/25d8e5e0-ba84-c2cd-a640-6cece1206345/190296503351.jpg/600x600bb.jpg
+- titulo: ENSAIO DAS MARAVILHAS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/4b/8a/b44b8a1f-e296-525d-eaa2-52f4ee2a5c0e/mzaf_1459353618304856246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/8d/aa/b68daa82-851d-91c6-561e-dcb22c92f05b/5054197568855.jpg/600x600bb.jpg
+- titulo: PERVERSA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/fa/19/e8fa19db-5cdc-2beb-b7ca-844041984363/mzaf_14715687621561160900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/6e/3a/536e3a94-1999-0f41-8860-ce234ef00c57/5021732809407.jpg/600x600bb.jpg
+- titulo: GALOPA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/5f/fb/225ffb59-cbe8-3511-4c1b-8dcdd7077613/mzaf_9892719791022688817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/d8/e5/25d8e5e0-ba84-c2cd-a640-6cece1206345/190296503351.jpg/600x600bb.jpg

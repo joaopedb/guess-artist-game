@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Black Keys
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: dupla
+genero: Indie/Alternativo
+cor: '#938672'
+parecidos:
+- the-white-stripes
+- queens-of-the-stone-age
+- kasabian
+- franz-ferdinand
+fontes:
+  musicbrainz: d15721d8-56b4-453d-b506-fc915b14cba2
+  deezer: 2483
+faixas:
+- titulo: Lonely Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/bd/cb/6dbdcbf4-0b85-dedf-3ab3-fd259d894b76/mzaf_9213939042763446468.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/39/ca/5539caf8-333e-5ad2-06ca-eaf5d84cd264/mzm.nmxwulyo.jpg/600x600bb.jpg
+- titulo: Howlin' for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/02/fd/3502fdb3-9e02-a34b-d603-f0eb34e8d3c5/mzaf_1794209350778920027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg
+- titulo: Gold on the Ceiling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/20/27/84202721-a753-a2d7-1551-fe5f8b4f6bfc/mzaf_4494001147891097636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/39/ca/5539caf8-333e-5ad2-06ca-eaf5d84cd264/mzm.nmxwulyo.jpg/600x600bb.jpg
+- titulo: Tighten Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/c0/55/36c0550d-4512-95ed-8b0d-0161e20438bf/mzaf_15168718613742319582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg
+- titulo: Fever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/df/60/56df60cc-e3fa-652e-8aec-f7102741384f/mzaf_9250587530906001809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/8f/0e/a68f0eb6-167e-edc0-d85c-32b4c4a6a9c2/075597955507.jpg/600x600bb.jpg
+- titulo: Little Black Submarines
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/f6/ee/37f6ee00-1207-2e87-b308-0f4f070e670d/mzaf_4484342900363045514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/39/ca/5539caf8-333e-5ad2-06ca-eaf5d84cd264/mzm.nmxwulyo.jpg/600x600bb.jpg
+- titulo: Weight of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/96/50/0e9650f8-e05d-c0d1-a3ef-9ca6320820ba/mzaf_3284004548970543263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/8f/0e/a68f0eb6-167e-edc0-d85c-32b4c4a6a9c2/075597955507.jpg/600x600bb.jpg
+- titulo: You Got to Lose
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/c9/ac/34c9ac39-cbdc-335f-8a37-edf8abf19630/mzaf_17429868252427773336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/77/de/4d77defb-a755-601b-0a3d-604871e24c66/093624823445.jpg/600x600bb.jpg
+- titulo: Psychotic Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/54/15/e4541518-4afb-b5db-c031-096ce1a1f0d9/mzaf_17954611401328462872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/b7/0e/0bb70e37-3201-0d33-ff2a-6c2e845c7ebd/mzm.siykkkba.jpg/600x600bb.jpg
+- titulo: The Only One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/3c/b5/053cb560-2d83-bda1-3693-6ce144074fb7/mzaf_11712760853814407345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg
+- titulo: Where There's Smoke, There's Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/71/06/cd71061f-ca1f-229f-b90b-c4e2f6227c7b/mzaf_7134177228394753107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/77/de/4d77defb-a755-601b-0a3d-604871e24c66/093624823445.jpg/600x600bb.jpg
+- titulo: Everlasting Light
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/76/24/157624f8-011e-faa7-f73d-7c0e87ad2468/mzaf_15440018427414744569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg
+- titulo: Lo/Hi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1a/1d/861a1d75-7bfd-6fba-cd18-e6f66013c530/mzaf_8808832226304937107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/a6/fa/5fa6fa9a-d174-8fe7-2438-1720d681781f/075597924961.jpg/600x600bb.jpg
+- titulo: Dead and Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/16/f9/c116f9da-bc17-6e4a-9296-9b6c7e7503b6/mzaf_1623017027006371954.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/55/39/ca/5539caf8-333e-5ad2-06ca-eaf5d84cd264/mzm.nmxwulyo.jpg/600x600bb.jpg
+- titulo: Wild Child
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/77/d7/d377d71c-d1c0-23f5-8149-db177fcc7575/mzaf_4883158541421789622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f6/df/07/f6df0701-5d1e-8bca-a43a-e8ec87083ae2/075597913408.jpg/600x600bb.jpg
+- titulo: 10 Lovers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/ff/d2/91ffd22b-52e2-68a9-2e33-a6f543824759/mzaf_12776852564632035009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/8f/0e/a68f0eb6-167e-edc0-d85c-32b4c4a6a9c2/075597955507.jpg/600x600bb.jpg
+- titulo: In Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/47/9f/cf479f0d-931b-387a-1c7d-a6680ddc7751/mzaf_17039545242065994596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a6/8f/0e/a68f0eb6-167e-edc0-d85c-32b4c4a6a9c2/075597955507.jpg/600x600bb.jpg
+- titulo: She's Long Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/7a/9d/6b7a9d7c-ceda-f704-f1f8-a753c4e41d5f/mzaf_12159967422856849822.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg
+- titulo: Sinister Kid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/4b/20/2e4b2047-2153-28f5-c9a0-c81b39eaec07/mzaf_8807015810337163291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/98/c6/4598c6f0-b6dd-8909-ac3e-0272c4453121/075597916430.jpg/600x600bb.jpg

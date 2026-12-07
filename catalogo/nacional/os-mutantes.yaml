@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Os Mutantes
+revisado: true
+revisar: []
+estreia: 1968
+origem: SP
+formacao: banda
+genero: Rock
+cor: '#2f3435'
+parecidos:
+- rita-lee
+- secos-molhados
+- erasmo-carlos
+- novos-baianos
+- gilberto-gil
+- caetano-veloso
+- tim-maia
+- lenine
+- jorge-ben-jor
+- ney-matogrosso
+fontes:
+  musicbrainz: a3212186-5da5-4e84-a935-6952b3e14921
+  deezer: 110459
+faixas:
+- titulo: Ando Meio Desligado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/8f/2e/808f2e2b-ae89-d583-3dac-4598fe81309c/mzaf_8558291214991608988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d1/7d/01d17db8-f5f2-4b4f-25d5-cb881023852c/06UMGIM58735.rgb.jpg/600x600bb.jpg
+- titulo: Balada Do Louco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/9c/3f/759c3ff8-e0f5-8b89-d4da-3dd48861e3ea/mzaf_15501326575421353300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/59/3b/af/593baf84-3cbe-c98e-b1ef-8e939b7afcb8/06UMGIM52831.rgb.jpg/600x600bb.jpg
+- titulo: Domingo No Parque
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/a7/de/f1a7dea9-824a-bf2c-0daf-c057de166733/mzaf_8907425716777735694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d5/fd/5d/d5fd5d32-09ae-492f-445f-74627b52122e/14UMGIM28702.rgb.jpg/600x600bb.jpg
+- titulo: Panis Et Circenses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/f4/d5/20f4d532-5eb0-e88e-32cb-a116994f5e93/mzaf_488475405750895796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/fd/d1/d7fdd1ea-9025-6346-0834-48ed931dd62f/00602537449460.rgb.jpg/600x600bb.jpg
+- titulo: Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/98/d5/4298d593-5bb5-3ec9-6fd0-6cca3ade71d2/mzaf_9121352410387811233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/8a/14/308a145b-7b7d-8121-cfb1-6239dfc53abe/00042282588722.rgb.jpg/600x600bb.jpg
+- titulo: A Minha Menina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/ef/05/8fef05f3-d4b3-101a-5bc8-f1c138ba2062/mzaf_4816860518149231638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/fd/d1/d7fdd1ea-9025-6346-0834-48ed931dd62f/00602537449460.rgb.jpg/600x600bb.jpg
+- titulo: Hino Do Senhor Do Bonfim (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/b3/16/efb316cf-c047-fd18-eabe-bc368b9e9f90/mzaf_9238934983715373251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/e7/a5/32e7a57f-5f5e-8a55-02a2-b230b8d34c3d/21UMGIM03521.rgb.jpg/600x600bb.jpg
+- titulo: Não Vá Se Perder Por Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/c1/85/9ac18572-60e0-6d58-dd78-4c15f1b5c611/mzaf_17787289821389639814.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/09/fb/26/09fb264d-2f10-90f2-f1f9-6e54b418b00b/06UMGIM29300.rgb.jpg/600x600bb.jpg
+- titulo: Top Top
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/3d/62/b63d62d7-9ad9-109b-3057-cffd475fe239/mzaf_2521027913890799634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/8a/14/308a145b-7b7d-8121-cfb1-6239dfc53abe/00042282588722.rgb.jpg/600x600bb.jpg
+- titulo: Ave, Lúcifer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/d2/7a/f3d27ab4-baa9-0a9c-b06b-a9b21100b90e/mzaf_16694493549677041723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d1/7d/01d17db8-f5f2-4b4f-25d5-cb881023852c/06UMGIM58735.rgb.jpg/600x600bb.jpg
+- titulo: Tempo No Tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/03/3d/d2033d49-db17-da51-bb7b-599b6e1dc985/mzaf_7023279286947959722.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f3/14/f8/f314f84f-d86b-a588-9d5a-18495b80eef2/00042282949820.rgb.jpg/600x600bb.jpg
+- titulo: Bat Macumba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/20/4f/97204fac-db2f-c1bb-6c37-380f2c914c9b/mzaf_5825980080190953645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/23/7e/c8237eac-b4a9-eb27-b28f-b45ad496f5bf/06UMGIM52528.rgb.jpg/600x600bb.jpg
+- titulo: Rua Augusta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/db/82/6fdb82f6-d833-324c-8385-0bea67c51007/mzaf_7924655853363773613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/59/3b/af/593baf84-3cbe-c98e-b1ef-8e939b7afcb8/06UMGIM52831.rgb.jpg/600x600bb.jpg
+- titulo: Fuga Nº II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/b8/1e/fcb81ea3-0071-0dd0-fc1c-5cc84947eab5/mzaf_6236754696921039101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/09/fb/26/09fb264d-2f10-90f2-f1f9-6e54b418b00b/06UMGIM29300.rgb.jpg/600x600bb.jpg
+- titulo: Adeus Maria Fulô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/13/8c/b4138c46-1bcf-773a-dc51-28ce43019d20/mzaf_2266462400636196588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f3/14/f8/f314f84f-d86b-a588-9d5a-18495b80eef2/00042282949820.rgb.jpg/600x600bb.jpg
+- titulo: Tecnicolor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/f6/c3/1ff6c31f-9987-a819-8891-993e2741e37c/mzaf_7330036592592342407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/8a/14/308a145b-7b7d-8121-cfb1-6239dfc53abe/00042282588722.rgb.jpg/600x600bb.jpg
+- titulo: El Justiceiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/e9/77/dae97708-3804-23bf-1aa7-6b12894167ce/mzaf_15756536975996472691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c8/23/7e/c8237eac-b4a9-eb27-b28f-b45ad496f5bf/06UMGIM52528.rgb.jpg/600x600bb.jpg
+- titulo: 2001 (Dois Mil E Um)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/7c/65/0b7c65cd-dfd5-b31e-b1fd-2e628fa2895c/mzaf_15077692476403383405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/09/fb/26/09fb264d-2f10-90f2-f1f9-6e54b418b00b/06UMGIM29300.rgb.jpg/600x600bb.jpg
+- titulo: O Relógio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/47/9c/8d479c6d-c602-f0b5-055c-b61d205f9d91/mzaf_15931360393457607979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f3/14/f8/f314f84f-d86b-a588-9d5a-18495b80eef2/00042282949820.rgb.jpg/600x600bb.jpg
+- titulo: Desculpe, Babe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/19/39/f9193978-9bee-10c8-1af0-206bf0a9f913/mzaf_2446781104206719582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/12/75/f8/1275f848-1ec9-68b5-2a2c-4d38c410f663/06UMGIM58735.rgb.jpg/600x600bb.jpg

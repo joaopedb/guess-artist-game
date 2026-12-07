@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: DENNIS
+revisado: true
+revisar: []
+estreia: 2013
+origem: RJ
+formacao: solo
+genero: Funk
+cor: '#614648'
+parecidos:
+- mc-livinho
+- pedro-sampaio
+- mc-kevinho
+fontes:
+  musicbrainz: 7f1b8301-cb30-4522-b15a-f351084448ac
+  deezer: 4448284
+faixas:
+- titulo: Joga Pra Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/c2/e8/60c2e82d-1645-90a2-439b-f16455567a49/mzaf_6565388888928230422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/36/5b/3a/365b3a5b-1f79-db2a-ffb6-fcb57239a245/23UM1IM58141.rgb.jpg/600x600bb.jpg
+- titulo: Mangueira (Me Molha)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/8b/7b/138b7be0-8321-e986-1996-b6a22145e625/mzaf_3727256803093311950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/0a/b7/1e0ab752-8b96-f254-5298-a765c00f5832/196874869222.jpg/600x600bb.jpg
+- titulo: Depois do Baile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/c2/07/a5c2076d-389e-8bac-23fd-21599b5144cd/mzaf_8356316561917258918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/0c/65/ec0c65f5-5c45-748f-ffd0-7bb9c9f829e3/196872289510.jpg/600x600bb.jpg
+- titulo: MOTINHA 2.0 (Mete Marcha)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/9b/95/a99b9547-c0b4-9fb4-9aac-cdc58dcb28c5/mzaf_18057451524063583065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8b/fd/16/8bfd16d9-19f3-57d0-07fe-888af7c6e20b/196873074146.jpg/600x600bb.jpg
+- titulo: Aquecimento Toda Hora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/80/97/578097b0-80f0-ca97-0134-bf407f816a6b/mzaf_6653464323272214109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/04/12/f10412e6-b134-f936-4da0-a9ae81d48706/196874850237.jpg/600x600bb.jpg
+- titulo: Monstrão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/b6/26/f3b62613-a4bc-8da3-cb2a-65b1ee960a80/mzaf_13268246466674165768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ed/5d/cb/ed5dcbb5-9d1c-9d1d-67d3-4f28db698be0/196871521901.jpg/600x600bb.jpg
+- titulo: Sigilinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/b8/9c/8eb89c3e-6286-f525-bfe6-f229bea6f7f0/mzaf_6566777401271776864.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/ef/3b/2eef3b47-d04b-1428-f850-a5bacd573a4e/196874223956.jpg/600x600bb.jpg
+- titulo: Malandramente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/af/13/22af1339-9534-12a4-6c26-e69927348065/mzaf_5078529172103173591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1a/a6/1a/1aa61a9f-807b-031e-7cf3-ff25cbdee416/0.jpg/600x600bb.jpg
+- titulo: Cerol na Mão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c4/17/6ac41750-7a6b-1407-5435-bc16c63bc77a/mzaf_16163236216913497160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/be/ba/23/beba230d-f62a-8f2f-bd67-7102507f4b1e/7892514000385.jpg/600x600bb.jpg
+- titulo: Só Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/ac/2a/52ac2a6f-9c12-0a13-e0ae-8b680a3a21b5/mzaf_1971169226408394216.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/90/ee/de/90eede01-6989-e057-64be-7f34e8c0b185/886447083116.jpg/600x600bb.jpg
+- titulo: Automaticamente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/08/9c/d8089c7a-be6f-aa6c-208b-1b41fd62ad16/mzaf_14102902719544148474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/f3/32/31f3329b-6fdd-2fce-9a5e-8bfac0925672/0.jpg/600x600bb.jpg
+- titulo: Menina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/22/d2/8522d27c-8aa3-da42-2c2c-0a58edace908/mzaf_17988330897799790824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/83/f4/2783f48c-94b3-6042-da1f-e8a276bb473b/196873744988.jpg/600x600bb.jpg
+- titulo: Te Prometo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/f1/93/edf19396-6366-d923-8d66-0aebc25e3e54/mzaf_1304489277611819832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d7/d4/3c/d7d43c7f-b53b-d9bd-78e3-9a3ad86976a8/886448080459.jpg/600x600bb.jpg
+- titulo: Sou Teu Fã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/de/87/51de871e-00c9-5a49-1ccd-2b111c85555a/mzaf_10673787139294159489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/59/8b/38/598b3852-11a5-1e28-840f-f24ff3be5f70/886446997322.jpg/600x600bb.jpg
+- titulo: Isso Que é Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b2/c6/86/b2c686da-eb26-2a19-a902-41c1daab5ca0/mzaf_11765417935889601101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5f/15/69/5f1569b1-7e06-d296-95c4-18389eacdeee/886448714552.jpg/600x600bb.jpg
+- titulo: Agora é Tudo Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/99/39/00993966-cd01-7e27-7bca-ac7b97d581a0/mzaf_18092403809074019685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/34/1e/65/341e658e-7d5a-594b-1bd2-fab61bfd0db2/886447440247.jpg/600x600bb.jpg
+- titulo: Quando o Dj Mandar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/4c/ce/874cce24-c1eb-cc88-2809-fea476328ee5/mzaf_16503699234976745643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/37/d5/8237d5c8-6b80-a864-ac25-27c4ad9d3b3f/0.jpg/600x600bb.jpg
+- titulo: Pilantra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/09/6c/86096cfd-a80d-ac0a-65a5-ee6d97ce7a3f/mzaf_1240344132443337212.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/a5/a9/58a5a9b1-10cc-3dbe-db0a-821613ebe459/196874201305.jpg/600x600bb.jpg

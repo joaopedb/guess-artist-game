@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { aplicar, faixasLiberadas, novaPartida } from "./partida";
 import type { Artista } from "./tipos";
 
-const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda" };
-const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda" };
+const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock" };
+const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock" };
 
 const chute = (artista: Artista, distancia: number | null = null) => ({ tipo: "palpite" as const, artista, distancia });
 

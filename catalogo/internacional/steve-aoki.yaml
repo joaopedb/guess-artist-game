@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Steve Aoki
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Eletrônica
+cor: '#848484'
+parecidos:
+- r3hab
+- afrojack
+- tiesto
+- martin-garrix
+fontes:
+  musicbrainz: a39acc4a-985e-4173-a9ed-f325f2d3bc1c
+  deezer: 310557
+faixas:
+- titulo: Just Hold On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/93/e3/ea93e367-834c-47c0-15f6-816b7b5ebcb9/mzaf_11698711399190942919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/45/2c/0f452c7f-da40-8b2b-c8c4-ffe39edac246/0617465833656.jpg/600x600bb.jpg
+- titulo: Get Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/cd/17/22cd1777-ab8e-8a8a-fe52-0683231647d8/mzaf_8972847894000739846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/02/28/67022808-386b-d919-4402-a6132b8c90f7/810168084428.png/600x600bb.jpg
+- titulo: 2 Times
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/8f/c2/c18fc24d-602e-fcd6-64ea-67c30dd3f13d/mzaf_8325357189494837275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/9c/9f/309c9f3d-dd50-1dca-4c29-87d96d74867e/198846352558.jpg/600x600bb.jpg
+- titulo: YAPAQUE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/74/ce/5f74ce40-761a-d765-cddd-2365d25a531c/mzaf_17021505511109728312.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/bc/86/31bc862c-4e5f-c193-1110-292b0660b775/196874337899.jpg/600x600bb.jpg
+- titulo: A LIGHT THAT NEVER COMES
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/66/f9/d666f979-dccb-88d7-6cb8-85c675b0862a/mzaf_5344789425331687194.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/3a/1c/533a1ce8-1abb-1384-b559-5dbf0a845339/093624941156.jpg/600x600bb.jpg
+- titulo: Azukita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/c8/6f/c5c86f43-0d68-ed26-aa72-d95fadd51819/mzaf_12556490785085557167.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/49/af/9c/49af9c6e-d82d-4120-8286-352e658e0fd3/0617465937651.jpg/600x600bb.jpg
+- titulo: Boneless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/d1/98/48d1983f-340b-c6e9-0fdf-4d2d62a661c5/mzaf_4152936148755564655.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c0/9e/db/c09edbee-1993-59e7-e403-8c26be4e0035/0617465407659.jpg/600x600bb.jpg
+- titulo: Melody (Radio Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/f2/af/b2f2af06-f366-ac5a-3d67-91b921951b8f/mzaf_12992748830900026000.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/14/49/2c/14492c0f-5389-cc73-e3d1-71a7ca55a919/0617465727658.jpg/600x600bb.jpg
+- titulo: The Cruel Angel's Thesis (Neon Genesis Evangelion)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/86/18/108618a6-8a0f-3149-e92a-bb4d86f9937a/mzaf_6378078783990956657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/ed/e3/85ede36e-d331-326e-4f58-af2ea7ce4394/810168084756.png/600x600bb.jpg
+- titulo: No Beef
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/ee/4c/76ee4c32-23cc-55aa-91a9-8b300b13fcbf/mzaf_2238739302509386850.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/25/44/43/25444323-4239-7cf9-b448-105de30785d7/8712944421217.jpg/600x600bb.jpg
+- titulo: Let It Be Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/41/e1/fd41e117-7483-8849-9388-9dd250a52670/mzaf_8793945831857048125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d1/fb/fc/d1fbfc9a-c64d-2775-efc6-94751f15e446/0617465009983.jpg/600x600bb.jpg
+- titulo: Gravity
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/c7/7b/1ec77b3a-16ec-90a6-fd0a-4933e5fdcc3e/mzaf_16309307897480604271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/02/5b/62025bbe-c0af-5ade-4012-b232705463de/810168086156.png/600x600bb.jpg
+- titulo: Jaleo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/fd/5e/d3fd5e09-2cc7-3dd4-03b8-4335d437dd52/mzaf_238045613266012380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/91/c6/30/91c630d5-570d-6587-b4c9-596986cb4dcd/886447361016.jpg/600x600bb.jpg
+- titulo: All Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/54/a0/7354a0c6-4b12-9e12-4268-e8551ecae0ee/mzaf_8462535907896509630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/9c/81/46/9c8146ca-362a-3c61-3275-0691d1897679/0617465918056.jpg/600x600bb.jpg
+- titulo: He's A Pirate (Save Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/d3/43/06d343ef-8b53-c127-368b-c2ab583d346f/mzaf_1514715025509882908.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/86/aa/1286aaff-77d8-93b6-73ab-dfc75511223a/5021732441942.jpg/600x600bb.jpg
+- titulo: Muñecas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/43/b2/7543b20d-a4b4-aa0f-1164-54f3b4d10851/mzaf_15369862084314244042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fc/89/ca/fc89ca4f-c33f-92f8-85ed-fe2724a0e92e/196589778949.jpg/600x600bb.jpg
+- titulo: Lightning Strikes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/ae/62/2aae62ca-6a82-6d75-8030-977c582498d7/mzaf_848668486751271270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/b4/02/08b40245-e6d8-79d2-5b56-b83b9a50694c/0617465638053.jpg/600x600bb.jpg
+- titulo: ILYSM
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/d1/80/c0d1801a-0662-795c-a108-4a02214eadda/mzaf_3517551557968550941.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/af/72/a3af7220-fa1d-e6db-6517-cc10e5588461/812339023175.png/600x600bb.jpg
+- titulo: Home We'll Go (Take My Hand)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3c/ef/ad/3cefadf0-8ebf-d072-2c6c-7d89f57eb2c2/mzaf_2931541846098253527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/09/5f/d2/095fd268-92dc-c218-3587-d57e0ff8335b/0617465659850.jpg/600x600bb.jpg

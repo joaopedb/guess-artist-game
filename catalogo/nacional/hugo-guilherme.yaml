@@ -1,0 +1,36 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Hugo & Guilherme
+revisado: true
+revisar: []
+estreia: 2020
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#17355a'
+parecidos:
+- icaro-e-gilmar
+- clayton-romario
+- diego-victor-hugo
+- cleber-cauan
+- diego-arnaldo
+- guilherme-benuto
+- humberto-ronaldo
+- israel-rodolffo
+- joao-bosco-vinicius
+- george-henrique-rodrigo
+- fred-fabricio
+- ze-neto-cristiano
+- lauana-prado
+- fernando-sorocaba
+- murilo-huff
+- gusttavo-lima
+fontes:
+  musicbrainz: 4cd2e0a1-c918-4f9c-b690-9ba2850c5cd1
+  deezer: 10633657
+faixas:
+- titulo: Flash (Minha Mente) ?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/b8/a1/b1b8a158-7f9a-7776-0d4f-8c6009d5cdd1/mzaf_17387353110909167213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/ba/82/6fba821c-28c0-1e0e-0b14-95c0d423e082/1200220233007.jpg/600x600bb.jpg
+- titulo: Ama Um Maloqueiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/6c/c8/9b6cc834-ef92-b750-06b7-12653d13efc9/mzaf_13348095463034554370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/76/4b/67764b4a-6b3c-d416-2a59-a3ea69d5467a/859706751071.jpg/600x600bb.jpg

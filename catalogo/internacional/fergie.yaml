@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fergie
+revisado: true
+revisar: []
+estreia: 2006
+origem: US
+formacao: solo
+genero: Pop
+cor: '#b21d2b'
+parecidos:
+- rihanna
+- christina-aguilera
+- the-pussycat-dolls
+- beyonce
+- jennifer-lopez
+- nelly-furtado
+- britney-spears
+- nicole-scherzinger
+- jessie-j
+- justin-timberlake
+- katy-perry
+- gwen-stefani
+- black-eyed-peas
+- nicki-minaj
+- kelly-rowland
+fontes:
+  musicbrainz: 1c46e82f-4764-4d82-a33b-5d5aee5e2881
+  deezer: 5843
+faixas:
+- titulo: Big Girls Don't Cry (Personal)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/97/10/d9971048-5d90-ee31-31b8-65da855390e9/mzaf_12112907710673491365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/59/41/2a59414e-3cb8-99e6-be89-7e2716057a20/22UMGIM40134.rgb.jpg/600x600bb.jpg
+- titulo: Glamorous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/fe/ff/f5feff9c-70a8-6b6f-8735-62d9b29544b3/mzaf_13120170282823335154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/d4/47/41d447cb-128d-908f-c7fd-4df04a58004e/22UMGIM37094.rgb.jpg/600x600bb.jpg
+- titulo: Fergalicious
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/03/c8/9b03c851-a6a5-4e64-d2f7-0889afc03249/mzaf_6042394945047706270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/59/41/2a59414e-3cb8-99e6-be89-7e2716057a20/22UMGIM40134.rgb.jpg/600x600bb.jpg
+- titulo: London Bridge
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/35/24/9a3524a3-c6dc-935e-7161-8b1d65f6f9d1/mzaf_3629283589287316412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3b/3b/de/3b3bde81-0923-80fc-cabc-eb63b27b8598/00602517048621.rgb.jpg/600x600bb.jpg
+- titulo: Clumsy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/32/fb/1832fbad-83d0-14d7-2124-9d6c63321c50/mzaf_14247578415523595576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/11/c4/3e11c49a-5ca8-e798-5f41-ee2c45c3740d/06UMGIM30877.rgb.jpg/600x600bb.jpg
+- titulo: A Little Party Never Killed Nobody (All We Got)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/60/9c/20609c31-1da2-2fca-34b6-5a9964e46ab8/mzaf_9541516356074259397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2c/d6/a1/2cd6a153-19e6-d686-a7ff-575bf27cc9cb/00602537496228.rgb.jpg/600x600bb.jpg
+- titulo: M.I.L.F. $
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/0e/e0/7a0ee0f8-d9e8-ddcc-0496-084baae65b49/mzaf_14931145738882565440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/f3/d0/9cf3d085-b8d2-b514-b848-f0062d5380a1/4050538322392.jpg/600x600bb.jpg
+- titulo: Barracuda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/91/2b/4a912beb-2b85-7e42-b678-f80417cbd326/mzaf_6446091328926541193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/48/85/b0488534-4e2d-e886-fa29-d1a5b75d1201/00602517751231.rgb.jpg/600x600bb.jpg
+- titulo: All That I Got (The Make Up Song)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/a9/8f/30a98f41-3cf7-4a48-52a2-614c05e2622f/mzaf_4550798227127339643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/fb/6f/4cfb6f81-7c81-bfdc-6514-641d1e1291d7/08UMGIM07738.rgb.jpg/600x600bb.jpg
+- titulo: Save It Til Morning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/1a/c7/761ac702-2c3e-8c2d-f0a1-e8a0c6295fe6/mzaf_12423286914353415601.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/f9/03/eff9038c-36c0-dbe7-a40c-c426a4f6a56c/4050538338966.jpg/600x600bb.jpg
+- titulo: Life Goes On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/7c/29/d47c29b3-dda5-6aa3-e17c-85c0999bd7d3/mzaf_11565663457435407345.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/f9/03/eff9038c-36c0-dbe7-a40c-c426a4f6a56c/4050538338966.jpg/600x600bb.jpg
+- titulo: A Little Work
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/55/ee/d755eea0-bb61-4c4b-bfc8-7ef20736a26c/mzaf_11773573000494113131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/f9/03/eff9038c-36c0-dbe7-a40c-c426a4f6a56c/4050538338966.jpg/600x600bb.jpg
+- titulo: Love Is Blind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/77/60/c477607f-fe6e-fd56-f2bb-bd0850492b51/mzaf_3626496655862688737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/f3/d0/9cf3d085-b8d2-b514-b848-f0062d5380a1/4050538322392.jpg/600x600bb.jpg
+- titulo: Tension
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/0a/62/d40a6289-24b7-68ed-70cc-cc6f4c075d27/mzaf_17007188647310988563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/f9/03/eff9038c-36c0-dbe7-a40c-c426a4f6a56c/4050538338966.jpg/600x600bb.jpg
+- titulo: Labels Or Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/0a/9a/760a9a5f-b984-fcad-864d-d731db97cc7f/mzaf_3283534241636305733.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/d4/47/41d447cb-128d-908f-c7fd-4df04a58004e/22UMGIM37094.rgb.jpg/600x600bb.jpg
+- titulo: 'True'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/b2/c9/e8b2c954-c6f2-71e1-8d45-4b74864ab042/mzaf_12527990327706447102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6d/dd/6d/6ddd6dc0-49a5-9342-7524-48eb0c1115c6/07UMGIM02619.rgb.jpg/600x600bb.jpg
+- titulo: Losing My Ground
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/e4/96/a1e496e3-dacb-cdc1-60f4-b94091581d43/mzaf_7901839390345177112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/11/c4/3e11c49a-5ca8-e798-5f41-ee2c45c3740d/06UMGIM30877.rgb.jpg/600x600bb.jpg
+- titulo: Mary Jane Shoes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/d8/66/d0d866ac-2466-6685-1699-042f1beb8837/mzaf_14832870467906524160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/d4/47/41d447cb-128d-908f-c7fd-4df04a58004e/22UMGIM37094.rgb.jpg/600x600bb.jpg
+- titulo: Finally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/54/72/7854723f-9382-d0c9-0166-9e81fc15c1df/mzaf_3910047326294810008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/fb/6f/4cfb6f81-7c81-bfdc-6514-641d1e1291d7/08UMGIM07738.rgb.jpg/600x600bb.jpg

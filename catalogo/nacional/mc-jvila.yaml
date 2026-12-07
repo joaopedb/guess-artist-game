@@ -1,0 +1,27 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: MC Jvila
+revisado: true
+revisar: []
+estreia: 2026
+origem: SP
+formacao: solo
+genero: Funk
+cor: '#86756a'
+parecidos:
+- mc-ig
+- mc-gp
+- mc-meno-k
+- mc-ryan-sp
+fontes:
+  musicbrainz: b8131ac6-5108-45b6-bcc4-4545d4f1bdf3
+  deezer: 68444392
+faixas:
+- titulo: IMPOSSÍVEL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/ac/d8/70acd81e-22c8-f502-b1ac-ad22c044f362/mzaf_4944570943847941488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/2f/b3/472fb395-c2f0-6127-e7f5-3a2225d98d0e/1200220411252.jpg/600x600bb.jpg
+- titulo: Pantera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/2d/cb/452dcba1-092e-53a0-70fb-f920205b29a9/mzaf_6568298135572042401.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/52/89/d25289e7-24b2-2efa-53da-dbc6a705442b/198704717567_Cover.jpg/600x600bb.jpg
+- titulo: Pirocada Quente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/37/47/043747de-8d77-093f-0fcb-2d727709d736/mzaf_8962760037201219880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/58/f3/0c58f32e-a053-bbe8-450c-306ac8f9e01f/cover.jpg/600x600bb.jpg

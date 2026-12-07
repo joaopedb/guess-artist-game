@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Timbalada
+revisado: true
+revisar: []
+estreia: 1993
+origem: BA
+formacao: banda
+genero: Axé
+cor: '#bd5d42'
+parecidos:
+- daniela-mercury
+- olodum
+- chiclete-com-banana
+- ivete-sangalo
+fontes:
+  musicbrainz: 84bde243-41d0-4a20-850b-3dc2763e817d
+  deezer: 152180
+faixas:
+- titulo: Beija-Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/70/35/5c703591-7aaa-3cbb-d5e2-68532239406c/mzaf_16073862909534336544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/58/62/74586211-b93a-5f69-92e6-58984f3b2a9d/17UM1IM18638.rgb.jpg/600x600bb.jpg
+- titulo: Boas Festas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/91/9a/f7919a44-6df7-8c80-59c8-f0261f666c7e/mzaf_14048279577339560880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/bc/21/1fbc21a0-776d-b020-b85e-8a7b8693f236/11UMGIM52659.rgb.jpg/600x600bb.jpg
+- titulo: Toneladas De Desejo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/70/ec/0b70ec1c-e344-a495-c2f0-025c274fc4ac/mzaf_11933284120858568128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/80/08/39/8008393d-0679-6f94-5373-9ebeaa3fa39e/00602557825244.rgb.jpg/600x600bb.jpg
+- titulo: Mimar Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/3c/77/8c3c776d-505e-99d7-8e96-32da9c84b1ed/mzaf_14359714046164528069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: A Luz De Tieta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/63/47/df63479b-2339-b235-78d6-047a35228baa/mzaf_14569708241245892307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: Namoro A Dois
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/28/9e/8b289e40-5e6f-5bf2-cbd3-0879ffdb5847/mzaf_15308208177461634857.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: Margarida Perfumada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/6c/ca/446cca91-212c-15d0-a15e-ddbe5f892b25/mzaf_344501971334315900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/91/8b/2b/918b2b1b-b0ee-ed4d-5425-25790f5fb9e2/00602557860054.rgb.jpg/600x600bb.jpg
+- titulo: Ashansu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7f/d1/46/7fd14637-48c4-d250-7404-dd77eea95c4c/mzaf_11464895628111996299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fa/cf/db/facfdbad-a0a3-07d2-1e92-77715cd3e568/0.jpg/600x600bb.jpg
+- titulo: Zorra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/58/83/815883bb-1d1f-5cb2-a3d1-b5198f9b608e/mzaf_15988648385359171613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: Minha Historia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/fb/d4/1afbd44f-ab7b-d646-57e0-9af13624dd2b/mzaf_16370619338805586506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/13/f4/4713f4af-c1fe-9385-b439-754e70812d34/197338989074_Cover.jpg/600x600bb.jpg
+- titulo: Canto Pro Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/07/21/9a0721d6-5025-0735-b957-2d93a8890bd5/mzaf_2594312527096854355.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/58/62/74586211-b93a-5f69-92e6-58984f3b2a9d/17UM1IM18638.rgb.jpg/600x600bb.jpg
+- titulo: Cachaça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/8f/76/b58f7620-f477-9a6e-1108-05e7b9f88dfb/mzaf_3767008552310235697.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/45/0c/b1/450cb14f-a7c4-d92d-c680-3c6b11e90a56/00094637740651.jpg/600x600bb.jpg
+- titulo: A Latinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fb/f4/4a/fbf44a19-6fcb-f3e8-599a-828c3573f296/mzaf_2593998301789579372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4a/24/f8/4a24f88c-55ed-d3d5-c4f5-06d5172a108a/00602557850659.rgb.jpg/600x600bb.jpg
+- titulo: Sambaê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/76/0c/de760ce7-6c28-26c8-536c-5d53fe404986/mzaf_8325905336728413327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: Cordão De Bloco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6a/46/60/6a4660c6-90ad-cd59-a288-77774c7e35fe/mzaf_12479990683846367510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4a/24/f8/4a24f88c-55ed-d3d5-c4f5-06d5172a108a/00602557850659.rgb.jpg/600x600bb.jpg
+- titulo: 'Medley: Se Você Se For / Música Incidental: Mascara Negra'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/fc/83/b2fc830c-fc62-eae0-b169-00a4afc61038/mzaf_9098835978069340828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f1/f1/c0/f1f1c05c-2110-65b3-a40b-968ce8bf8cf7/06UMGIM49643.rgb.jpg/600x600bb.jpg
+- titulo: Meia Hora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/f7/38/f2f73813-6dec-cff2-695b-67b9018d3145/mzaf_3414145291121389747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/bb/b2/57bbb24d-f375-52aa-a351-04d923357915/198704195426_Cover.jpg/600x600bb.jpg
+- titulo: Tim Eu Quero Ser Seu Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/44/8b/a0/448ba0a5-c6fe-e3da-f1f8-e77f0fc45b49/mzaf_6473556908237349981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fa/cf/db/facfdbad-a0a3-07d2-1e92-77715cd3e568/0.jpg/600x600bb.jpg
+- titulo: Toque De Timbaleiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3d/19/c03d195d-89ee-79f1-13ca-1e83d0d31e5d/mzaf_3605777515807575006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/58/62/74586211-b93a-5f69-92e6-58984f3b2a9d/17UM1IM18638.rgb.jpg/600x600bb.jpg
+- titulo: Coracao De Bola
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/5b/61/d65b615a-5ec8-1f26-2a60-1fb28acf8d93/mzaf_4810340581930620844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/91/8b/2b/918b2b1b-b0ee-ed4d-5425-25790f5fb9e2/00602557860054.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Charlie Puth
+revisado: true
+revisar: []
+estreia: 2009
+origem: US
+formacao: solo
+genero: Pop
+cor: '#780f1c'
+parecidos:
+- sam-smith
+- maroon-5
+- ellie-goulding
+- alessia-cara
+- nick-jonas
+- zayn
+- ed-sheeran
+- dua-lipa
+- shawn-mendes
+- katy-perry
+- selena-gomez
+- anne-marie
+- clean-bandit
+- rita-ora
+- miley-cyrus
+- zara-larsson
+- niall-horan
+fontes:
+  musicbrainz: 525f1f1c-03f0-4bc8-8dfd-e7521f87631b
+  deezer: 1362735
+faixas:
+- titulo: Attention
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/76/e1/0b76e164-35b8-7fbb-a773-9832f3155532/mzaf_12020704327610118862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/600x600bb.jpg
+- titulo: How Long
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/69/3e/8f693e25-8042-7e76-d0bb-bf181c5256f2/mzaf_3053047544468175536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/600x600bb.jpg
+- titulo: One Call Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/ce/67/c1ce6701-7b40-6657-f1c5-4fd57b28a6b2/mzaf_14043184799909972414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/7f/06/7c/7f067c7b-b798-8e64-70d4-3d32b4456f82/075679906649.jpg/600x600bb.jpg
+- titulo: Changes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/a2/3c/d5a23c5d-9080-117b-d899-95ebe814d93c/mzaf_1211035087356951044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/e0/a1/48e0a157-0f2a-28fc-a864-b274409703d8/075679599575.jpg/600x600bb.jpg
+- titulo: Light Switch
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/da/aa/e2daaa90-2b79-9ef3-b349-c5585ae6e8e3/mzaf_17647155516497012960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ea/ea/7b/eaea7b41-0f86-bd7d-f6e7-fb7537c689f6/075679763662.jpg/600x600bb.jpg
+- titulo: Dangerously
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/e1/d1/b0e1d117-9979-c9ed-c33e-bf6919c65877/mzaf_4045834018611208986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/24/6d/68246d01-179c-72e2-6caa-6490c86a4e79/075679920836.jpg/600x600bb.jpg
+- titulo: Obsessed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/5f/bd/f05fbdda-6fc3-38ad-a9ab-47e5a4a75289/mzaf_17004975590640574818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e8/1a/f5/e81af5bf-511d-1b9d-e056-e8f8e8c3bb7e/196589281210.jpg/600x600bb.jpg
+- titulo: Suffer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/45/be/9445bead-7877-eee3-d516-2b399801bc0a/mzaf_9231023788562452028.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/24/6d/68246d01-179c-72e2-6caa-6490c86a4e79/075679920836.jpg/600x600bb.jpg
+- titulo: The Way I Am
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/25/32/6c253270-6a11-9199-bed4-49dd5f7dc75b/mzaf_5307411680256000853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/600x600bb.jpg
+- titulo: Hero
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/12/27/35122755-a0c2-4ae9-3654-cc22bcbe1a46/mzaf_15568578443139428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/12/ed/3f12edd3-4f41-6e62-b7e5-9a219ee9703c/075679644206.jpg/600x600bb.jpg
+- titulo: I Warned Myself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/4f/2c/ea4f2c18-8b7b-cfe1-6d27-b52b1cece4f1/mzaf_17653195276206766224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/7e/e6/fa7ee63a-a56c-9e3e-d04a-d4472cd1acf9/075679839497.jpg/600x600bb.jpg
+- titulo: BOY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/5d/a0/675da0fd-f226-8f37-fe6a-29b728a16ed9/mzaf_16482779735422886280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/600x600bb.jpg
+- titulo: That's Hilarious
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8e/5e/0d8e5e3f-9ec4-4e0c-7b5a-71e65fefb5cd/mzaf_15994505981130735073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/35/17/3c351726-e6ec-d7ac-12b0-06f5ce932f35/075679736321.jpg/600x600bb.jpg
+- titulo: Beat Yourself Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/bb/a7/4dbba707-336e-1dcf-bb61-d6555e1604d1/mzaf_729763631463818920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/8c/43/3e8c43f6-e02c-09ee-e1ea-56e74590be40/075679583208.jpg/600x600bb.jpg
+- titulo: Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/96/66/76966611-6721-b189-d1b5-f861c3bbc6e5/mzaf_502754412888914728.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/8c/43/3e8c43f6-e02c-09ee-e1ea-56e74590be40/075679583208.jpg/600x600bb.jpg
+- titulo: Slow It Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/02/0e/48020e44-899b-d750-5220-903c13617538/mzaf_4707221605954614662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/e2/1b/a8e21b3b-9c8d-2974-2318-6bcd4c9d2370/075679884336.jpg/600x600bb.jpg
+- titulo: Cheating on You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/76/94/877694bc-997c-7cf9-d576-2145635f205d/mzaf_15172095334719323246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/2b/05/142b057a-4f5c-fced-be22-29ff6010e629/075679837257.jpg/600x600bb.jpg
+- titulo: Girlfriend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/0a/83/ff0a8314-bca2-34de-08eb-fa9f7ed56143/mzaf_12888578270028954646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8e/d3/71/8ed3710d-2dfc-55ef-b579-d2cb494f176d/075679815538.jpg/600x600bb.jpg
+- titulo: Sideways
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/7d/93/ce7d9367-5275-6694-5db0-5c5282f19b18/mzaf_12368913232699927641.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/e0/a1/48e0a157-0f2a-28fc-a864-b274409703d8/075679599575.jpg/600x600bb.jpg

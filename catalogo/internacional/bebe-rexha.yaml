@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bebe Rexha
+revisado: true
+revisar: []
+estreia: 2012
+origem: US
+formacao: solo
+genero: Eletrônica
+cor: '#2e191a'
+parecidos:
+- zara-larsson
+- ellie-goulding
+- rita-ora
+- anne-marie
+- meghan-trainor
+- clean-bandit
+- ava-max
+- selena-gomez
+- katy-perry
+- dua-lipa
+- demi-lovato
+- kesha
+- little-mix
+- nick-jonas
+- jason-derulo
+fontes:
+  musicbrainz: db8fad3a-e131-47a1-8782-c2ee93708cdd
+  deezer: 4492087
+faixas:
+- titulo: New Religion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/9a/8a/209a8add-b82f-5288-3f6d-ad9633ffa7b8/mzaf_4960400866856307248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/99/14/1d99143b-f5ce-6a98-2992-f91a050835e3/199316500523_cover.jpg/600x600bb.jpg
+- titulo: In the Name of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/a1/7e/c9a17e46-fc3c-d47e-f1cd-f27b62f3cd1e/mzaf_1820561402106546840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a9/24/6c/a9246c8d-9976-921d-5a49-016ba1bb8bb6/886446221625.jpg/600x600bb.jpg
+- titulo: Say My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3e/bc/a73ebcda-1e45-36ab-fd04-9150d608c426/mzaf_7005706670738466859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/14/b3/d114b316-2b51-4052-1fa8-f764475669c2/190295570378.jpg/600x600bb.jpg
+- titulo: I'm Good (Blue)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/4e/bd/3a4ebd86-16fa-4804-d39b-04e62e596735/mzaf_1434980429612457583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/32/d2/9c/32d29c8a-e0a2-a629-7889-23c12ead0595/5054197344749.jpg/600x600bb.jpg
+- titulo: Sad Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b9/11/b8b91128-4953-deb3-dfd2-03cc0db0d590/mzaf_14845401165037101969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/e8/e4/c2e8e4f4-3f2a-d265-3512-c44a1e11459f/199316476927_cover.jpg/600x600bb.jpg
+- titulo: Me, Myself & I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/c3/ab/3ec3abaf-9aee-1eb6-3c70-09f6ab5c2d0b/mzaf_7769188630189434090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/19/62/50/19625022-d397-6de4-7918-c24c7dcc6609/886445922097.jpg/600x600bb.jpg
+- titulo: Deep In Your Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/54/63/e154632d-a632-25f9-5cb4-4d1b92a5a2dc/mzaf_8972932435408923272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/85/23/d485230a-c235-59ef-edb4-cf8b3c290856/196871719568.jpg/600x600bb.jpg
+- titulo: I Got You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/32/d1/2632d115-7e56-a2cb-ca47-096f1dee1110/mzaf_16362606165292227409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/89/79/18/8979183a-3e4d-bb7b-4510-69b67fce2b1f/054391960689.jpg/600x600bb.jpg
+- titulo: PUSH BACK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c5/51/74c55116-a0f7-0396-d649-65c93ec64c3d/mzaf_17358430604482736828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1e/e0/21/1ee021f4-7e83-6a57-a4b5-1e26c7eddad3/00602567499145.rgb.jpg/600x600bb.jpg
+- titulo: Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/dd/5c/1cdd5ce0-3f14-4ca0-f548-b0c733dfde09/mzaf_4658000583039555664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/40/c2/5340c242-122b-33b6-2c51-e2438d3339e2/075679886491.jpg/600x600bb.jpg
+- titulo: Seasons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/1c/e1/171ce1ab-0645-c3de-6813-11ddb94fa75f/mzaf_12135664660999859589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/55/21/67/55216795-948a-9fc5-7ae8-f95b6d0093ba/093624854555.jpg/600x600bb.jpg
+- titulo: One Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/da/55/39da552a-b60e-c121-0ed9-49197fe0fae9/mzaf_10769344260512285889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/e1/7c/d1e17c2e-f53c-ebcf-d624-206460051ba4/199316652468_cover.jpg/600x600bb.jpg
+- titulo: 'You Can''t Stop The Girl (From Disney''s "Maleficent: Mistress of Evil")'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/bc/73/bebc73c0-a043-4524-eda8-cd2489782950/mzaf_17126636425426149564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/98/06/e0/9806e075-0f89-2bd7-d3bc-2f1181701335/054391942098.jpg/600x600bb.jpg
+- titulo: Heart Still Beating
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/3f/47/c13f477a-33ed-3d4b-ae44-1b2a2beee9ce/mzaf_4835109599306783602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ff/02/35/ff0235ba-548d-f48a-3149-4433ce3a662e/5054197837180.jpg/600x600bb.jpg
+- titulo: Harder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5e/59/c6/5e59c6cc-aa27-b0fc-ed7f-fb4bfacc3247/mzaf_7240596778921673996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ff/fd/4c/fffd4c34-1833-db6a-2b47-e49ff7c03009/19UMGIM67468.rgb.jpg/600x600bb.jpg
+- titulo: Last Hurrah
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/3e/b6/6f3eb60e-2df3-e689-7787-46ab6f372736/mzaf_15678847398329687215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/d4/1d/47d41df8-803e-fb64-d40b-d9b1c11664df/054391946652.jpg/600x600bb.jpg
+- titulo: Chain My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/2d/66/b02d6686-7069-a8f9-3ced-d823a92dee2b/mzaf_18111056101784146841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/97/12/7c971270-f339-0706-f314-649d598c0f47/21UMGIM42494.rgb.jpg/600x600bb.jpg
+- titulo: Sacrifice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/ac/14/37ac142d-7ec3-a82f-0826-1519deed976f/mzaf_17791112510175335749.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/0a/97/480a978e-2469-0ded-3403-04cd65bb96f2/054391938770.jpg/600x600bb.jpg

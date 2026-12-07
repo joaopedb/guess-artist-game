@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Vamps
+revisado: true
+revisar: []
+estreia: 2013
+origem: GB
+formacao: banda
+genero: Pop
+cor: '#aaa79a'
+parecidos:
+- shawn-mendes
+- charlie-puth
+- jonas-brothers
+- liam-payne
+- anne-marie
+- louis-tomlinson
+- nick-jonas
+- one-direction
+- alessia-cara
+- niall-horan
+- olly-murs
+fontes:
+  musicbrainz: d8b20d45-4d9e-437b-b5da-fbb27d98f8eb
+  deezer: 5171069
+faixas:
+- titulo: All The Lies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/43/41/9d/43419d56-9651-3145-ffca-d130bd806307/mzaf_12119951063147069324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/c0/19/c0c01906-4d60-397d-ec11-776e5c179b79/190295445393.jpg/600x600bb.jpg
+- titulo: All Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/62/2c/c9622c06-559b-05ab-bda4-8d397b3babb5/mzaf_8387139970986166865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/89/61/bb896134-909a-f896-d3c5-5ab0d8e44bf5/17UMGIM93151.rgb.jpg/600x600bb.jpg
+- titulo: Somebody To You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/62/c7/b962c733-38fe-d409-57ab-321be55230be/mzaf_2806536806363666227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/e0/f0/dbe0f0e6-f238-d7ec-2101-6a7837233aee/14UMGIM07623.rgb.jpg/600x600bb.jpg
+- titulo: Just My Type
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/34/3d/20343deb-2ce0-40bf-fe41-58a39e5c5fff/mzaf_2523823837877838493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/1b/98/331b9870-a21b-c882-dd8a-6bcb66470bf6/00602567837961.rgb.jpg/600x600bb.jpg
+- titulo: I Found A Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/2f/39/002f3964-0e3d-1c44-cc77-1e9a67f10fb4/mzaf_68887078310668881.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e2/87/84/e28784bc-0ec0-45a3-3b3e-274b02d8cc3f/00602547614506.rgb.jpg/600x600bb.jpg
+- titulo: Middle Of The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/80/46/da8046fe-d32e-50c1-2d02-37ca70fb9dbc/mzaf_11223221987949220347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/1c/1d/bb1c1d7d-de02-e6ed-b171-79b2a7d4635f/18UMGIM18246.rgb.jpg/600x600bb.jpg
+- titulo: We Don't Care
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/fd/a5/f6fda500-8873-204a-23b3-08de30d870e6/mzaf_10481333614590790061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/f0/72/c6f072e9-7265-8961-3f29-62fc30cf54bd/886446794235.jpg/600x600bb.jpg
+- titulo: Wild Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/44/45/2d4445c3-a9ea-fafd-76bd-ee94924170d2/mzaf_14113640729392224583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/91/bd/e491bd82-abcb-61db-ed0d-98bd2edd6289/14UMGIM07622.rgb.jpg/600x600bb.jpg
+- titulo: Hoping For Snow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/d8/cf/53d8cfa1-72a8-7b13-709d-731bee7e3375/mzaf_8715697735146143025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/1a/35/0d1a3548-ea52-2b39-8d9d-7bf6a1a992d2/19UM1IM08477.rgb.jpg/600x600bb.jpg
+- titulo: Wake Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/da/27/68/da27680c-5397-1f74-cf32-a9342279eff0/mzaf_1618025240995739233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/89/23/5b/89235b83-32ed-561f-e54e-141ce740329a/00602547563255.rgb.jpg/600x600bb.jpg
+- titulo: Jingle Bells
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/f2/72/0ff27297-ffb8-95a1-0c15-99df01ae590a/mzaf_10263397314281120965.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/1a/35/0d1a3548-ea52-2b39-8d9d-7bf6a1a992d2/19UM1IM08477.rgb.jpg/600x600bb.jpg
+- titulo: Last Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/78/20/4f7820e5-cc10-2d45-6dc4-bcf8b7587b12/mzaf_11863750813133959222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/91/bd/e491bd82-abcb-61db-ed0d-98bd2edd6289/14UMGIM07622.rgb.jpg/600x600bb.jpg
+- titulo: Can We Dance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/d1/cf/4ad1cf54-31e3-4e72-fcfa-a0d8b08ff860/mzaf_2136127017160690849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/1a/35/0d1a3548-ea52-2b39-8d9d-7bf6a1a992d2/19UM1IM08477.rgb.jpg/600x600bb.jpg
+- titulo: Personal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/59/28/2b/59282ba3-2833-f16a-abfa-b08a29a84459/mzaf_14055136326826318894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/46/96/8f4696b4-cd90-0cca-ce43-61571c5edf10/00602567237853.rgb.jpg/600x600bb.jpg
+- titulo: Risk It All
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/76/b1/ae76b10a-39c8-6af2-9666-41b06e3ca27b/mzaf_11766161257680337322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/e3/39/36e3394b-c069-ce20-c0a5-668d5bd7c505/22UMGIM93820.rgb.jpg/600x600bb.jpg
+- titulo: Oh Cecilia (Breaking My Heart)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/6c/bd/7f6cbd27-900e-9cd6-52b2-deb36c37be6a/mzaf_17988734677659084612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e4/91/bd/e491bd82-abcb-61db-ed0d-98bd2edd6289/14UMGIM07622.rgb.jpg/600x600bb.jpg
+- titulo: Missing You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/86/cd/2c86cd1b-2526-740a-35c2-4126c2c4e6c8/mzaf_3678577654341720162.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/7d/6f/fa7d6fce-16af-0ed2-ae65-3294fbc94144/00602577600401.rgb.jpg/600x600bb.jpg
+- titulo: Would You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/43/f9/4e43f9b4-3705-e777-2500-5a5ca019c871/mzaf_4704421192148472171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/aa/ac/12/aaac12a7-9dc5-fb05-49c2-e520295559c8/20UMGIM52442.rgb.jpg/600x600bb.jpg
+- titulo: Hair Too Long
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/70/fe/be70fed3-3ee0-b699-4562-52aa4382a41f/mzaf_11430303008439600409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bb/1c/1d/bb1c1d7d-de02-e6ed-b171-79b2a7d4635f/18UMGIM18246.rgb.jpg/600x600bb.jpg

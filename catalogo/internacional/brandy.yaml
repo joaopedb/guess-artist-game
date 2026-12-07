@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Brandy
+revisado: true
+revisar: []
+estreia: 1994
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#cabfb6'
+parecidos:
+- usher
+- mary-j-blige
+- destiny-s-child
+- toni-braxton
+- kelly-rowland
+- boyz-ii-men
+- aaliyah
+- tlc
+fontes:
+  musicbrainz: 01e60eba-52df-4694-8f09-39f43abe54e9
+  deezer: 269
+faixas:
+- titulo: The Boy Is Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/c0/66/ffc0668d-c729-d051-2db1-e45d78bbb759/mzaf_16323944837925495080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/600x600bb.jpg
+- titulo: (Everything I Do) I Do It for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/81/27/c8812708-fe4c-f40e-4c56-232bbab7e715/mzaf_5337807245008243229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/600x600bb.jpg
+- titulo: Another Day in Paradise (R&B-Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/de/4a/29de4aa6-b4e8-9555-db48-ab7ffe3e953f/mzaf_3979640411764972836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/a4/6f/54a46fa2-4ab6-279a-cb9b-bce8365f1e49/s07.xqvjqtgy.jpg/600x600bb.jpg
+- titulo: U Don't Know Me (Like U Used To)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/e6/00/22e600eb-8a6b-3971-758d-4d6c0d4be42a/mzaf_5514690324917267909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/600x600bb.jpg
+- titulo: Right Here (Departed)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/28/8e/11288ed7-abcf-fa1c-e65c-d1de9481fe5b/mzaf_6932552759621539549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/25/e2/fc/dj.ajqecjyw.jpg/600x600bb.jpg
+- titulo: Love Ain't It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/d0/fa/33d0fa89-e7f0-de7e-cf05-f75d826bb554/mzaf_509530450948800667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/c4/17/1ec41773-977a-ab39-1de6-acdc0e5add4e/24UMGIM42174.rgb.jpg/600x600bb.jpg
+- titulo: My Best Friend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/98/b5/f598b5e0-2e7b-de27-bdd2-59bc47f1b3ea/mzaf_300742685237562254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/02/db/d402db3d-ce02-0538-5276-f1f3eccf2f7a/cover.jpg/600x600bb.jpg
+- titulo: I Wanna Be Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/d0/e0/27d0e0cc-ab53-9e80-853a-980a41c9d1ca/mzaf_9743196055870165322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/6c/d7/b56cd7a0-15f1-a8c7-fcda-d13bc9e10cf2/mzi.xxnsirvd.jpg/600x600bb.jpg
+- titulo: Love Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/2d/f1/a62df101-6405-0194-e697-7402ef6297cd/mzaf_1695986122675849997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/16/83/aa1683e3-6b82-e14c-8c56-2dad38d3dd02/193483999333.jpg/600x600bb.jpg
+- titulo: Afrodisiac
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/90/e4/0890e40d-a0c2-ba66-4584-9759d1a3a124/mzaf_4498275363683912281.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/a9/2d/3fa92d35-a41a-13d8-bcd4-98b86e0f537d/s02.rzuzdxwh.jpg/600x600bb.jpg
+- titulo: The Girl I Used to Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/e0/25/89e02570-0495-47b5-e8ca-653aa78f5ed3/mzaf_10264798145338332951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/72/73/cb7273ed-b802-38df-ca83-000e920190e7/26UMGIM69967.rgb.jpg/600x600bb.jpg
+- titulo: What About Us?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/49/65/1b496571-a223-fba3-01d5-f4b9b4b65888/mzaf_13417085475644220099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/a4/6f/54a46fa2-4ab6-279a-cb9b-bce8365f1e49/s07.xqvjqtgy.jpg/600x600bb.jpg
+- titulo: Come a Little Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/91/aa/fc91aa7f-0a5b-7fe8-b9aa-8e5b007bc3b6/mzaf_2755150655197197968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/a4/6f/54a46fa2-4ab6-279a-cb9b-bce8365f1e49/s07.xqvjqtgy.jpg/600x600bb.jpg
+- titulo: Have You Ever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/17/2c/e5172c7d-8e13-2cf7-252f-00c2a91f24ee/mzaf_14697937897539675507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/52/c5/b152c569-f81f-4005-7b61-5b54b855564d/s06.hfdwpdak.jpg/600x600bb.jpg
+- titulo: Best Friend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/b9/5d/f0b95d1f-0a63-b76b-c163-34ac2e4a87eb/mzaf_16072573770208434691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/6c/d7/b56cd7a0-15f1-a8c7-fcda-d13bc9e10cf2/mzi.xxnsirvd.jpg/600x600bb.jpg
+- titulo: Sittin' Up In My Room
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/13/0e/9c130e79-6d8a-762d-282d-5f1713b91a82/mzaf_6416415043988356185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/b5/1d/11b51d84-8f90-dfb7-cf15-661a24e8a843/603497880737.jpg/600x600bb.jpg
+- titulo: Wildest Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/15/fd/8615fd13-5818-fb27-5dbb-c796941d6967/mzaf_562032168248618046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/1e/2c/641e2c80-6293-c635-5122-8ccb7dbac36e/886443660960.jpg/600x600bb.jpg
+- titulo: Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/4f/30/5f4f3061-16b6-d286-7bb4-73628da43dbd/mzaf_8561858175622288440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/6c/d7/b56cd7a0-15f1-a8c7-fcda-d13bc9e10cf2/mzi.xxnsirvd.jpg/600x600bb.jpg
+- titulo: Love Wouldn't Count Me Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/81/96/6481963a-f3bd-fa01-cfa4-658b9fe114f2/mzaf_5598288904227926865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/a4/6f/54a46fa2-4ab6-279a-cb9b-bce8365f1e49/s07.xqvjqtgy.jpg/600x600bb.jpg

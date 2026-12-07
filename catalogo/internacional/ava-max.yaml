@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ava Max
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Pop
+cor: '#b07443'
+parecidos:
+- david-guetta
+- bebe-rexha
+- jason-derulo
+- clean-bandit
+- robin-schulz
+- zara-larsson
+- sia
+- ed-sheeran
+- p-nk
+- katy-perry
+- dua-lipa
+- anne-marie
+- jonas-blue
+- galantis
+- meghan-trainor
+fontes:
+  musicbrainz: add5f522-25df-41c4-815e-0ca9f60b83e4
+  deezer: 12948083
+faixas:
+- titulo: Before You Know It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/0c/bd/090cbd5a-05fe-29d7-57ad-8541695b8679/mzaf_12485848050635630176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/5c/26/025c2676-168b-c922-c195-fdb653016df5/196874851777.jpg/600x600bb.jpg
+- titulo: Car Keys (Ayla)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/10/8d/7f108dc5-7f28-107b-67f9-d0b40e8c1d1c/mzaf_6805895624621741901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/44/ce/ba/44cebafa-e0ba-5792-c37e-abd75bad9f9a/196871205993.jpg/600x600bb.jpg
+- titulo: Alone, Pt. II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/b5/f1/10b5f16f-2028-13b2-e185-eb03fd56b3a6/mzaf_12129361799444162955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/7a/5f/687a5f29-685e-faf6-91a4-9165a62a1342/886448200574.jpg/600x600bb.jpg
+- titulo: Sweet but Psycho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/96/ac/7d96acd9-0cec-f5af-4fab-8a93c3b6cbc3/mzaf_6373469644118153896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/94/74/1e/94741ee9-bb3c-4c9f-da27-e04d9878faae/075679797032.jpg/600x600bb.jpg
+- titulo: Whatever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/bd/15/74bd15c5-aca1-ce7d-7e77-87a017c08be4/mzaf_13302091439089206588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/a9/67/27a967ed-baae-a9ce-e2c2-9cd2b67fb199/196871557825.jpg/600x600bb.jpg
+- titulo: Forever Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/55/23/a25523c7-d643-40a7-d4f8-4cf8419e28b8/mzaf_7703568311703844290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/bc/81/4bbc8125-172f-89ae-e2d4-b0c9ed702337/5021732519450.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out (BBC Radio 2 Allstars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/fe/bf/07febf04-d8de-167b-363b-4f7ae1bbbee5/mzaf_11893697809404400924.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/2a/40/9b2a4017-2de5-65ec-5713-cb8c8551f98b/20UMGIM97999.rgb.jpg/600x600bb.jpg
+- titulo: So Am I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/f8/47/dff84708-66f5-a50f-f535-562e5ef01f19/mzaf_15585873887199837060.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7a/84/03/7a8403cc-3786-99a6-0be2-b050a855aede/075679854629.jpg/600x600bb.jpg
+- titulo: My Head & My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/9f/c5/099fc5c0-e220-8537-d212-62e41ade97d6/mzaf_12589273699624249106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/94/74/1e/94741ee9-bb3c-4c9f-da27-e04d9878faae/075679797032.jpg/600x600bb.jpg
+- titulo: Who's Laughing Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/39/d2/5739d248-0efc-03c7-70b6-398ab09b2607/mzaf_8701957488978770682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/94/74/1e/94741ee9-bb3c-4c9f-da27-e04d9878faae/075679797032.jpg/600x600bb.jpg
+- titulo: Kings & Queens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/a9/03/91a90308-cee2-0907-7e8a-b9256bc27dd0/mzaf_6296202625653795007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/70/f9/1e/70f91e50-a0df-df3f-a504-6dfe5976138d/075679830258.jpg/600x600bb.jpg
+- titulo: Torn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/50/c5/e850c5ce-f166-cacc-fe10-83dd92e72dcc/mzaf_4074012657095147625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/44/f1/88/44f1881c-d8ee-b568-b705-bf962ed8980e/075679840066.jpg/600x600bb.jpg
+- titulo: The Motto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/92/32/2b9232f2-f4c1-7d7c-0d77-c79272dd35c1/mzaf_11730977082135211109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/46/bc/d446bcf7-e633-ab67-a2fe-35a95ca74a6c/075679766038.jpg/600x600bb.jpg
+- titulo: Million Dollar Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/c4/10/53c41001-c66d-6c85-7d56-af0e151c9d35/mzaf_15286390814928507497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/8e/40/0e8e40fe-9047-3440-d21f-8f9843c3cddd/075679733535.jpg/600x600bb.jpg
+- titulo: Salt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/15/2b/0f152b9b-4ab0-1738-fbf6-88eba7446801/mzaf_3519261232377875006.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/3d/01/ce3d0180-9dc6-e488-f95b-0f28079abad0/075679829979.jpg/600x600bb.jpg
+- titulo: Know Somebody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/b2/7e/92b27ed4-4d9a-3487-6615-4f50c0eb9b5f/mzaf_1257711581041099383.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/98/2e/5a982e54-9019-f9e7-4545-9a4ea37e01f4/075679605184.jpg/600x600bb.jpg
+- titulo: FATE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/cd/06/d1cd06a0-ae40-1d40-f28d-91cb71f7282a/mzaf_18018845044642247453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/3b/8d/d93b8d59-0167-b3b0-13c0-6af5a79c39f5/5063964703276.png/600x600bb.jpg
+- titulo: Not Your Barbie Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/18/03/d31803ff-ed02-24b2-b541-5424dfce1ef1/mzaf_545547359602092670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5c/5c/4c5c5c91-310a-2806-ab92-50e73ae4d984/075679863744.jpg/600x600bb.jpg
+- titulo: EveryTime I Cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/8e/0b/cf8e0b07-a491-c043-af85-4e1e23aed2b9/mzaf_14829021158863938714.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/75/d1/87/75d18766-cd8b-4719-4cd0-530625a25a43/075679782335.jpg/600x600bb.jpg
+- titulo: KiLL iT QUEEN
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/d7/81/47d781fd-159e-fd03-ccb5-cf923f13c176/mzaf_12310264586484043438.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/b1/f5/02b1f57a-4d1b-921e-4f42-f42fc86d78fd/840471814238.png/600x600bb.jpg

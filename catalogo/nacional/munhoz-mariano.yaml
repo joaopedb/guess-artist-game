@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Munhoz & Mariano
+revisado: true
+revisar: []
+estreia: 2012
+origem: MS
+formacao: dupla
+genero: Sertanejo
+cor: '#f2e894'
+parecidos:
+- fernando-sorocaba
+- humberto-ronaldo
+- thaeme-thiago
+- marcos-belutti
+- joao-bosco-vinicius
+- fred-gustavo
+- israel-rodolffo
+- bruninho-davi
+- george-henrique-rodrigo
+- henrique-diego
+- maria-cecilia-rodolfo
+- cleber-cauan
+fontes:
+  musicbrainz: 344bb01f-f369-46a4-8785-135f6931ce14
+  deezer: 1384388
+faixas:
+- titulo: Camaro Amarelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/13/cb/5513cb14-2e0a-a8ac-41a0-b61c454395db/mzaf_5717808214232781936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/ed/09/c6ed0936-bb52-d194-9e88-10cba49a2bef/Cover.jpg/600x600bb.jpg
+- titulo: Liga pra minha saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/6c/07/2b6c07cd-6705-6d44-c8cb-84a1ae5e1c0f/mzaf_3712586126765119493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/c8/d7/57c8d739-94b5-1d70-1b51-c9dc263a639a/5026854008455.jpg/600x600bb.jpg
+- titulo: Nessa idade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/8d/44/e08d445b-57a0-7bb5-9c30-b6c4c9f2452c/mzaf_3774596299544900455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/e7/ff/09e7ff02-857b-b56b-116c-d02e3d76adaf/1200214108427.jpg/600x600bb.jpg
+- titulo: Copo Na Mão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/b3/05/14b305de-a4a2-45d9-5416-76633b8b9795/mzaf_2704469451458151745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/46/89/77/46897710-d0f7-b44b-aceb-8b7c8b92b15e/888831786344.jpg/600x600bb.jpg
+- titulo: Comendo água (alô, Tô No Bar)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c7/6a/bd/c76abd4b-6390-f07d-c78d-a78b21755239/mzaf_12744582644900099330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/57/59/7e/mzi.uigdnfiu.jpg/600x600bb.jpg
+- titulo: Couro, Osso e Chapéu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/39/73/2f3973b3-cfc9-8eaf-9aa6-95f646e69290/mzaf_3479101011943131034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/2d/f0/ca2df001-0dfd-c19a-a39e-8d2dc32b375a/1200220440993.jpg/600x600bb.jpg
+- titulo: Longe Daqui
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7a/fa/2f/7afa2f8b-581f-8a92-9863-4ac33e29ceec/mzaf_1436139988833639437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/0e/92/e10e9212-63b8-1c8a-9f4c-a4ae771ef8e1/193483459653.jpg/600x600bb.jpg
+- titulo: Sonho Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/7b/d7/ed/7bd7edbb-90b0-a54e-a09c-960abf977740/mzaf_16771293077053090422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/57/59/7e/mzi.uigdnfiu.jpg/600x600bb.jpg
+- titulo: Balada Louca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/8f/49/398f49cd-2fde-1bba-380f-58e90e2127ba/mzaf_11274910489552337330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a9/5c/25/a95c250f-3003-9531-fc51-c682ad646364/Cover.jpg/600x600bb.jpg
+- titulo: é Só Dizer que Sim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/3a/6d/873a6d0f-001a-9f5e-20f0-5f82ec284f2c/mzaf_1633529576237531838.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/57/59/7e/mzi.uigdnfiu.jpg/600x600bb.jpg
+- titulo: Pedaço de Poema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/9d/32/8d9d3257-f769-c1ab-ca4d-a68bb8185a9c/mzaf_13280880385020406525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/62/1f/46621ffb-415d-7e2b-42f3-7ef6d2f25205/1200214689988.jpg/600x600bb.jpg
+- titulo: Grita Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/00/76/3e0076ae-ed69-0c96-4711-cc6f1082d3b7/mzaf_181040798956210493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a9/5c/25/a95c250f-3003-9531-fc51-c682ad646364/Cover.jpg/600x600bb.jpg
+- titulo: Bebum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/27/ac/2827ac0a-4591-ade8-0dba-84a0116090ff/mzaf_16773007686330963229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/81/f1/8d81f148-2c7b-8ba0-e78a-86a0fdec6311/5026854795102.jpg/600x600bb.jpg
+- titulo: Ela Não Pode Saber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/45/b9/8345b994-0f54-62e6-093b-f16f2c79362e/mzaf_15179135095249343404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/13/e9/c5/13e9c558-876e-897f-708b-93fe0155224b/7891430076276.jpg/600x600bb.jpg
+- titulo: Fim de Semana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/a4/6f/65a46f91-6acf-efc3-712e-08e533ad89ef/mzaf_3387790310025629912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/57/59/7e/mzi.uigdnfiu.jpg/600x600bb.jpg
+- titulo: Ruim com Elas, Pior sem Elas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/93/51/3a935164-9e3d-c0ce-d38a-f208b44a378c/mzaf_2832427397369487693.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/57/59/7e/mzi.uigdnfiu.jpg/600x600bb.jpg
+- titulo: Pantera Cor-de-Rosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/8c/c0/898cc027-0b90-226e-375f-d772543aebd4/mzaf_10668556020091945558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/72/4c/7e/724c7eef-8d3c-ae38-ac5d-97c2a502612d/7891430323820.jpg/600x600bb.jpg
+- titulo: Seu Bombeiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/49/7d/5c497d92-a1b8-3b3b-2720-e0e35b45573d/mzaf_4912122094070445562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/46/89/77/46897710-d0f7-b44b-aceb-8b7c8b92b15e/888831786344.jpg/600x600bb.jpg

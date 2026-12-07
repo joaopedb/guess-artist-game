@@ -4,12 +4,28 @@ revisar: []
 estreia: 1998
 origem: GB
 formacao: banda
+genero: Indie/Alternativo
 cor: '#c7700d'
 parecidos:
+- keane
 - ed-sheeran
+- sia
 - maroon-5
+- onerepublic
+- james-blunt
+- birdy
+- snow-patrol
 - imagine-dragons
+- rag-n-bone-man
+- george-ezra
+- u2
+- ellie-goulding
+- p-nk
+- tom-odell
+- katy-perry
 - dua-lipa
+- clean-bandit
+- miley-cyrus
 fontes:
   musicbrainz: cc197bad-dc9c-440d-a5b5-d52ba2e14234
   deezer: 892

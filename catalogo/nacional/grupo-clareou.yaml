@@ -1,0 +1,54 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Grupo Clareou
+revisado: true
+revisar: []
+estreia: 2010
+origem: RJ
+formacao: banda
+genero: Pagode/Samba
+cor: '#5b1720'
+parecidos:
+- bom-gosto
+- tiee
+- pericles
+- mumuzinho
+- doce-encontro
+- pique-novo
+- pixote
+fontes:
+  musicbrainz: fcaea486-d1a3-44bc-94b7-f9662ec79fdd
+  deezer: 4778560
+faixas:
+- titulo: Eu e Você Sempre / Sinais / Reinventar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/13/f9/a7/13f9a724-0e65-3f8c-ea07-0cde53119faf/mzaf_17284682795160016607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/4d/54/fe4d5466-ff5c-6c57-29d3-20ec21970263/0.jpg/600x600bb.jpg
+- titulo: Marra de Durão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/2e/33/6d2e33d3-6b07-a9de-7b4a-af59d039c29f/mzaf_11175343298712288305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/5e/cb/ea5ecbb3-5c6a-009d-8d8d-38910399a1d6/195497084081.jpg/600x600bb.jpg
+- titulo: Pescador de Ilusões / Vapor Barato / Rodo Cotidiano / Me Deixa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/8b/bf/138bbf19-17de-ff80-e33a-a46d4db0945c/mzaf_16050545506391775039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/03/27/b1032763-96e2-2ede-017b-7943487af3e9/728204934012.jpg/600x600bb.jpg
+- titulo: Vício de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/1c/b5/871cb56e-411c-020d-c895-e4214c5b3487/mzaf_8235795191409090040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/14/fe/fa14fe71-7ba6-0b59-5789-0d4bed635b3e/195081331836.jpg/600x600bb.jpg
+- titulo: Sonho de Amor / Só Penso no Lar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/31/47/9331474a-e331-a0b7-16c1-faffee36ea83/mzaf_17081127546580759213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/68/64/4a/68644a71-5db9-c32d-86b5-aef8f0c8c13e/886447828229.jpg/600x600bb.jpg
+- titulo: Ficar Com Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/e8/d5/1fe8d519-18b5-e2d3-0190-4c56d489e0a4/mzaf_7840298328910633656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/05/8c/4e058cf9-b20c-d73d-91ef-58d4e02cb262/820233165075.jpg/600x600bb.jpg
+- titulo: 01 Só Penso no Lar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/48/b8/0448b852-ef23-d2e5-392d-cb8e646d1bba/mzaf_5537855078854056355.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/d7/a3/65d7a392-31f8-f30f-d32d-07fd0e0410c2/821555829232.jpg/600x600bb.jpg
+- titulo: Tem Alguém Sobrando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/44/17/c0441759-ebbe-9499-d835-91b0e3356541/mzaf_9575281598308288769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/6d/56/b76d5662-d299-33f2-e0bb-47d660e42d54/198588104293.jpg/600x600bb.jpg
+- titulo: Olha Eu Sorrindo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/4b/7c/f74b7cd8-3834-e0ed-b653-544d2c82e062/mzaf_1849907937035909755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/7e/7e/517e7ed9-1942-9651-a4e4-08f6ef407dea/820233767415.jpg/600x600bb.jpg
+- titulo: Cala a Boca e Me Beija
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/24/5f/45245f4e-773f-e12a-22a6-922bd5858446/mzaf_2564244628725298546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/d2/33/00d23330-cca9-07cd-8170-aeba4851e828/798239828464.jpg/600x600bb.jpg
+- titulo: Homem Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/61/33/9761332b-f4ba-6cd0-83ff-36ab4a916f23/mzaf_14306220436989405781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/91/47/139147d9-11aa-9f33-7ca6-d95727da353f/820200878045.jpg/600x600bb.jpg

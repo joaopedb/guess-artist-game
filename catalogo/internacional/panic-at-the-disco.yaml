@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Panic! At The Disco
+revisado: true
+revisar: []
+estreia: 2005
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#30211e'
+parecidos:
+- fall-out-boy
+- my-chemical-romance
+- paramore
+- avril-lavigne
+- simple-plan
+- thirty-seconds-to-mars
+- good-charlotte
+fontes:
+  musicbrainz: b9472588-93f3-4922-a1a2-74082cdf9ce8
+  deezer: 402
+faixas:
+- titulo: I Write Sins Not Tragedies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/5e/bf/da5ebf13-5499-7d7b-4619-4d5020d7018a/mzaf_10133278226706994180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/32/6f/bc/mzi.uwrijklq.jpg/600x600bb.jpg
+- titulo: High Hopes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/34/c4/f234c4d1-9edd-43db-0362-17cb5b92ee0a/mzaf_10336838180096884897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/fe/73/3bfe73f7-7524-6ad2-ff47-69efb0113711/075679862372.jpg/600x600bb.jpg
+- titulo: House of Memories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/34/53/9e3453c2-c8b9-e67a-bddf-9979187b410d/mzaf_4343750819454034996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: The Ballad of Mona Lisa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3c/1d/613c1de3-cf99-0ea2-0f39-6cfc0d622376/mzaf_11675664926137484772.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/05/3e/f2/mzi.mmyndtal.jpg/600x600bb.jpg
+- titulo: New Perspective
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/c0/94/6cc09446-beb2-69bd-b986-98890923dc6b/mzaf_272725436291768936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/6b/47/1d6b47c5-a1c8-123b-df0d-ab9ef94b6342/mzi.ujfqffpz.jpg/600x600bb.jpg
+- titulo: Nine in the Afternoon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/22/ab/5f22abae-4f59-3588-8678-3a1bd14080b4/mzaf_12021317760071612134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/96/5b/f7965b7c-e852-2163-71ab-da84f77d5ac3/mzi.inmhcvjb.jpg/600x600bb.jpg
+- titulo: Emperor's New Clothes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/16/45/591645f1-bb64-6a3c-baed-38ffdb730c0d/mzaf_12028274114546274041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: But It's Better If You Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/21/ff/5e21ff93-cfe9-c094-9aca-531edae32786/mzaf_16382189633539079316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/02/5c/c4025c8e-f129-c474-2fee-4a639bb19dec/mzi.ubekimnc.jpg/600x600bb.jpg
+- titulo: This Is Gospel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/df/b1/c4dfb1ac-341a-d6af-eb8d-b00723d16944/mzaf_2499437059980410020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/44/5d/a1445d43-e701-65a0-dad5-3bf04ad97a5d/075679950000.jpg/600x600bb.jpg
+- titulo: Death of a Bachelor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/8b/9a/ac8b9a20-7e58-522b-6bf3-1360d34df489/mzaf_8312914221076019879.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: The Only Difference Between Martyrdom and Suicide Is Press Coverage
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/f0/95/27f0953b-db18-bd5d-7b97-ab5b9b0b656b/mzaf_671362706218170378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/02/5c/c4025c8e-f129-c474-2fee-4a639bb19dec/mzi.ubekimnc.jpg/600x600bb.jpg
+- titulo: Bohemian Rhapsody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/5a/d5/335ad523-9e7c-b4da-53a5-f34654946eaa/mzaf_18327972093300998183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/79/e8/8b/79e88b6f-3b64-5331-3381-65aca6f8f6a4/075678664533.jpg/600x600bb.jpg
+- titulo: Girls / Girls / Boys
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/6a/01/796a0159-f480-6e05-6b9f-bb73c24b5316/mzaf_3861811912019905707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a1/44/5d/a1445d43-e701-65a0-dad5-3bf04ad97a5d/075679950000.jpg/600x600bb.jpg
+- titulo: Don't Threaten Me with a Good Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/c1/c6/81c1c61c-1f8a-a0d7-e071-818e738b854d/mzaf_13994249374190878120.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: Say Amen (Saturday Night)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/b1/3d/43b13dd6-a0f2-80f8-8d1f-ba0697ec3edd/mzaf_5103937455301334382.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/92/c7/3b92c7e4-92eb-dd0f-68d5-b8b5bd357ec6/075679875136.jpg/600x600bb.jpg
+- titulo: LA Devotee
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/c5/8e/16c58ee7-c930-02b4-b579-0d2c39b0e4f3/mzaf_9996682951462634759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: The Greatest Show
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/5e/f6/945ef678-ec2d-b2d1-4009-8f4c63f6ab3e/mzaf_12739276162713566550.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/fe/c6/3afec6bf-af6b-e625-e2fa-5b4ae0d820fd/075679865519.jpg/600x600bb.jpg
+- titulo: Victorious
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/ce/a3/75cea3e8-14ea-571f-514a-020597697e9e/mzaf_17037839474201740425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/600x600bb.jpg
+- titulo: Time to Dance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/df/36/c3df365e-9e46-cee0-6a61-8ca3e2223095/mzaf_1001887941790481132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c4/02/5c/c4025c8e-f129-c474-2fee-4a639bb19dec/mzi.ubekimnc.jpg/600x600bb.jpg

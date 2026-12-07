@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Little Mix
+revisado: true
+revisar: []
+estreia: 2011
+origem: GB
+formacao: banda
+genero: Pop
+cor: '#4c1f21'
+parecidos:
+- demi-lovato
+- fifth-harmony
+- meghan-trainor
+- selena-gomez
+- katy-perry
+- miley-cyrus
+- jessie-j
+- anne-marie
+- rita-ora
+- taylor-swift
+- bebe-rexha
+- zara-larsson
+- ariana-grande
+- nick-jonas
+- ellie-goulding
+- kelly-clarkson
+fontes:
+  musicbrainz: 38f59974-2f4d-4bfa-b2e3-d2696de1b675
+  deezer: 1538640
+faixas:
+- titulo: Black Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/06/f2/bd06f2cf-2f1b-4e70-9752-1e6bae396c13/mzaf_14262283108784469508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/a8/a5/40a8a563-b379-898a-0b27-5ce7a32ae5da/mzm.emyqomfv.jpg/600x600bb.jpg
+- titulo: Heartbreak Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/c3/6d/d7c36df7-cf5d-8965-0718-bf9f7701eb6d/mzaf_5343704915975285002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/72/3d/cf723dce-7b1f-97f8-052f-82122116b358/075679790828.jpg/600x600bb.jpg
+- titulo: Sweet Melody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/ca/17/2cca1770-f470-1166-3cc8-d2d4b30beb52/mzaf_4163741762024779105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/04/de/b104decf-f9f8-2a58-a994-bbc6c96f3cc7/886448667506.jpg/600x600bb.jpg
+- titulo: Salute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/95/13/d59513b1-7e43-eb4f-26fa-a7e4a8b84dcd/mzaf_8166164203039945137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7a/79/47/7a7947b2-c910-8e8b-c8f0-4bdcbe0cde15/dj.nvxuufcd.jpg/600x600bb.jpg
+- titulo: Wings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/27/7b/6e277b65-94a6-6bef-2000-9380c54a5d2b/mzaf_9950314908955373107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/3e/24/4d3e24de-95f9-407a-7075-0c6749208553/886443701472.jpg/600x600bb.jpg
+- titulo: Wasabi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/3e/5e/723e5e6a-107f-e44c-8d69-d073366ee1e1/mzaf_7156377494122940239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d4/1c/12/d41c1282-2b3c-0969-2341-7bb503d09673/886447377499.jpg/600x600bb.jpg
+- titulo: Love Me Like You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/05/21/6a05218a-4d70-07fc-2cdb-9d79c4656ded/mzaf_1793790260807986579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/a8/a5/40a8a563-b379-898a-0b27-5ce7a32ae5da/mzm.emyqomfv.jpg/600x600bb.jpg
+- titulo: Secret Love Song, Pt. II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/78/7f/aa787fae-709c-9b47-cb60-a772b124557a/mzaf_8233325184077095745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/a8/a5/40a8a563-b379-898a-0b27-5ce7a32ae5da/mzm.emyqomfv.jpg/600x600bb.jpg
+- titulo: Love Me or Leave Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f2/5d/2df25d33-6fb4-080c-1705-7ccb6caecae6/mzaf_1841025489745355078.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/a8/a5/40a8a563-b379-898a-0b27-5ce7a32ae5da/mzm.emyqomfv.jpg/600x600bb.jpg
+- titulo: One I've Been Missing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/de/ea/1bdeea4c-c8f6-5698-4d73-4b45263b8be2/mzaf_12236721577831522853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a0/78/9d/a0789d6e-cabe-62f9-fb0c-f3ccab2bdc8d/886448180500.jpg/600x600bb.jpg
+- titulo: Only You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/26/99/5326999e-2f6c-2755-dc04-7a58acd56d8d/mzaf_4336441778363242787.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c3/ca/2b/c3ca2b32-f503-b5cc-864f-e33bf8d4e4e2/886447169865.jpg/600x600bb.jpg
+- titulo: Break Up Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/92/0d/21920dbf-76c7-6260-fea1-8a39c8227ab5/mzaf_16123284240484075626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f0/82/e9/f082e9f0-8367-18f3-1fc7-4fef0791d274/886448332848.jpg/600x600bb.jpg
+- titulo: Little Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/0b/f0/ae0bf08b-4221-bada-8045-fe3f11d0a871/mzaf_7481853825733778980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7a/79/47/7a7947b2-c910-8e8b-c8f0-4bdcbe0cde15/dj.nvxuufcd.jpg/600x600bb.jpg
+- titulo: Confetti
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/5e/3f/685e3f13-aecb-d945-1387-6b43143260b2/mzaf_12182210073202074244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b1/04/de/b104decf-f9f8-2a58-a994-bbc6c96f3cc7/886448667506.jpg/600x600bb.jpg
+- titulo: Kiss My (Uh Oh)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/85/1a/4c851a60-529a-db83-c34e-dfefb320798d/mzaf_1187312549955330316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/04/63/b704639a-306d-112b-5ab7-0fab544a0a55/190296506376.jpg/600x600bb.jpg
+- titulo: Hair
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/e6/ea/62e6ea18-4c97-2f35-121b-e45d2a6470ec/mzaf_11103337690504882982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/40/a8/a5/40a8a563-b379-898a-0b27-5ce7a32ae5da/mzm.emyqomfv.jpg/600x600bb.jpg
+- titulo: Holiday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/81/95/0e8195bf-0af1-8104-52a4-097b73eeee58/mzaf_8565582123104242980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/61/5d/4e/615d4ecb-31fc-013c-7b4c-18a150186c2b/886448609810.jpg/600x600bb.jpg
+- titulo: Monster In Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/e0/5d/ebe05dde-18ee-602e-f8e7-7e44abef47a4/mzaf_4212836453424653317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/c7/69/8cc769d0-4c22-c33e-11f1-54c8824fae4a/886447362372.jpg/600x600bb.jpg
+- titulo: Joan of Arc
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/33/c5/9d33c510-da41-dfc8-31db-ac32ff61c0b9/mzaf_10866256484004437598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/c7/69/8cc769d0-4c22-c33e-11f1-54c8824fae4a/886447362372.jpg/600x600bb.jpg
+- titulo: Move
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/a4/0a/3ca40ac0-3764-5b0d-c998-cd22364e4187/mzaf_4761440520763910823.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/7a/79/47/7a7947b2-c910-8e8b-c8f0-4bdcbe0cde15/dj.nvxuufcd.jpg/600x600bb.jpg

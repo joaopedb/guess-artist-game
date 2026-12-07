@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Otis Redding
+revisado: true
+revisar: []
+estreia: 1961
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#726e49'
+parecidos:
+- james-brown
+- aretha-franklin
+- stevie-wonder
+- marvin-gaye
+- the-temptations
+fontes:
+  musicbrainz: 82b1f5fd-cd31-41a9-b5d4-7e33f0eb9751
+  deezer: 2945
+faixas:
+- titulo: (Sittin' On) the Dock of the Bay
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/7f/14/207f141a-f7e5-26c1-9e5a-b4556444e467/mzaf_18196714768063505974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/e1/02/83e102bb-b5b8-78ea-10ce-8f210211a9a8/603497889945.jpg/600x600bb.jpg
+- titulo: My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/d2/23/c8d2231a-a16b-a7ec-35e0-558f465b9d51/mzaf_8434359725305262152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/29/46/1e/29461e3c-8402-b84c-6ba1-d9e892aedabe/603497982158.jpg/600x600bb.jpg
+- titulo: I've Been Loving You Too Long (Mono)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/f5/88/8ff588ae-b0d5-3572-8c5c-0f8d53898daf/mzaf_15619834529771153420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/3e/f6/923ef641-d13b-c0ac-1271-332f74b17956/603497887217.jpg/600x600bb.jpg
+- titulo: These Arms of Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/af/46/fdaf4690-fd48-fc35-9767-5e7c0d3f592d/mzaf_2153525565866039529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/09/c6/fb/09c6fb5c-45b8-4a38-3671-f811cc7129a8/603497932252.jpg/600x600bb.jpg
+- titulo: Stand by Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/c0/3f/efc03fb9-6b87-576d-05cb-3e9e722f0d51/mzaf_16073686474781788878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/6d/2a/f06d2a45-3cb1-83a0-60f8-b91fe0a80707/V4HttpAssetRepositoryClient-ticket.gmafdzwo.jpg-7630974754079702168.jpg/600x600bb.jpg
+- titulo: Try a Little Tenderness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/b4/f1/cab4f1eb-32f5-b9fb-2c28-4a4cd5b033dd/mzaf_17732352226664624994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/14/2a/c2/142ac2cc-2f19-9005-47ae-8583b2b95b9b/20CRGIM24183.rgb.jpg/600x600bb.jpg
+- titulo: Merry Christmas Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/98/7a/f7987ae1-54f3-fc1f-a441-b3d8f370370a/mzaf_1409576902736160691.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/83/0b/e1/830be13f-fdb4-5717-dd82-694c58b468b9/dj.enumnzqe.jpg/600x600bb.jpg
+- titulo: Love Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/ff/77/0aff7758-c90c-c4df-9905-36d0cdd870fe/mzaf_4552158926416723119.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/95/9e/96/959e96fc-80ef-681b-4b1f-701cf3506f8c/603497889921.jpg/600x600bb.jpg
+- titulo: A Change Is Gonna Come
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/4d/25/734d25b7-226e-82c5-ad56-59a1ae49a2b5/mzaf_467839184089738692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/6d/2a/f06d2a45-3cb1-83a0-60f8-b91fe0a80707/V4HttpAssetRepositoryClient-ticket.gmafdzwo.jpg-7630974754079702168.jpg/600x600bb.jpg
+- titulo: That's How Strong My Love Is (2020 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/f7/fd/a1f7fd1c-ba22-a62f-f220-e6995475bb03/mzaf_9102127471389096244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/94/23/b49423b9-b522-db4a-cfa9-44c3c1f9506a/603497846436.jpg/600x600bb.jpg
+- titulo: Cigarettes and Coffee
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/be/fd/51befd7f-5ec0-bcd0-7cf9-048f4d74b28f/mzaf_9592614889891125132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/5d/b2/6e5db22c-c17a-494e-971e-b961aa5b528c/mzm.zbrpuvnq.jpg/600x600bb.jpg
+- titulo: Tramp
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/58/46/3758460f-1f9d-0370-c445-b70b1f0ffa83/mzaf_1823240748838274525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/14/20/7314200c-a48c-e994-7571-95f2e7709564/603497889969.jpg/600x600bb.jpg
+- titulo: (I Can't Get No) Satisfaction
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/ac/7a/29ac7ab8-6eda-54d0-5f94-5f76dba5d2b5/mzaf_7839331672241622990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/81/a3/dc/81a3dcae-9008-fe3e-c193-8a2bbb85dc90/00025218862325.rgb.jpg/600x600bb.jpg
+- titulo: Hard to Handle (2020 Remaster II)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/2b/bf/882bbf6d-1d3c-4946-2ab5-69a6130bae9e/mzaf_16968384039505775559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/94/23/b49423b9-b522-db4a-cfa9-44c3c1f9506a/603497846436.jpg/600x600bb.jpg
+- titulo: Pain in My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/40/f8/3f40f877-d149-e762-d409-1664ab4eed3e/mzaf_3108958526330948473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/09/c6/fb/09c6fb5c-45b8-4a38-3671-f811cc7129a8/603497932252.jpg/600x600bb.jpg
+- titulo: I've Got Dreams to Remember
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/be/a0/c1bea0c5-f599-cdf7-c189-9e239b9dc04a/mzaf_17320445246060550464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/3e/f6/923ef641-d13b-c0ac-1271-332f74b17956/603497887217.jpg/600x600bb.jpg
+- titulo: Wonderful World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/32/4a/51324a14-0c5d-219d-e341-4e1bdc0f7bb9/mzaf_9151393799385435713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b9/f2/0f/b9f20fc0-2062-83b2-dc91-c3b488dd8d5f/603497896219.jpg/600x600bb.jpg
+- titulo: For Your Precious Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/3a/8f/943a8f47-364c-c5e7-8ae7-3099df69796b/mzaf_3960218108567273789.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/c8/da/15c8dac1-954e-f2da-6919-7687144b30f4/603497890286.jpg/600x600bb.jpg
+- titulo: It's Too Late
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/f7/b1/5df7b1f1-3192-f5fe-3504-7a6ee4d96d75/mzaf_7412890023874377467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/c8/da/15c8dac1-954e-f2da-6919-7687144b30f4/603497890286.jpg/600x600bb.jpg
+- titulo: Respect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/1d/db/071ddb4b-f5e5-521b-feed-d3cc867f9948/mzaf_10295852699370356357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/3e/f6/923ef641-d13b-c0ac-1271-332f74b17956/603497887217.jpg/600x600bb.jpg

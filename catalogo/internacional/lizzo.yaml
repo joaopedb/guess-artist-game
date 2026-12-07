@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lizzo
+revisado: true
+revisar: []
+estreia: 2012
+origem: US
+formacao: solo
+genero: Pop
+cor: '#976954'
+parecidos:
+- dua-lipa
+- miley-cyrus
+- sam-smith
+- charlie-puth
+- ellie-goulding
+- tove-lo
+- alessia-cara
+- lady-gaga
+- doja-cat
+- beyonce
+fontes:
+  musicbrainz: 8fb5370b-9568-4b61-9da5-2aa12c9928db
+  deezer: 5200025
+faixas:
+- titulo: About Damn Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/94/f9/5294f90f-fe1f-b5c2-ae83-47fcf74ee933/mzaf_6241981034637010530.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/84/94/03/849403d7-0261-391e-ff14-0b801d50ab27/075679747563.jpg/600x600bb.jpg
+- titulo: Juice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/7a/84/3a7a84eb-3b24-4c39-2df5-a248443f2a1e/mzaf_1339525441568808734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/b7/3b/4cb73b0c-56ae-78d6-221c-f72ede7ca639/075679835598.jpg/600x600bb.jpg
+- titulo: Truth Hurts
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/83/3d/fb833dcc-7ed3-7a5a-50e9-59e1b1131c4c/mzaf_15118418022036207886.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/b7/3b/4cb73b0c-56ae-78d6-221c-f72ede7ca639/075679835598.jpg/600x600bb.jpg
+- titulo: Boys
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/7a/c6/9d7ac61a-279b-00df-bf12-6699f687d56f/mzaf_1311628738511336513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/d3/43/78d343fb-2d46-aab3-8668-db3e69d7a21c/075679846488.jpg/600x600bb.jpg
+- titulo: Jerome
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/0e/53/bc0e53df-84d5-adde-5aa9-167b52968222/mzaf_11250557350861961379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/78/d3/43/78d343fb-2d46-aab3-8668-db3e69d7a21c/075679846488.jpg/600x600bb.jpg
+- titulo: BITCH
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5e/33/ab5e337d-9c30-3223-ce03-c8ad9458bf06/mzaf_8432359431818959130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/ce/83/99ce83f8-748e-73b7-af96-a994fa9e0066/075679616043.jpg/600x600bb.jpg
+- titulo: Pink (From Barbie The Album)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/58/45/7e584583-ed38-1f4c-9834-514dc4ec0f77/mzaf_8404358190722148066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5f/39/e0/5f39e03e-71b3-3229-7484-59c0acd106b5/075679673497.jpg/600x600bb.jpg
+- titulo: Special
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/f7/cf/bdf7cf66-d445-f78c-4ef3-d43dfb22d040/mzaf_12307082949589534434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/20/f9/b820f951-e53c-93bf-e75d-33df6165e7c1/075679736109.jpg/600x600bb.jpg
+- titulo: Still Bad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/7d/e9/cd7de9a0-94c6-ba3a-756f-5796bcc62989/mzaf_3807100809894968805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/90/ca/5b90caec-a996-4ef0-ea13-490e4524baf2/075679616838.jpg/600x600bb.jpg
+- titulo: Naked
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/57/0d/01570d1e-faad-66ba-9ea0-e4d2e623d3c9/mzaf_4276224812364728169.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/63/4a/b8/634ab8d4-abbd-d00a-8913-3048bc89cb4d/075679749123_01.jpg/600x600bb.jpg
+- titulo: Cuz I Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/cd/09/5bcd0956-3ee4-97fc-3d50-94a9915591b7/mzaf_1016662019227800376.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/6f/0f/ca6f0f23-358c-3d23-360f-20cc1f5ce8fd/075679824615.jpg/600x600bb.jpg
+- titulo: Don’t Make Me Love U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/9f/1d/039f1d71-1754-993f-8090-687a4264f6a9/mzaf_17501340412410337844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/19/00/aa190078-4ea2-2cfd-850c-00a770113a7b/075679588845.jpg/600x600bb.jpg
+- titulo: Love in Real Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/ed/73/d1ed7323-8a12-b32c-5128-3712c739d921/mzaf_9135467974270139982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/5b/ee/325bee75-af3f-6ab0-43c3-bbe837ae9deb/075679620187.jpg/600x600bb.jpg
+- titulo: Goodmorning!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/45/02/4c450237-0228-a910-7326-d63cdb0a9d80/mzaf_9070109577258187446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/ce/83/99ce83f8-748e-73b7-af96-a994fa9e0066/075679616043.jpg/600x600bb.jpg
+- titulo: Water Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/22/74/f1227450-01fa-75e9-77ec-1f66a2b57919/mzaf_143771312039121875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ca/6f/0f/ca6f0f23-358c-3d23-360f-20cc1f5ce8fd/075679824615.jpg/600x600bb.jpg
+- titulo: Like a Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/39/32/84393249-b8aa-bcb6-11ae-f983263ec407/mzaf_5544979807317408450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/b7/3b/4cb73b0c-56ae-78d6-221c-f72ede7ca639/075679835598.jpg/600x600bb.jpg
+- titulo: Grrrls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/04/d4/5a04d444-178c-7052-b18d-db7a949e7b8e/mzaf_12068794415763845621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/20/f9/b820f951-e53c-93bf-e75d-33df6165e7c1/075679736109.jpg/600x600bb.jpg

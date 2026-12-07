@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Robin Thicke
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#017e86'
+parecidos:
+- alicia-keys
+- mary-j-blige
+- justin-timberlake
+- janet-jackson
+- kelly-rowland
+fontes:
+  musicbrainz: ddfd9b2f-186e-4b2c-ad09-01aa5380c225
+  deezer: 5846
+faixas:
+- titulo: Blurred Lines
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/7a/74/8d7a7475-5ab4-68c3-7a70-ba111d8358df/mzaf_18355636855815173576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/b1/b9/9fb1b976-bec0-1964-053d-001fed83a720/13UAAIM09929.rgb.jpg/600x600bb.jpg
+- titulo: Lost Without U
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/0e/2a/d40e2a11-2f49-d794-ee87-407fabfa455e/mzaf_14693070959488228138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/34/3b/6b343b0b-2aaa-fa98-4c8b-a8b9287b8efd/07UMGIM00995.rgb.jpg/600x600bb.jpg
+- titulo: Sex Therapy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/07/42/f807425b-d3d9-11bb-0f31-2c3daf2ea4ab/mzaf_14518340722843343681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/b8/07/ceb80744-5fe4-dc94-03c2-6c7c3d0ba1ac/00602527254128.rgb.jpg/600x600bb.jpg
+- titulo: It's In The Mornin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/cb/51/29cb517a-59d1-be86-712d-10747d69be60/mzaf_3018621005374229977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/9c/7e/649c7e55-9fed-2338-33e5-5c09710bf13e/00602527263700.rgb.jpg/600x600bb.jpg
+- titulo: Love After War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/75/c2/6c75c2ef-9f85-6dac-be4b-0e405f329955/mzaf_9383996436973800274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d7/e6/56/d7e6563f-2b1b-1ab2-d2e9-e0f939a403b5/00602527870014.rgb.jpg/600x600bb.jpg
+- titulo: Look Easy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/9e/dd/7d9edd03-0acc-56b2-dd8c-83ab6eba18e1/mzaf_15856119841218692066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/5d/78/605d78f4-b147-6977-19a3-c6ec4244db8a/194690414954_cover.jpg/600x600bb.jpg
+- titulo: Magic (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/8d/cc/2d8dcc48-93a9-312f-1509-c486a5ec0b02/mzaf_11021220718036041471.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/7e/23/b67e236c-5fef-1c33-8fb1-afa58b5b53e1/00602517860186.rgb.jpg/600x600bb.jpg
+- titulo: Morning Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/aa/4c/36aa4c0e-41bd-3c85-5652-96c82f1f3e06/mzaf_6291903849888475992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4f/52/f9/4f52f9ae-6308-cce5-5aaf-6d05e207b8e1/00602547338976.rgb.jpg/600x600bb.jpg
+- titulo: Get Her Back
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/c5/0d/e1c50d9d-ad3c-0676-8971-213b4d5903b1/mzaf_17213460090277239435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/cd/6b/06cd6bc5-56d9-28c3-9847-4d5449b4416e/00602537972401.rgb.jpg/600x600bb.jpg
+- titulo: Take Me Higher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/88/77/488877e5-9052-c0d8-085e-f8f664114989/mzaf_12402485952810558077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/5d/78/605d78f4-b147-6977-19a3-c6ec4244db8a/194690414954_cover.jpg/600x600bb.jpg
+- titulo: Got 2 Be Down (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/34/98/19349885-6785-5ed8-3c02-e0bb7537cc19/mzaf_9377324556448134184.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/34/3b/6b343b0b-2aaa-fa98-4c8b-a8b9287b8efd/07UMGIM00995.rgb.jpg/600x600bb.jpg
+- titulo: Back Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/97/b0/17/97b0178e-250f-509f-5da0-ad8838a42de3/mzaf_187958369302151012.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/64/fe/ed/64feed4c-fac9-965c-96d8-0e8dcec35dcd/00602547479983.rgb.jpg/600x600bb.jpg
+- titulo: Everything I Can't Have
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/f0/87/aff0872d-09e2-a1a7-b669-fed1e1324a02/mzaf_904488758460405310.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/34/3b/6b343b0b-2aaa-fa98-4c8b-a8b9287b8efd/07UMGIM00995.rgb.jpg/600x600bb.jpg
+- titulo: The Sweetest Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/54/71/ff547124-976b-1b92-0151-0345c0451280/mzaf_4553590767180692986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/7e/23/b67e236c-5fef-1c33-8fb1-afa58b5b53e1/00602517860186.rgb.jpg/600x600bb.jpg
+- titulo: One Shot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/33/c8/d233c84b-b304-81c4-48c3-3993f3a1bbfd/mzaf_4487048891369814607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/78/80/2e788093-17a1-089e-d683-a992bcc60e9d/00602557268744.rgb.jpg/600x600bb.jpg
+- titulo: Black Tar Cloud
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/12/2c/5c122cc3-39fa-22b4-6ecb-58c1052dfd02/mzaf_11934870337863491630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/06/cd/6b/06cd6bc5-56d9-28c3-9847-4d5449b4416e/00602537972401.rgb.jpg/600x600bb.jpg
+- titulo: Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/99/74/8b99741f-59e8-6dbe-4a36-ef1ef213421c/mzaf_7105825718630995484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/34/3b/6b343b0b-2aaa-fa98-4c8b-a8b9287b8efd/07UMGIM00995.rgb.jpg/600x600bb.jpg

@@ -1,0 +1,58 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Natiruts
+revisado: true
+revisar: []
+estreia: 1997
+origem: DF
+formacao: banda
+genero: Reggae
+cor: '#50c2a3'
+parecidos:
+- planta-e-raiz
+- armandinho
+- chimarruts
+- maskavo
+- cidade-negra
+fontes:
+  musicbrainz: 917e448b-fbed-4062-b563-67566a3b3bb1
+  deezer: 16124
+faixas:
+- titulo: QUANDO VOCÊ SE FOI CHOREI (SORRI, SOU REI)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/12/18/a8121871-2e3b-cd59-d0f7-cdefb891d338/mzaf_3976069247757250717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/35/bc/bf35bc9c-5293-f3b0-5ed8-55ba2e241f3c/196873985756.jpg/600x600bb.jpg
+- titulo: Tudo Vai Dar Certo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/69/dd/d969dda4-d116-246d-aec6-1e1d9f5c3f17/mzaf_449260434083052215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/fc/39/fffc39df-1d17-68c7-4446-2b79ce6e3537/886448406990.jpg/600x600bb.jpg
+- titulo: Quero Ser Feliz Também
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/ab/31/4dab3104-d0ae-0b7f-ac14-aa8bb1a295ca/mzaf_7562462940229255568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/b3/b7/cfb3b71d-0ef6-21bd-2637-0a8d708a420d/886443558007.jpg/600x600bb.jpg
+- titulo: Presente De Um Beija-Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/10/99/69109901-aa83-367b-415e-b6e1b06a9a89/mzaf_11034454200765335094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/6d/81/3b6d81fc-2f36-dfb0-93ed-b7c5628bd51b/18UMGIM30681.rgb.jpg/600x600bb.jpg
+- titulo: Serei Luz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/04/8f/3d048fa7-a2e2-d43c-a374-f6717fdb15ac/mzaf_14608997758228595624.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/d4/94/86d4943d-a019-af47-f054-7c01d74e7db3/886447277089.jpg/600x600bb.jpg
+- titulo: Lágrimas De Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/d3/7e/49d37e81-32f9-bbc3-1fd4-8a3d3c1eff7d/mzaf_12626666315797477704.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ca/68/89/ca6889b3-3054-3d13-0981-6386825b3a7f/21UMGIM02156.rgb.jpg/600x600bb.jpg
+- titulo: Amor Pra Recomeçar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/aa/dd/53aadded-4fdb-703f-3e96-f07f7fcc82f0/mzaf_10237811495648517490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f8/92/e6/f892e6dc-94d8-4866-5997-1f5f16a0f6d0/dj.svxtqged.jpg/600x600bb.jpg
+- titulo: Dia Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/82/28/79822868-4735-1096-22f2-9112cb5bf214/mzaf_17781429400244085648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/45/fa/d3/45fad3e6-4c57-ab8e-5a6a-30e2d9ece21e/886449245635.jpg/600x600bb.jpg
+- titulo: Na Positiva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/96/02/94960203-74d3-b7e9-2376-49aa89319ae6/mzaf_410864439594487170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/df/29/f8/df29f812-7d59-4fab-643a-8376c4431525/886446554815.jpg/600x600bb.jpg
+- titulo: Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/e7/c7/bbe7c788-a8af-b88d-1e1c-fa8f741fcf48/mzaf_1900018306395499543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/41/b3/8f41b3c3-4d48-08a2-aecf-d556fe71a4ca/22UMGIM30054.rgb.jpg/600x600bb.jpg
+- titulo: Liberdade Pra Dentro Da Cabeça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/f9/57/32f957da-62a9-c732-7bf9-fbf4266c089b/mzaf_12780893200584580500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/6d/81/3b6d81fc-2f36-dfb0-93ed-b7c5628bd51b/18UMGIM30681.rgb.jpg/600x600bb.jpg
+- titulo: Miragem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/7b/d7/867bd7ac-8790-279a-a228-2af99f139609/mzaf_14504437255167318832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9e/60/ec/9e60ec22-fe74-a6c1-2ce5-c80477c0b878/7898324321986.jpg/600x600bb.jpg
+- titulo: Exército da Paz (Peace Army)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/00/de/c000de91-815f-39e0-321f-c302d5b6ab2e/mzaf_4092841261703465438.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4f/56/8a/4f568ad3-a538-7d3b-2c9d-c26c042168f0/886448224662.jpg/600x600bb.jpg

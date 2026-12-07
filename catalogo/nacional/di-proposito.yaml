@@ -1,0 +1,40 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Di Propósito
+revisado: true
+revisar: []
+estreia: 2021
+origem: BA
+formacao: banda
+genero: Pagode/Samba
+cor: '#b93c66'
+parecidos:
+- kamisa-10
+- turma-do-pagode
+- ferrugem
+- sorriso-maroto
+- pixote
+- thiaguinho
+- mumuzinho
+- suel
+- marvvila
+- rodriguinho
+- dilsinho
+fontes:
+  musicbrainz: 3b93b408-d500-4b40-9bec-f135587e1d1b
+  deezer: 12710203
+faixas:
+- titulo: Manda Áudio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/de/70/f8de7012-ed73-4470-8ad8-bb6418259e5a/mzaf_14355461023656598233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/d9/82/6bd98290-b926-ceb7-ce87-7897f96be984/886448654445.jpg/600x600bb.jpg
+- titulo: Sabor Romance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/3d/cf/d73dcff7-48f1-af79-1c72-5be2f9d1f8d3/mzaf_1026385640203072830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/83/21/e783217a-5aca-13c7-476b-a14de784fd1e/196874104811.jpg/600x600bb.jpg
+- titulo: Pesou o Rolê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1c/aa/b8/1caab866-1440-311f-0511-d0afaf7ab87d/mzaf_9011593292756497381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/6a/97/b06a9719-51d7-e0d5-f29b-4fd37b089360/886449212828.jpg/600x600bb.jpg
+- titulo: Quando o Sol Nascer / Resumo da Felicidade / Eternamente Feliz / Armadilha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/af/a0/5cafa0f4-b162-d448-3df1-f4d8c0447b6b/mzaf_6621355052531596973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg
+- titulo: Riqueza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e3/89/15/e389151f-2452-7582-88a8-46491f83e138/mzaf_4053776954708523291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/64/b2/8964b29c-a5a9-f5e1-0a73-6beb35d103a5/7891430567675.jpg/600x600bb.jpg

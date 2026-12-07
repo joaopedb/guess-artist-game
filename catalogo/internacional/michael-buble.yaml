@@ -1,0 +1,67 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Michael Bublé
+revisado: true
+revisar: []
+estreia: 1995
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#753c15'
+parecidos:
+- frank-sinatra
+- robbie-williams
+fontes:
+  musicbrainz: 611700cf-27f0-4dc9-ae80-c513a767853e
+  deezer: 1478
+faixas:
+- titulo: Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/61/f6/3761f61c-0a80-dde8-18d7-4c29eff95d6d/mzaf_7276691225157543875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/10/8e/6f/mzi.imrqkwwt.jpg/600x600bb.jpg
+- titulo: Feeling Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/bd/89/c0bd897f-becc-1c66-7050-f59b946f9097/mzaf_1205086617302479921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/98/34/d79834f5-9ba6-6021-d4f4-97a0ab230917/093624942740.jpg/600x600bb.jpg
+- titulo: Santa Claus Is Coming to Town
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/ad/59/e1ad59d1-0abf-6e43-9686-dad244bee879/mzaf_15799574747885811056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/91/4e/a4914e69-8e25-9ef9-a0b0-c37f80df2b3f/mzaf_9155119606120895080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/10/8e/6f/mzi.imrqkwwt.jpg/600x600bb.jpg
+- titulo: It's Beginning to Look a Lot Like Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/95/6a/ff956a33-6a60-935a-f33f-3152fbb452fe/mzaf_869252610755700544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: Holly Jolly Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/4d/5e/724d5e08-4716-0e0d-c6e4-29ad96c221ad/mzaf_18290842219730479133.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/600x600bb.jpg
+- titulo: Me and Mrs. Jones
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/16/ef/2016ef03-a52a-b6bb-3904-c02392842099/mzaf_18254893045468143882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/a6/6f/d9a66fa4-7bbb-2a6d-c819-4b18f304b157/093624942795.jpg/600x600bb.jpg
+- titulo: Haven't Met You Yet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/90/59/c7905979-366c-f4e2-8e28-3756d34456f5/mzaf_6306504708359198979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/58/ca/a3/58caa3a0-e5ee-c229-53dd-abd2c1a8d157/093624942771.jpg/600x600bb.jpg
+- titulo: Sway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/cf/4a/92cf4a07-aac7-eb44-2883-87e1b5c79caa/mzaf_7230369138937167834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/9d/97/639d9783-4ff1-806a-9900-2c92e560547e/093624942719.jpg/600x600bb.jpg
+- titulo: Christmas (Baby Please Come Home)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/44/95/9e44957d-c694-f2da-758e-d31ee1adbee1/mzaf_3939366600666161423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: White Christmas (with Shania Twain)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/1f/81/b21f81d4-d165-89ea-891a-a4b5711774c9/mzaf_17901164368288147546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: Santa Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/0a/f5/ba0af5f6-87e5-00e1-136b-6fb1b4c74579/mzaf_280695101994770579.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: You'll Never Find Another Love like Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/61/a4/a561a44e-5c29-2cd0-2491-20fe5d9638d1/mzaf_7975984804509994594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/9d/97/639d9783-4ff1-806a-9900-2c92e560547e/093624942719.jpg/600x600bb.jpg
+- titulo: Cold December Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/36/0e/bd360e92-ef53-dac9-46ce-9894088df302/mzaf_4064982675807066358.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: Mis Deseos / Feliz Navidad (with Thalia)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/bc/bc/19bcbc27-8d6a-9b02-20b7-3099aaa201c8/mzaf_5490466619150394284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg
+- titulo: Save the Last Dance for Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/b1/fc/55b1fc63-9ccf-5499-48e5-72a20112ec90/mzaf_16308713346310207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/98/34/d79834f5-9ba6-6021-d4f4-97a0ab230917/093624942740.jpg/600x600bb.jpg
+- titulo: I'll Be Home for Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/c8/dc/c2c8dc66-7303-447e-f36d-7ae36cb2c7be/mzaf_18352567463767932423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/600x600bb.jpg

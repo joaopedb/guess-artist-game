@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Aviões do Forró
+revisado: true
+revisar: []
+estreia: 2002
+origem: CE
+formacao: banda
+genero: Forró/Piseiro
+cor: '#6084c3'
+parecidos:
+- calcinha-preta
+- wesley-safadao
+- mastruz-com-leite
+fontes:
+  musicbrainz: null
+  deezer: 1092645
+faixas:
+- titulo: Quem Ama Cuida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/8b/3a/188b3a08-74c5-5a63-71e8-5190e4408062/mzaf_17894194869125693577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/04/b4/a2/04b4a2bf-ab19-fec9-7d8b-b15b9806640b/0.jpg/600x600bb.jpg
+- titulo: Mulher Doideira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/8a/ce/338acec9-1265-2bf4-32e6-9ed88f8f5db2/mzaf_10671941210171079182.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/82/59/d48259bc-51c8-38a9-5527-43c18b71b187/cover.jpg/600x600bb.jpg
+- titulo: Se Não Valorizar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/ad/0f/79ad0f47-8863-5b5e-68d5-800850180310/mzaf_9319709816000263280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/a3/9f/f8a39f0b-c237-b346-89de-3926742a0852/mzi.rfbgoccy.jpg/600x600bb.jpg
+- titulo: Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/16/fe/7e16feb6-aac9-b118-2662-48565512a287/mzaf_3804899470518327658.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Alta Estação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/39/6b/c7396bea-0c48-b26f-9603-b93558e3266a/mzaf_5416338275772634423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Eu Não Vou Mais Chorar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/30/28/cf302831-2e32-a6a8-59b6-1f1dce8259c5/mzaf_12965355408955154552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: O Que Tem Que Ser Será
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/c8/0a/39c80a12-b711-befe-69b2-84755a1d06f4/mzaf_5500709751179852398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Indecisão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c3/8e/3c/c38e3cad-2bb0-d215-25b6-1e02edd2fe81/mzaf_6484746919295000890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/83/85/71/mzi.lqypthoq.jpg/600x600bb.jpg
+- titulo: Adeus Até Nunca Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/25/a1/5c25a1a2-a56f-87cd-6041-493b195edc57/mzaf_3870057080631599426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6f/56/a0/6f56a0c6-ac2a-26b6-f2da-0da87edfabe4/cover.jpg/600x600bb.jpg
+- titulo: No Toque do Celular
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/cd/e0/16cde09d-c94e-4af7-ea59-f64436ceb65b/mzaf_6432018054151092241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/0f/72/b0/0f72b026-5b5b-2d92-3ef1-6038e0e3f4b1/7891430278328.jpg/600x600bb.jpg
+- titulo: To Sozinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/e7/b9/f7e7b92b-1696-326f-2d45-44adac6876bc/mzaf_849728468408687438.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Deita Na Br
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/bd/9c/a1bd9c46-337e-23a8-f036-507093235015/mzaf_17380310438193175638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/a3/9f/f8a39f0b-c237-b346-89de-3926742a0852/mzi.rfbgoccy.jpg/600x600bb.jpg
+- titulo: Risca Faca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/b4/47/a6b4479b-f081-20cd-d155-f62da509815c/mzaf_5034761757075227544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/67/76/14/dj.zdtvivuv.jpg/600x600bb.jpg
+- titulo: Me Namora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/30/a3/e530a3e7-e112-0ed4-b9cb-afbf59b3458a/mzaf_8610401151660489096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Titular Absoluta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/7a/ea/ac7aea36-1b65-5ddb-16d7-6daca7cf7c2b/mzaf_5606782260327136126.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Seu Avião
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/92/dd/e592dd70-e87c-6ccc-5f0d-1434ffc08f0e/mzaf_15799121630025974610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Chega De Mentiras / Ta Na Cara / Me Mande Embora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/08/99/cd089922-4fe2-bf80-a6e1-d7477b02cf94/mzaf_14291554056615839336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/14/77/31/mzi.vkexssrr.jpg/600x600bb.jpg
+- titulo: Chupa Que É de Uva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/f7/e7/c5f7e77b-7cf3-9a47-190d-cc68d3fe7a05/mzaf_1362502944244746627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/a3/9f/f8a39f0b-c237-b346-89de-3926742a0852/mzi.rfbgoccy.jpg/600x600bb.jpg
+- titulo: Fiquei Sabendo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/0d/d5/7b0dd521-6688-d59d-f60a-c91b46690e34/mzaf_12591375917230964974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/b3/c1/de/b3c1deae-6015-2e73-afdb-8b277dcefae5/7891430033071.jpg/600x600bb.jpg
+- titulo: Novo Namorado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/05/2f/ae052f1a-ae82-c1ad-3db1-d7575f6d9ef6/mzaf_14661471231890814652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f8/a3/9f/f8a39f0b-c237-b346-89de-3926742a0852/mzi.rfbgoccy.jpg/600x600bb.jpg

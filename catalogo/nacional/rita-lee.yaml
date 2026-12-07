@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rita Lee
+revisado: true
+revisar: []
+estreia: 1970
+origem: SP
+formacao: solo
+genero: Rock
+cor: '#d6b343'
+parecidos:
+- marina-lima
+- cazuza
+- cassia-eller
+- lulu-santos
+- nando-reis
+- ney-matogrosso
+- zeca-baleiro
+- djavan
+- kid-abelha
+- zelia-duncan
+- tim-maia
+- marisa-monte
+- gilberto-gil
+- vanessa-da-mata
+- secos-molhados
+- erasmo-carlos
+fontes:
+  musicbrainz: 3f962bf0-42a0-45a0-830f-07b66301d35f
+  deezer: 1893
+faixas:
+- titulo: Amor E Sexo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/5a/c1/c55ac13d-5960-2a17-23ac-a9157c917183/mzaf_3014945850069908787.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/1c/33/781c3397-2fd8-5280-4f9f-6eee9926cb5b/22UM1IM21192.rgb.jpg/600x600bb.jpg
+- titulo: Mania De Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/38/43/a238432c-8598-114b-681b-1eab3bd8c84c/mzaf_14300972507041995953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/f6/60/dcf660a4-17ed-b3cf-0697-6c407f249f45/15UMGIM35338.rgb.jpg/600x600bb.jpg
+- titulo: Amarelo, azul e branco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/75/8e/7e758e7f-ea99-d7d5-8f23-591f2aeebda5/mzaf_4877824807723008420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/e0/d5/bae0d516-bc08-c369-0f6c-a7bec70526b9/192641618611_Cover.jpg/600x600bb.jpg
+- titulo: Reza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/7c/9c/5a/7c9c5a46-1f40-3490-c9f8-b88619af2c70/mzaf_11436129995066173114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/52/ed/5e52ed29-8077-4529-e803-25e7c0123557/22UM1IM21309.rgb.jpg/600x600bb.jpg
+- titulo: Lança Perfume
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/e5/aa/82e5aa81-2e6f-a3df-c7bd-c7ade6072a39/mzaf_8566486084836517870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/47/94/3447949d-2db4-f85d-b832-a019a468d7aa/13ULAIM50983.rgb.jpg/600x600bb.jpg
+- titulo: Minha Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/40/f7/9740f7d0-fe19-49f3-d0b3-8e15deb0a8ba/mzaf_11767324526273361100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/77/90/2e/77902e82-796f-3405-2a72-60a3fd26e3ce/7898324300615.jpg/600x600bb.jpg
+- titulo: Erva Venenosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/1b/22/291b229a-ba4f-9284-0a32-c83291d09b5e/mzaf_16418978887996826828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/30/ab/e330abe2-58d4-7c08-74ed-b1889ad281a5/06UMGIM54136.rgb.jpg/600x600bb.jpg
+- titulo: Ovelha Negra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/55/69/67/556967e2-7dfa-a8c7-9dff-f3211ee3ea73/mzaf_590262802358825870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/98/33/6c/98336c8f-ff25-8f5e-8dad-7ad9a075be5f/13ULAIM50984.rgb.jpg/600x600bb.jpg
+- titulo: Doce Vampiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/5f/92/3c5f92b5-0a2d-82c3-f4be-14b427db8410/mzaf_3585009038983813920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/f6/60/dcf660a4-17ed-b3cf-0697-6c407f249f45/15UMGIM35338.rgb.jpg/600x600bb.jpg
+- titulo: Caso Sério
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/4e/ae/ea4eae53-6698-06d5-5cbf-3f5825220258/mzaf_5558124590831628317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ee/17/77/ee177717-1352-61f1-dbdd-ccd5eebda591/15UMGIM43505.rgb.jpg/600x600bb.jpg
+- titulo: Menino Bonito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/33/e2/5c33e28b-f101-4946-c4a6-8d803a6b23c7/mzaf_11894523077523029437.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/92/2a/02/922a0296-89bd-0423-5c77-40824df3e88d/00731451206924.rgb.jpg/600x600bb.jpg
+- titulo: Pagu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c1/5d/a6/c15da646-f090-9103-5847-8c989fbdccd1/mzaf_8199095382240154507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/30/ab/e330abe2-58d4-7c08-74ed-b1889ad281a5/06UMGIM54136.rgb.jpg/600x600bb.jpg
+- titulo: Desculpe O Auê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/71/15/df/7115df75-38ac-8719-adf3-83001745ca79/mzaf_12548750087560950643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/d5/8b/02d58b6e-f47c-68a9-4ad7-a990d796e2b9/13UAAIM00195.rgb.jpg/600x600bb.jpg
+- titulo: Chega Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/7e/70/de7e70f5-afc7-69a0-85b7-b1be38e9c560/mzaf_14045741830065643394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/f6/60/dcf660a4-17ed-b3cf-0697-6c407f249f45/15UMGIM35338.rgb.jpg/600x600bb.jpg
+- titulo: Baila Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/50/d7/3850d721-ca67-3a92-0368-3447c20d2f99/mzaf_7013346092468357038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ee/17/77/ee177717-1352-61f1-dbdd-ccd5eebda591/15UMGIM43505.rgb.jpg/600x600bb.jpg
+- titulo: Mutante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/64/fb/7064fb5a-a55d-6711-ac0a-af70b49cad8d/mzaf_17849498351433320104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/84/73/fb/8473fbf7-94da-39db-6830-2095ac466054/00602547483874.rgb.jpg/600x600bb.jpg
+- titulo: Flagra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/ea/3a/3aea3a9d-51dd-29d9-0acb-845aadad9f77/mzaf_4655083744021691560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/e3/1c/1fe31c35-e00f-8f77-c770-c4031e95bb22/00602557387902.rgb.jpg/600x600bb.jpg
+- titulo: Bem-Me-Quer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/23/45/fe2345c6-bc75-4709-45e3-281eed1bac6c/mzaf_16331562303879537690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ee/17/77/ee177717-1352-61f1-dbdd-ccd5eebda591/15UMGIM43505.rgb.jpg/600x600bb.jpg
+- titulo: Saúde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/fc/78/b1fc78db-2bc0-3540-9eec-61940b04ac70/mzaf_17364349962303392502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/84/73/fb/8473fbf7-94da-39db-6830-2095ac466054/00602547483874.rgb.jpg/600x600bb.jpg

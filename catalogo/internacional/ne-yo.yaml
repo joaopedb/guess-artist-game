@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ne-Yo
+revisado: true
+revisar: []
+estreia: 2005
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#754319'
+parecidos:
+- usher
+- trey-songz
+- ciara
+- chris-brown
+- kelly-rowland
+- brandy
+- mary-j-blige
+- jeremih
+fontes:
+  musicbrainz: a4a01f5d-18e7-4571-8c3a-76ec0e24e2d7
+  deezer: 104
+faixas:
+- titulo: So Sick
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/c4/f6/49c4f6d2-dd60-d191-dfc9-e9e35c53fbbe/mzaf_9590657713580154224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/37/c5/f137c5cc-c6c0-cdf3-909f-6800c3e4e31c/06UMGIM17731.rgb.jpg/600x600bb.jpg
+- titulo: Miss Independent
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/bf/99/aebf998d-6439-3c52-052e-7d689284bb64/mzaf_285579272471741150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7d/e0/9d/7de09dbb-87eb-9725-b5e8-316b3ee5ff42/08UMGIM27952.rgb.jpg/600x600bb.jpg
+- titulo: Because Of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/69/95/93699532-0313-ca9c-fb9e-8b106c7815fd/mzaf_181232805953552478.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/35/2f/ef352f9a-84c5-4719-8ed9-cc6709fe45ce/07UMGIM05040.rgb.jpg/600x600bb.jpg
+- titulo: Closer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/4a/d3/314ad383-916e-7701-db82-d71da443b036/mzaf_18162176900343861462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7d/e0/9d/7de09dbb-87eb-9725-b5e8-316b3ee5ff42/08UMGIM27952.rgb.jpg/600x600bb.jpg
+- titulo: Sexy Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/fe/53/48fe5304-3e65-6f5b-81e1-a25eb99a7a05/mzaf_2944463508141297925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/37/c5/f137c5cc-c6c0-cdf3-909f-6800c3e4e31c/06UMGIM17731.rgb.jpg/600x600bb.jpg
+- titulo: Mad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/28/9b/c6289b7b-41a7-f22d-4035-36f5c83e2d92/mzaf_11214686431870971603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7d/e0/9d/7de09dbb-87eb-9725-b5e8-316b3ee5ff42/08UMGIM27952.rgb.jpg/600x600bb.jpg
+- titulo: Time of Our Lives
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/00/9e/b2009efe-79b6-9c37-9174-b40d8c20fe79/mzaf_14563046006140323165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/81/4c/75814c15-a8a3-a505-4771-675410d26c9f/886446781617.jpg/600x600bb.jpg
+- titulo: Let Me Love You (Until You Learn To Love Yourself)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/3b/c5/8d3bc5fa-3504-8808-23d0-4690eb23ad76/mzaf_7960547003352301097.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d7/e0/70/d7e070b0-f28e-a231-5d19-c4dc0ffe923a/12UMGIM54634.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful Monster
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/c0/d1/53c0d157-334a-5db4-a6cd-77e17b4383d7/mzaf_18010131926338183674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/1b/6d/081b6d26-b442-4e51-dc10-6d4020ffe244/10UMGIM26331.rgb.jpg/600x600bb.jpg
+- titulo: One In A Million
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/30/67/fa3067c3-c263-8808-336d-08e3b85f16ff/mzaf_4229785282756065879.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/1b/6d/081b6d26-b442-4e51-dc10-6d4020ffe244/10UMGIM26331.rgb.jpg/600x600bb.jpg
+- titulo: She Knows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/cd/f1/7ccdf19c-d7b1-87c7-81bc-eb0b2cf4099c/mzaf_6816137361145113059.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/bf/37/77bf378b-fc3e-2395-7b07-920d8e993232/14UMGIM57623.rgb.jpg/600x600bb.jpg
+- titulo: Do You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/c0/b7/e2c0b78f-30c9-cea8-3197-bbd523732a3f/mzaf_1911690462149299476.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/35/2f/ef352f9a-84c5-4719-8ed9-cc6709fe45ce/07UMGIM05040.rgb.jpg/600x600bb.jpg
+- titulo: Go On Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/28/ea/5628eaa1-655c-7961-33d5-17692a9233cd/mzaf_12567977940041944379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/35/2f/ef352f9a-84c5-4719-8ed9-cc6709fe45ce/07UMGIM05040.rgb.jpg/600x600bb.jpg
+- titulo: PUSH BACK
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c5/51/74c55116-a0f7-0396-d649-65c93ec64c3d/mzaf_17358430604482736828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1e/e0/21/1ee021f4-7e83-6a57-a4b5-1e26c7eddad3/00602567499145.rgb.jpg/600x600bb.jpg
+- titulo: She Got Her Own (Bonus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/2c/8b/c92c8b49-325f-1d84-7412-141680ea29c5/mzaf_13188869418111663596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/09/35/ab0935c1-c179-3dd9-791c-cb912099d2ee/08UMGIM27299.rgb.jpg/600x600bb.jpg
+- titulo: Lazy Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/d5/1b/0bd51b2c-b2d4-b267-02b7-a634077b1bdc/mzaf_16893691215745169250.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/6a/18/056a1815-5cac-4bd3-908d-3f21888eee2c/12UMGIM54634.rgb.jpg/600x600bb.jpg
+- titulo: Part Of The List
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/bd/19/c6bd1906-7b80-f6ac-4af4-c9ce61173594/mzaf_14900774004137958185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ab/09/35/ab0935c1-c179-3dd9-791c-cb912099d2ee/08UMGIM27299.rgb.jpg/600x600bb.jpg
+- titulo: When You're Mad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/31/4e/21314e0f-842d-9c49-32c0-f193f146c597/mzaf_58889240346199231.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f1/37/c5/f137c5cc-c6c0-cdf3-909f-6800c3e4e31c/06UMGIM17731.rgb.jpg/600x600bb.jpg
+- titulo: Up Out & Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/75/12/ba751210-d4bd-eaa5-09bb-8349a273e4b8/mzaf_3187313453794614436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/bd/96/75bd969f-ef1d-5524-4e8c-61b54a270840/810129961348.jpg/600x600bb.jpg
+- titulo: Dance Right Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/3d/f4/4a3df4a5-888d-f09c-f142-1c7bcd7979c7/mzaf_15316141083656995707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/b8/ed/0cb8ed7c-9782-0df7-7bea-45e4cd9aa749/075679575913.jpg/600x600bb.jpg

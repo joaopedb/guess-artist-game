@@ -1,0 +1,39 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Matheus & Kauan
+revisado: true
+revisar: []
+estreia: 2015
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#0a7277'
+parecidos:
+- ze-neto-cristiano
+- maiara-maraisa
+- gustavo-mioto
+- lauana-prado
+- diego-victor-hugo
+- henrique-juliano
+- jorge-mateus
+- murilo-huff
+- israel-rodolffo
+- felipe-araujo
+- yasmin-santos
+- guilherme-benuto
+- henrique-diego
+- marcos-belutti
+- cleber-cauan
+- hugo-guilherme
+fontes:
+  musicbrainz: 915d5f21-5066-4233-bd80-036ce046f23f
+  deezer: 3120261
+faixas:
+- titulo: Gaivota
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/cc/02/d6cc02cf-496a-c8e2-95bb-b113a8c33d5a/mzaf_2016813641179791054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/f7/3f/29f73fca-2a88-0bc4-adb8-9a6a3c6f692b/ticket.cfalkray.jpg/600x600bb.jpg
+- titulo: Expectativa x Realidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/d0/8d/ebd08d13-e11f-e216-4926-a7d5c70d1e5d/mzaf_6241268131276767404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/76/9d/a5769de7-c2ec-949c-366f-84b887410836/21UMGIM33210.rgb.jpg/600x600bb.jpg
+- titulo: Com Você ou Sem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d2/5a/b1/d25ab1df-09b3-63ca-133d-b9d8fb15bc66/mzaf_17197421142612530411.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/67/68/b8676826-7943-a5a6-0f87-ee742e0a9802/cover.jpg/600x600bb.jpg

@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Geraldo Azevedo
+revisado: true
+revisar: []
+estreia: 1972
+origem: PE
+formacao: solo
+genero: MPB
+cor: '#af4537'
+parecidos:
+- alceu-valenca
+- fagner
+- elba-ramalho
+- ze-ramalho
+- gilberto-gil
+- belchior
+- zeca-baleiro
+- gonzaguinha
+- ney-matogrosso
+- gal-costa
+fontes:
+  musicbrainz: 145a7738-d7fb-4041-9da6-1c26790f899d
+  deezer: 12407
+faixas:
+- titulo: Ai Que Saudade D'Ocê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ff/d7/7f/ffd77fed-81e5-9fc6-ec1d-0326526fd129/mzaf_309603866997687813.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/dc/c7/81/dcc781a7-d3d9-35c2-e2a4-b7f2ea24d0e8/0.jpg/600x600bb.jpg
+- titulo: Dia Branco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/af/53/4faf5322-1779-2106-3494-db9e097a098d/mzaf_2427657349210400839.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2b/d1/fb/mzi.nldbknnz.jpg/600x600bb.jpg
+- titulo: Disparada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/07/25/e8072516-6992-4f8f-a6d4-7e5323c8ba5c/mzaf_2808869530180033253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2b/09/84/2b0984dd-e26e-77ae-3e87-b0f658e9e0fd/743215284024.jpg/600x600bb.jpg
+- titulo: Dona da Minha Cabeça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/5c/ae/005caef8-cdef-dd78-db76-edf829297ddb/mzaf_10157622017082145131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/b3/bd/89/b3bd8962-cca7-748d-d6a1-4fa73a9c2f1b/886446240077.jpg/600x600bb.jpg
+- titulo: Bicho de Sete Cabeças II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/b3/84/99b38494-14ed-84b8-3b3a-ad9bbe8a6e74/mzaf_12963186984570893533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/aa/f0/e1aaf095-a74d-a115-3429-c440fb1e4550/7898324318368.jpg/600x600bb.jpg
+- titulo: Moça Bonita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b5/bd/6cb5bdf0-0ee3-b3b9-39d1-d5576fa57c6c/mzaf_5548264540181223687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2b/d1/fb/mzi.nldbknnz.jpg/600x600bb.jpg
+- titulo: Tudo É Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/7f/10/957f10dd-42b5-4730-137d-162a8fc725d5/mzaf_2112505667743689856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/d8/f6/89/d8f6891c-1a6d-07a4-de34-3dffa494068c/0.jpg/600x600bb.jpg
+- titulo: Deus me Proteja / Moça Bonita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/ab/99/90ab998b-d099-cac1-ba71-abea6cb39746/mzaf_16272042300528192221.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/1e/b1/0c1eb15b-0d7f-e72b-7f02-fbc15238e900/8445162946209.jpg/600x600bb.jpg
+- titulo: Táxi Lunar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/a6/8c/33a68c3c-8e88-6b0c-5143-716f0281c8d0/mzaf_4461160835068046525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2b/d1/fb/mzi.nldbknnz.jpg/600x600bb.jpg
+- titulo: Você Se Lembra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/c0/6e/d7c06ecd-f5ed-2d8a-85c1-dfff3d166347/mzaf_11147851721531603672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2b/d1/fb/mzi.nldbknnz.jpg/600x600bb.jpg
+- titulo: Caravana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/b6/ea/f8b6eaf5-5915-5ace-e391-70e0b06e2631/mzaf_12437490054387145528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/2b/d1/fb/mzi.nldbknnz.jpg/600x600bb.jpg
+- titulo: O Amanhã é Distante (Tomorrow is a Long Time)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/11/4f/0b114f9a-324e-e3ce-b3fa-7500598ee343/mzaf_18196796570220640401.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/0d/58/140d584f-3c88-6d56-e1b4-9a035fc32a52/mzi.jjpnrelb.jpg/600x600bb.jpg
+- titulo: Sabor Colorido / Moça Bonita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/50/70/c45070b0-7f6b-1c06-8adc-c543c7684f31/mzaf_3958576961603709277.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/80/49/74/804974a1-ffd1-0f52-1ec1-d7ca60783fae/7897019000724.jpg/600x600bb.jpg
+- titulo: Inclinações Musicais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/37/73/33/377333d5-87b8-e55e-0d50-5dc5b07f6a2f/mzaf_8432539392780903549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e1/aa/f0/e1aaf095-a74d-a115-3429-c440fb1e4550/7898324318368.jpg/600x600bb.jpg
+- titulo: Canção da Despedida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/02/0c/cf020c68-01bf-9c32-9b36-c99d7ddc8f5c/mzaf_12842054979393078442.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/59/be/23/59be2316-036e-9744-cc00-82f12362dc27/00602557930771.rgb.jpg/600x600bb.jpg
+- titulo: Banquete de Signos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/8d/95/a68d9583-70e6-35a5-d59a-80c8aa257d88/mzaf_17639128340225101201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2b/09/84/2b0984dd-e26e-77ae-3e87-b0f658e9e0fd/743215284024.jpg/600x600bb.jpg
+- titulo: Canta Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/b9/f6/fab9f63c-b69f-d571-4034-c259e87c33ec/mzaf_18264849818108233821.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/92/23/8a/92238abe-8fdf-0ef9-d6ec-a14a6c251b7e/18UMGIM84632.rgb.jpg/600x600bb.jpg
+- titulo: Eternas Ondas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/3b/ae/ab3bae03-0b2f-0ed1-61be-d59e6dfcf1f4/mzaf_10544329619749338056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/61/8c/f5/618cf5c6-16be-c08e-0eed-b27aacebb265/886443524705.jpg/600x600bb.jpg

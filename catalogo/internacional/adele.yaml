@@ -4,13 +4,26 @@ revisar: []
 estreia: 2007
 origem: GB
 formacao: solo
+genero: Pop
 cor: '#3c3d40'
 parecidos:
+- sam-smith
 - lady-gaga
 - ed-sheeran
+- sia
+- birdy
 - bruno-mars
+- p-nk
+- jason-mraz
+- ellie-goulding
+- charlie-puth
+- harry-styles
+- shawn-mendes
+- miley-cyrus
+- paloma-faith
 - maroon-5
 - rihanna
+- labrinth
 fontes:
   musicbrainz: cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493
   deezer: 75798

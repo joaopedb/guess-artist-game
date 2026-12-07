@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: James Brown
+revisado: true
+revisar: []
+estreia: 1961
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#791209'
+parecidos:
+- aretha-franklin
+- marvin-gaye
+- stevie-wonder
+- the-temptations
+- otis-redding
+fontes:
+  musicbrainz: 20ff3303-4fe2-4a47-a1b6-291e26aa3438
+  deezer: 1622
+faixas:
+- titulo: I Feel Good (I Got You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/97/4a/92974a5f-ecf2-5edc-5ecf-69ae3af01914/mzaf_10856182412623971105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/57/51/a7575132-3206-fb87-82d8-7b71498c4772/mzi.icplsaoj.tif/600x600bb.jpg
+- titulo: The Payback
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/d5/d5/14d5d585-4671-56c7-56a8-b8876ad2a8e0/mzaf_125747789578639399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/43/8c/69/438c690f-fe4a-8a0d-4b46-2c1800f47754/06UMGIM02758.rgb.jpg/600x600bb.jpg
+- titulo: It's A Man's, Man's, Man's World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/31/ca/a431ca03-849e-ee6f-6b8c-e1af884bac19/mzaf_9690603625903455882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/c9/ca/4dc9ca23-6235-3130-a9b0-cbad3f18ce59/07UMGIM07041.rgb.jpg/600x600bb.jpg
+- titulo: Get Up I Feel Like Being Like A Sex Machine, Pts. 1 & 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/0b/b3/550bb37e-be5a-4559-2186-cb5321b98130/mzaf_14924504670454331051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/76/04/8a760498-ce95-c1f3-4bff-958362821728/14UMGIM28794.rgb.jpg/600x600bb.jpg
+- titulo: Living in America (From "Rocky IV" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/3a/ef/a83aef04-b542-2853-3bca-80cb2ef5691b/mzaf_3960336477180454638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/db/65/13db6590-1d0c-0b6a-3b53-a9e78a8c9db0/888880750235.jpg/600x600bb.jpg
+- titulo: I Got You (I Feel Good)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/71/5c/df/715cdf27-311b-bc34-a30d-1592f3f4ad8b/mzaf_11213237403397611441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/cb/08/77/cb08773f-5976-890c-3f3f-999f5a4360a0/dj.oytzpihj.jpg/600x600bb.jpg
+- titulo: People Get Up And Drive Your Funky Soul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/09/ee/4109eeb6-ff21-d71b-f09a-a3d5ddb861c2/mzaf_14464694021108079887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/64/01/69/640169c7-2a93-e291-1ef6-2575d4e5f561/10UMGIM15362.rgb.jpg/600x600bb.jpg
+- titulo: Get Up Offa That Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/47/70/c347708b-f6da-0df6-949f-ba6d6510c471/mzaf_4188290908476561295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/ac/fa/38acfae8-6b58-f1df-92e2-c4be7f757bc2/14UMGIM28180.rgb.jpg/600x600bb.jpg
+- titulo: The Boss
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/99/76/4e997608-382b-2c5f-53cc-66c01726b7c0/mzaf_1966174182798086365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7a/01/4e/7a014ebd-77f2-7bd3-e206-2215dbf8ac9b/09UMGIM38133.rgb.jpg/600x600bb.jpg
+- titulo: Papa's Got A Brand New Bag (Pt. 1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/fd/cf/38fdcfed-e9af-48e6-c718-264ca10afbb9/mzaf_6886227878423236615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/5b/1c/145b1cc1-3c63-7385-500e-c6ed8b190c3b/06UMGIM18886.rgb.jpg/600x600bb.jpg
+- titulo: Papa Don't Take No Mess
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/fa/0f/70fa0f74-1ded-8d63-ac7a-7484491604e8/mzaf_17457901385044139525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/57/13/72571372-a9c9-2c7b-b986-578a7b667ab6/13UAEIM19025.rgb.jpg/600x600bb.jpg
+- titulo: The Soul Of A Black Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/a7/df/9aa7df66-7768-1956-e5ea-bab7102e90d2/mzaf_13685648391148449932.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/7e/6c/367e6c85-8a82-f5c5-1550-278bc8829f68/00602567859536.rgb.jpg/600x600bb.jpg
+- titulo: I Need Your Love So Bad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/9c/57/8f9c574e-d682-ae41-87df-3cd021800562/mzaf_297946132617014756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/64/01/69/640169c7-2a93-e291-1ef6-2575d4e5f561/10UMGIM15362.rgb.jpg/600x600bb.jpg
+- titulo: Let's Make Christmas Mean Something This Year
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/15/ee/3b15ee81-e9d1-627c-6ed7-91caab98c4b8/mzaf_9968357105750992833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d5/dc/be/d5dcbe08-c635-bada-aaa9-b9be4f6e6803/10UMGIM23813.rgb.jpg/600x600bb.jpg
+- titulo: Soul Power (Pt.1 / Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/ec/ef/84ecef3f-aabc-f8a2-c499-7e47d9f02fe0/mzaf_2267108122454014771.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/72/57/13/72571372-a9c9-2c7b-b986-578a7b667ab6/13UAEIM19025.rgb.jpg/600x600bb.jpg
+- titulo: That's Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/5c/c7/965cc702-4869-e95f-7934-8bb49788fd5e/mzaf_4190855632186065253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/09/71/2e097142-435d-6201-9458-1c66522d4fe1/00602498831526.rgb.jpg/600x600bb.jpg
+- titulo: Sunny
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/e4/2f/b6e42ffd-4d1a-c6a7-0c16-bbbdf343b638/mzaf_12794480599724924327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2e/09/71/2e097142-435d-6201-9458-1c66522d4fe1/00602498831526.rgb.jpg/600x600bb.jpg
+- titulo: Think
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/30/d7/1130d733-2f40-a972-d38e-a60c622782dc/mzaf_3272986006270813173.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/90/a4/82/90a4826e-269e-e7a8-9e75-c862a7bf0fee/06UMGIM02753.rgb.jpg/600x600bb.jpg
+- titulo: Try Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/9f/34/a09f3400-587a-7dbd-c30b-fe341ee11177/mzaf_4896931195786715147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/84/62/f5/8462f5cd-b1c6-cd90-20aa-7a1f8f91a95f/06UMGIM18900.rgb.jpg/600x600bb.jpg

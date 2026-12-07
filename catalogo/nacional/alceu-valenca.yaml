@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alceu Valença
+revisado: true
+revisar: []
+estreia: 1972
+origem: PE
+formacao: solo
+genero: MPB
+cor: '#3d1c13'
+parecidos:
+- geraldo-azevedo
+- elba-ramalho
+- ze-ramalho
+- fagner
+- gilberto-gil
+- zeca-baleiro
+- belchior
+- luiz-gonzaga
+- gonzaguinha
+- ney-matogrosso
+- gal-costa
+fontes:
+  musicbrainz: 7a08d4fb-e5c1-4c39-a99b-1908ca2e83b4
+  deezer: 110746
+faixas:
+- titulo: Não Me Cutuca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/cc/6d/45cc6d3b-05a8-25ab-40c3-07ed48f506f3/mzaf_6850348375489471711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/bf/6a/3abf6a92-7a22-5cdb-209b-54f2e38cf623/26UMGIM96099.rgb.jpg/600x600bb.jpg
+- titulo: Anunciação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/73/55/5b73558d-6d99-f8b7-e578-582d28fb291e/mzaf_2504052652114531884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/c9/5f/0cc95f34-db65-b898-4760-94571cfcb1f1/13UMGIM63797.rgb.jpg/600x600bb.jpg
+- titulo: La Belle De Jour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/ac/d9/7eacd93e-9b77-bb1d-06d3-24d23d9ba3ad/mzaf_12669740370683006211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/4f/1d/654f1d1b-04d0-5ea4-b596-fc8d21b6ba28/14ULAIM00428.rgb.jpg/600x600bb.jpg
+- titulo: Tropicana (Morena Tropicana)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/d6/e8/95d6e831-3913-e458-eea7-bc5e9e0fb1ed/mzaf_8531279058558789155.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bd/96/1bbd962f-6413-6da0-af24-35dd26165ccf/06UMGIM28824.rgb.jpg/600x600bb.jpg
+- titulo: Flor de Tangerina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/c9/5a/00c95a74-1428-dc69-c5ce-b4eb93113864/mzaf_1846594878233676120.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/bc/69/3f/bc693f69-3acc-0dbc-0edf-a5a05b64d768/7898324312533.jpg/600x600bb.jpg
+- titulo: Como Dois Animais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/78/35/9778352b-3809-4f6f-9644-44a9a83858ab/mzaf_11700596881514563447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bd/96/1bbd962f-6413-6da0-af24-35dd26165ccf/06UMGIM28824.rgb.jpg/600x600bb.jpg
+- titulo: Girassol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/e6/44/08e64432-9103-c41d-b060-46a5d0de0804/mzaf_1389535170136553384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/f4/ef/61/mzi.zpinnoac.jpg/600x600bb.jpg
+- titulo: Solidão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d2/5d/c6d25dca-e5f6-871f-b774-e8b29c525581/mzaf_17941973499973446054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/27/75/b9277535-c2b3-33d6-9f5e-b8c2c7d1ab69/13UMGIM63801.rgb.jpg/600x600bb.jpg
+- titulo: Eu Vou Fazer Você Voar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d4/54/72/d4547266-c76b-736f-8dc3-cba61b9d51cf/mzaf_1916841193149266819.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8a/4f/3d/8a4f3d7d-ac09-d90a-1458-558cfa046e4a/7898324319396.jpg/600x600bb.jpg
+- titulo: Petrolina Juazeiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/26/b7/c226b789-7ebd-793f-c093-87aed19dfad6/mzaf_17034234313278407434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9a/04/13/mzi.bcpenbap.jpg/600x600bb.jpg
+- titulo: Sete Desejos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a8/95/74a8958d-d988-e0e4-3703-d06e902b461a/mzaf_9528195812667684646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/6d/5c/dc6d5c9c-e0f7-0c44-6d48-3dc401416280/13ULAIM51418.rgb.jpg/600x600bb.jpg
+- titulo: Tomara
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/d9/64/dcd96488-6005-3338-2cf3-b7aaa5482e8f/mzaf_9946850083586528629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/6d/5c/dc6d5c9c-e0f7-0c44-6d48-3dc401416280/13ULAIM51418.rgb.jpg/600x600bb.jpg
+- titulo: Coração Bobo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/9e/3c/fd9e3cff-8796-4800-4eac-88fdf10b8491/mzaf_16372327810828982585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/9e/da/c19edaab-1dfc-a6b1-0ebe-2b1a5bd8f6a7/00731453372825.rgb.jpg/600x600bb.jpg
+- titulo: Voltei Recife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/fd/fe/66fdfecc-a813-0363-f4b7-259f43fe2105/mzaf_12028356851135741426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/9b/c8/e2/9bc8e293-3d4e-dbeb-59a8-866cdb1b330d/7898324309755.jpg/600x600bb.jpg
+- titulo: Cintura Fina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/9f/0a/669f0a14-15da-80bc-9529-50a863902eab/mzaf_2950438542147216572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bd/96/1bbd962f-6413-6da0-af24-35dd26165ccf/06UMGIM28824.rgb.jpg/600x600bb.jpg
+- titulo: Eu Quero Ver Você Dizer Que Eu Sou Ruim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/97/29/b997294a-9a98-63a2-c7f1-d81fade1ef74/mzaf_7887296144439080260.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9a/04/13/mzi.bcpenbap.jpg/600x600bb.jpg
+- titulo: Cavalo De Pau
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/83/10/9d83100c-ff88-3f14-c670-a2ab37877d0a/mzaf_13000781412807321352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/34/ca/68/34ca6875-518f-3203-af5d-877001dc5619/00602567096696.rgb.jpg/600x600bb.jpg
+- titulo: Tesoura Do Desejo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/53/1b/a4531b54-2c5c-057f-fc96-3875ee8af1ac/mzaf_9852640619571237918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/b0/87/ddb0875e-8c6f-f6f1-0373-d1b84728050d/7898324321993.jpg/600x600bb.jpg
+- titulo: O Xote das Meninas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/e7/0f/14e70f92-633f-56b0-7a17-74c8c5dee016/mzaf_9224509914809642191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9a/04/13/mzi.bcpenbap.jpg/600x600bb.jpg
+- titulo: Na Primeira Manhã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/eb/29/3feb2942-aa43-8673-255e-c60a32b9a060/mzaf_11620761322491866709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/4d/04/c2/4d04c2ce-a3cc-7e6c-bc92-96c97278b644/7891430090975.jpg/600x600bb.jpg

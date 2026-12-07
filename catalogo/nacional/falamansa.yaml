@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Falamansa
+revisado: true
+revisar: []
+estreia: 2000
+origem: SP
+formacao: banda
+genero: Forró/Piseiro
+cor: '#747935'
+parecidos:
+- luiz-gonzaga
+fontes:
+  musicbrainz: ff139832-b7c8-4246-b601-e4b0714a80cd
+  deezer: 494518
+faixas:
+- titulo: Xote da Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/16/73/5e16735e-517e-973d-8353-6a8d6fa3ff3c/mzaf_14053837736000598264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Xote Dos Milagres
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/4e/84/534e84bc-ddea-5cb3-b65c-d347251aca36/mzaf_12764678006649347408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Oh! Chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/b3/6c/6bb36c5f-674e-3f7d-b25a-719ac0315af2/mzaf_7197209478393777505.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Rindo À Toa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/16/f8/6a16f810-fb30-5434-4f52-76d727044303/mzaf_6468657628641221575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Avisa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/0e/45/4d0e4533-171a-c10f-6c6c-e80a1e1e3427/mzaf_788510164529623455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8f/e9/6d/8fe96dbe-d2e4-0ba7-d98d-b49b7f314227/7898324300684.jpg/600x600bb.jpg
+- titulo: 100 Anos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/34/0e/11340e84-1e86-13df-fb62-3c8f31762167/mzaf_15672915953341452286.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Confidência
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/33/eb/6f33eb42-3423-b752-80fc-3725204be89d/mzaf_16747310328623254472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8f/e9/6d/8fe96dbe-d2e4-0ba7-d98d-b49b7f314227/7898324300684.jpg/600x600bb.jpg
+- titulo: Medo de Escuro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/ae/fc/efaefc4e-b546-71ac-7e40-e9494ea85c3f/mzaf_827103837160620445.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8f/e9/6d/8fe96dbe-d2e4-0ba7-d98d-b49b7f314227/7898324300684.jpg/600x600bb.jpg
+- titulo: A Falta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/8c/b4/868cb44e-2590-960d-9164-ea6a2ab1d323/mzaf_10255752143529068482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Asas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/3f/81/493f8142-e9dc-684f-f93f-10655473e567/mzaf_2807287397020438203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8f/e9/6d/8fe96dbe-d2e4-0ba7-d98d-b49b7f314227/7898324300684.jpg/600x600bb.jpg
+- titulo: Alcalino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/bb/2c/9ebb2cbd-7e4a-4b83-c529-9f5b69bcc196/mzaf_18236318895848043442.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/74/42/51/744251fe-ad8b-72e9-be6a-40612e51f483/7898324300912.jpg/600x600bb.jpg
+- titulo: Som de Alceu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0d/f0/78/0df07819-0ea3-8392-9040-f9562ac95c1b/mzaf_8428627457797969812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/a6/6f/eda66f8f-e65a-958f-38c5-dad6822117b5/1963621488468_cover.jpg/600x600bb.jpg
+- titulo: Amigo Velho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/2c/f6/ef2cf66e-e6db-a32c-ebdf-ec7a12e261f4/mzaf_6843897289486980014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/15/00/5a/15005a2c-5c1f-c0c2-6f1f-9598ceff0d9f/0.jpg/600x600bb.jpg
+- titulo: Um Dia Perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b4/34/1d/b4341d9f-e322-7705-cf41-2e0794345d09/mzaf_17968243188533664888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/64/fd/63/64fd635b-47b9-069e-909d-57f489e3a0ba/7898324301100.jpg/600x600bb.jpg
+- titulo: Um Pouco Mais de Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/4a/79/ab4a7958-caa3-4a2a-a074-8fd136276e66/mzaf_9522717717472898373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/e5/9f/08/e59f08ee-978c-5774-934b-3ce4f5e837d4/7898324312342.jpg/600x600bb.jpg
+- titulo: Falamansa Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/60/9a/72609a51-1ee8-e546-03c0-9626754414c3/mzaf_3047547844625486893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/8f/e9/6d/8fe96dbe-d2e4-0ba7-d98d-b49b7f314227/7898324300684.jpg/600x600bb.jpg
+- titulo: Roendo Unha - A Falta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cd/84/bd/cd84bddc-09a7-99b4-dd47-135e6fa8fadc/mzaf_880141157296690796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/64/fd/63/64fd635b-47b9-069e-909d-57f489e3a0ba/7898324301100.jpg/600x600bb.jpg
+- titulo: Fique Com a Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/9f/ca479f9b-083d-7797-f28b-94d1efc342e3/mzaf_6733192614662233962.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/a5/42/39a54277-1b00-efc2-61b6-3c6a46101829/7898324305153.jpg/600x600bb.jpg
+- titulo: Solução (Essa É Pra Vocês)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/b6/dc/d2b6dcf7-5da0-793e-3f2e-f7161ee77a2c/mzaf_13414698951706674731.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/74/42/51/744251fe-ad8b-72e9-be6a-40612e51f483/7898324300912.jpg/600x600bb.jpg
+- titulo: Me ama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/22/ee/2622ee07-6ec8-a130-05cc-5a4c7451fa01/mzaf_1683374249338862073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/6d/ea/ee6dea33-ca3f-f7be-2bef-8ca110697cc0/198588141779.jpg/600x600bb.jpg

@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Blur
+revisado: true
+revisar: []
+estreia: 1990
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#fbb830'
+parecidos:
+- oasis
+- franz-ferdinand
+- kasabian
+- radiohead
+- r-e-m
+- the-strokes
+fontes:
+  musicbrainz: ba853904-ae25-4ebb-89d6-c44cfbd71bd2
+  deezer: 743
+faixas:
+- titulo: Song 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/7b/06/0d7b068e-914f-b01a-ef1e-fd21e9b106c6/mzaf_2441215755969695380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/73/cc/ed73cc61-8244-4f45-90fc-23ad8a3ee7e4/5099997227359.jpg/600x600bb.jpg
+- titulo: Girls & Boys
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/02/f4/c802f449-037b-0371-fa51-ab480c68190e/mzaf_35640370084203780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f5/cd/2b/f5cd2b62-1c38-57d7-b7eb-b2ebddd78e75/190295398286.jpg/600x600bb.jpg
+- titulo: Coffee & TV
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/28/11/912811db-f731-9356-1cdb-52d32c4bc91a/mzaf_16682178870248290686.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9a/5d/8f/9a5d8f6d-a570-84b7-321f-315e4d97a127/5099997227151.jpg/600x600bb.jpg
+- titulo: Beetlebum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/16/a3/bc16a388-9907-bdeb-28bb-f39f3bbeb521/mzaf_3960016367203509474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/73/cc/ed73cc61-8244-4f45-90fc-23ad8a3ee7e4/5099997227359.jpg/600x600bb.jpg
+- titulo: Parklife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/6b/05/6e6b05df-fd44-5a73-05e0-d2b72641c8a7/mzaf_8003247032181462054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/71/66/8a71664b-3baa-537b-e008-b32d86da27bc/5099997227755.jpg/600x600bb.jpg
+- titulo: Charmless Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/94/41/fa9441c3-1008-ad58-273f-667ce35db765/mzaf_13650091882243219021.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/02/2b/bc022bb9-c115-1e29-f818-56f0afb4f171/825646285143.jpg/600x600bb.jpg
+- titulo: The Narcissist
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a3/51/c8a351f0-7262-eacb-4b69-2c78ad3e5ecf/mzaf_9095865558343931024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/25/5e/55/255e55f8-46d3-ebeb-c742-d67aa2181093/5054197688263.jpg/600x600bb.jpg
+- titulo: No Distance Left to Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/00/59/d700592d-e692-4a70-e16f-6bce503806ce/mzaf_8981868172299059091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9a/5d/8f/9a5d8f6d-a570-84b7-321f-315e4d97a127/5099997227151.jpg/600x600bb.jpg
+- titulo: Tender
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/5b/37/315b37c8-9685-1ee9-78d6-b3f588ae4868/mzaf_4463635873468806727.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/3e/67/f13e6706-905c-fe73-138a-d225cd420857/5099964484150.jpg/600x600bb.jpg
+- titulo: The Universal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/5b/88/745b8865-fe87-8d2e-8b83-b5af16e43383/mzaf_8718720134735260024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/02/2b/bc022bb9-c115-1e29-f818-56f0afb4f171/825646285143.jpg/600x600bb.jpg
+- titulo: Death of a Party (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/f0/70/8bf07054-b10a-23c4-1512-239107d44bfb/mzaf_6596860814560608725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/ec/62/3aec62c5-3706-5004-6fea-fd6c7ca1b970/5099991502551.jpg/600x600bb.jpg
+- titulo: Ghost Ship
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/96/b4/4696b475-0a9a-4dc9-5183-eb2a92c414df/mzaf_6319337672647656758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/97/2c/26/972c2611-d141-f970-43b3-bb93be4a5dee/825646132881.jpg/600x600bb.jpg
+- titulo: Russian Strings
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/ff/00/86ff004d-64f5-511f-2f53-3c1e9075d70c/mzaf_12102454649470975565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/d2/3b/76d23b33-137c-206d-adaa-fe58eacf7476/5054197691065.jpg/600x600bb.jpg
+- titulo: Out of Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/f0/bc/41f0bc13-a25d-8df9-a4c8-9acc4596f62d/mzaf_11148424088901597724.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/3b/53/66/3b5366b9-1326-65ab-fac7-7637be5a0145/dj.tqivzunc.jpg/600x600bb.jpg
+- titulo: Lonesome Street
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/d6/d3/75d6d3fe-2f64-e8b9-f818-15144c76f76e/mzaf_9065304785573371893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/97/2c/26/972c2611-d141-f970-43b3-bb93be4a5dee/825646132881.jpg/600x600bb.jpg
+- titulo: Sing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/3a/1a/023a1a9d-49dd-bfc2-ee83-ef8316475aa1/mzaf_13921716359094559053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/51/ac/4751acc9-606a-5f6e-9f65-e60baf9da147/5099991493453_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: End of a Century
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/24/2f/31242fec-7d80-f53a-3751-8653e9618b70/mzaf_14028804757764081064.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bc/02/2b/bc022bb9-c115-1e29-f818-56f0afb4f171/825646285143.jpg/600x600bb.jpg

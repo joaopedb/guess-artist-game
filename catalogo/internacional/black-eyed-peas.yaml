@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Black Eyed Peas
+revisado: true
+revisar: []
+estreia: 1998
+origem: US
+formacao: banda
+genero: Pop
+cor: '#259797'
+parecidos:
+- david-guetta
+- rihanna
+- pitbull
+- flo-rida
+- jason-derulo
+- jennifer-lopez
+- martin-solveig
+- katy-perry
+- lady-gaga
+- mark-ronson
+- calvin-harris
+- timbaland
+fontes:
+  musicbrainz: d5be5333-4171-427e-8e12-732087c6b78e
+  deezer: 1020109
+faixas:
+- titulo: GIRL LIKE ME
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/23/ac/e723acc1-f3d1-9046-3e67-90c0974bb7ab/mzaf_13254358623537505240.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/ae/8c/67ae8ccf-54b0-8574-24b3-67f3aff2a326/886448555568.jpg/600x600bb.jpg
+- titulo: Where Is The Love?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/ed/6e/59ed6e29-eef4-1ada-6e4a-1a60fa1e7d30/mzaf_6832991249166311292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/a3/a1/05a3a1aa-c472-a7f2-4d8b-9eacff8a1e43/22UMGIM30753.rgb.jpg/600x600bb.jpg
+- titulo: Pump It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/a5/a8/f0a5a835-38d3-ccd8-f5f2-7080ba599601/mzaf_654199051538666806.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/d2/87/74d287cf-d189-71d2-5582-be8f926692ca/06UMGIM22745.rgb.jpg/600x600bb.jpg
+- titulo: My Humps
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/e1/21/e8e12185-075c-afc9-c72a-5dd8922788cd/mzaf_11591028289963248907.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/b0/47/63b0476f-3cc6-276a-f09e-ab415db818cd/00602498372425.rgb.jpg/600x600bb.jpg
+- titulo: Boom Boom Pow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/90/77/7b9077f4-8ff2-5d97-483c-6e834740e945/mzaf_604044757187513765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/a6/7f/eca67f79-5b1e-412c-de33-22be76a2dec6/10UMGIM29127.rgb.jpg/600x600bb.jpg
+- titulo: The Time (Dirty Bit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/0a/05/fa0a0576-a09d-4dac-847a-f0f08efe7f99/mzaf_12953297643506836386.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/47/e4/80/47e48009-ee55-1dfc-b2e7-e94a416b1c0d/10UMGIM29127.rgb.jpg/600x600bb.jpg
+- titulo: Don't Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/86/36/848636f0-51af-958a-36f6-29e5d3a3229f/mzaf_5502069455734893822.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/b0/47/63b0476f-3cc6-276a-f09e-ab415db818cd/00602498372425.rgb.jpg/600x600bb.jpg
+- titulo: Just Can’t Get Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/40/9d/c2409df3-1ea3-db33-bf81-0ec355b7387b/mzaf_6366271524910709636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/47/e4/80/47e48009-ee55-1dfc-b2e7-e94a416b1c0d/10UMGIM29127.rgb.jpg/600x600bb.jpg
+- titulo: Shut Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/96/95/c8969533-c251-1c41-eccb-4a4bf65dbeeb/mzaf_9769380123739498856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4e/6c/ed/4e6cede6-6459-e5d7-6df7-785add76833f/23UM1IM33290.rgb.jpg/600x600bb.jpg
+- titulo: Let's Get It Started (Spike Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/78/0a/87780aa2-602b-5cc4-9441-6f9239cb2150/mzaf_9452768624638652365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/31/b0/75/31b07539-4105-4074-8a35-db5cc33ba47b/06UMGIM60737.rgb.jpg/600x600bb.jpg
+- titulo: Rock That Body
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/ef/61/dfef61d0-7675-7ef0-b49e-d65a23e5e8e9/mzaf_12728078349823632101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/fc/47/42fc4794-3c69-8c00-e528-1c7e92b5ac93/09UMGIM13833.rgb.jpg/600x600bb.jpg
+- titulo: RITMO (Bad Boys For Life)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/10/e4/d910e43f-d0bc-5c6e-b840-8a4877bd4f80/mzaf_5673680475244045674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/01/a4/fc/01a4fce0-c900-9b19-169c-842df6e02fc8/886448206064.jpg/600x600bb.jpg
+- titulo: Don’t Stop The Party
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/8f/49/eb8f4985-f3c3-b747-7cd3-d6d010806ec9/mzaf_1779535671535924731.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/47/e4/80/47e48009-ee55-1dfc-b2e7-e94a416b1c0d/10UMGIM29127.rgb.jpg/600x600bb.jpg
+- titulo: DON'T YOU WORRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/71/69/ee716969-5306-652f-e34b-c3c84881814d/mzaf_8883394412938746971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/d3/af/00d3af07-4932-0b60-72f9-2411623cc62a/196589007094.jpg/600x600bb.jpg
+- titulo: Imma Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/2b/1b/bc2b1bcf-8de8-db59-df87-d7d2f1739ae4/mzaf_17176085503439612761.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/50/37/da/5037daee-6150-8039-b8df-100a1e720aaa/00602527382760.rgb.jpg/600x600bb.jpg
+- titulo: Don't Phunk With My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/d0/8d/0bd08d27-9218-ae25-f8ea-c9491f793567/mzaf_9638418427700419058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/b0/47/63b0476f-3cc6-276a-f09e-ab415db818cd/00602498372425.rgb.jpg/600x600bb.jpg
+- titulo: MAMACITA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/62/8d/7c628d52-233b-de06-3506-1f341f0daa5d/mzaf_15200619146205469700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/67/ae/8c/67ae8ccf-54b0-8574-24b3-67f3aff2a326/886448555568.jpg/600x600bb.jpg
+- titulo: I Gotta Feeling (Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/a6/1f/35a61f4c-dda1-87ef-288c-43627450ecfc/mzaf_3781707904094342065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b8/0f/f7/b80ff76b-ddd9-6404-9315-a2fdf341436d/00602527127767.rgb.jpg/600x600bb.jpg
+- titulo: Pump It Louder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/12/4f/57124f67-1185-b5db-66fd-911adaaa2889/mzaf_13846960645639542815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5f/0a/d4/5f0ad465-a8d9-81b8-903f-eec8baac7291/075679717153.jpg/600x600bb.jpg
+- titulo: VIDA LOCA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/b2/d5/35b2d516-cd3e-207d-fc11-24a744d15b48/mzaf_15956296675031951109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/71/1c/96711c8b-7e37-6df4-e6d0-be8376631245/886448691617.jpg/600x600bb.jpg

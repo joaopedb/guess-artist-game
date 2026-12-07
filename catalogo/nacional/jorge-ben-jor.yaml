@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jorge Ben Jor
+revisado: true
+revisar: []
+estreia: 1963
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#6da784'
+parecidos:
+- gilberto-gil
+- tim-maia
+- erasmo-carlos
+- elis-regina
+- novos-baianos
+- gal-costa
+- djavan
+- caetano-veloso
+- seu-jorge
+- toquinho
+fontes:
+  musicbrainz: 19499124-36d4-4ccc-b28d-04dde3d2076f
+  deezer: 4917
+faixas:
+- titulo: Me Chamando de Paixão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/1b/73/e51b734f-55af-b556-8964-05ffa7dad6a9/mzaf_18177524198998148439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/df/a6/42/dfa64214-21bd-f3d8-45b7-2d95ac9c565c/7891430365226.jpg/600x600bb.jpg
+- titulo: O Telefone Tocou Novamente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/26/0a/c0260afe-ebdf-a91d-7867-024328f78b88/mzaf_12353685350142796394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f7/42/98/f74298e2-66cb-0ba9-f2ad-9ad778d97daf/12UMGIM12387.rgb.jpg/600x600bb.jpg
+- titulo: País Tropical
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/1a/97/b31a9709-dd5c-d2f6-aed4-a9d1a11997c0/mzaf_4730940646463680204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/27/25/ff2725c7-6639-87fb-fb0c-a30ae56fc6e7/00602567825098.rgb.jpg/600x600bb.jpg
+- titulo: Amante Amado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/c8/70/0ec870c1-33cf-1fd8-bcc2-c32fb60b27c0/mzaf_13786661997004806333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/ee/48/4f/ee484f28-e6dc-a860-85ef-6bcd8f1b6d4c/dj.flcssibl.jpg/600x600bb.jpg
+- titulo: Menina Mulher Da Pele Preta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/16/37/d116375e-c125-39f2-7fa6-eaf573ae483e/mzaf_11351901519380062346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Chove Chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/96/7b/9b967b5d-0a4e-102a-ace0-ead0d3b7b35c/mzaf_7209095635795811654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/46/58/94465854-cafb-ec16-ce23-afbdae80d47c/06UMGIM46403.rgb.jpg/600x600bb.jpg
+- titulo: Mas, Que Nada!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/6a/40/7b6a40bb-905a-f700-846e-b29a88de0d48/mzaf_11709213442413874219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/46/58/94465854-cafb-ec16-ce23-afbdae80d47c/06UMGIM46403.rgb.jpg/600x600bb.jpg
+- titulo: Zumbi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/3c/2c/a83c2c94-7382-9101-482f-240caebcea49/mzaf_5953673653226048108.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Taj Mahal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/02/02/b2020217-f65b-05ad-3436-23311d7f834e/mzaf_17288188607682256922.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/8f/08/fe8f0815-5573-0fd9-bc5d-3d6a69841d97/07UMGIM12579.rgb.jpg/600x600bb.jpg
+- titulo: Oba, Lá Vem Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/84/f8/7584f8d0-72ee-112b-ad12-94cc1137eaee/mzaf_2603007824811871671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/13/b2/bf13b2eb-a141-f0d2-4a8f-76448b17163e/18UMGIM38575.rgb.jpg/600x600bb.jpg
+- titulo: Os Alquimistas Estão Chegando Os Alquimistas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/a0/7a/2ca07af1-efec-158f-ace9-327a7095b0fc/mzaf_31465849444910406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Santa Clara Clareou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e0/e4/41/e0e441b4-231a-8820-6cb6-b8eb33fa230e/mzaf_6517907910698228967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/10/8a/df/108adfa9-5bfd-d65f-d98f-c66bb43d00dd/7891430325329.jpg/600x600bb.jpg
+- titulo: Errare Humanum Est
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/50/9b/bd509bcb-4041-4584-f3a2-1233563e95ec/mzaf_11584655824863696047.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Magnólia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/54/0b/0a540b81-9a70-46f9-03f3-a3728907305a/mzaf_15234249349405781445.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Take It Easy My Brother Charles
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/fc/f6/45fcf6c9-be51-416d-ab40-46ef2bb55b26/mzaf_12790317909597933210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ff/27/25/ff2725c7-6639-87fb-fb0c-a30ae56fc6e7/00602567825098.rgb.jpg/600x600bb.jpg
+- titulo: Cigana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/46/a7/fa46a7c5-7673-04c5-1938-c373168d49d2/mzaf_220296640478180666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/6f/76/0d6f7697-b06b-c6b8-cce6-52e9ad27d0cf/00602567780243.rgb.jpg/600x600bb.jpg
+- titulo: Curumim Chama Cunhatã Que Vou Contar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0e/eb/e0/0eebe0b5-cdce-a956-4747-e95c0f94b096/mzaf_14892563190177349349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/10/8a/df/108adfa9-5bfd-d65f-d98f-c66bb43d00dd/7891430325329.jpg/600x600bb.jpg
+- titulo: Eu Vou Torcer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/45/90/14459008-02d1-b4b8-b2e8-5609729bae1b/mzaf_5096533044240273228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/7d/23/b07d2358-9e7b-4dc7-ca5d-b4befa349fab/06UMGIM49335.rgb.jpg/600x600bb.jpg
+- titulo: Por Causa De Você, Menina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/6a/88/7b6a888c-c383-32e3-9a3d-0f96c5efb36a/mzaf_7558829660526775472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/94/46/58/94465854-cafb-ec16-ce23-afbdae80d47c/06UMGIM46403.rgb.jpg/600x600bb.jpg

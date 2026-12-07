@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lulu Santos
+revisado: true
+revisar: []
+estreia: 1982
+origem: RJ
+formacao: solo
+genero: Pop
+cor: '#e55395'
+parecidos:
+- kid-abelha
+- nando-reis
+- rita-lee
+- os-paralamas-do-sucesso
+- cassia-eller
+- lobao
+- cazuza
+- biquini-cavadao
+- marina-lima
+- titas
+- jota-quest
+- frejat
+- zelia-duncan
+- pato-fu
+fontes:
+  musicbrainz: dc06730e-7330-40a8-9c84-4fe3b10c9250
+  deezer: 13584
+faixas:
+- titulo: Apenas Mais uma de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/97/72/26977255-9f36-1ef6-b109-f755dc4bef39/mzaf_11392072466019174630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bc/4d/ff/bc4dffe7-eaa2-0744-514f-b36ea7694351/706301869161.jpg/600x600bb.jpg
+- titulo: Toda Forma de Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/98/49/a7984906-4cab-1801-4cce-00f3b0ca9042/mzaf_5476524262395071334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/96/3f/c2/963fc265-f4eb-9d0a-afd4-ea1baa7aafba/886444906906.jpg/600x600bb.jpg
+- titulo: Tempos Modernos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/85/a3/8885a3d8-70a1-42ea-dc69-e4d4e1ee2f18/mzaf_10408312708189061038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/37/eb/1237eb17-f556-de06-6e96-79c0b443f941/685738963263.jpg/600x600bb.jpg
+- titulo: Sereia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/e7/42/6de7426b-b502-2ce2-c41a-ec061006af45/mzaf_18241299377341097884.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c4/ad/aa/c4adaa1a-6f83-af90-4c2c-4e462dda8844/dj.nvfvajvw.jpg/600x600bb.jpg
+- titulo: Astronauta (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/18/0e/40180ef2-8a73-40a9-f881-3ab2a4d75298/mzaf_16781235882269375499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/45/03/ec/4503ec9d-f0ad-9524-b24b-4fc86ff4bf18/mzi.zbxkoiit.jpg/600x600bb.jpg
+- titulo: Assim Caminha A Humanidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/70/36/fd/7036fd6f-e831-5f53-0320-f1cb803593bd/mzaf_6759291903473423529.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/be/16/2c/mzi.lawwliqs.jpg/600x600bb.jpg
+- titulo: Toda Forma de Amor / Um Certo Alguém / O Último Romântico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/38/ad/8738ad6e-55a0-21d8-3994-8aee39f872bf/mzaf_3326325060316721160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/76/ff/31/76ff31e7-5955-26f2-ff46-534919c74431/743217842123.jpg/600x600bb.jpg
+- titulo: Um certo alguém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/1d/dc/671ddc2f-33ee-6613-531a-3f460b31e998/mzaf_10706005403592900420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/4a/38/f9/mzi.nmmivjdi.jpg/600x600bb.jpg
+- titulo: Sereia / De Repente Califórnia / Como uma Onda (Zen Surfismo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/a2/e5/e5a2e5e0-4132-5cb1-2344-07d35aeb4d0e/mzaf_10666723697385855849.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/76/ff/31/76ff31e7-5955-26f2-ff46-534919c74431/743217842123.jpg/600x600bb.jpg
+- titulo: Cabelo De Anjo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/46/e5/1946e538-f14b-6f5f-266e-e45891ac8a69/mzaf_11540874502999531311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/f6/6f/4cf66fa9-3e5f-4cee-5fcd-87f0843adad0/20UMGIM20230.rgb.jpg/600x600bb.jpg
+- titulo: Como uma onda (Zen-surfismo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/18/66/99186606-45d3-77dd-dce9-f2258d5c773d/mzaf_16132873018845264955.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/f3/49/ca/f349ca0a-8a29-68dc-4916-d448c1a604e2/825646315789.jpg/600x600bb.jpg
+- titulo: Certas Coisas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/2b/2e/e12b2ef9-b142-5274-6683-0df7e373018b/mzaf_12955628115343886634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6a/c5/56/6ac55680-115a-6b51-1ff3-f658bf28c823/022925515728.jpg/600x600bb.jpg
+- titulo: A Cura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/66/18/81/6618816e-9834-ba44-c15e-5838042399ca/mzaf_5425267727199465837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b3/e9/7c/mzi.zldgoxip.jpg/600x600bb.jpg
+- titulo: O último romântico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/15/02/e21502a3-8781-e5fc-12c8-00208c262946/mzaf_16758757243276785219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2f/fc/00/2ffc0029-9794-1303-6409-b8a0236a7bb3/dj.wvhhmrad.jpg/600x600bb.jpg
+- titulo: Casa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/e5/f1/34e5f1af-5b38-4b5d-32d6-a8fd725659f4/mzaf_2542729469620817137.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/64/25/77/mzi.nuzowypl.jpg/600x600bb.jpg
+- titulo: Tão Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/49/d7/2049d770-5af9-b9fb-4e5c-767a18296253/mzaf_5355310800860910895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2f/fc/00/2ffc0029-9794-1303-6409-b8a0236a7bb3/dj.wvhhmrad.jpg/600x600bb.jpg
+- titulo: Um pro Outro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/65/3a/a1653a2a-7af0-06b9-c517-02a62fce0c71/mzaf_10212473961085455577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/64/25/77/mzi.nuzowypl.jpg/600x600bb.jpg
+- titulo: O Descobridor dos Sete Mares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/07/4b/79074bbc-05a5-317d-8ae9-d9306d698b42/mzaf_5451040511197144658.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/42/b9/96/mzi.uezhqziv.jpg/600x600bb.jpg
+- titulo: Adivinha o quê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/a1/45/4fa145a1-592a-f3df-56cb-895249541dbd/mzaf_15308551288368703230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/4a/38/f9/mzi.nmmivjdi.jpg/600x600bb.jpg
+- titulo: Já É!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/cd/2e/04cd2ee5-a8b4-b5e6-a342-0502e8fefee0/mzaf_8931503936147667801.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/d3/fa/cb/d3facb71-3a2e-cb39-d5a7-dc497d04683b/828766082326.jpg/600x600bb.jpg

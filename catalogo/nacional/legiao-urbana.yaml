@@ -4,6 +4,7 @@ revisar: []
 estreia: 1985
 origem: DF
 formacao: banda
+genero: Rock
 cor: '#4c2222'
 parecidos:
 - engenheiros-do-hawaii
@@ -11,8 +12,18 @@ parecidos:
 - barao-vermelho
 - titas
 - capital-inicial
+- biquini-cavadao
+- ira
 - skank
+- nenhum-de-nos
 - jota-quest
+- lobao
+- frejat
+- ultraje-a-rigor
+- rpm
+- nando-reis
+- cassia-eller
+- kid-abelha
 fontes:
   musicbrainz: 47685be0-926f-4be9-b1ae-e32da47a3b99
   deezer: 15810

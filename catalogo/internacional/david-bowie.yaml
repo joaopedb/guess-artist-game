@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: David Bowie
+revisado: true
+revisar: []
+estreia: 1967
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#9a8751'
+parecidos:
+- the-rolling-stones
+- the-doors
+- the-police
+- fleetwood-mac
+- the-who
+- simple-minds
+- eurythmics
+fontes:
+  musicbrainz: 5441c29d-3602-4898-b1a1-b77fa23b8e50
+  deezer: 997
+faixas:
+- titulo: Starman (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/22/a3/af22a300-39a6-71fd-2933-b09ab5b896cb/mzaf_1685297233127594181.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/600x600bb.jpg
+- titulo: '"Heroes" (2017 Remaster)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/f3/12/1ff3122a-eb3e-373d-d524-cfe00de9b19a/mzaf_8446634475827049231.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/65/b2/e265b2ae-48d5-9dd8-0251-6cd6c6c4eb53/190295842826.jpg/600x600bb.jpg
+- titulo: Modern Love (2018 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/8d/a4/518da4ff-8ef3-e355-cbb7-adbda3414ff7/mzaf_1378483798019088876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/df/9d/bddf9d26-d45a-278f-26c1-e5274094cb27/190295671600.jpg/600x600bb.jpg
+- titulo: Let's Dance (2018 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/e1/be/eae1be9d-611b-f67d-864f-1dc8df04726b/mzaf_8018381438157593013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/df/9d/bddf9d26-d45a-278f-26c1-e5274094cb27/190295671600.jpg/600x600bb.jpg
+- titulo: Space Oddity (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/63/ce/d063ce2c-d603-0674-531d-ae426912f6e7/mzaf_17291668845176942949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/ef/55/29ef556e-ef70-9c6a-a36f-07eab04d453d/825646286102.jpg/600x600bb.jpg
+- titulo: Moonage Daydream (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/b1/bf/39b1bf0c-8b3b-fbe3-a303-e69e8ee46918/mzaf_1281832628817630618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/600x600bb.jpg
+- titulo: Rebel Rebel (1999 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/55/ea/c755ea4a-1451-84cf-1fea-ff848ed8321d/mzaf_5473009728746742228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/3a/fb/053afbb1-d7ec-6a7f-57d9-0d7bea7c38c6/190295990381.jpg/600x600bb.jpg
+- titulo: As The World Falls Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/93/3e/e0933e99-1285-7a19-0e03-1c8237eb3a29/mzaf_6426943046907808380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c1/bc/ea/c1bceade-412a-d8a5-af22-cbe67ce6c7d8/00602557202977.rgb.jpg/600x600bb.jpg
+- titulo: This Is Not America (2002 Digital Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/fb/06/3cfb069b-f908-46d1-418e-263c0a173c90/mzaf_13208857765310878827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/2b/14/dc2b1429-2151-fe16-af53-c7494f2f4b8f/190295253271.jpg/600x600bb.jpg
+- titulo: Ziggy Stardust (2012 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ec/07/aaec07bf-f18e-3177-a197-414b5438010f/mzaf_7317737316865701540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/600x600bb.jpg
+- titulo: China Girl (2018 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/ee/22/64ee2299-2df8-a745-f606-5a06707d0683/mzaf_8247168492103726591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/df/9d/bddf9d26-d45a-278f-26c1-e5274094cb27/190295671600.jpg/600x600bb.jpg
+- titulo: The Man Who Sold the World (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/1f/1a/ba1f1ad4-d55b-2952-c420-e41df38f1a05/mzaf_4967674781577351898.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9e/66/d5/9e66d517-3879-5747-da4c-7ac31f246093/825646286072.jpg/600x600bb.jpg
+- titulo: Absolute Beginners (2002 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/19/74/5d1974cc-fdcc-bd7d-309e-a1792225f657/mzaf_10156799787298194309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dc/2b/14/dc2b1429-2151-fe16-af53-c7494f2f4b8f/190295253271.jpg/600x600bb.jpg
+- titulo: Lazarus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/39/01/a6390181-57ed-ffab-f674-b65fc72ec360/mzaf_7192440292032142189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cd/c9/0d/cdc90daa-b426-916f-163a-1ff65a6f4108/5054197573972.jpg/600x600bb.jpg
+- titulo: Life On Mars?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/a4/37/26a43761-b913-92e3-fb7d-8b58bd5f37fe/mzaf_3999239362185119937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/b9/68/f0b9680e-b028-b3d6-f793-7c268256499a/825646286034.jpg/600x600bb.jpg
+- titulo: The Jean Genie (2013 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/79/b8/8d79b83d-0140-1b26-9a8b-1148eb39f0b3/mzaf_483139201998751279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/32/aa/3e/32aa3eeb-830e-e378-dd40-ac2b701066d8/825646123582.jpg/600x600bb.jpg
+- titulo: Ashes to Ashes (2017 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/e9/c7/cee9c775-96fc-4063-b999-d4f9a3631d54/mzaf_9198607778014967326.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/fe/14/71fe14df-5d77-9d69-2968-c38b6bfa82a4/190295842598.jpg/600x600bb.jpg
+- titulo: Changes (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/21/fd/8521fdb8-4a46-2efa-8e9a-7a1e6474c1ae/mzaf_15506151901672267484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/b9/68/f0b9680e-b028-b3d6-f793-7c268256499a/825646286034.jpg/600x600bb.jpg
+- titulo: Sound and Vision (2017 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/4d/90/b14d906e-04e8-8e16-73e6-8f36aaa9d0ea/mzaf_2695959702461922336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f7/49/2d/f7492da6-164e-b023-4b17-937329c35458/190295842895.jpg/600x600bb.jpg

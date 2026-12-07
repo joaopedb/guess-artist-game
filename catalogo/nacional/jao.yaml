@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jão
+revisado: true
+revisar: []
+estreia: 2016
+origem: SP
+formacao: solo
+genero: Pop
+cor: '#28201b'
+parecidos:
+- manu-gavassi
+- giulia-be
+- priscilla
+- iza
+fontes:
+  musicbrainz: 6797c795-08b4-4da2-a4d8-95a554c2a91c
+  deezer: 5297266
+faixas:
+- titulo: Aurora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/39/7c/7a397c5a-1098-3bf7-b7f9-5939425a4964/mzaf_9614179162298331128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Idiota
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/27/2d/de272d7f-1543-d4b0-9677-db0499f49080/mzaf_2483565263174096627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/600x600bb.jpg
+- titulo: Por Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/46/5d/88465d38-c00a-a1ed-6546-327f8e1c8323/mzaf_6379463930264972740.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Catedral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/a0/c4/9da0c49b-f165-906a-e900-afe8e97a757c/mzaf_10818980612647367909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Pilantra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/fa/f0/dbfaf039-cedb-764e-6e01-2bd5d535f29c/mzaf_13338295265061866103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/32/66/ef32662a-bdcb-f1c5-db80-a31b8e67a364/22UM1IM44789.rgb.jpg/600x600bb.jpg
+- titulo: Literatura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/e2/d2/d7e2d298-d5e1-b595-6d8d-6ae1c48935f6/mzaf_16901984875095266211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: O Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/e3/66/e5e366c5-0cce-c438-c7ab-da50aad03b50/mzaf_12490358589729636723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Meninos e Meninas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/00/6e/fc006eeb-71f0-6442-480c-d13f6780cdf7/mzaf_5299379843717287903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/600x600bb.jpg
+- titulo: Eu Sempre Volto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/66/32/2366320b-ea81-730e-c88a-bc345f8b9ec1/mzaf_1291312927360926192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Coincidências
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/c1/a5/32c1a54b-5e24-6586-4dcb-5db33bbfbcd1/mzaf_15790425924624933335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: O Arquiteto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/d4/b7/9cd4b754-1ba6-41d3-c5ad-3bcc8d3dbfa5/mzaf_1066053805502202921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Jabuticabeira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/ca/8d/faca8d1f-9bf8-4f85-d9c6-95d2fa5c59da/mzaf_3524605622774847155.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Essa Eu Fiz Pro Nosso Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/bc/b5/2bbcb577-4fe7-8ead-9921-74f659362df2/mzaf_13013308826224433378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/f6/d9/ebf6d984-0efb-2a9c-04e8-ffc43b594aa2/19UMGIM89335.rgb.jpg/600x600bb.jpg
+- titulo: João
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/6e/da/e26edaa4-e397-c9e5-9b8d-4fa758274493/mzaf_10486410770163749719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Santo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/8b/b1/3f8bb19c-b67e-37b7-9b09-5d0e778e76fb/mzaf_7480438658730881125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f5/f9/63/f5f963a3-096b-214a-9e5a-b4d446ef728f/21UM1IM26599.rgb.jpg/600x600bb.jpg
+- titulo: Me Lambe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/b7/5a/62b75acd-8c23-778b-7039-9a65f1b4ca13/mzaf_13699955795851809520.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/0f/f6/ab0ff604-6b3f-490c-faaf-5ad97324ef41/23UMGIM90082.rgb.jpg/600x600bb.jpg
+- titulo: Passeios Noturnos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/7d/e6/437de6aa-4e79-da87-542f-604b5c9eaecb/mzaf_3819401317776671809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Curioso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/41/d3/e041d394-4563-5be8-ffcd-db958abcff42/mzaf_18033680366364885850.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg
+- titulo: Memórias Póstumas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/c4/f9/b9c4f929-9f71-6728-41cf-37fa00c4ffc5/mzaf_8253441655998414506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9c/07/a7/9c07a740-a651-f8be-40d3-afee76974367/26UMGIM97503.rgb.jpg/600x600bb.jpg

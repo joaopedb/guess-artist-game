@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cyndi Lauper
+revisado: true
+revisar: []
+estreia: 1983
+origem: US
+formacao: solo
+genero: Pop
+cor: '#b7888a'
+parecidos:
+- pet-shop-boys
+- a-ha
+- tina-turner
+- eurythmics
+- rod-stewart
+- elton-john
+- madonna
+- george-michael
+- duran-duran
+- phil-collins
+fontes:
+  musicbrainz: 7bd9e20e-74b9-446a-a2ed-a223f82a36e7
+  deezer: 2025
+faixas:
+- titulo: Time After Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/f6/d0/fef6d0c9-47d7-767f-9810-acdf95f60f57/mzaf_12960312341256301484.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/aa/19/06aa194a-56af-5dfd-aeae-7fae8c8ea97a/886444329651.jpg/600x600bb.jpg
+- titulo: Girls Just Want to Have Fun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/17/cf/6a17cffc-3d8f-96cf-9796-3b1894c87081/mzaf_4651252225789153600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/aa/19/06aa194a-56af-5dfd-aeae-7fae8c8ea97a/886444329651.jpg/600x600bb.jpg
+- titulo: True Colors
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/e4/c9/f9e4c95c-a0a0-3188-575d-a10c3043159f/mzaf_10964285277291892917.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/71/17/43/7117438f-1691-db1b-0127-1af49dd59851/mzi.qnpikgfg.jpg/600x600bb.jpg
+- titulo: All Through the Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/ce/5d/1dce5d28-9c4a-1cf9-38a1-b573bc23f1e6/mzaf_11672755848148768891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/8c/13/8a8c13e0-06af-1710-7b7d-ebec65fb8361/074643893022.jpg/600x600bb.jpg
+- titulo: I Drove All Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/0d/75/a00d75ea-5a02-d042-687a-5dc50be9cc29/mzaf_17645524326813497464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/16/19/17/161917e6-7f3c-fcfa-54de-30d17ef2d5e7/mzi.tfbdeyxx.jpg/600x600bb.jpg
+- titulo: The Goonies 'R' Good Enough (From "The Goonies" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/99/6f/d7996ff3-ff51-e3f5-90e3-965ee46f6943/mzaf_7248693301716785843.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a7/b9/3f/mzi.onqtzxrs.jpg/600x600bb.jpg
+- titulo: Money Changes Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/27/cc/0a27cc78-1c3d-0371-23f4-e47117892d56/mzaf_3242150454727131151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/8c/13/8a8c13e0-06af-1710-7b7d-ebec65fb8361/074643893022.jpg/600x600bb.jpg
+- titulo: Hey Now (Girls Just Want to Have Fun)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/2c/3a/f12c3a08-639d-2dac-6032-c30037eb7a8b/mzaf_11266838120867115964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/02/a7/e4/mzi.jvgpgugi.jpg/600x600bb.jpg
+- titulo: She Bop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/b8/f5/72b8f502-b40f-79df-b71b-5cf83a96a17a/mzaf_9589590798450605755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/8c/13/8a8c13e0-06af-1710-7b7d-ebec65fb8361/074643893022.jpg/600x600bb.jpg
+- titulo: Change of Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/ea/2e/72ea2e3c-8b08-f94d-0681-e11b3640b076/mzaf_31555269604672708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/02/a7/e4/mzi.jvgpgugi.jpg/600x600bb.jpg
+- titulo: When You Were Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/12/dd/6912dd17-d0d7-3633-ae01-529fa5a78e3f/mzaf_4933818945496580206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg
+- titulo: Unconditional Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/53/20/a15320bd-01b8-fb39-ca02-587bda8ea8c2/mzaf_2628662365981141461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg
+- titulo: Iko Iko
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/16/ab/d016ab5c-c1ca-f238-8a60-b2b64cbb2326/mzaf_13611866458754611310.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/a9/a5/3ca9a53d-0092-8b3d-0026-cc94b9ddd5e4/mzi.nvvragnc.jpg/600x600bb.jpg
+- titulo: The World Is Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/a2/39/eba239fe-dc0b-4f87-0782-0b16f7236529/mzaf_17806345894230105712.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg
+- titulo: Into the Nightlife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/0f/02/0a0f0214-de98-f285-8bf0-e0f5d9861085/mzaf_5810117013392690558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/3a/cb/653acb54-1ddf-680b-a16d-d966001e7a0c/196871243001.jpg/600x600bb.jpg
+- titulo: Maybe He'll Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/b1/07/8fb10737-cf32-5eb0-8876-5cad8a59bd1a/mzaf_5660929994770503163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/71/17/43/7117438f-1691-db1b-0127-1af49dd59851/mzi.qnpikgfg.jpg/600x600bb.jpg
+- titulo: My First Night Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/c1/37/61c13738-7e5f-6c86-0326-ec4d1e229364/mzaf_14076060082356174435.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg
+- titulo: What's Going On (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/6e/e0/986ee04a-591f-51cc-08e4-ff14aa4f552b/mzaf_4521281062881453938.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg
+- titulo: Who Let in the Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/11/d8/6e11d863-af94-5888-92d9-3fcbe069655a/mzaf_14485318827402175466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/29/b5/73/29b57381-218b-4fd2-0cba-ceab4090dd18/dj.luufxukf.jpg/600x600bb.jpg

@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Thirty Seconds to Mars
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#e31333'
+parecidos:
+- linkin-park
+- papa-roach
+- good-charlotte
+- simple-plan
+- three-days-grace
+- 3-doors-down
+- nickelback
+fontes:
+  musicbrainz: d8354b38-e942-4c89-ba93-29323432abc3
+  deezer: 390183
+faixas:
+- titulo: The Kill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/fe/fd/f6fefd16-228f-7b5e-4d36-bb65551db25d/mzaf_17697027093179129713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/5b/da/2f5bda54-44e0-500e-bf85-42f43ce2f41b/13UACIM75502.rgb.jpg/600x600bb.jpg
+- titulo: Kings And Queens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/3c/6e/5f3c6ef0-5e28-8559-0395-9518f8d2c69a/mzaf_15564958026617712113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg
+- titulo: This Is War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/15/15/e315150c-f262-7bed-35dd-3ef6c9212c8b/mzaf_15817658342351301659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg
+- titulo: A Beautiful Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/97/37/2c97372c-4b73-a1c7-25ef-0b1189881743/mzaf_17093048358595162514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/59/d0/b359d085-aa84-aae8-d03c-5305d0bb0111/16UMGIM34076.rgb.jpg/600x600bb.jpg
+- titulo: Closer To The Edge
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/1b/86/e01b866f-23f9-e2d1-2d9c-0b52c4f13727/mzaf_989052422864037256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg
+- titulo: From Yesterday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/9e/a8/099ea828-c09e-cd05-576f-1b83a3375899/mzaf_8415060314999900997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/59/d0/b359d085-aa84-aae8-d03c-5305d0bb0111/16UMGIM34076.rgb.jpg/600x600bb.jpg
+- titulo: Hurricane
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/7b/fa/367bfa64-8894-58e9-8dd0-ceee81ab00c4/mzaf_215189943333257610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fb/58/03/fb5803f7-071b-adc2-73d1-928a772234ac/00602547996091.rgb.jpg/600x600bb.jpg
+- titulo: Attack
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/7f/16/367f16cb-dc2b-cda7-85d0-0bfbce84dc57/mzaf_2607499925092630526.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b3/59/d0/b359d085-aa84-aae8-d03c-5305d0bb0111/16UMGIM34076.rgb.jpg/600x600bb.jpg
+- titulo: Up In The Air
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/74/35/7e743552-62b3-79f4-e162-707622a62b2d/mzaf_7389389449775410096.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/50/66/58/50665882-2b91-e33b-bc5f-23f0ee69cbc3/00602537366613.rgb.jpg/600x600bb.jpg
+- titulo: Night Of The Hunter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/79/e3/8179e34b-0358-0748-cf3a-1fa6cc98ebce/mzaf_15808978196964519972.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/01/31/96/01319629-1806-2f2e-91e9-5494351a9253/05099997827955.jpg/600x600bb.jpg
+- titulo: City Of Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ed/e9/45ede966-8bb2-2249-2106-99a6c54da3ff/mzaf_11664471745980588688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/50/66/58/50665882-2b91-e33b-bc5f-23f0ee69cbc3/00602537366613.rgb.jpg/600x600bb.jpg
+- titulo: Edge Of The Earth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ce/68/c9ce68e0-6d4a-3039-0bc4-6dd365d85a97/mzaf_2169567725209831648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/c0/e7/4ec0e767-ed59-4cdd-f496-d7be92e3bd0a/00602547995940.rgb.jpg/600x600bb.jpg
+- titulo: Walk on Water
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a3/ce/c0a3ce7b-05fd-a984-f36e-a986f37f7ca5/mzaf_8066183292150520880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/73/ff/0f73ff33-6ee4-d4ce-e63a-1c4855d1b915/859712734679_cover.jpg/600x600bb.jpg
+- titulo: Stuck
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/29/43/802943c6-add8-036c-81e3-f24eac7bf895/mzaf_2208891234663048407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f5/61/16/f5611697-e738-b93d-a4a5-a9bb68f7b02c/22CRGIM35460.rgb.jpg/600x600bb.jpg
+- titulo: Stay
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/4c/b7/1a4cb7cc-ba36-a516-db00-e24a45ca9b87/mzaf_11666548615642933890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/e9/e6/8ae9e662-f5e8-6cb6-f739-021a4ef23b95/14UMGIM25093.rgb.jpg/600x600bb.jpg
+- titulo: Rescue Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/f0/c7/2ff0c737-f10c-642c-c1c5-a6331fa9c4c9/mzaf_2398147056143524675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/73/ff/0f73ff33-6ee4-d4ce-e63a-1c4855d1b915/859712734679_cover.jpg/600x600bb.jpg
+- titulo: Do Or Die
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/52/9c/02529c22-edbb-a596-03cd-7da79b6507c1/mzaf_12688168349628056606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/50/66/58/50665882-2b91-e33b-bc5f-23f0ee69cbc3/00602537366613.rgb.jpg/600x600bb.jpg
+- titulo: Capricorn (A Brand New Name)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/5b/b8/a45bb89c-0061-5aff-79b1-ea0760dca30e/mzaf_16759926303576506768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/c0/e7/4ec0e767-ed59-4cdd-f496-d7be92e3bd0a/00602547995940.rgb.jpg/600x600bb.jpg
+- titulo: Seasons
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/11/b5/5911b57d-f3b3-e4e4-81b4-a4d1a3dde4dc/mzaf_4576897308950870057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1f/df/8f/1fdf8fab-2c3b-17f4-6c58-c4adc7c16f09/24CRGIM41828.rgb.jpg/600x600bb.jpg
+- titulo: The Fantasy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/e0/52/aae0528d-8808-1dac-2d7d-d65083e480ce/mzaf_4403182369751869323.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/72/da/fc72da15-5d7a-36e6-17b5-9aec311651e8/14ULAIM00014.rgb.jpg/600x600bb.jpg

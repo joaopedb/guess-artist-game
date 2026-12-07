@@ -1,0 +1,35 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Belo
+revisado: true
+revisar: []
+estreia: 2000
+origem: SP
+formacao: solo
+genero: Pagode/Samba
+cor: '#f9e576'
+parecidos: []
+fontes:
+  musicbrainz: 6e9412c2-642b-404b-afa5-047ab0d6ce3f
+  deezer: 74478
+faixas:
+- titulo: Sensível Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0a/c0/8a/0ac08ad2-8733-380e-e453-1c2dddc1e723/mzaf_13573839479690348677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/23/5f/f7235f30-6627-659a-a10a-c1cab1a7373d/360f43d0-e7e8-4a72-bddb-c601389178a1.jpg/600x600bb.jpg
+- titulo: Mundo de Oz / Telegrama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/41/0e/32/410e3222-1240-a9a2-b57d-e776d476f692/mzaf_14393847935274681728.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/39/a0/92/39a092ad-3f66-ec9a-0e2a-bee6064ea375/886447828243.jpg/600x600bb.jpg
+- titulo: Nascente / Mel na Minha Boca / Quando a Gente Ama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/68/9e/e1689e02-c027-c38b-5be1-1c618766d49e/mzaf_16346780311937603062.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/ce/90/b7ce906c-593d-413a-c7d3-a15e1966bf51/0.jpg/600x600bb.jpg
+- titulo: Vendaval / Um Sonho Bom / Direito de Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3d/a0/303da07a-f922-fbd0-809b-e17df92d922a/mzaf_14829294316800119543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/71/fe/5771feca-1d0a-786c-908f-e461144b69de/5021732469045.jpg/600x600bb.jpg
+- titulo: Barco a Vela / Maravilha / Amor e Amizade / Chega de Sofrer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/9f/d2/669fd28b-d835-d841-9a92-d134dda5c260/mzaf_6959859515327361879.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg
+- titulo: Gamei / Por Tão Pouco / É Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/e2/e2/8ee2e2a3-078a-44fc-d1e7-ce7c163e1c11/mzaf_10463219289278478542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/cd/92/59cd9246-512b-f47c-80e4-5c273b04ecce/0.jpg/600x600bb.jpg
+- titulo: Você Não Me Merece
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/37/f2/4537f267-a0e0-0bbf-2084-d5693357d865/mzaf_15736444021497973692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/c3/8a/d5c38ab7-42d6-0058-fae6-9a5a353408ca/25UM1IM79708.rgb.jpg/600x600bb.jpg

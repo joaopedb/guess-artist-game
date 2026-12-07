@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tim Maia
+revisado: true
+revisar: []
+estreia: 1968
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#8c423d'
+parecidos:
+- sandra-de-sa
+- erasmo-carlos
+- jorge-ben-jor
+- djavan
+- rita-lee
+- ed-motta
+- ney-matogrosso
+- caetano-veloso
+- elis-regina
+- gilberto-gil
+- belchior
+- gonzaguinha
+fontes:
+  musicbrainz: 446ac261-09ae-43f4-a7e1-2c753c0813ce
+  deezer: 13704
+faixas:
+- titulo: Gostava Tanto De Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/41/65/304165f8-f0f3-d004-d18c-30f17cd686e5/mzaf_10839139400925157577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/82/d2/2982d2df-0f8c-dc3b-9fc2-01b8c529f41f/18UMGIM44573.rgb.jpg/600x600bb.jpg
+- titulo: Eu Amo Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/6f/00/506f008c-fa35-eaad-cb9b-d763c6c90d47/mzaf_15001081314303507773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9f/5b/3b/9f5b3b8b-f72c-808a-15e6-0922c915417d/18UMGIM45045.rgb.jpg/600x600bb.jpg
+- titulo: O Descobridor Dos Sete Mares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/f6/59/66f659b7-c8ac-5a46-6a9e-cdeeed61c7e2/mzaf_5005455380582287546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/dc/8e/02dc8e47-d6f3-3aea-43d0-7d6033e7dd84/18UMGIM44922.rgb.jpg/600x600bb.jpg
+- titulo: Azul Da Cor Do Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/f9/8a/29f98a15-b10f-1c9e-346e-704f32dfc1f9/mzaf_11688073474314726322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9f/5b/3b/9f5b3b8b-f72c-808a-15e6-0922c915417d/18UMGIM45045.rgb.jpg/600x600bb.jpg
+- titulo: Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/93/dd/d493dd79-2975-8623-d84c-ea91e5f75f2c/mzaf_16293423792033685374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg/600x600bb.jpg
+- titulo: Não Quero Dinheiro (Só Quero Amar)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/32/ad/d532ad0f-f487-31d0-58f2-1592dbbc0ee3/mzaf_15484373286516825271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg/600x600bb.jpg
+- titulo: Me Dê Motivo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/4e/97/7a4e9771-e436-7b1a-8533-55bff9dd00d3/mzaf_8953107323152791027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/dc/8e/02dc8e47-d6f3-3aea-43d0-7d6033e7dd84/18UMGIM44922.rgb.jpg/600x600bb.jpg
+- titulo: Descobridor Dos Sete Mares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/2c/02/972c02d9-f7ee-ea51-8cce-18ccca260ab1/mzaf_3596154179896213422.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/57/26/8a5726d9-2249-231b-2e7e-2287179a2105/26UM1IM09007.rgb.jpg/600x600bb.jpg
+- titulo: Que Beleza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/d5/88/fed5884d-b224-a862-95de-507352b9c032/mzaf_235668619034606781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4a/56/a0/4a56a02e-afea-644c-c4d7-31a28fb9711e/dj.zivnatrm.jpg/600x600bb.jpg
+- titulo: Réu Confesso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/50/c3/cc50c381-2766-3b7b-4ddb-f09623b88e6c/mzaf_2131556674274339636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/82/d2/2982d2df-0f8c-dc3b-9fc2-01b8c529f41f/18UMGIM44573.rgb.jpg/600x600bb.jpg
+- titulo: Acenda o Farol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/00/b6/7400b6ab-e0df-e94b-0980-dde6e095057e/mzaf_13351839669942346527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/99/a9/d599a981-671c-e46d-eb4d-e1df91918cb4/809274001566.jpg/600x600bb.jpg
+- titulo: Primavera (Vai Chuva)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/60/df/1460dfe7-f7e5-ac0e-d0d3-d5c73ce32b03/mzaf_17745011255063262584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9f/5b/3b/9f5b3b8b-f72c-808a-15e6-0922c915417d/18UMGIM45045.rgb.jpg/600x600bb.jpg
+- titulo: Bom-Senso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/5b/12/075b1277-e66f-f5c2-a090-eebc127fc6f6/mzaf_571343028946732823.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/54/0b/87540b30-b102-4f62-e1fa-312bb574e106/8429006371495.jpg/600x600bb.jpg
+- titulo: Lamento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/5f/de/9e5fde25-4bb4-405a-8c6a-e821306495e0/mzaf_10400473136699841190.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/eb/8e/2b/eb8e2bc3-af56-baa6-6156-111ecac79ed8/20UMGIM45418.rgb.jpg/600x600bb.jpg
+- titulo: Bons Momentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b2/fc/2b/b2fc2b7c-fd51-4bd6-56bf-a3c91dd0325c/mzaf_8427842454684379948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0c/7c/2b/0c7c2bbe-793e-d62f-d04a-6f22fd744501/00602567919339.rgb.jpg/600x600bb.jpg
+- titulo: Lábios De Mel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/24/6e/5b246e8d-70d3-40e7-0c15-ee169b701232/mzaf_10345320531130798008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/39/88/f9/3988f98d-2b76-634b-0c7e-185a1cb93258/23UM1IM66466.rgb.jpg/600x600bb.jpg
+- titulo: A Festa Do Santo Reis
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/72/15/d17215b6-462c-72de-db99-173abfbf6fde/mzaf_7347100749774108337.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg/600x600bb.jpg
+- titulo: Aquele Abraço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/74/70/70747094-618c-cef5-bd48-44b543cd5d49/mzaf_18365539343954118523.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/85/c1/af/85c1af62-6516-3692-5aed-b091b74f53cf/886445706697.jpg/600x600bb.jpg
+- titulo: Você E Eu, Eu E Você (Juntinhos)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/c6/65/e3c66510-733a-4df1-6451-65eb6813ee78/mzaf_2213155162923745443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ec/6f/40/ec6f4026-5562-e8ec-f73e-5b8b8ea58815/00602567919308.rgb.jpg/600x600bb.jpg
+- titulo: Não Vou Ficar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/ce/55/87ce55d3-7afb-f05b-d1db-3bf7d335d4c9/mzaf_14103832434977447815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8c/ef/55/8cef55c4-c154-ab05-87b1-bf5547c3075e/18UMGIM45046.rgb.jpg/600x600bb.jpg

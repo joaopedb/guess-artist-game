@@ -65,7 +65,7 @@ describe("POST /api/palpite", () => {
     expect(r.status).toBe(200);
     const d = await r.json() as { faixas: unknown[]; tentativas: { pistas: { estado: string }[] }[] };
     expect(d.faixas).toHaveLength(2);
-    expect(d.tentativas[0]!.pistas.map((p) => p.estado)).toEqual(["proximo", "incorreto", "exato", "quente"]);
+    expect(d.tentativas[0]!.pistas.map((p) => p.estado)).toEqual(["proximo", "incorreto", "exato", "exato", "quente"]);
 
     const dia = await (await c.dia()).json() as { desafios: { tentativas: unknown[] }[] };
     expect(dia.desafios[0]!.tentativas).toHaveLength(1);
@@ -100,6 +100,39 @@ describe("POST /api/palpite", () => {
     expect((await c.palpite({ modo: "internacional", desafio: 1, pular: true })).status).toBe(404);
     await c.palpite({ modo: "nacional", desafio: 2, artista: "titas" });
     expect((await c.palpite({ modo: "nacional", desafio: 2, pular: true })).status).toBe(409);
+  });
+});
+
+describe("números da revelação", () => {
+  type Numeros = { jogaram: number; porcentagem: number; mediaTentativas: number | null; poucos: boolean };
+  const numeros = async (r: Response) => ((await r.json()) as { revelacao?: { numeros: Numeros } }).revelacao?.numeros;
+
+  it("cada partida terminada conta uma vez; a revelação traz % de acerto e média de quem acertou", async () => {
+    as("2026-12-03T15:00:00Z");
+    const a = cliente(); // perde (8 pulos)
+    for (let i = 0; i < 7; i++) {
+      const r = await a.palpite({ modo: "nacional", desafio: 3, pular: true });
+      expect(await numeros(r)).toBeUndefined(); // nada de números antes do fim
+    }
+    expect(await numeros(await a.palpite({ modo: "nacional", desafio: 3, pular: true }))).toEqual({
+      jogaram: 1, porcentagem: 0, mediaTentativas: null, poucos: true,
+    });
+
+    const b = cliente(); // acerta de primeira
+    expect(await numeros(await b.palpite({ modo: "nacional", desafio: 3, artista: "skank" }))).toEqual({
+      jogaram: 2, porcentagem: 50, mediaTentativas: 1, poucos: true,
+    });
+
+    const c = cliente(); // acerta na segunda
+    await c.palpite({ modo: "nacional", desafio: 3, artista: "titas" });
+    expect(await numeros(await c.palpite({ modo: "nacional", desafio: 3, artista: "skank" }))).toEqual({
+      jogaram: 3, porcentagem: 67, mediaTentativas: 1.5, poucos: true,
+    });
+
+    // jogada depois do fim é recusada e não conta de novo; o GET mostra os mesmos números
+    expect((await c.palpite({ modo: "nacional", desafio: 3, pular: true })).status).toBe(409);
+    const dia = (await (await c.dia()).json()) as { desafios: { revelacao?: { numeros: Numeros } }[] };
+    expect(dia.desafios[2]!.revelacao!.numeros.jogaram).toBe(3);
   });
 });
 

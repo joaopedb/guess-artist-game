@@ -1,0 +1,65 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cidade Negra
+revisado: true
+revisar: []
+estreia: 1990
+origem: RJ
+formacao: banda
+genero: Reggae
+cor: '#dac867'
+parecidos:
+- maskavo
+- natiruts
+- armandinho
+- skank
+- chimarruts
+- o-rappa
+- gabriel-o-pensador
+- jota-quest
+- lulu-santos
+fontes:
+  musicbrainz: 4a95ceff-7445-42f1-b34f-01d680777d85
+  deezer: 16072
+faixas:
+- titulo: A Estrada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/79/1b/53791bc4-343c-a6c3-c61c-fb335899ce6c/mzaf_6020326740073082248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music42/v4/d8/36/4a/d8364a58-a1d1-7f6c-1288-1177a35bcc38/mzm.xjwyoynj.jpg/600x600bb.jpg
+- titulo: A Sombra da Maldade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/a2/3e/74a23eb0-a8a5-28b8-6675-16b4bb6e994e/mzaf_3310345459437752146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fb/e7/03/fbe703d4-902d-e473-90e0-cbd2cfd1db37/886443688148.jpg/600x600bb.jpg
+- titulo: Querem Meu Sangue (The Harder They Come)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/5f/85/385f850a-d92c-37d6-026e-296bb559f86a/mzaf_9766812773399344830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/91/d4/1a91d44f-4be0-0887-6620-2561e80ee2f2/dj.afpuhzoh.jpg/600x600bb.jpg
+- titulo: Firmamento (Wrong Girl To Play With)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/d7/b8/e8d7b8c7-e0b2-e413-79d5-ab3469712944/mzaf_8301006857090770785.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fb/e7/03/fbe703d4-902d-e473-90e0-cbd2cfd1db37/886443688148.jpg/600x600bb.jpg
+- titulo: Eu Também Quero Beijar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/b4/84/38b4841e-f3fc-7015-12d5-f96bd1c0ba7a/mzaf_13575248807360645871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/ca/ff/32caffa5-2284-b007-1161-001958e92181/mzi.zheudidk.jpg/600x600bb.jpg
+- titulo: Falar a Verdade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/18/0c/72180c03-803a-1dc7-5437-5f3b18ad5f3b/mzaf_7337340209481689490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/32/ca/ff/32caffa5-2284-b007-1161-001958e92181/mzi.zheudidk.jpg/600x600bb.jpg
+- titulo: O Erê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/89/30/0c893023-156e-04b4-62a0-4eb0ce0252bf/mzaf_4422122563198114988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fb/e7/03/fbe703d4-902d-e473-90e0-cbd2cfd1db37/886443688148.jpg/600x600bb.jpg
+- titulo: Doutor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/95/c3/6495c33b-a242-ec8d-1e33-f98a8fabb1df/mzaf_4361236271042463264.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/91/d4/1a91d44f-4be0-0887-6620-2561e80ee2f2/dj.afpuhzoh.jpg/600x600bb.jpg
+- titulo: Régia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/61/6d/79616d2d-8c8a-8307-0e86-1bc916f1552b/mzaf_6053472116438109998.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5a/38/58/mzi.kvzcacop.jpg/600x600bb.jpg
+- titulo: A Cor do Sol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/bc/85/16bc851d-758e-fd19-c8dd-5b4c6ee3c240/mzaf_17298548188903057056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/dd/dc/22/dddc2240-927e-d95d-ed24-ff86568665fa/dj.ufttazrp.jpg/600x600bb.jpg
+- titulo: Luta De Classes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/3d/ce/ac3dcedf-e97f-1fe8-5d01-a1a49b6c6f12/mzaf_3435535201374830058.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/91/d4/1a91d44f-4be0-0887-6620-2561e80ee2f2/dj.afpuhzoh.jpg/600x600bb.jpg
+- titulo: Já Foi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/38/69/c4386936-603e-3999-010b-d749347ba454/mzaf_2088436989548938963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fb/e7/03/fbe703d4-902d-e473-90e0-cbd2cfd1db37/886443688148.jpg/600x600bb.jpg
+- titulo: Na Moral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b8/88/13/b88813ad-0963-62e7-4684-5f0795dcdb49/mzaf_3986898109255129672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0e/cb/b2/mzi.qmapvvrd.jpg/600x600bb.jpg
+- titulo: Mensagem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/1f/ac/361fac86-16a8-3140-f706-24b7fd68df48/mzaf_3499074758937871090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fb/e7/03/fbe703d4-902d-e473-90e0-cbd2cfd1db37/886443688148.jpg/600x600bb.jpg

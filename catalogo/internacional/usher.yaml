@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Usher
+revisado: true
+revisar: []
+estreia: 1994
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#6f4f3d'
+parecidos:
+- ne-yo
+- ciara
+- trey-songz
+- mary-j-blige
+- brandy
+- kelly-rowland
+- chris-brown
+fontes:
+  musicbrainz: 3414d446-735a-443c-931f-10634f57e5b9
+  deezer: 17
+faixas:
+- titulo: My Boo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/63/b9/c663b9f6-5433-79ea-edf6-97575fa72e66/mzaf_15786922263961902017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: Hey Daddy (Daddy's Home)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/b3/9e/99b39e53-dd15-2d03-092f-62fd0d73c60b/mzaf_2038042513869954615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/54/a6/1854a647-bf8f-ae81-d5bd-302f893970cf/mzi.jsrvapjm.jpg/600x600bb.jpg
+- titulo: U Remind Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/ed/3f/d5ed3f3d-8f0a-349b-d647-d875ec2c7774/mzaf_10913422415317413089.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/1f/06/e71f062b-71c8-3b06-49d3-a0842a759684/078221471527.jpg/600x600bb.jpg
+- titulo: Burn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/9c/a8/689ca8a7-3925-0ee4-e259-ed869f945063/mzaf_17109772183640198729.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: U Got It Bad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b9/15/49b915dd-bbb4-eaa4-bd29-7cc9a9d00666/mzaf_17285419442186901219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/1f/06/e71f062b-71c8-3b06-49d3-a0842a759684/078221471527.jpg/600x600bb.jpg
+- titulo: Caught Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/05/c3/2f05c320-28ce-ffee-1cc7-f215e080ebed/mzaf_5061815680635208997.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: Scream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/13/66/89136665-b589-b2cd-71c7-5f4a73a6255d/mzaf_15627222181238140329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1f/86/24/1f86245a-25f3-8f0b-9bda-3d41f2b99f2a/886447506189.jpg/600x600bb.jpg
+- titulo: Bad Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/c0/d6/d4c0d6cd-13f4-8fdd-589a-b2f9d6f0a41c/mzaf_1388578226846562095.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: Good Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/ec/14/d2ec14f7-4ab5-aceb-9ed6-8b0e9fbb1535/mzaf_354994877508251652.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5d/4e/12/5d4e123d-e242-ab40-963a-c3f3be051168/617513684414_cover.jpg/600x600bb.jpg
+- titulo: Confessions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/0f/0d/6a0f0dbf-682f-73cd-78f0-2f6ad8cbf783/mzaf_9615646178173686141.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: You Make Me Wanna...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/38/0a/ae380adf-2895-2ed7-a2de-1ab87e26ea4f/mzaf_160454965837256090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/ff/a3/3fffa34f-4699-a646-c175-c936446fc540/dj.rxuxuefh.jpg/600x600bb.jpg
+- titulo: Superstar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/64/03/7d64033c-8ebc-9dd9-63b2-5137abe379e7/mzaf_11556049476081080450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: Nice & Slow (Radio Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/45/b4/0745b449-70cc-cfd4-f3c6-74bb33f4876b/mzaf_2633476551979275988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/d0/37/4fd0373a-a66c-669f-3357-0480eaa9ece4/196589417510.jpg/600x600bb.jpg
+- titulo: U Don't Have to Call
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/9e/d2/d29ed275-ebeb-fe39-74e1-0d3802fbc848/mzaf_3939010214518023153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0d/30/5f/0d305f1f-8f2a-1b7d-a3ec-23df74ad0cbc/mzi.ketyabaz.jpg/600x600bb.jpg
+- titulo: Seduction
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/87/04/698704c3-6673-e292-5b3c-c66d5ad1c114/mzaf_4383188073577548381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/02/c6/e1/02c6e1cd-8d57-97b4-6ef1-77d2be004509/mzi.sjrqsmrq.jpg/600x600bb.jpg
+- titulo: Climax
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/64/96/a264964b-d96d-7ba9-a4fd-86dca630385e/mzaf_9239697937416322754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1f/86/24/1f86245a-25f3-8f0b-9bda-3d41f2b99f2a/886447506189.jpg/600x600bb.jpg
+- titulo: Trading Places
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/bc/15/5fbc153f-cdd5-4e21-eb30-2f28a46af695/mzaf_15049758109709960745.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/11/2a/4e/112a4ebd-2cae-d2b9-9146-66eb8ed095d1/mzi.rlfesxkp.jpg/600x600bb.jpg

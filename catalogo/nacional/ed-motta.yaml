@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ed Motta
+revisado: true
+revisar: []
+estreia: 1988
+origem: RJ
+formacao: solo
+genero: Pop
+cor: '#844a3e'
+parecidos:
+- tim-maia
+- djavan
+- marina-lima
+- rita-lee
+- sandra-de-sa
+- gilberto-gil
+- jorge-vercillo
+- zelia-duncan
+- lulu-santos
+- zeca-baleiro
+- cassia-eller
+- marisa-monte
+fontes:
+  musicbrainz: ffdf7f27-a12c-40fe-8ae3-050b46fc2f79
+  deezer: 15395
+faixas:
+- titulo: Colombina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/5f/ef/275feff3-2c2b-7f86-b681-89fbc6deb462/mzaf_14364076952100891708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/b5/1c/a9b51cb1-9c84-2b3a-3dfb-dcf0f310185a/06UMGIM27615.rgb.jpg/600x600bb.jpg
+- titulo: Fora Da Lei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/46/dc/16/46dc166e-c405-8516-9fb9-330a9e932ee4/mzaf_12932790119503852381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/78/25/51/78255111-878e-ff97-8e4b-4e66c39420ab/00602435104720.rgb.jpg/600x600bb.jpg
+- titulo: Manuel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/93/2a/73932a05-229b-9063-cd75-4c1bb0ffa817/mzaf_525716503598879499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b4/ec/36/b4ec36ae-474a-569e-d91f-5ef4562727ff/dj.qutvmaxc.jpg/600x600bb.jpg
+- titulo: Vamos dançar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/89/7d/f6897d12-a9d7-e33d-0a56-493e1020d7b8/mzaf_7777524958686947616.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4f/c9/79/4fc979fc-65a1-43eb-2a4b-05b31dc44273/190296913105.jpg/600x600bb.jpg
+- titulo: Samurai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8f/79/d3/8f79d375-a27e-ecfb-095e-229f2cfd2d2b/mzaf_12922397024974617970.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/f4/48/c4/f448c470-54d7-764d-c7b5-52cd2f657572/886445462890.jpg/600x600bb.jpg
+- titulo: Daqui Pro Méier
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/89/75/b38975cc-1e70-96ea-c272-ac80a99e2949/mzaf_1691695507887782406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/78/25/51/78255111-878e-ff97-8e4b-4e66c39420ab/00602435104720.rgb.jpg/600x600bb.jpg
+- titulo: Toc-Toc
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/31/d6/c131d6e2-9299-55ba-85d7-175f8a6703eb/mzaf_9332191497363220978.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/68/94/e568947a-e783-8799-b5f4-af3612e60cd9/cover.jpg/600x600bb.jpg
+- titulo: Tem Espaço Na Van
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/af/ae/62afaef6-18d2-dbe9-f530-6298448c25c4/mzaf_17638793286643512628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/82/d3/8282d3d8-e020-7acd-798f-0b516725ad54/0.jpg/600x600bb.jpg
+- titulo: Vendaval
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/77/8a/01/778a013b-a8a6-bb3e-4107-ea04a33bdfed/mzaf_10954156008371994196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/78/25/51/78255111-878e-ff97-8e4b-4e66c39420ab/00602435104720.rgb.jpg/600x600bb.jpg
+- titulo: Dez Mais Um Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/33/76/c6337605-7997-3f2e-52a7-21a65849c169/mzaf_783054482735755912.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/82/82/d3/8282d3d8-e020-7acd-798f-0b516725ad54/0.jpg/600x600bb.jpg
+- titulo: Nefertiti
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ca/40/13/ca40134f-7685-c217-11ca-aa751a1767e2/mzaf_8796386052013114729.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c0/9a/75/c09a7571-48e0-ea58-cf54-0fd20efef742/0.jpg/600x600bb.jpg
+- titulo: Baixo rio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/40/7e/0f407e28-21d3-c0c5-dcd3-8fcbfd11e7a6/mzaf_11738564842236703782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f2/25/86/f2258641-491c-d213-0674-a15403e0b436/00602435111322.rgb.jpg/600x600bb.jpg
+- titulo: O Desejo Está Nu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/6e/ab/f96eabbd-c800-f07b-5211-02ae012e2f6a/mzaf_11345841593808787309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/68/94/e568947a-e783-8799-b5f4-af3612e60cd9/cover.jpg/600x600bb.jpg
+- titulo: Eu Quero Ser Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/11/42/90114247-9af6-106b-694a-ccf80a45961e/mzaf_13804275609515416253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/68/94/e568947a-e783-8799-b5f4-af3612e60cd9/cover.jpg/600x600bb.jpg
+- titulo: Mágica De Um Charlatão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/79/1b/60791ba8-31af-2251-f065-9bbb3c225ae5/mzaf_7766700846025572925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/b5/1c/a9b51cb1-9c84-2b3a-3dfb-dcf0f310185a/06UMGIM27615.rgb.jpg/600x600bb.jpg
+- titulo: S.O.S Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/e0/b5/50e0b599-87e4-6598-03cd-b6e27bb4c1cc/mzaf_16488469446062391734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/42/84/39/428439b5-1cbc-5d21-5a90-219729b9d2ff/Capa_10153-2_Ed_Motta.jpg/600x600bb.jpg
+- titulo: Beth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/d8/8c/34d88cd5-4635-0914-c274-bef5c22636ce/mzaf_2591525014650187569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/68/94/e568947a-e783-8799-b5f4-af3612e60cd9/cover.jpg/600x600bb.jpg
+- titulo: Coisas do Brasil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ba/57/7e/ba577e1b-caac-106d-9016-6ffc078d7a84/mzaf_16941534795419801730.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/b7/7c/c5b77c75-8b99-6a21-f6bf-8041f9d21642/889176005718.tif/600x600bb.jpg
+- titulo: Pisca Alerta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/c9/80/95c98004-df16-1b4e-9016-c23c8d23f0e4/mzaf_10536948195361017159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/b5/1c/a9b51cb1-9c84-2b3a-3dfb-dcf0f310185a/06UMGIM27615.rgb.jpg/600x600bb.jpg
+- titulo: Flores da Vida Real
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/7c/b9/37/7cb937b1-a881-94c4-07cb-5fefa852743f/mzaf_4156090067781545447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/6e/92/656e921e-8871-0fde-2017-8f3dfcb624e7/196006036515.jpg/600x600bb.jpg

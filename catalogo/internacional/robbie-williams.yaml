@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Robbie Williams
+revisado: true
+revisar: []
+estreia: 1996
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#313845'
+parecidos:
+- keane
+- elton-john
+- madonna
+- phil-collins
+- james-blunt
+- george-michael
+- sting
+- cyndi-lauper
+- rod-stewart
+- u2
+- queen
+- alanis-morissette
+fontes:
+  musicbrainz: db4624cf-0e44-481e-a9dc-2142b833ec2f
+  deezer: 212
+faixas:
+- titulo: Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/c4/ef/dbc4ef3c-971b-d994-8b0a-d6fafb8b1d4c/mzaf_3744403419719077600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6f/fe/2b/6ffe2b0e-df9d-ab6f-220e-79785b0bdb6c/13UMGIM19711.rgb.jpg/600x600bb.jpg
+- titulo: Feel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/f2/6b/d8f26be8-f12c-c765-f464-42dbec71d695/mzaf_7779082716498707465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/5b/aa/175baada-cb64-e3cb-b319-d697208a5e0f/00724354399459.rgb.jpg/600x600bb.jpg
+- titulo: Sexed Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/7c/bb/ca7cbb8e-a212-9257-cf49-28426dc757d7/mzaf_17042319290222591584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/5b/aa/175baada-cb64-e3cb-b319-d697208a5e0f/00724354399459.rgb.jpg/600x600bb.jpg
+- titulo: Advertising Space
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/49/0f/82490fce-82fd-f0c8-6fa0-37c9d56321ab/mzaf_2379595102491315655.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ec/12/f7/ec12f7c5-5fdc-0cb1-e620-46af7546773a/13UABIM56969.rgb.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out (BBC Radio 2 Allstars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/fe/bf/07febf04-d8de-167b-363b-4f7ae1bbbee5/mzaf_11893697809404400924.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/2a/40/9b2a4017-2de5-65ec-5713-cb8c8551f98b/20UMGIM97999.rgb.jpg/600x600bb.jpg
+- titulo: Let It Snow! Let It Snow! Let It Snow!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/98/88/229888c0-4f0f-3249-bf64-4361b2643ae7/mzaf_12723889777742006983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/73/c9/d173c945-4b56-2e17-5da5-874b9a8c609c/886448887188.jpg/600x600bb.jpg
+- titulo: She's Madonna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/a2/fa/76a2fa5e-5b52-932b-aca2-a89e0d09b534/mzaf_4929769234853780450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/f3/fa/1d/f3fa1d98-480b-82df-57f1-17593ba424d7/00094638972853.jpg/600x600bb.jpg
+- titulo: She's The One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/aa/88/68aa887b-b3e2-61f2-b8b3-a8c4b9f055d5/mzaf_1196837354078133040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fc/a9/c1/fca9c14c-79d5-e9b4-133d-94f5e4fcf0c6/886449974887.jpg/600x600bb.jpg
+- titulo: Candy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/49/c8/a949c86f-3c81-f5ae-7816-a5b61fef5a09/mzaf_10823508891182888875.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/b8/66/85b86603-d0e1-d7f7-378d-6d38227892e0/859725042754.png/600x600bb.jpg
+- titulo: Love My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/f5/5b/2af55bb6-143d-5377-b808-0f672cddfe60/mzaf_212329258174411053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/e8/d6/ede8d6ea-12cc-3c42-5ada-bf52aa62a738/dj.uwmxmlye.jpg/600x600bb.jpg
+- titulo: Millennium
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/e6/31/28e6312a-e38e-9135-30f6-c86a335d27b7/mzaf_8434305421091069665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/51/16/fc/5116fc74-8cfb-f3ea-0fdc-de535f79b322/13UMGIM19712.rgb.jpg/600x600bb.jpg
+- titulo: Supreme
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/f4/00/64f40042-2aca-ec6e-42f4-f733c75cccdb/mzaf_6360762001736793560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/7e/86/007e86ab-c423-d557-5e0c-54b9e2229c34/13ULAIM55975.rgb.jpg/600x600bb.jpg
+- titulo: Rock DJ
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/cc/77/b6cc77d4-a67e-3abb-8272-8c0045798ec2/mzaf_5325171675505596210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/c5/d8/6ec5d8b3-763c-b42c-8136-463d4b90c220/00724352850556.rgb.jpg/600x600bb.jpg
+- titulo: Beyond the Sea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/0e/c2/fb0ec2c3-9129-98f5-272c-6a48adb46beb/mzaf_3552634971475544346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/a0/96/e0/a096e0f0-e0cf-4dc4-1faf-7bb6fe8aecf2/05099955911153.jpg/600x600bb.jpg
+- titulo: Tripping
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/b9/3b/53b93bc4-0b30-01a5-7655-0f92ed162539/mzaf_16202169236760835424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ec/12/f7/ec12f7c5-5fdc-0cb1-e620-46af7546773a/13UABIM56969.rgb.jpg/600x600bb.jpg
+- titulo: Go Gentle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/df/a0/ebdfa035-2a48-cff9-31a4-a1ef7f5ccfb4/mzaf_3303865883952320330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/80/d0/6680d014-6cf9-ddfc-98e7-1ba16b770442/602537517114.png/600x600bb.jpg
+- titulo: Beauty In Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/e4/24/83e42498-b2b2-2056-b421-4d40c69d0e58/mzaf_1453098182847861295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/3a/78/903a78aa-e37b-79a8-5fea-6796c032972d/cover.jpg/600x600bb.jpg
+- titulo: No Regrets
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/68/da/7e68daff-8814-7186-b20d-1cdfb906f375/mzaf_15325908260912757061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fc/a9/c1/fca9c14c-79d5-e9b4-133d-94f5e4fcf0c6/886449974887.jpg/600x600bb.jpg
+- titulo: Come Undone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/fa/85/9afa85b3-bdc1-a9c1-ed80-b3ac3d18030e/mzaf_7457548715073738934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/e2/73/3d/e2733dd9-4a6e-e014-bb79-e10daf1e6f4f/00724355221957.jpg/600x600bb.jpg
+- titulo: Let Me Entertain You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/84/0c/31840c0e-0b7c-7859-effe-52314dc30ca5/mzaf_18431058477912551645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fc/a9/c1/fca9c14c-79d5-e9b4-133d-94f5e4fcf0c6/886449974887.jpg/600x600bb.jpg

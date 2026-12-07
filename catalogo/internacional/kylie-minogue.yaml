@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kylie Minogue
+revisado: true
+revisar: []
+estreia: 1987
+origem: AU
+formacao: solo
+genero: Pop
+cor: '#969392'
+parecidos:
+- madonna
+- donna-summer
+- christina-aguilera
+- cyndi-lauper
+- lady-gaga
+- pet-shop-boys
+- whitney-houston
+- britney-spears
+- george-michael
+- dua-lipa
+fontes:
+  musicbrainz: 2fddb92d-24b2-46a5-bf28-3aed46f4684c
+  deezer: 479
+faixas:
+- titulo: Can't Get You out of My Head
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/54/20/b654208f-d27a-1cf7-ca39-73f68c1b8c2f/mzaf_14336955722289636040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/0e/c1/e10ec1e0-d576-e531-15a1-0f99d619c775/827568018267.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out (BBC Radio 2 Allstars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/fe/bf/07febf04-d8de-167b-363b-4f7ae1bbbee5/mzaf_11893697809404400924.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/2a/40/9b2a4017-2de5-65ec-5713-cb8c8551f98b/20UMGIM97999.rgb.jpg/600x600bb.jpg
+- titulo: last night i dreamt i fell in love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/6d/d0/bf6dd032-2adb-1e93-2bea-756a9884daee/mzaf_5034184374412703117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/c3/54/67c354a1-a72b-cd48-6382-3939b57d4595/196872802603.jpg/600x600bb.jpg
+- titulo: Padam Padam
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/72/90/f97290f8-8065-58db-207d-b5b07f8d4f93/mzaf_5914100244184604846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/28/e2/0728e2f8-172e-9070-fe92-2580230380c4/4099964198737.jpg/600x600bb.jpg
+- titulo: In My Arms
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/8f/d9/f78fd9e5-6041-7267-9237-95f880f420e9/mzaf_14253109565983895820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b7/d6/77/b7d677e7-0f3b-b701-ce58-6200ae9d5f5a/5099923409354.jpg/600x600bb.jpg
+- titulo: Get Outta My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/6c/3a/2e6c3a8e-5b9a-1490-f28e-c0712ecad3c9/mzaf_13316801111655325708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9f/df/fb9fdfc5-9293-9820-fc16-cafe87ce39cb/5099964812755_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: Love Sensation (Afterhours Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/61/74/e5617434-7bbd-92fb-642e-d21263091209/mzaf_6828951088414367253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/b5/77/b6b577cb-45c7-1cc1-7d66-373eb1dc582f/054391210685.jpg/600x600bb.jpg
+- titulo: In Your Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/6f/2a/8a6f2a19-3e52-cff9-84fa-c1c43e0861a8/mzaf_194553465224677369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/0e/c1/e10ec1e0-d576-e531-15a1-0f99d619c775/827568018267.jpg/600x600bb.jpg
+- titulo: Especially for You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/48/72/c7/4872c740-86c3-1364-dfb6-876fc9637c95/mzaf_7451587090561964025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/08/ab/e9/08abe91a-ca12-318f-e242-98254ed1b113/dj.edodxfhi.jpg/600x600bb.jpg
+- titulo: All The Lovers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/54/20/cb54201a-809d-04c3-ac8d-f28ca9cc93d9/mzaf_7007126106200586678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/9f/df/fb9fdfc5-9293-9820-fc16-cafe87ce39cb/5099964812755_1500x1500_300dpi.jpg/600x600bb.jpg
+- titulo: Kids (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/70/e0/e970e023-c5d1-05d6-41a3-55343f32beaa/mzaf_15451411236441776088.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/7e/86/007e86ab-c423-d557-5e0c-54b9e2229c34/13ULAIM55975.rgb.jpg/600x600bb.jpg
+- titulo: I Should Be so Lucky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/26/83/98268339-83ec-04ad-55b1-97e71c473bdf/mzaf_16329620559023718335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/27/9c/9e/279c9e1c-b006-4d3a-fb25-63ff64afc943/5060203290115.jpg/600x600bb.jpg
+- titulo: Come into My World (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/96/b4/2c96b413-f46d-094c-8bcb-9f300870076f/mzaf_6774636476745355984.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/0e/c1/e10ec1e0-d576-e531-15a1-0f99d619c775/827568018267.jpg/600x600bb.jpg
+- titulo: Confide in Me (Radio Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/e1/1c/61e11cf2-c889-5815-4b2c-30d0b6112582/mzaf_11149220030156952387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d8/cc/5b/d8cc5b23-36f0-300d-7faa-b143c0f705db/4050538509816.jpg/600x600bb.jpg
+- titulo: The Loco-Motion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/71/d9/3871d968-741d-7fc9-275a-3b6d126893f5/mzaf_31723106070368154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/15/c4/95/15c495d2-30cb-2a84-88dc-47545b86e414/5060203290009.jpg/600x600bb.jpg
+- titulo: Dance Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/69/eb/cd69ebbd-2a3e-7f4a-0535-81d407b6dd32/mzaf_12726423909690345755.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/2b/1b/3a2b1bdb-f404-e20a-4d0a-47c454f1c3fa/075678612466.jpg/600x600bb.jpg
+- titulo: My Oh My (with Bebe Rexha & Tove Lo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/45/ec/f345ec13-8ec1-2eda-533f-9d7f4e780801/mzaf_8104228345730061368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/f2/48/cef2482f-5d53-7df4-f772-ce760f74c95d/4099964050394.jpg/600x600bb.jpg
+- titulo: These Alarms
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/a4/8a/63a48a76-6623-4446-1529-927d0cb05432/mzaf_3365435072013702547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/2f/4a/582f4a16-048d-5cc2-e722-8ed21d8f6cc1/4099964270594.jpg/600x600bb.jpg
+- titulo: Santa Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/41/c9/6541c9fd-09a4-e74c-f12d-ed3ebd2f16d7/mzaf_11595507214524497862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/95/15/35/95153543-6066-f2e8-a1db-1b081188bdbd/5099907067853.jpg/600x600bb.jpg
+- titulo: Slow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/0c/d2/040cd20d-7505-0987-f267-c8dba1e2ba6e/mzaf_12143563320104877799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/2f/d8/f0/2fd8f02d-fc74-f260-897b-c1fa10bfd6d0/dj.frdkawlz.jpg/600x600bb.jpg

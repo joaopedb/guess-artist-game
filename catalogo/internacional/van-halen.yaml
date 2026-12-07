@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Van Halen
+revisado: true
+revisar: []
+estreia: 1978
+origem: US
+formacao: banda
+genero: Rock
+cor: '#8f4c3e'
+parecidos:
+- kiss
+- aerosmith
+- deep-purple
+- scorpions
+- ac-dc
+- bon-jovi
+- guns-n-roses
+- motley-crue
+- ozzy-osbourne
+fontes:
+  musicbrainz: b665b768-0d83-4363-950c-31ed39317c15
+  deezer: 1168
+faixas:
+- titulo: Can't Stop Lovin' You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/f4/58/22f458d1-1c57-1c04-4014-f2fb99c22409/mzaf_932781319434035570.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9f/d9/9b/mzi.kkevrnyx.jpg/600x600bb.jpg
+- titulo: Panama (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/06/da/4406da6f-91f9-863b-4412-d280734bc0fc/mzaf_14793287219191082489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/98/f7/7998f761-20e0-aa8e-4fb2-190062af1638/603497894161.jpg/600x600bb.jpg
+- titulo: Ain't Talkin' 'Bout Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/03/bf/c203bfcd-0136-4be1-4bd4-f29c3e3b2d6d/mzaf_8076290197720489084.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg
+- titulo: You Really Got Me (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/a3/30/60a33000-01d2-e7b9-67c0-e8540e6ca6a6/mzaf_5925016001126453243.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg
+- titulo: Right Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/84/2d/07842d7d-94a3-5e5f-ab31-2e2c24b9fbfb/mzaf_99924708490334500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/de/0f/d8de0fcf-08ee-bc28-ac19-fd3d4ccab220/mzi.glkndtsv.jpg/600x600bb.jpg
+- titulo: Why Can't This Be Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/9d/e5/4e9de524-e81f-9a1a-5a59-8c5904a0aa9f/mzaf_1851642700873819674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a2/ff/14/a2ff145c-ff55-1bc0-50ed-d7817bbcde8f/mzi.hmtxyyhj.jpg/600x600bb.jpg
+- titulo: Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/73/d3/96/73d39683-0bee-608c-fd60-7b4ca5cf21c8/mzaf_9228456848986785925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a2/ff/14/a2ff145c-ff55-1bc0-50ed-d7817bbcde8f/mzi.hmtxyyhj.jpg/600x600bb.jpg
+- titulo: Love Walks In
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/41/42/f0414261-cdae-d13c-b7fc-0f733717d9fd/mzaf_5519553267167977200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a2/ff/14/a2ff145c-ff55-1bc0-50ed-d7817bbcde8f/mzi.hmtxyyhj.jpg/600x600bb.jpg
+- titulo: Don't Tell Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/41/57/c3415747-f68a-5851-cfaa-ea55eaaa7eaa/mzaf_8882873843847456559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/9f/d9/9b/mzi.kkevrnyx.jpg/600x600bb.jpg
+- titulo: Hot for Teacher (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/4e/c9/8e4ec904-d6f3-ed70-31d8-553cb258499d/mzaf_5812981033471933516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/98/f7/7998f761-20e0-aa8e-4fb2-190062af1638/603497894161.jpg/600x600bb.jpg
+- titulo: When It's Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/56/f2/9c56f2ad-edc2-df3b-6122-45e1779d0251/mzaf_10961501602591245077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/8d/e1/ec/mzi.lphcptkc.jpg/600x600bb.jpg
+- titulo: Not Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/ce/13/5fce13a9-c9e4-bb77-db9c-49c4a40be6a8/mzaf_2030283380152403428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/0f/97/c50f9765-f288-3699-4b43-60ff65e4de98/mzi.ckxplkjm.jpg/600x600bb.jpg
+- titulo: Eruption (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/bf/7d/4ebf7de1-bb2e-a0d8-fc66-3bb5c63e233f/mzaf_5485685247231022672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg
+- titulo: Runnin' with the Devil (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/6b/36/726b3685-a07b-15d3-4b82-55cbb28b56ec/mzaf_1082220670115555934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7a/ef/88/7aef88ad-25aa-be91-eb78-8917c3f114f7/603497894130.jpg/600x600bb.jpg
+- titulo: Humans Being
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/60/f5/da60f54e-256d-88ee-ff81-4842c057a8f2/mzaf_92480681039893993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/34/15/80/341580d4-dae6-2809-8797-ee7930ddb643/603497891085.jpg/600x600bb.jpg
+- titulo: Dance the Night Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/51/ad/f151ad37-c301-dbfe-1dc2-f5d3e91f8aee/mzaf_15514532398128238919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/81/68/7b/81687b1e-f9f1-d3bd-aa46-62dc9ec9f529/603497894222.jpg/600x600bb.jpg
+- titulo: I'll Wait (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/fc/6b/c2fc6b1e-6246-962f-e393-638b64762730/mzaf_13081524621777774251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/98/f7/7998f761-20e0-aa8e-4fb2-190062af1638/603497894161.jpg/600x600bb.jpg
+- titulo: Unchained (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/13/76/54137647-90b9-8e00-0e21-bdc5cad3cd9d/mzaf_17409643256057361504.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d3/af/22/d3af221a-277b-e859-8e20-5608c000a813/603497894185.jpg/600x600bb.jpg

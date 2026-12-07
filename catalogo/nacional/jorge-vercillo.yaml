@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jorge Vercillo
+revisado: true
+revisar: []
+estreia: 1996
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#93ccd4'
+parecidos:
+- ana-carolina
+- djavan
+- maria-gadu
+- vanessa-da-mata
+- zelia-duncan
+- marisa-monte
+- sandra-de-sa
+fontes:
+  musicbrainz: 9eb42a57-60f8-4093-a45d-1d882bdc7b8c
+  deezer: 244698
+faixas:
+- titulo: Final Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/ef/68/deef6894-ec54-18f5-5217-78b55a54ef56/mzaf_11105297982302497818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3c/b5/52/3cb55234-1746-a955-cce6-b194140b29fc/13UABIM34717.rgb.jpg/600x600bb.jpg
+- titulo: Monalisa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/87/f5/4987f56e-e033-e6ea-f09d-1b6f7e460ad0/mzaf_5103159902657620091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/da/34/04da34e8-b918-9154-926f-e45d1599e4db/13UMGIM90101.rgb.jpg/600x600bb.jpg
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: Homem-Aranha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/43/8a/3a438a28-8efa-09b8-8971-e056e157294f/mzaf_1088249504868547721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/cd/4e/e2cd4e55-b929-5584-d219-0a94fd3a5792/00094636651651.jpg/600x600bb.jpg
+- titulo: Que Nem Maré
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/94/c6/6a94c6a6-af1c-75f0-0e7f-9de2bc33adf7/mzaf_17765687886314191895.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/cd/4e/e2cd4e55-b929-5584-d219-0a94fd3a5792/00094636651651.jpg/600x600bb.jpg
+- titulo: Ela Une Todas As Coisas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f2/41/eb/f241eba3-9093-6462-667e-b5f3ccf85b21/mzaf_3538325431945521610.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/47/57/1c/47571c39-e3ac-0cf0-22dc-e9bef8afa63e/05099969924057.jpg/600x600bb.jpg
+- titulo: Sensível Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/0e/10/8f0e10f0-71d7-cd1c-4d90-314f165ccc6f/mzaf_5143649608076693648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/ed/a6/33eda6cc-b65f-861c-3f3f-75bef07cc578/7316475516506.jpg/600x600bb.jpg
+- titulo: Melhor Lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/e1/5f/72e15f5e-4e06-d5f7-48a3-9cb713e436f4/mzaf_13736749784981182364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/cd/4e/e2cd4e55-b929-5584-d219-0a94fd3a5792/00094636651651.jpg/600x600bb.jpg
+- titulo: Arco Íris
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/d8/30/42/d83042fa-0f79-18b4-e87e-74f636f3929f/mzaf_15120929806456540349.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/c6/6e/8bc66efd-3782-00c9-c919-df409864bfb3/7892141647830.jpg/600x600bb.jpg
+- titulo: Algo Me Diz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/52/dc/c652dc20-ccbf-6f3c-31dc-95fae828c4e7/mzaf_11908601545062027682.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/00/a3/d300a371-2b37-b0bd-ddb6-c5b820d7ab0e/1963624394889_cover.png/600x600bb.jpg
+- titulo: Ciclo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/b0/cf/a3b0cff2-54e8-2f6a-00e2-9f608e7a34d1/mzaf_1052307107006962026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/cd/4e/e2cd4e55-b929-5584-d219-0a94fd3a5792/00094636651651.jpg/600x600bb.jpg
+- titulo: Fenix
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/c4/54/42c454cd-baa9-8789-22fc-58be46c7d07c/mzaf_11028864580283311970.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/cd/4e/e2cd4e55-b929-5584-d219-0a94fd3a5792/00094636651651.jpg/600x600bb.jpg
+- titulo: Do Jeito Que For
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/64/00/c364008f-a85a-444b-189e-d34248938f50/mzaf_17715155155241350594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/1b/b4/c41bb469-2d6c-0687-9a77-747cc4e7257d/13UMGIM90102.rgb.jpg/600x600bb.jpg
+- titulo: Em Orbita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/f6/37/e5f637a5-030b-9a05-da1a-37496d8fcc1f/mzaf_7746046596920387399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/4c/5f/084c5fcb-b498-4def-6144-c9ef231393d9/20UMGIM60693.rgb.jpg/600x600bb.jpg
+- titulo: As Arvores
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/60/23/90602364-e7c6-b816-c431-6cd889bd144c/mzaf_16859939231021533947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/da/34/04da34e8-b918-9154-926f-e45d1599e4db/13UMGIM90101.rgb.jpg/600x600bb.jpg
+- titulo: Me transformo em luar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d4/4b/88/d44b8814-4c6b-fd89-6489-69e16000b892/mzaf_813337183101044629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/e4/75/02/mzi.omvnixeo.jpg/600x600bb.jpg
+- titulo: Atemporal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/bf/01/a2bf01a3-47b5-98a4-316f-8caebae3be68/mzaf_13359716053911940982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/99/30/fd993042-5be5-4d36-e7c1-855615ee1e76/0.jpg/600x600bb.jpg
+- titulo: Avesso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/4d/78/f54d78e5-968a-0c71-97f8-e9ab0a5c779e/mzaf_17500403023336923702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/4c/5f/084c5fcb-b498-4def-6144-c9ef231393d9/20UMGIM60693.rgb.jpg/600x600bb.jpg
+- titulo: O Reino Das Águas Claras
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/20/d2/cf20d219-2f48-22dc-f05b-cfbd087128d9/mzaf_3319876923581241991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/1b/b4/c41bb469-2d6c-0687-9a77-747cc4e7257d/13UMGIM90102.rgb.jpg/600x600bb.jpg

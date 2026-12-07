@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: James Arthur
+revisado: true
+revisar: []
+estreia: 2011
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#585d70'
+parecidos:
+- lewis-capaldi
+- anne-marie
+- sam-smith
+- shawn-mendes
+- alessia-cara
+- james-bay
+- ellie-goulding
+fontes:
+  musicbrainz: 56f62fe8-d3a0-46e0-b5df-a64a8b4b4274
+  deezer: 873890
+faixas:
+- titulo: Say You Won't Let Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/5b/00/ca5b0049-9204-38a8-7e2e-bc7e79841b57/mzaf_3241303717288164662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/c2/89/9cc289cb-66fe-a754-8ec7-859d76d65c55/886445946789.jpg/600x600bb.jpg
+- titulo: Car's Outside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/91/f0/5a91f049-a352-05ff-7795-eb0249c63ba2/mzaf_2729898452274090473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/3e/86/2b3e86e6-c21f-329b-a629-ca53c070ebd6/886446678108.jpg/600x600bb.jpg
+- titulo: Naked
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/cb/0b/4fcb0b20-d5dd-baf0-25eb-236e98cecdde/mzaf_7507868165895069233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/3e/86/2b3e86e6-c21f-329b-a629-ca53c070ebd6/886446678108.jpg/600x600bb.jpg
+- titulo: Train Wreck
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/62/ee/7062ee77-3e47-4831-4873-baa7078c1d7d/mzaf_958638522195519394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/c2/89/9cc289cb-66fe-a754-8ec7-859d76d65c55/886445946789.jpg/600x600bb.jpg
+- titulo: Can I Be Him
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/6b/e9/f76be9c8-3499-c06a-1173-8e26a8c8602c/mzaf_1380588992682647304.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/c2/89/9cc289cb-66fe-a754-8ec7-859d76d65c55/886445946789.jpg/600x600bb.jpg
+- titulo: Falling Like The Stars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/ce/04/dece04eb-f9b7-8b5f-61db-0e1a8785a619/mzaf_6709077293975656123.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c3/1e/08/c31e0808-22a3-b646-3d52-024db3e34187/886447685402.jpg/600x600bb.jpg
+- titulo: Work With My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/1b/3f/891b3fdb-2a9c-7714-2d4f-32e8771bc99d/mzaf_10894126093428431007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a5/1d/c6/a51dc6db-ebf7-ecc8-9aa3-52a27e2e7756/196589731814.jpg/600x600bb.jpg
+- titulo: SORRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/f4/a0/a9f4a0f4-a4f2-90d3-5064-f8fab8125bd4/mzaf_7647797029801656920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/31/77/ae317733-57e3-cd62-6bfe-0b1223d7e401/25UM1IM68345.rgb.jpg/600x600bb.jpg
+- titulo: A Year Ago
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/6f/b6/116fb658-9e25-9523-af48-4218edc812a0/mzaf_9465700079335921911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1f/80/ce/1f80ce07-9c3d-c81f-c4d2-aecc2260ea05/196589994875.jpg/600x600bb.jpg
+- titulo: Waste My Tears
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/8a/33/158a339f-d348-6c02-6ba2-eaff12266cbb/mzaf_7609153542336347611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/7e/28/807e28ea-ca6e-6e7b-e3ee-b43a7c64adc7/196874718995.jpg/600x600bb.jpg
+- titulo: Sleepwalking
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/ec/29/38ec29c1-b855-09b6-ce27-4b71f1f573e2/mzaf_5811528971275022523.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/74/91/0a749187-3552-e4f0-36ca-17d55f00d1e5/196871439244.jpg/600x600bb.jpg
+- titulo: A Thousand Years
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/46/b7/8746b737-661c-7245-45cc-46ba377483c7/mzaf_2638246833892807544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0d/bc/6b/0dbc6b28-3393-1852-6f2a-fedbc11312e3/196589981929.jpg/600x600bb.jpg
+- titulo: Empty Space
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/d2/f2/75d2f223-9eff-5eaf-f558-9383e378799b/mzaf_8184128277408607257.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/da/2c/3d/da2c3d27-15a9-6fbb-c2b0-32fda1af8bf2/886447307021.jpg/600x600bb.jpg
+- titulo: Quite Miss Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/51/b3/cd51b381-1e2e-cca7-3b99-bd73fd0542bf/mzaf_10257794126013895198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/3e/86/2b3e86e6-c21f-329b-a629-ca53c070ebd6/886446678108.jpg/600x600bb.jpg
+- titulo: Safe Inside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/92/03/c392032f-7168-cfdf-c96e-23e9853916e1/mzaf_12587326993776923896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/c2/89/9cc289cb-66fe-a754-8ec7-859d76d65c55/886445946789.jpg/600x600bb.jpg
+- titulo: Medicine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/d7/69/f4d769ae-b5c2-a6c0-6680-6647ffd8aeab/mzaf_12390074942319316205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/1f/fb/cb1ffbaa-cdc5-6a0b-a225-c41379d1dfc4/886449069798.jpg/600x600bb.jpg
+- titulo: Just Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/ba/b8/e1bab8ae-c831-bfb0-3696-337d97179585/mzaf_15193653064396177736.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/22/d6/b422d6cf-f84b-54bd-3f81-89781107d6ed/196871557108.jpg/600x600bb.jpg
+- titulo: Driving Home For Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/64/66/7c646687-6b8d-ebe2-8770-aca34101a1c4/mzaf_6077547531308199627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/8d/f4/6b8df4e1-f263-3b12-eef9-3a5bee8906a7/196874938621.jpg/600x600bb.jpg

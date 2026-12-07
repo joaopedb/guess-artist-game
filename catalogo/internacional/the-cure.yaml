@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Cure
+revisado: true
+revisar: []
+estreia: 1978
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#dc5976'
+parecidos:
+- depeche-mode
+- the-smiths
+- simple-minds
+- david-bowie
+- u2
+- tears-for-fears
+- inxs
+- r-e-m
+fontes:
+  musicbrainz: 69ee3720-a7cb-4402-b48d-a02c366f2bcf
+  deezer: 381
+faixas:
+- titulo: Boys Don't Cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/c0/a6/5dc0a696-c184-8e3b-3634-ddc809f08f05/mzaf_16877412045427333602.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/cd/b6/b0cdb6e9-4306-2c5c-b23c-3f6440bc5f3f/06UMGIM36604.rgb.jpg/600x600bb.jpg
+- titulo: Friday I'm In Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/be/eb/33beebed-3a2f-f708-87a9-231eab26ed29/mzaf_13541456186338220019.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/600x600bb.jpg
+- titulo: Inbetween Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/4f/80/504f806b-3636-0a95-bd37-141670e6ec2d/mzaf_8295479496728606588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/600x600bb.jpg
+- titulo: Close To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/d7/2b/40d72bc7-472d-00c0-9f2e-6bba37436880/mzaf_13229955233732522439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/600x600bb.jpg
+- titulo: Just Like Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/a7/6e/fea76ef4-7d34-cacc-fe42-4bb8cd7e26c9/mzaf_10432640893848715301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/68/0a/fd680af9-f843-535c-3836-a9572bf53e96/06UMGIM44997.rgb.jpg/600x600bb.jpg
+- titulo: Lovesong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/9e/5d/c59e5d13-736f-65e9-f614-dd0f3e81eb58/mzaf_13068406867514279840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/e4/c9/e0e4c982-1faa-c619-95ed-3fd1920eac8c/09UMGIM40204.rgb.jpg/600x600bb.jpg
+- titulo: Lullaby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/12/bb/5412bb62-3f0e-feab-659a-08b02c5a30ef/mzaf_3077488686006225990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/e4/c9/e0e4c982-1faa-c619-95ed-3fd1920eac8c/09UMGIM40204.rgb.jpg/600x600bb.jpg
+- titulo: A Forest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/d1/c0/96d1c006-7e59-8837-3036-240a3f840f56/mzaf_13675343673434834404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/52/55/a352551d-cea5-da41-35bd-8037cce14eb6/06UMGIM34086.rgb.jpg/600x600bb.jpg
+- titulo: Pictures Of You (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/ef/63/b8ef639f-49c8-4ee7-3b81-afbfba2f5fec/mzaf_11556573298746439845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/e4/c9/e0e4c982-1faa-c619-95ed-3fd1920eac8c/09UMGIM40204.rgb.jpg/600x600bb.jpg
+- titulo: A Letter To Elise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/8d/a9/308da9e1-c60a-7e84-8af8-fb4fe7c06210/mzaf_9346266279117625001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/75/6f/ec/756fecce-daf2-06ee-0d0d-d6a38ede3b47/22UMGIM20624.rgb.jpg/600x600bb.jpg
+- titulo: 10:15 Saturday Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/fe/8f/d5fe8f37-695d-d084-2272-637eaf478fb3/mzaf_4136312829008039467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/86/e0/dd/86e0dd68-56d8-c76f-fc3d-7dd05a83519c/00602498218297.rgb.jpg/600x600bb.jpg
+- titulo: The Lovecats
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/7e/a0/387ea07e-a6d2-78e6-f8b1-aeffe347f223/mzaf_729013287883713954.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/600x600bb.jpg
+- titulo: Let's Go To Bed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/a6/40/e0a64026-1ce6-8f3d-c819-71a492f5d4d5/mzaf_3797131620444311581.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/c1/9c/18c19ca6-312f-4131-17a4-726ad64690a0/21UM1IM07348.rgb.jpg/600x600bb.jpg
+- titulo: A Night Like This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ab/20/faab2052-1d2f-85a8-3280-f6c4f76d2850/mzaf_15294037493195404441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7f/b1/9c/7fb19cf8-ea2a-75c8-59a9-72a4a06f5d72/00602498400173.rgb.jpg/600x600bb.jpg
+- titulo: Why Can't I Be You?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/36/d2/0736d20b-bdc0-a028-bbf6-1b3970ee29b8/mzaf_11837061694906174035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/b0/f7/64b0f757-c7f0-fcd1-357b-8a01b545b1b1/06UMGIM44997.rgb.jpg/600x600bb.jpg
+- titulo: Play For Today
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/9d/fe/859dfe51-2013-8c07-301b-83d08bc0ae46/mzaf_1761286762293392514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/52/55/a352551d-cea5-da41-35bd-8037cce14eb6/06UMGIM34086.rgb.jpg/600x600bb.jpg
+- titulo: Charlotte Sometimes (Single 10/81)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/b3/a9/06b3a9f2-09d0-9666-d988-320a65cdaa84/mzaf_4867697637940047904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/62/44/c0624461-fdfc-d7e1-14cf-f21d5cf95181/06UMGIM35474.rgb.jpg/600x600bb.jpg
+- titulo: All I Ever Am
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/0d/10/9d0d10ea-3e9d-b2ba-4773-94a65ff1fee9/mzaf_13801811930253661292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/36/2d/e4362d86-16e0-3000-f065-6a5257330ce0/24UM1IM31698.rgb.jpg/600x600bb.jpg
+- titulo: Mint Car
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/95/46/859546c1-1370-a188-1c4f-2ab967ab4412/mzaf_6676790686333301367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/1c/ad/a41cad40-c51e-a74e-d522-9ffc58ce057f/00731453179325.rgb.jpg/600x600bb.jpg
+- titulo: The Walk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/77/5e/81775e24-9c78-0cbf-f81d-fd033ff2276b/mzaf_5309319987636444856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2f/a2/1e/2fa21e2e-a6db-59d4-32c6-12634a0810f4/06UMGIM29542.rgb.jpg/600x600bb.jpg

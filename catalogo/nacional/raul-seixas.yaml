@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Raul Seixas
+revisado: true
+revisar: []
+estreia: 1973
+origem: BA
+formacao: solo
+genero: Rock
+cor: '#e3af73'
+parecidos:
+- titas
+- os-paralamas-do-sucesso
+- ze-ramalho
+- rita-lee
+- biquini-cavadao
+- lobao
+- cazuza
+- barao-vermelho
+- skank
+- lulu-santos
+- ira
+- kid-abelha
+- jota-quest
+- ultraje-a-rigor
+fontes:
+  musicbrainz: c4efd92a-5692-41d5-91bb-b23d4b75e735
+  deezer: 12144
+faixas:
+- titulo: Metamorfose Ambulante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/21/26/5a2126bc-1750-204d-e774-3aaa74b76b2c/mzaf_5795329228360446143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/37/0d/00370d59-7a40-4657-4c34-1c30929e8cb5/06UMGIM38143.rgb.jpg/600x600bb.jpg
+- titulo: Gita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8d/45/f8/8d45f8ae-f4be-866d-1de2-f60e2bf405e1/mzaf_3312953405148571678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/76/03/76/760376c6-f2cd-3f64-10a8-822717a36411/14UMGIM31580.rgb.jpg/600x600bb.jpg
+- titulo: Tente Outra Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f5/b3/fd/f5b3fdc6-8957-dabb-31d4-35c5603e2035/mzaf_387183654117040677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/91/1a/04911a51-90d8-99a3-df8b-01708ddefa9b/14UMGIM31584.rgb.jpg/600x600bb.jpg
+- titulo: Maluco beleza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/54/88/bf5488c2-ce12-07e8-a03f-09f5b62598fe/mzaf_10314963339566479161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/aa/81/85aa818b-a751-8192-628e-8cba41ef4160/mzi.dwbsfukx.jpg/600x600bb.jpg
+- titulo: Eu Nasci Há 10 Mil Anos Atrás
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/c2/76/19c27680-6113-94a7-ebfc-e21471e80da5/mzaf_6906414061404057356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/e4/1b/08e41b7a-c61b-6464-49c6-ab581e130165/14UMGIM33910.rgb.jpg/600x600bb.jpg
+- titulo: Ouro De Tolo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/32/c2/f232c2a9-1e4a-c375-4f1f-8b7fd9274a9a/mzaf_2538517725579489645.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/1c/aa/ba1caa86-c811-c893-19b6-a6bf6b8594b3/12UMGIM33571.rgb.jpg/600x600bb.jpg
+- titulo: Medo Da Chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/dc/fc/c7dcfc1d-5c40-70e7-8fb9-876193786cc1/mzaf_11533293372829443196.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/84/af/4684afeb-edc6-f411-f2ab-85e8017d52e7/06UMGIM39373.rgb.jpg/600x600bb.jpg
+- titulo: Cowboy Fora Da Lei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/6f/e8/5f6fe822-1a46-a116-a22c-55647a8dcfb7/mzaf_6225029919781287387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/37/ad/0037ad5e-25f4-4dc2-b0bd-0ccdb43fb0c1/13UABIM73337.rgb.jpg/600x600bb.jpg
+- titulo: Meu Amigo Pedro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/17/68/2117681b-02b7-3a4f-0ef8-6c54e11f2b2a/mzaf_5428023718219023171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/e4/1b/08e41b7a-c61b-6464-49c6-ab581e130165/14UMGIM33910.rgb.jpg/600x600bb.jpg
+- titulo: S.O.S.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/0a/44/490a44d6-5800-ed4f-8d68-dfbd90bbc1f9/mzaf_16322396164666722589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/76/03/76/760376c6-f2cd-3f64-10a8-822717a36411/14UMGIM31580.rgb.jpg/600x600bb.jpg
+- titulo: O dia em que a terra parou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/63/f2/33/63f233e9-fd10-3112-9229-a1c81ed66ccf/mzaf_13816966797316969765.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/85/aa/81/85aa818b-a751-8192-628e-8cba41ef4160/mzi.dwbsfukx.jpg/600x600bb.jpg
+- titulo: O Trem Das 7
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/2d/8c/302d8cb8-dc46-456e-ab97-e82d5b7d1881/mzaf_12792991391964524906.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ba/1c/aa/ba1caa86-c811-c893-19b6-a6bf6b8594b3/12UMGIM33571.rgb.jpg/600x600bb.jpg
+- titulo: Capim Guiné
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/7d/8a/987d8ab6-9194-90fa-1b0b-96b0b158ee57/mzaf_4895490133296238947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/9e/ee/bd/9eeebda4-ddf2-e165-212b-ebbe4fa366ee/cover.jpg/600x600bb.jpg
+- titulo: Carpinteiro do universo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/f1/45/60f145a8-c64d-faff-5365-275b03c8f6b1/mzaf_10050722757267294908.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/cf/fd/b8cffd44-9536-ab4a-1125-4994fe293c70/mzi.nzzirrso.jpg/600x600bb.jpg
+- titulo: Sociedade Alternativa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/dd/f5/18ddf58e-de57-4b2d-16f8-56a357f88b71/mzaf_2582970828315955629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/84/af/4684afeb-edc6-f411-f2ab-85e8017d52e7/06UMGIM39373.rgb.jpg/600x600bb.jpg
+- titulo: A Maçã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/a3/38/dca338a6-1146-bee5-4dfa-8aee2ff11c0f/mzaf_10878808819607231509.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/84/af/4684afeb-edc6-f411-f2ab-85e8017d52e7/06UMGIM39373.rgb.jpg/600x600bb.jpg
+- titulo: Aluga-Se
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/26/24/6a2624fd-94ab-ed8c-960c-3d1b8ce7e635/mzaf_4340040760767678410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/36/86/71/mzi.aypaqvsb.jpg/600x600bb.jpg
+- titulo: Al Capone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/36/e2/fb36e2a8-2bbc-805d-f864-91a53c3e3517/mzaf_16424001048333209644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/37/0d/00370d59-7a40-4657-4c34-1c30929e8cb5/06UMGIM38143.rgb.jpg/600x600bb.jpg
+- titulo: Pastor João e a igreja invisível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/79/55/597955f4-21e2-730a-7880-78a3cad8bfa5/mzaf_3737837819247542378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/cf/fd/b8cffd44-9536-ab4a-1125-4994fe293c70/mzi.nzzirrso.jpg/600x600bb.jpg
+- titulo: Como Vovó Já Dizia (Óculos Escuros)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/ff/0f/ccff0f6c-98a8-7423-abb7-e8199dd7c154/mzaf_5167695573356457230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/46/84/af/4684afeb-edc6-f411-f2ab-85e8017d52e7/06UMGIM39373.rgb.jpg/600x600bb.jpg

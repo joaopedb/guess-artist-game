@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Emicida
+revisado: true
+revisar: []
+estreia: 2009
+origem: SP
+formacao: solo
+genero: Rap
+cor: '#ae5e29'
+parecidos:
+- criolo
+- marcelo-d2
+- gabriel-o-pensador
+- projota
+- sabotage
+fontes:
+  musicbrainz: 7b874216-914f-4f77-b5c4-70f6ff8052ad
+  deezer: 4033307
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: Levanta e Anda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/6d/b5/846db52b-b65b-6056-e0d0-aec2defc173b/mzaf_11826921651926940695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/71/0c/63/710c63b7-4ee8-28a3-ad79-c10666bb1af6/8429006397853.jpg/600x600bb.jpg
+- titulo: Passarinhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/82/8b/7a828bec-2c58-a3a5-ae45-5cc8637b5164/mzaf_12001581978283027793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b4/19/d4/b419d426-d6d7-023f-b2e0-af82489756a0/193483859767.jpg/600x600bb.jpg
+- titulo: 'AmarElo (Sample: Sujeito de Sorte - Belchior)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/31/d1/0431d100-acc4-38b7-6297-9e681a4ca6ab/mzaf_11276272859089590568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/fa/31/c9/fa31c924-89f5-233a-a0aa-fcec6d84e77f/886447809419.jpg/600x600bb.jpg
+- titulo: OURO, MIRRA E INCENSO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/85/06/e185064d-58ba-bb13-ae6c-a17fdb028035/mzaf_13017951819174197677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/88/f7/9588f74d-2226-a656-a859-cd6037b16455/885288152036.jpg/600x600bb.jpg
+- titulo: Hoje Cedo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/79/b4/2179b4dc-630b-bfca-1a80-45c1435c2abe/mzaf_9265826252213956540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/71/0c/63/710c63b7-4ee8-28a3-ad79-c10666bb1af6/8429006397853.jpg/600x600bb.jpg
+- titulo: A Laje
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/4c/23/c94c2310-1190-6821-5aba-7583f9ab69b0/mzaf_11722027926824954989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/98/84/16988459-aa1e-7c82-7ad9-5387f39a2a70/8447053271841.jpg/600x600bb.jpg
+- titulo: Principia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/3f/c2/3f3fc2bd-9138-ad04-62c0-56730cd37ec3/mzaf_1828372675249637562.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8b/fb/fd/8bfbfd09-787b-d5e4-ff18-f9a2636db13a/886449400669.jpg/600x600bb.jpg
+- titulo: A Ordem Natural das Coisas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/c8/5a/66c85ab0-a7e5-f124-1342-829ae880d3c5/mzaf_15088039499182690940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/40/5b/a6405bdf-296b-51e7-92f1-75a94a063ff2/886448072829.jpg/600x600bb.jpg
+- titulo: Pequenas Alegrias da Vida Adulta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/f7/c0/a3f7c08d-427d-0d56-e262-9ec6c9cd87c7/mzaf_3180165402074408468.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/40/5b/a6405bdf-296b-51e7-92f1-75a94a063ff2/886448072829.jpg/600x600bb.jpg
+- titulo: País do Futebol
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/01/08/db/0108dbc0-4f76-63f3-bb75-e41cd0546587/mzaf_374659005863866222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/6e/e0/e26ee0d0-9d9b-237c-98e7-083fa689e7ac/197187581290.jpg/600x600bb.jpg
+- titulo: Us memo preto zica
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/36/1c/e4361c0e-3d69-afd9-8b6b-e3f697d120eb/mzaf_11923035705511820739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/6c/94/626c9422-331b-7012-2924-f991dbe25cf5/199806651902.jpg/600x600bb.jpg
+- titulo: O QUE SEPARA OS HOMENS DOS MENINOS 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/74/fd/c074fd5f-8ec3-7ebc-e55c-b4bacc298af0/mzaf_7768916344869773891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9b/ab/079babca-b7ed-e259-b9de-6e83902c3fb0/196874749869.jpg/600x600bb.jpg
+- titulo: É Tudo Pra Ontem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b3/c0/0a/b3c00a38-b82d-eda6-a5bd-30f44fd4235d/mzaf_11358256264330748500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/37/c5/dd37c503-7c92-3fe2-4f96-a0b5ca1cbdfb/886448949046.jpg/600x600bb.jpg
+- titulo: A mema praça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/5c/04/695c0438-59aa-b0b3-642a-2a3f98ab3239/mzaf_15938347023705699008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/6c/94/626c9422-331b-7012-2924-f991dbe25cf5/199806651902.jpg/600x600bb.jpg
+- titulo: Quem Tem Um Amigo (Tem Tudo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/c5/c8/1fc5c86a-0943-e5fc-aab7-6cdfc244555f/mzaf_10370754322833073678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/40/5b/a6405bdf-296b-51e7-92f1-75a94a063ff2/886448072829.jpg/600x600bb.jpg
+- titulo: Mãe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/cf/86/c5cf861c-71cb-9f7a-848b-5b9bf103642e/mzaf_15962825175387918459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9d/02/a8/9d02a85c-76b6-e556-3c62-47e08166d92c/886447078556.jpg/600x600bb.jpg
+- titulo: Eu Gosto Dela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/95/b8/e695b8de-84d1-dfcb-128b-0f309b415a01/mzaf_15101641675876346042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/14/fc/9f/14fc9fc1-da74-d5b7-f8d8-b58d0e565183/8429006397822.jpg/600x600bb.jpg
+- titulo: O Amor É Tudo de Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c8/33/a0/c833a05d-97fe-68e3-b528-a45233f16413/mzaf_17640121302317702941.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/99/f4/c599f425-27b1-c829-1177-02c24fb532c7/0.jpg/600x600bb.jpg
+- titulo: Deixa acontecer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/34/34/4d343486-b396-6839-22d4-1da11c5306f7/mzaf_6882968772436510510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1c/57/9d/1c579d51-5f4b-df64-99aa-978792e246eb/190296679759.jpg/600x600bb.jpg

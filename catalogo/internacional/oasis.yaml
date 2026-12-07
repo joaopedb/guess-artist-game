@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Oasis
+revisado: true
+revisar: []
+estreia: 1994
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#654649'
+parecidos:
+- u2
+- the-killers
+- red-hot-chili-peppers
+- foo-fighters
+- r-e-m
+- kings-of-leon
+- the-cranberries
+- blur
+- pearl-jam
+- alanis-morissette
+- green-day
+fontes:
+  musicbrainz: 39ab1aed-75e0-4140-bd47-540276886b60
+  deezer: 927
+faixas:
+- titulo: Wonderwall (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/f0/fd/a4f0fd03-a0b7-56cb-8da5-9739a3188c8f/mzaf_3581320568932659381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/9a/91/da9a91ad-d1e1-6584-aef2-2fcd908a2f5a/5051961150100.jpg/600x600bb.jpg
+- titulo: Don't Look Back in Anger (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/74/54/1b745448-dddb-78d9-1237-f5721e4ecae6/mzaf_3543305781528186598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: Stop Crying Your Heart Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/53/97/47539768-aa24-a8db-28b4-de1fe9146ecc/mzaf_12494739705187139996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c6/5f/f7/mzi.mmshgjod.jpg/600x600bb.jpg
+- titulo: Stand by Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/d2/75/68d275b7-bd14-283f-2463-30a995183e2d/mzaf_13768355498667919600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/2a/6c/a12a6c65-fc8d-a61e-762c-42860d181bd2/884977638448.jpg/600x600bb.jpg
+- titulo: Don't Go Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/a2/d0/60a2d085-ebc0-31df-202a-123c1a696bd7/mzaf_12900526474888457926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/02/17/8e02178f-eb77-4a85-24fb-72da372818a8/888880752475.jpg/600x600bb.jpg
+- titulo: Supersonic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/8e/a2/ec8ea2ad-773c-af27-e5b4-fe229e5400b7/mzaf_8436011174989032594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/a4/e2/48a4e231-d3b2-e47e-82c9-0e4efb420611/886444507592.jpg/600x600bb.jpg
+- titulo: Champagne Supernova (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/f9/6f/91f96f60-a849-403e-5f05-390ca92006d6/mzaf_8748596067661838146.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: Whatever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/ff/81/faff8132-4552-bceb-806a-bfe29e5d78d3/mzaf_11789489883571932359.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/a4/e2/48a4e231-d3b2-e47e-82c9-0e4efb420611/886444507592.jpg/600x600bb.jpg
+- titulo: Little by Little
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/3e/45/023e45ff-9dec-a54d-8c5c-a329c4aaa599/mzaf_5960898415669509618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/27/5c/61275c22-03c2-b92c-947e-db85c1ad7780/886444456593.jpg/600x600bb.jpg
+- titulo: Slide Away (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/d7/98/2fd798b2-a190-7d65-b3f9-714086036b5f/mzaf_15085714674196280907.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/a4/e2/48a4e231-d3b2-e47e-82c9-0e4efb420611/886444507592.jpg/600x600bb.jpg
+- titulo: Go Let It Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/b8/02/4bb8020e-e306-aea2-d214-a4e5202aa9c8/mzaf_6292120436978607918.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b2/8e/9a/b28e9a5a-4a96-9a5d-6ea1-18f57f0b67f8/mzi.mbntskia.jpg/600x600bb.jpg
+- titulo: D'You Know What I Mean? (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/06/4e/b7064e8c-d170-107d-74a8-9c930cc912e8/mzaf_7721514750770139366.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/e6/d4/7be6d456-6b58-20e4-8e07-442f55c214c2/886446009650.jpg/600x600bb.jpg
+- titulo: All Around the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/20/ac/6320ac98-fda3-af86-9b15-b73436a05254/mzaf_16545816323457360617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/e6/d4/7be6d456-6b58-20e4-8e07-442f55c214c2/886446009650.jpg/600x600bb.jpg
+- titulo: I'm Outta Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/50/52/3a5052c4-6a18-20b6-4d30-682df840f451/mzaf_11736302104577960805.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/d7/c1/e8/mzi.meumapkq.jpg/600x600bb.jpg
+- titulo: Morning Glory (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/4d/b8/244db837-040d-7b75-6484-903baf757cf1/mzaf_4936604691246435692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: Talk Tonight (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/79/d0/3079d014-40fb-2b51-aa5c-74b66be77213/mzaf_18145506467217307660.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: Acquiesce
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/bd/d2/14bdd274-8db1-bbaf-c622-b796ee6ee4fc/mzaf_13339785002223904763.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: Some Might Say (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0f/3c/1c0f3cfd-58d3-b675-5c44-f72d40f35b4d/mzaf_1287937235061920648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: She's Electric (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/9b/a4/5f9ba489-ba4f-87e2-cde1-9aee402fdd3c/mzaf_13927637744143407276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg
+- titulo: The Masterplan (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/e4/3a/20e43ac0-bd1d-26c1-c151-5c4ea6cfa954/mzaf_4451131962621001026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/e4/9b/e2e49bdf-c92c-2ff9-c7bd-7e651f2aa6b3/886444642743.jpg/600x600bb.jpg

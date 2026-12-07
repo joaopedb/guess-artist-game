@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jimi Hendrix
+revisado: true
+revisar: []
+estreia: 1968
+origem: US
+formacao: solo
+genero: Rock
+cor: '#79707c'
+parecidos:
+- the-doors
+- the-rolling-stones
+- led-zeppelin
+- the-who
+- deep-purple
+- eric-clapton
+- janis-joplin
+- creedence-clearwater-revival
+fontes:
+  musicbrainz: 06fb1c8b-566e-4cb2-985b-b467c90781d4
+  deezer: 849
+faixas:
+- titulo: All Along the Watchtower
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/1a/cb/041acb6d-1e35-72f4-7c1c-685862b0eb68/mzaf_1357691911560037603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/600x600bb.jpg
+- titulo: Hey Joe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/03/cf/2c03cf63-cfde-3ba0-71a3-35cbec26c865/mzaf_14784714189899859597.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/c5/df/88/c5df882c-f0f1-4044-6009-1efcef1f59ed/886445187939.jpg/600x600bb.jpg
+- titulo: Little Wing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/a5/ff/12a5ff73-ccd5-661c-a278-f279f00b25a1/mzaf_7781610315804844180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/50/eb/b150ebc6-a34e-ba02-612b-6288b4a67106/884977421194.jpg/600x600bb.jpg
+- titulo: Purple Haze
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/21/50/8521503a-a017-597e-49d2-ecf1966d1d78/mzaf_8327440794629496618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c2/e0/6d/c2e06da8-f46e-9809-8d8b-5e68a54426c3/mzi.xpgkygsu.jpg/600x600bb.jpg
+- titulo: Red House
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/f2/11/dff2115b-3c6c-f987-ec14-dad6b39706ec/mzaf_2487398801803028707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c2/e0/6d/c2e06da8-f46e-9809-8d8b-5e68a54426c3/mzi.xpgkygsu.jpg/600x600bb.jpg
+- titulo: Voodoo Child (Slight Return)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/35/2d/bd352dcb-3be8-21ce-0b61-e034fd88e9ad/mzaf_13649889386181517780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/af/6e/62/af6e62f0-c3b7-70e6-77d8-08e061bf0bb8/dj.lyfgevaj.jpg/600x600bb.jpg
+- titulo: Foxey Lady
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/8d/60/468d60fd-41c2-1c70-7b36-0995a14ec8f8/mzaf_8239752407672963157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/04/85/97/0485973d-6920-b651-f20d-5393755a6665/mzi.uexbwasy.jpg/600x600bb.jpg
+- titulo: The Wind Cries Mary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/0b/d9/770bd92a-3f2b-aba2-972e-8f992117eb8d/mzaf_16302080277573969288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Crosstown Traffic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/7a/6b/757a6b87-8e5c-fa78-d5cd-7393cb65f79d/mzaf_12649304126551530475.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/34/f1/4034f16b-b19d-e601-3c3e-6797b34246d7/mzaf_13163766883647027911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f8/20/2a/f8202aa9-f0d3-8e1d-ce53-6fc1b08d4cb6/dj.vyuwhcem.jpg/600x600bb.jpg
+- titulo: Lover Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/0f/c0/830fc0bc-4f73-25f7-8722-ce077773c85f/mzaf_2511485741311492669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/53/bc/c153bc02-9f33-8258-486f-4add9385e092/886446874814.jpg/600x600bb.jpg
+- titulo: Bold as Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/36/54/d6365428-4e40-d0bd-0a9e-cfe17e279e91/mzaf_13307847099105526877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Castles Made of Sand
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/4f/52/d84f52cf-65af-0258-6033-95b697647c12/mzaf_16188705047316327043.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f8/20/2a/f8202aa9-f0d3-8e1d-ce53-6fc1b08d4cb6/dj.vyuwhcem.jpg/600x600bb.jpg
+- titulo: Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/3a/c3/773ac3ad-16a9-b8c9-159c-6885f451de6a/mzaf_18052037708460583499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Georgia Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/6f/46/c86f46ac-df8a-4ec4-287a-e391f1cb407d/mzaf_10309477403016403775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/53/bc/c153bc02-9f33-8258-486f-4add9385e092/886446874814.jpg/600x600bb.jpg
+- titulo: Manic Depression
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/75/67/64756714-dd54-bdb7-9f54-58c87a2ef6e8/mzaf_6461971421247152889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Sweet Angel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/14/fc/0214fc85-a574-cffa-9512-70ba970cc138/mzaf_9087600562410630762.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/53/bc/c153bc02-9f33-8258-486f-4add9385e092/886446874814.jpg/600x600bb.jpg
+- titulo: Spanish Castle Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/33/dd/4f33ddad-2f2b-8001-8942-c7327f35fe21/mzaf_8056335589971437694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c2/e0/6d/c2e06da8-f46e-9809-8d8b-5e68a54426c3/mzi.xpgkygsu.jpg/600x600bb.jpg
+- titulo: Freedom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/b7/05/87b70570-64ec-98ec-f59d-0db2719808b9/mzaf_4492256497736456033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/e9/b9/53e9b9f0-97f4-aac7-ee5b-12c2f2007ad3/884977413878.jpg/600x600bb.jpg
+- titulo: Are You Experienced?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/1b/ae/ec1bae9f-a637-fd64-f1cf-e221a66cd509/mzaf_4688510856985120967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f8/20/2a/f8202aa9-f0d3-8e1d-ce53-6fc1b08d4cb6/dj.vyuwhcem.jpg/600x600bb.jpg

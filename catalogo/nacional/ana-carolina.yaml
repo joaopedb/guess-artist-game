@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ana Carolina
+revisado: true
+revisar: []
+estreia: 1999
+origem: MG
+formacao: solo
+genero: MPB
+cor: '#63291a'
+parecidos:
+- jorge-vercillo
+- marisa-monte
+- vanessa-da-mata
+- djavan
+- maria-gadu
+- zelia-duncan
+- adriana-calcanhotto
+- tribalistas
+- zeca-baleiro
+- nando-reis
+- caetano-veloso
+- sandra-de-sa
+- rita-lee
+fontes:
+  musicbrainz: f34f0700-1ae5-4b80-b506-252aeff31c71
+  deezer: 7144
+faixas:
+- titulo: Quem de nós Dois (La Mia Storia Tra Le Dita)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/e0/2e/89e02e9c-a660-6a11-9f04-e925f762b8a7/mzaf_10481282952322390467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/24/06/86/mzi.ddztuqct.jpg/600x600bb.jpg
+- titulo: Garganta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/81/3f/ea/813fea81-da78-94ca-53e5-ca833cf62be8/mzaf_1939772484962284802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/21/cb/bb/mzi.aeqhdpps.jpg/600x600bb.jpg
+- titulo: Encostar na Tua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/12/b1/bc12b197-a9f0-c7d9-8b98-5dc74c120c63/mzaf_3954272881093957929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: Uma Louca Tempestade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/78/73/8d787374-9022-4c01-28f4-0ae22983d233/mzaf_5987834512376754278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: Rosas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/59/5c/17595cf3-6f74-f530-1059-e154fb09971f/mzaf_979791620490721953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/c9/8c/25c98cd2-f8dd-99b6-0444-b385ae158e35/mzi.tpsxqpob.jpg/600x600bb.jpg
+- titulo: Mais Que a Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/93/a5/3993a5cb-8613-551f-93fe-1c8effc3d211/mzaf_17677014210098025319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/68/75/08/68750835-a3e7-7b78-38e6-8cebabacde37/7891430270827.jpg/600x600bb.jpg
+- titulo: Ainda Já (Sua)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/f0/fd/8ff0fd88-ca7b-640f-767c-ce304fc16f99/mzaf_7580016070802421878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/83/f1/5a83f18f-7872-64fa-3304-ed506784c0de/196874427606.jpg/600x600bb.jpg
+- titulo: Confesso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/c3/e2/c8c3e263-fa24-17c7-eee6-75fa6d002e31/mzaf_10516733569470933020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: Nua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/8d/4f/e88d4f01-608c-006c-fdd6-e775048fcda1/mzaf_3088163477913110576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e6/45/mzi.rfhbjfjz.jpg/600x600bb.jpg
+- titulo: A Canção Tocou na Hora Errada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ca/65/fdca656f-c833-00f8-c471-5f7308dfc25a/mzaf_11224862238443259094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: Nada Pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/28/bb/14/28bb1487-5ea2-bf3b-02b9-70c40d47a013/mzaf_4937902833290121333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/21/cb/bb/mzi.aeqhdpps.jpg/600x600bb.jpg
+- titulo: Combustível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a0/7a/43a07ab3-beb3-8aaf-d9ee-9da25a023173/mzaf_5762636315538004183.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/56/99/75/569975c2-5716-b8ff-d2a8-07a9105a1d7e/886444458993.jpg/600x600bb.jpg
+- titulo: Pra Rua Me Levar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/4a/29/c14a29ac-7bfd-1562-cba2-ce221c62b6cd/mzaf_300160988531454829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e6/45/mzi.rfhbjfjz.jpg/600x600bb.jpg
+- titulo: Aqui
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/be/23/6dbe23d5-aa7a-9552-8348-8a25a69a94fa/mzaf_11871495209784451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: Elevador (Livro de Esquecimento)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/96/e3/3796e3c9-b88d-5008-6f52-73ac6cb3a005/mzaf_2502044397517184971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e6/45/mzi.rfhbjfjz.jpg/600x600bb.jpg
+- titulo: O Que é Que Há?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f8/c7/a1/f8c7a164-3220-3359-3d18-2d7230437c96/mzaf_115494510750620274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/15/b4/1e/15b41e20-b18f-5304-47db-b6c6211f3b07/886447842843.jpg/600x600bb.jpg
+- titulo: Problemas / Quem de Nós Dois (La Mia Storia Tra Le Dita)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/ea/bb/fbeabb68-b197-b88e-bc37-9a2394d0eff4/mzaf_17039324248894999868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/56/a5/2e/56a52eb3-017e-70ff-3fff-f807d67c291a/dj.vpzzrukc.jpg/600x600bb.jpg
+- titulo: Força Estranha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/1e/ce/621ece41-8e31-d052-747c-d01e41f0b12e/mzaf_14016713435441955002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/68/65/aa/6865aaea-f3ff-7b34-7c29-b2df1e45cc3e/886443738973.jpg/600x600bb.jpg
+- titulo: 2 Bicudos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/14/7e/0f147e1a-3525-f9d4-c9c1-ba2d485b282a/mzaf_9963976290286686495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ce/e6/45/mzi.rfhbjfjz.jpg/600x600bb.jpg

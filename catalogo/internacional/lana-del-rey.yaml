@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lana Del Rey
+revisado: true
+revisar: []
+estreia: 2008
+origem: US
+formacao: solo
+genero: Indie/Alternativo
+cor: '#6986bb'
+parecidos:
+- billie-eilish
+- labrinth
+- lorde
+- tom-odell
+- sam-smith
+- ellie-goulding
+- charli-xcx
+- birdy
+- the-weeknd
+- halsey
+- harry-styles
+fontes:
+  musicbrainz: b7539c32-53e7-4908-bda3-81449c367da6
+  deezer: 1424821
+faixas:
+- titulo: Summertime Sadness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/ef/c5/b8efc5c5-7877-2f17-75bd-b2db984bc59d/mzaf_9257410507335705007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/ae/95/37ae95a0-2e1c-bf03-4900-983686da9292/12UMGIM00033.rgb.jpg/600x600bb.jpg
+- titulo: Cinnamon Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/61/6d/80616d56-8057-743f-b1d5-40c6926b1ad0/mzaf_15310435543583230596.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/5f/b9/c65fb9eb-da2f-89a9-b640-2fff1fc3a660/19UMGIM61350.rgb.jpg/600x600bb.jpg
+- titulo: Young And Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/0b/8a/d70b8adf-8a27-aafa-76a4-f59200be9ab0/mzaf_6008955516336655319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/e3/13/e3e31393-abf5-e9b1-edc4-20ede35d0c75/13UMGIM43701.rgb.jpg/600x600bb.jpg
+- titulo: Born To Die
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/f6/bd/eaf6bdac-a9df-fb30-c3d8-197c8f576267/mzaf_10039665542243693379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/42/39/b8423909-3abd-4b5f-8ebe-709c95e500bc/12UMGIM51209.rgb.jpg/600x600bb.jpg
+- titulo: West Coast
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/d4/ed/9ad4ed86-446e-f816-d0f3-e4a26cc75eb3/mzaf_5987177005357739611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/3f/ad/183fadf3-0d36-6db2-b733-d8f032654b07/14UMGIM20562.rgb.jpg/600x600bb.jpg
+- titulo: Sad Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/4b/40/5b4b409c-e721-8e32-b037-20da88d645ad/mzaf_18181256054657689699.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/3f/ad/183fadf3-0d36-6db2-b733-d8f032654b07/14UMGIM20562.rgb.jpg/600x600bb.jpg
+- titulo: Salvatore
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/69/42/0c694295-0d65-a348-83b4-66dc81a3b157/mzaf_455671056781113301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a2/e1/35/a2e1350a-c739-dc75-93f5-b3e8b33d7d7e/15UMGIM44419.rgb.jpg/600x600bb.jpg
+- titulo: Video Games
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b1/dc/d2b1dc88-dafe-ebcc-388d-67865498ea7b/mzaf_7899438720850738826.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/42/39/b8423909-3abd-4b5f-8ebe-709c95e500bc/12UMGIM51209.rgb.jpg/600x600bb.jpg
+- titulo: Say Yes To Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/f9/11/caf911f4-6ea5-6889-37ec-8d2a3d050fce/mzaf_11121553984364330632.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/20/8e/b2208e82-df49-5897-139d-39f4cdbc91a9/23UMGIM48049.rgb.jpg/600x600bb.jpg
+- titulo: Art Deco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/eb/79/4aeb79f3-082f-db52-3c5f-ce8011bcfc04/mzaf_7046295694749755255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a2/e1/35/a2e1350a-c739-dc75-93f5-b3e8b33d7d7e/15UMGIM44419.rgb.jpg/600x600bb.jpg
+- titulo: The Abyss
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/60/94/fe609404-245c-c4c4-6614-f6df66728b73/mzaf_3828883311165693506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/9b/6e/499b6e2d-648f-1a4e-31b8-fb7f06a8123c/25UMGIM09490.rgb.jpg/600x600bb.jpg
+- titulo: Ultraviolence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/d6/a4/6bd6a419-da9a-f4d8-19a4-2dd2eb5474b0/mzaf_18254127653566102734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/3f/ad/183fadf3-0d36-6db2-b733-d8f032654b07/14UMGIM20562.rgb.jpg/600x600bb.jpg
+- titulo: White Mustang
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/dd/2399dd79-d0fc-0534-aa13-be95de5b64d8/mzaf_8377941742904078872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/d3/81/fcd381c9-451f-0917-da01-06678a92b85c/17UMGIM90308.rgb.jpg/600x600bb.jpg
+- titulo: Radio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/03/2e/c5032ebb-00fe-57de-726e-5312b861cf82/mzaf_10888480383318372672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/10/66/591066ea-3c85-3dfe-ef82-ffdbbcdfc8b9/12UMGIM00033.rgb.jpg/600x600bb.jpg
+- titulo: Dark Paradise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/78/49/c47849d8-91f8-9b8c-52bc-add7f150a3f2/mzaf_9528862673170726205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/42/39/b8423909-3abd-4b5f-8ebe-709c95e500bc/12UMGIM51209.rgb.jpg/600x600bb.jpg
+- titulo: Doin' Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/4e/75/0a4e755d-d71b-27df-9df5-f70ef0ea6dda/mzaf_3573362121267170560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/45/3b/91/453b91de-0194-e414-4249-579e74c4fa5f/19UMGIM40156.rgb.jpg/600x600bb.jpg
+- titulo: Chemtrails Over The Country Club
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/59/86/1d598640-7656-604c-6318-2ae1ed53ab59/mzaf_4388248553281826308.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/74/79/c5/7479c518-a8ba-2054-b978-c87293194260/20UM1IM09851.rgb.jpg/600x600bb.jpg
+- titulo: Blue Jeans
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/87/d9/0787d993-fb8c-24a8-d1a8-fb2ccbd3cb13/mzaf_17880871014639231076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/59/10/66/591066ea-3c85-3dfe-ef82-ffdbbcdfc8b9/12UMGIM00033.rgb.jpg/600x600bb.jpg

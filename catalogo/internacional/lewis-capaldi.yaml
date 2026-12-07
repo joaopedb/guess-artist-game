@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lewis Capaldi
+revisado: true
+revisar: []
+estreia: 2017
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#6c130b'
+parecidos:
+- ed-sheeran
+- james-arthur
+- james-bay
+- anne-marie
+- sam-smith
+- shawn-mendes
+fontes:
+  musicbrainz: 526aab94-697f-44a9-b630-41d1c0505953
+  deezer: 12088868
+faixas:
+- titulo: Someone You Loved
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/71/a8/0571a843-d302-0a76-2459-4a1f2f9f71ea/mzaf_16289059875957340999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: Before You Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/24/22/4e242258-5fdf-ada0-a4af-090664264ab4/mzaf_11747774239294804255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: Forget Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/fd/1d/79fd1d01-b237-b529-753d-072916022645/mzaf_15023278359503589989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/ad/9f/f9ad9f75-07a3-69d0-fec8-4b2c7c67fe28/22UMGIM83371.rgb.jpg/600x600bb.jpg
+- titulo: Survive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/38/3d/80383d52-ea1a-349a-4d18-2208b0cd4ae6/mzaf_16812155490598229005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/55/b4/7a55b4ab-1ac9-0d0e-ccc3-f105c18c1999/25UMGIM78904.rgb.jpg/600x600bb.jpg
+- titulo: Bruises
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/58/40/ae5840a9-4b78-9bbc-5c0f-c38b913881d1/mzaf_5522567408481963373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/df/d1/95/dfd195d0-7c2d-42f3-f255-5ba15e5dcdfb/17UMGIM94226.rgb.jpg/600x600bb.jpg
+- titulo: Hold Me While You Wait
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/0a/32/bc0a3263-f3af-7501-9422-16a1e7656ee2/mzaf_11090811680187180739.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/b0/a2/a9b0a279-9c28-cbb2-153c-c532cd0d5f73/mzaf_6520486464901134256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: Stay Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/58/b2/d258b2c6-c77e-044d-d4e9-64bb2742b6a9/mzaf_14108505142640607578.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/7e/81/787e81d9-a20c-6b02-29c9-1db71af0d75e/26UMGIM53922.rgb.jpg/600x600bb.jpg
+- titulo: Something In The Heavens
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/25/87/cd2587f0-2efe-ac9e-e9e1-132bb6c00229/mzaf_10120189698048091047.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/6b/27/5e6b279b-0737-1de1-eb40-6410353bb891/25UM1IM00170.rgb.jpg/600x600bb.jpg
+- titulo: Love The Hell Out Of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/ff/2c/54ff2c26-8a26-cb87-3484-32b6a3c69e9d/mzaf_7790161724171052380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/3b/8d/813b8def-baf2-4457-5f76-01098a9ca68e/24UMGIM83352.rgb.jpg/600x600bb.jpg
+- titulo: Pointless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/07/49/1a0749d7-f66e-81da-fe8c-5975d7308edf/mzaf_12204718839615960936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/d1/31/6ad13122-f6fb-1ed3-ae05-26450bc1be9c/22UM1IM16742.rgb.jpg/600x600bb.jpg
+- titulo: Grace
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/15/54/40155408-539d-7808-2462-f8fa7484bbd3/mzaf_14749346224697413669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/d7/8f/92d78fb1-df3d-049e-c81d-7022808b151f/19UMGIM02973.rgb.jpg/600x600bb.jpg
+- titulo: Almost
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/e6/43/57e64333-f081-8e5f-f9e8-d113cdf531a6/mzaf_5994641538085047042.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/fa/a9/e1faa9a7-a793-adb2-c42f-ef37303e4ecd/25UM1IM57912.rgb.jpg/600x600bb.jpg
+- titulo: How I'm Feeling Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/90/a0/9890a05f-507a-eb82-ccb4-2b5dd0b338a0/mzaf_15538500342261319099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/3e/76/b43e76fa-c238-b9ab-885e-c6adbf308e55/22UM1IM16742.rgb.jpg/600x600bb.jpg
+- titulo: The Day That I Die
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/53/19/1053195e-887e-6368-4779-f43af86be55d/mzaf_1699460467015288846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/5b/48/1f5b487c-3a9f-801c-6566-9a34ab4dd3a3/25UM1IM57912.rgb.jpg/600x600bb.jpg
+- titulo: Leaving My Love Behind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/83/42/c083424c-72fb-874e-1f96-54ac3609617a/mzaf_17451876507508865637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/f1/9d/0af19d3f-6306-d15f-c2f5-c300c6a7a08d/mzaf_2327858671572223783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3f/24/64/3f246431-43ae-3df2-c181-4b13661d2d00/19UMGIM90850.rgb.jpg/600x600bb.jpg
+- titulo: Haven't You Ever Been In Love Before?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/4a/09/e44a09f3-3acd-2de9-2286-1889ac67aa33/mzaf_5875668400865556499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/3e/76/b43e76fa-c238-b9ab-885e-c6adbf308e55/22UM1IM16742.rgb.jpg/600x600bb.jpg
+- titulo: Heavenly Kind Of State Of Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/7d/19/457d19fb-c4fa-ce4a-f1be-e201ed918551/mzaf_11220052450572060500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b4/3e/76/b43e76fa-c238-b9ab-885e-c6adbf308e55/22UM1IM16742.rgb.jpg/600x600bb.jpg

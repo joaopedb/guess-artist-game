@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ozzy Osbourne
+revisado: true
+revisar: []
+estreia: 1980
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#6a4e3a'
+parecidos:
+- black-sabbath
+- iron-maiden
+- kiss
+- motley-crue
+- metallica
+- scorpions
+- slash
+- van-halen
+- guns-n-roses
+fontes:
+  musicbrainz: 8aa5b65a-5b3c-4029-92bf-47a544356934
+  deezer: 823
+faixas:
+- titulo: No More Tears
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/9e/e7/719ee7e9-843c-d095-12a5-2bdfaaaac164/mzaf_8475163632477921774.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8e/ef/44/8eef4402-508e-860e-a3c0-9be46cf2379e/696998524828.jpg/600x600bb.jpg
+- titulo: Crazy Train
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/97/c5/c097c5a3-6370-c835-270c-db96f641ff73/mzaf_12423842938769884782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/92/06/bd/9206bdb3-453a-db69-44f4-c4b5bfe33510/886448748045.jpg/600x600bb.jpg
+- titulo: Mama, I'm Coming Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/bf/f0/5cbff0c1-4396-c581-fd64-d11cdee2054c/mzaf_452485212310575369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/2e/f6/902ef6c7-d2f4-e55d-2c27-461f23bd99f2/26UM1IM15786.rgb.jpg/600x600bb.jpg
+- titulo: Mr. Crowley
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/77/66/197766cc-0ef6-8ee5-9ddd-e27e9f80ed3d/mzaf_14530297501478796271.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/8a/58/70/8a58707b-829e-08ab-d144-ae4959cad54d/886448167204.jpg/600x600bb.jpg
+- titulo: Hellraiser (30th Anniversary Edition)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/f7/c0/16f7c049-34d5-1388-bd9e-34b69ec4a487/mzaf_7698780122769769941.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/79/ed/69/79ed6974-7428-8154-d5f6-3e8545ed3ac7/886449549467.jpg/600x600bb.jpg
+- titulo: Dreamer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/72/90/097290b5-ba6c-825f-42e4-a6ccad680285/mzaf_13764854728639132551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/35/56/4c/35564c02-2b70-ba9c-d341-640954b4a391/dj.jgvmpgya.jpg/600x600bb.jpg
+- titulo: Bark at the Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/9b/5e/1e9b5e7d-9284-af3e-f0f6-668a06030bed/mzaf_13197484629259753295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/2b/93/9c2b933c-c0de-689e-0b7c-ccadf7649954/696998542921.jpg/600x600bb.jpg
+- titulo: Shot in the Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/ce/ef/9cceef64-5564-2b1f-3e23-ced813d1bc9a/mzaf_14666294147359497817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/02/8c/1a/028c1ac0-06c9-8927-3cef-c173cc044dfb/074646723920.jpg/600x600bb.jpg
+- titulo: I Just Want You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/14/dd/fe14ddad-3eb3-e282-8086-aa47abc69d6c/mzaf_9765756034337550980.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/74/f9/28/74f92874-f72e-3886-b5cb-57dcb694b28f/dj.mrqaczol.jpg/600x600bb.jpg
+- titulo: Perry Mason
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/36/e3/5036e3eb-d16d-f2b9-34b4-b5b2f4e0dc2a/mzaf_14267837475774673072.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/74/f9/28/74f92874-f72e-3886-b5cb-57dcb694b28f/dj.mrqaczol.jpg/600x600bb.jpg
+- titulo: See You on the Other Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/2e/b6/fd2eb6a3-e54c-dd0f-0b93-70299653c985/mzaf_15597623981192088664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/74/f9/28/74f92874-f72e-3886-b5cb-57dcb694b28f/dj.mrqaczol.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Stop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/fc/0b/55fc0ba5-d50a-96cc-83f3-36bb2f07b101/mzaf_3669004916457417589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/70/27/42702742-0279-2d68-d10b-4e7daa73e499/886444828840.jpg/600x600bb.jpg
+- titulo: Under the Graveyard
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/89/7e/f3897e98-d00f-6147-57b8-77985c3bd914/mzaf_11787188078464171747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/22/16/fa2216f0-b257-1c33-19d5-642504acf64a/886448148920.jpg/600x600bb.jpg
+- titulo: War Pigs (Charity Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/d4/3b/dcd43b96-93d2-d842-370f-56ccf5e14908/mzaf_4797982806683745405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/9e/2b/0e9e2bc7-7fbd-85b8-d65a-7640d8a395d6/196873615363.jpg/600x600bb.jpg
+- titulo: Road to Nowhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/9a/7e/959a7e11-ef07-e494-d56c-67f5d9229839/mzaf_4743989836713622452.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8e/ef/44/8eef4402-508e-860e-a3c0-9be46cf2379e/696998524828.jpg/600x600bb.jpg
+- titulo: Over the Mountain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/2c/78/9f2c7863-1fad-627d-d6c3-eb04a899dd81/mzaf_10146208629205912874.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/b7/c8/eab7c877-a4d3-9d3d-5789-2576f6e8f4e5/886444776660.jpg/600x600bb.jpg
+- titulo: The Ultimate Sin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/de/43/aede43b3-d56a-017f-25fc-b8e314afd4ae/mzaf_6787840104724200583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/b7/c8/eab7c877-a4d3-9d3d-5789-2576f6e8f4e5/886444776660.jpg/600x600bb.jpg
+- titulo: Let Me Hear You Scream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/0a/f2/900af26c-28e4-caf1-3755-37c2f5537d19/mzaf_13143443515259779837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/83/85/17/838517cf-ab65-504a-eec8-1ef62d8612fe/886444828864.jpg/600x600bb.jpg
+- titulo: Goodbye to Romance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/44/0c/0f440c45-1ced-63d8-1b30-1fd300b797bd/mzaf_14744126626299770037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b8/8b/94/mzi.armgrjdr.jpg/600x600bb.jpg
+- titulo: I Don't Want to Change the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/e9/e7/1be9e7c4-a1e7-799b-149d-f53fd7e9160e/mzaf_14437861653962832758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/98/55/a8/9855a888-002b-3acd-9d5e-0e365d219435/888880447616.jpg/600x600bb.jpg

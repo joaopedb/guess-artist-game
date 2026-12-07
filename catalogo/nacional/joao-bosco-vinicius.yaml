@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: João Bosco & Vinícius
+revisado: true
+revisar: []
+estreia: 2011
+origem: MS
+formacao: dupla
+genero: Sertanejo
+cor: '#785141'
+parecidos:
+- fernando-sorocaba
+- humberto-ronaldo
+- israel-rodolffo
+- marcos-belutti
+- diego-arnaldo
+- george-henrique-rodrigo
+- cleber-cauan
+- edson-hudson
+- gusttavo-lima
+- hugo-guilherme
+- clayton-romario
+- diego-victor-hugo
+- maria-cecilia-rodolfo
+- ze-neto-cristiano
+- henrique-diego
+- jefferson-moraes
+fontes:
+  musicbrainz: 641b791d-9f21-4e3d-a78f-b1fb57de3161
+  deezer: 464904
+faixas:
+- titulo: Me Leva Pra Casa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/19/ab/a019ab2d-1c07-7e34-a9c8-df95a459cacb/mzaf_732399559229131904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/07/0d/7e070ddb-63e4-a7a2-abe1-5a099ede9d71/15UMGIM14588.rgb.jpg/600x600bb.jpg
+- titulo: Um Lugarzinho Na Sua Cama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/0f/eb/160feb18-74e0-8808-4450-041d1d6af80f/mzaf_17587832991026055160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/4e/ad/144ead4b-5683-627a-70ac-27a1f8bd3028/5021732485809.jpg/600x600bb.jpg
+- titulo: Sorte É Ter Você (Carolinas)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/f7/3d/85f73ddd-3c0a-a854-b5c8-eeb2538d54ab/mzaf_8941543199878291635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4f/ed/88/4fed8849-f323-4636-a5bd-c78decb7850b/00602537827633.rgb.jpg/600x600bb.jpg
+- titulo: Amiga Linda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/05/02/0c0502e7-fb76-9057-3b01-75a72e2ad6c3/mzaf_8936109076488436621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/07/0d/7e070ddb-63e4-a7a2-abe1-5a099ede9d71/15UMGIM14588.rgb.jpg/600x600bb.jpg
+- titulo: Eu Vou Morrer De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/9b/b4/a79bb41e-964b-e3c1-9b41-622d64edca4c/mzaf_9622024723996783939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4f/ed/88/4fed8849-f323-4636-a5bd-c78decb7850b/00602537827633.rgb.jpg/600x600bb.jpg
+- titulo: Você É Tudo Que Pedi Pra Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/97/86/47978645-6b43-b995-eb75-fff3010248c3/mzaf_14924183985231408883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/07/0d/7e070ddb-63e4-a7a2-abe1-5a099ede9d71/15UMGIM14588.rgb.jpg/600x600bb.jpg
+- titulo: Pagode em Brasília/ Pagode/ Falou e Disse/ Mini-Saia/ Passa Moreno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/42/8b/e1/428be1af-78b3-3e18-5e51-74522fc7f9ec/mzaf_10998177047800356982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/21/ac/1d/mzi.elgdgtug.jpg/600x600bb.jpg
+- titulo: Quero Provar Que te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ff/ae/18/ffae1813-7faf-bcbe-5975-dc6991176a05/mzaf_9597183267203988516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/21/ac/1d/mzi.elgdgtug.jpg/600x600bb.jpg
+- titulo: Chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/88/33/d288337f-1753-2d0f-c925-e42680c369f7/mzaf_13277090645245213817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/6b/4f/6b/mzi.opjjntjl.jpg/600x600bb.jpg
+- titulo: Ponto Fraco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/34/40/9a/34409a23-7b17-70a0-c85f-a3791b9b94e3/mzaf_7117304020372585332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f4/97/ac/f497ac46-6d7c-b38f-45e4-0e8ad019b46c/15UMGIM67648.rgb.jpg/600x600bb.jpg
+- titulo: Abelha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/50/1a/d7501a98-f1e0-2c60-cbf6-bc8345ec14e5/mzaf_10994251108367797090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/6b/6c/a0/mzi.jfulxflt.jpg/600x600bb.jpg
+- titulo: Esperando Você Chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/aa/7b/39aa7ba1-db53-ae6d-5f5e-57dc1f4ef009/mzaf_4783509923781106296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/a0/d6/cca0d681-966a-ed5e-6315-2659f2f063f5/886443724365.jpg/600x600bb.jpg
+- titulo: Hoje Não É Nosso Dia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/88/4e/62884e98-27e0-bbe7-28a4-8f5c8bd96b87/mzaf_14586503062446996259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7e/07/0d/7e070ddb-63e4-a7a2-abe1-5a099ede9d71/15UMGIM14588.rgb.jpg/600x600bb.jpg
+- titulo: Tarde Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/bb/c6/13bbc66a-2396-6c78-9484-52692c6e1e93/mzaf_14379329596627370263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/6b/4f/6b/mzi.opjjntjl.jpg/600x600bb.jpg
+- titulo: Magia e Mistério / Quero Provar Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/0f/0c/df0f0ca9-01e0-7b51-9173-e712d52cb33b/mzaf_2593349405214273375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/14/98/491498e3-04d9-4047-41be-d5ec8e645b1b/5021732477378.jpg/600x600bb.jpg

@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Anne-Marie
+revisado: true
+revisar: []
+estreia: 2015
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#65b8ea'
+parecidos:
+- bebe-rexha
+- rita-ora
+- ellie-goulding
+- zara-larsson
+- james-arthur
+- charlie-puth
+- alessia-cara
+- meghan-trainor
+- nick-jonas
+- clean-bandit
+- sam-smith
+- olly-murs
+- the-vamps
+- onerepublic
+fontes:
+  musicbrainz: 354bdd47-7813-40b3-861a-632d21d6bd0e
+  deezer: 6396188
+faixas:
+- titulo: '2002'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/4b/75/a24b751f-7487-10c0-1c02-a8a4a2778a8a/mzaf_17559245105256564734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/56/6c/1e566c3a-f681-2273-565f-0ceefc359b30/190295612429.jpg/600x600bb.jpg
+- titulo: Alarm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/87/21/298721b4-836b-6623-a127-8a7e4280dd7a/mzaf_9811832435424654964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/47/e3/55/47e3557a-c7b2-07d2-5802-2302ecdc2edd/190295880279.jpg/600x600bb.jpg
+- titulo: Ciao Adios
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/b8/3f/bab83f55-38ce-122d-4299-82348d1a429c/mzaf_9737412233683377708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6e/8b/5c/6e8b5cc6-f4dc-cd00-e7e8-43b7939c0424/190295844646.jpg/600x600bb.jpg
+- titulo: Baby Don't Hurt Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/50/32/3d5032a9-85c0-1c1b-7035-4adab47d8f84/mzaf_10433615530456253502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/c9/25/67c925c4-6a09-6029-bccc-50a578d6991e/5054197640698.jpg/600x600bb.jpg
+- titulo: Cry Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/b8/b6/6bb8b6c3-8097-d1d0-757a-8621766d2e58/mzaf_11123908446490202552.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/90/e0/8a90e0af-23c2-a6fd-c26c-6939cecf4081/196872490299.jpg/600x600bb.jpg
+- titulo: Our Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/a9/99/15a999c3-1dd9-75be-8b97-ee9018e8cac8/mzaf_13029689687739053365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/15/2e/dd/152edd89-0c10-46af-dc38-084615675110/190296670121.jpg/600x600bb.jpg
+- titulo: Kiss My (Uh Oh)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/85/1a/4c851a60-529a-db83-c34e-dfefb320798d/mzaf_1187312549955330316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/04/63/b704639a-306d-112b-5ab7-0fab544a0a55/190296506376.jpg/600x600bb.jpg
+- titulo: That's What You Get
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/a3/2d/a6a32d82-4af7-e933-7a96-2cc83da57b83/mzaf_13916759929685056237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/9a/f3/359af3cf-df52-396e-1754-ae674925f603/5021732744180.jpg/600x600bb.jpg
+- titulo: Heavy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/24/32/c5/2432c5fe-845f-a07e-5530-657c14df39a1/mzaf_17775294030412554399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f5/08/23/f5082360-c9e0-3a00-b713-9e7ae2c65a45/190295715717.jpg/600x600bb.jpg
+- titulo: Perfect to Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/37/e9/4137e90a-48bf-db46-690a-fbaf7e06dd03/mzaf_5583479306689894473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7a/0a/04/7a0a044e-c5e0-87dc-8a0f-6985cd8fc27d/190295518189.jpg/600x600bb.jpg
+- titulo: Her
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/a4/39/80a4393e-cb3a-a93c-d2f9-c528c3a9e5a3/mzaf_14174287838618579961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d6/7d/d7/d67dd769-dce4-f9fa-d554-d43b70b323ed/190295244828.jpg/600x600bb.jpg
+- titulo: Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/7b/9a/e77b9a20-04c8-7114-4fdf-90d629c131dd/mzaf_6189119479002733878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/5f/8f/295f8ff5-9d34-fe38-8611-10b979fbcf45/190296697425.jpg/600x600bb.jpg
+- titulo: Don't Panic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/74/d4/cf74d4e6-2180-0db1-a550-bc7144c14091/mzaf_3466369122138834582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/87/f7/2087f77b-c520-fa99-32dc-d1e1bfad92fc/5021732630629.jpg/600x600bb.jpg
+- titulo: Better Not Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/92/82/5792821c-e9ba-5a37-3414-a9dcffc17547/mzaf_3422106272002818101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/5f/8f/295f8ff5-9d34-fe38-8611-10b979fbcf45/190296697425.jpg/600x600bb.jpg

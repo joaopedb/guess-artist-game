@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kool & The Gang
+revisado: true
+revisar: []
+estreia: 1969
+origem: US
+formacao: dupla
+genero: R&B/Soul
+cor: '#d7524d'
+parecidos:
+- earth-wind-fire
+- barry-white
+- donna-summer
+- diana-ross
+- stevie-wonder
+fontes:
+  musicbrainz: 2469950a-f0ca-425a-bfbc-baf55ea3afde
+  deezer: 305
+faixas:
+- titulo: Cherish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/cb/c9/62cbc97e-37c4-e6b0-b9f6-ab0ce22aae7d/mzaf_17013895829723794586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/86/b4/6b/86b46b0a-ec86-560c-4f21-09a294fa17ff/00602567825470.rgb.jpg/600x600bb.jpg
+- titulo: Celebration
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/a2/0b/08a20b4a-ec07-2efc-f000-bd23db36672c/mzaf_3503892147503876458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ad/28/93/ad2893b3-364e-70d4-96df-e991092fc562/06UMGIM01158.rgb.jpg/600x600bb.jpg
+- titulo: Get Down On It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/77/83/c5778319-9341-66e7-31ee-3e00e9887dcc/mzaf_3731939537306406046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d1/9d/16d19d4c-fcb5-b67b-7a43-21ba432d9614/00602547217189.rgb.jpg/600x600bb.jpg
+- titulo: Ladies Night (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/7c/c6/567cc6d4-4a60-1ef2-06db-f7cf86ee3b73/mzaf_12545011094545126046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/42/ba/61/42ba615d-67b7-c892-ab28-5a9c040f3450/06UMGIM74139.rgb.jpg/600x600bb.jpg
+- titulo: Fresh
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/95/94/be959437-b2af-b35c-8e0e-8dc1ad688858/mzaf_12664501049461427758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/ef/9c/01/mzi.qrcjpbtq.jpg/600x600bb.jpg
+- titulo: Summer Madness
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/60/7c/1f607c6b-cd6a-23a1-4178-12fac31e14c3/mzaf_7266612067428893023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/98/f7/5e98f79c-69e3-3478-9a53-6881651b59b3/06UMGIM12183.rgb.jpg/600x600bb.jpg
+- titulo: Special Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/a3/80/8da38059-efd2-0593-f577-ffdc8ec5c183/mzaf_8444165895227389486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/62/4c/cf/624ccfe5-6433-b4a4-b66b-9e52c0fc9f1a/00602547241436.rgb.jpg/600x600bb.jpg
+- titulo: Joanna (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/12/8e/51128e01-412d-c978-6536-f5cf65983d1c/mzaf_15034925071787956171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/78/e5/ca78e50d-ab1c-05d2-4bd5-2913fb74ee1a/06UMGIM08332.rgb.jpg/600x600bb.jpg
+- titulo: Too Hot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/90/9b/40909b23-87d0-cdf6-7d16-4f9c01f5ffb0/mzaf_16075974782252991158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/78/e5/ca78e50d-ab1c-05d2-4bd5-2913fb74ee1a/06UMGIM08332.rgb.jpg/600x600bb.jpg
+- titulo: Jungle Boogie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/5f/0c/085f0cab-5662-b704-8c0c-73b6dae22082/mzaf_11806936662273139319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/be/26/cebe26ba-c1f4-fb96-b218-eebecc6fbc00/06UMGIM14850.rgb.jpg/600x600bb.jpg
+- titulo: Hollywood Swinging
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/1c/b2/891cb24c-4c50-b0c5-5f2f-784daf93e63f/mzaf_10766337085967567587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/be/26/cebe26ba-c1f4-fb96-b218-eebecc6fbc00/06UMGIM14850.rgb.jpg/600x600bb.jpg
+- titulo: Take My Heart (You Can Have It If You Want It)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/2a/f1/602af1a3-6b02-ac1a-af06-e48d54eff7bb/mzaf_9077540380260794207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d1/9d/16d19d4c-fcb5-b67b-7a43-21ba432d9614/00602547217189.rgb.jpg/600x600bb.jpg
+- titulo: Let's Go Dancin' (Ooh La, La, La) (Extended Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/fa/75/b7fa758c-7f5b-8a04-09b4-90674c6bf2fe/mzaf_3918345156299317052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/78/e5/ca78e50d-ab1c-05d2-4bd5-2913fb74ee1a/06UMGIM08332.rgb.jpg/600x600bb.jpg
+- titulo: Straight Ahead
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/ef/83/81ef8330-6601-528f-3db4-046d014ed3c7/mzaf_9419270186254823036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/10/2e/2e/102e2e64-da1f-1f9a-046b-70dda264b26a/00602567833239.rgb.jpg/600x600bb.jpg
+- titulo: Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/08/8f/61088f77-c612-a83f-0964-ff3e013c275a/mzaf_2365608180722579232.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/10/2e/2e/102e2e64-da1f-1f9a-046b-70dda264b26a/00602567833239.rgb.jpg/600x600bb.jpg
+- titulo: Stand Up And Sing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/21/de/d621dee4-7d49-3050-6b6e-8d98df2bb0cc/mzaf_16104170376071692132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d1/9d/16d19d4c-fcb5-b67b-7a43-21ba432d9614/00602547217189.rgb.jpg/600x600bb.jpg
+- titulo: Be My Lady
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/81/43/33814387-d904-69e5-5cac-2333c9d0fb29/mzaf_3040308762983827364.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d1/9d/16d19d4c-fcb5-b67b-7a43-21ba432d9614/00602547217189.rgb.jpg/600x600bb.jpg
+- titulo: Steppin' Out
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/aa/84/92aa84ce-f64d-9a62-d69f-ffc8e7381e8e/mzaf_13105068309153161410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/d1/9d/16d19d4c-fcb5-b67b-7a43-21ba432d9614/00602547217189.rgb.jpg/600x600bb.jpg
+- titulo: Take It To The Top (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/d7/64/a5d76464-d88a-8965-9ae6-fee84df67fb9/mzaf_6181037989202275075.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/78/e5/ca78e50d-ab1c-05d2-4bd5-2913fb74ee1a/06UMGIM08332.rgb.jpg/600x600bb.jpg
+- titulo: Ride The Rhythm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/92/50/d092501e-4f47-9f5d-fa80-40ee47f7b306/mzaf_3578480204556628040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/88/f8/4d/88f84d24-c581-23cf-a03a-db605ccf870d/00602537997299.rgb.jpg/600x600bb.jpg

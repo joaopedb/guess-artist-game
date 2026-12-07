@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Maskavo
+revisado: true
+revisar: []
+estreia: 1998
+origem: DF
+formacao: banda
+genero: Reggae
+cor: '#438d74'
+parecidos:
+- chimarruts
+- armandinho
+- planta-e-raiz
+- natiruts
+- cidade-negra
+fontes:
+  musicbrainz: 67fcf0a9-7b53-4af0-813b-74c6ad3b3cd3
+  deezer: 16318
+faixas:
+- titulo: Um Anjo do Céu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/9e/0c/11/9e0c11c1-9b21-88c1-6fbf-d7b630650ba7/mzaf_6855308800385283987.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg
+- titulo: Asas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/dc/fc/aadcfcd3-b583-cdab-cb1d-c0fe6c6c8a06/mzaf_8866641176775777085.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/8f/c5/0d/8fc50db7-37a1-8557-f0e7-1ed87e97aba0/7898324300011.jpg/600x600bb.jpg
+- titulo: Folhas Secas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/b1/56/1f/b1561feb-b129-c2f3-03cd-c6830ee53065/mzaf_14277123921684075064.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e1/73/84/e17384d6-0a19-5fc7-48a1-b95b7aefbdd5/7899340743943.png/600x600bb.jpg
+- titulo: Mais Linda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/94/da/f1/94daf148-41a7-73a1-aa99-f05cb1f847d6/mzaf_2272092005153682086.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5b/d7/e6/5bd7e629-5b70-c49c-fd03-05e81a7b3fa6/7898324308505.jpg/600x600bb.jpg
+- titulo: Quero Ver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/64/ce/00/64ce009e-98e5-b524-ae15-7f9a408d225d/mzaf_17247580015121450507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg
+- titulo: Rumo ao Sul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/a2/ce/2da2ceab-9dea-e7c7-c3c4-e73ecd47f7b1/mzaf_17413816332408036658.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg
+- titulo: Quando o Sol Nascer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/0a/d5/630ad518-d788-afec-984b-0ceb13021041/mzaf_12228838749455002577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5b/d7/e6/5bd7e629-5b70-c49c-fd03-05e81a7b3fa6/7898324308505.jpg/600x600bb.jpg
+- titulo: Maria ou Joana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/5d/1f/0c5d1f30-19ce-8b02-ddfd-6eace12966c4/mzaf_4291176178667641051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/ca/de/b3/cadeb30f-33a8-bb24-3d34-a66df3af7a1b/886446272672.jpg/600x600bb.jpg
+- titulo: O Mar pro Sonhador
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/8e/dc/a78edc1a-7689-7d52-d38c-0f3efd8dce5b/mzaf_7472019090998886163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/43/79/82/43798257-b73f-bb15-9347-e81775a56a61/886446808369.jpg/600x600bb.jpg
+- titulo: Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/5c/e0/8e5ce093-326a-eb2e-35fe-35b50e7ff40d/mzaf_1849236829004135640.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg
+- titulo: Vasto Litoral
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b3/83/d9/b383d98d-27d4-ede5-0819-dccb28f06153/mzaf_11120297534477377791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/db/5f/40db5f4f-6d00-fd6a-e41d-c6a834a7f21b/0.jpg/600x600bb.jpg
+- titulo: Perto de Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a7/0d/ef/a70def73-d0ba-1a4a-70e5-6a2bab9fc955/mzaf_17729915047989914087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/52/3a/73523ae7-6117-1450-dcf8-030aa11bcf8f/0.jpg/600x600bb.jpg
+- titulo: Lá no Céu (Asa Branca)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e7/e2/f9/e7e2f913-795a-0772-4be6-6644a9f517be/mzaf_1636111082052284758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/4d/f1/754df13c-18e6-62bf-41ce-c1722ecf4913/0.jpg/600x600bb.jpg
+- titulo: Tocando em Frente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/37/83/8a/37838a7f-045e-e5ea-c750-9c47200a382f/mzaf_13997691453690584667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c0/20/66/c02066d4-7beb-407e-b489-f17747a6857b/0.jpg/600x600bb.jpg
+- titulo: Ela Só Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/eb/08/64eb083e-1802-2055-60dd-b54a40c1809e/mzaf_13991499172569104160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/8f/c5/0d/8fc50db7-37a1-8557-f0e7-1ed87e97aba0/7898324300011.jpg/600x600bb.jpg
+- titulo: Velhos Sinais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/3c/ac/8e3cac8f-c401-49b9-24de-1ad00d03bc02/mzaf_17854323256936281911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/65/ca/7d/65ca7d6a-989d-5193-4719-744ffbf537dd/00602517352094.rgb.jpg/600x600bb.jpg
+- titulo: O Vira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/e8/da/88e8da67-d3b6-71ce-3fa6-21c8d02c4a7c/mzaf_2140257740790465274.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5b/d7/e6/5bd7e629-5b70-c49c-fd03-05e81a7b3fa6/7898324308505.jpg/600x600bb.jpg
+- titulo: Rainha da Beleza
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/d4/32/eed4321e-e1bb-b291-a380-90a490634e0d/mzaf_9766107906568581495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/8f/c5/0d/8fc50db7-37a1-8557-f0e7-1ed87e97aba0/7898324300011.jpg/600x600bb.jpg
+- titulo: Freio de Mão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2d/ab/b9/2dabb9d8-b7aa-330d-4a09-38df5e04fcb3/mzaf_8522535320999752742.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg
+- titulo: Sapo Cururu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d1/2a/70/d12a7090-95f5-1841-79d3-d64c959df60d/mzaf_16783340434018339844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e8/63/89/e863893d-b0ac-8a37-5c9b-987173c75a07/7898324300561.jpg/600x600bb.jpg

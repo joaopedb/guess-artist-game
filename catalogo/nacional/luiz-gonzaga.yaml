@@ -1,0 +1,30 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Luiz Gonzaga
+revisado: true
+revisar: []
+estreia: 1942
+origem: PE
+formacao: solo
+genero: MPB
+cor: '#dca86d'
+parecidos:
+- dominguinhos
+- elba-ramalho
+- alceu-valenca
+- geraldo-azevedo
+fontes:
+  musicbrainz: 712fcc0f-25f5-45bf-bbb8-2601872d08e1
+  deezer: 54185
+faixas:
+- titulo: A Morte do Vaqueiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/79/f9/c079f9b8-b39e-2b9c-7631-9c51b00a3dc7/mzaf_2491970786078961150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/96/31/mzi.lpqfxumx.jpg/600x600bb.jpg
+- titulo: A Vida Do Viajante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/21/60/c2/2160c233-47aa-3545-3b6f-9eae566d7a6f/mzaf_17253823455857032217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/96/31/mzi.lpqfxumx.jpg/600x600bb.jpg
+- titulo: Assum Preto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/c7/4b/1ac74b5a-902d-b179-33ec-b2134c90ea75/mzaf_17497081100932088434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/96/31/mzi.lpqfxumx.jpg/600x600bb.jpg
+- titulo: Respeita Januário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/68/c3/92/68c3922a-f5e9-0d2b-000c-8fb3620ee19f/mzaf_15717000525882340039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c7/96/31/mzi.lpqfxumx.jpg/600x600bb.jpg

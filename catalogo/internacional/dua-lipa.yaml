@@ -4,10 +4,27 @@ revisar: []
 estreia: 2015
 origem: GB
 formacao: solo
+genero: Pop
 cor: '#390709'
 parecidos:
+- katy-perry
+- sam-smith
+- clean-bandit
+- miley-cyrus
+- selena-gomez
+- ellie-goulding
+- calvin-harris
+- zara-larsson
+- jonas-blue
+- bebe-rexha
 - lady-gaga
+- charlie-puth
+- david-guetta
+- sia
 - ed-sheeran
+- anne-marie
+- rita-ora
+- ava-max
 fontes:
   musicbrainz: 6f1a58bf-9b1b-49cf-a44a-6cefad7ae04f
   deezer: 8706544

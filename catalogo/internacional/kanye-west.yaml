@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kanye West
+revisado: true
+revisar: []
+estreia: 2004
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#ee2641'
+parecidos:
+- kendrick-lamar
+- drake
+- lil-wayne
+- big-sean
+- wiz-khalifa
+- snoop-dogg
+- travis-scott
+fontes:
+  musicbrainz: 0eb17834-1d29-47ef-a422-9dc68d73c5e4
+  deezer: 230
+faixas:
+- titulo: Runaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/fb/f5/8efbf56f-d137-cc5d-6fd3-919547c6ca61/mzaf_17784119948124784639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/37/da/7c/37da7cc5-2b6f-9bb8-30ba-8a8c3be3e16a/00602527584973.rgb.jpg/600x600bb.jpg
+- titulo: Stronger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/cc/69/9ecc6918-a8dc-354f-909f-ccc20a0a7a33/mzaf_7863921970418240507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/600x600bb.jpg
+- titulo: Forever (Explicit Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/90/ba/1590ba4e-4ece-ce55-8112-67e037a41a00/mzaf_12505302275485919893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b2/eb/92/b2eb92ce-84f7-9ccd-709f-063c30de71c3/00602527307749.rgb.jpg/600x600bb.jpg
+- titulo: All Falls Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/d9/40/ced940b2-990a-ef93-5dd8-278a4468e5ad/mzaf_14647693514379577427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/15/05/09/15050911-a2f1-9ebc-0d16-6e8faad1cf80/00602567924326.rgb.jpg/600x600bb.jpg
+- titulo: Ni**as in Paris
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/24/6fb724f8-ed43-d85b-5a8d-a384801cdf97/mzaf_711589637216351513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/f5/07/18f5070d-b5dc-796c-bce4-42badb41a762/00602527812526.rgb.jpg/600x600bb.jpg
+- titulo: Flashing Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/be/8e/4cbe8e05-1130-8697-6775-8e52408e857a/mzaf_10845907730040426322.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/600x600bb.jpg
+- titulo: Can't Tell Me Nothing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/3f/25/603f25fb-1bb5-9e8f-9658-874f9948b69b/mzaf_7139487941093854326.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/600x600bb.jpg
+- titulo: Heartless
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/aa/00/f0aa0003-42a5-b79e-d524-f40bcd55f0b8/mzaf_6312821299885041859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/5c/f2/fb5cf235-2ae9-34c3-1ddb-ef896fb14175/16UMGIM58688.rgb.jpg/600x600bb.jpg
+- titulo: I Wonder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/0a/94/b70a94d2-386b-851b-af33-73161b051586/mzaf_3514470759908534229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/600x600bb.jpg
+- titulo: FourFiveSeconds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/c1/2a/afc12aaa-d0de-1f7e-7df4-69919c0cdebc/mzaf_12312350436246759333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/f2/24/b1f224ad-40fb-ae22-b632-de330c70b540/00602547235398.rgb.jpg/600x600bb.jpg
+- titulo: God Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/65/ff/4365ffa2-ea9a-71a4-01c7-813a4c5fab5d/mzaf_17674119153591853744.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/21/fd/d3/21fdd3d4-0c00-53ef-3903-d0569c49a812/19UMGIM89397.rgb.jpg/600x600bb.jpg
+- titulo: POWER
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ea/83/eeea8340-20cc-0d4f-58ad-1029b6633b8a/mzaf_6199312431211256188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/37/da/7c/37da7cc5-2b6f-9bb8-30ba-8a8c3be3e16a/00602527584973.rgb.jpg/600x600bb.jpg
+- titulo: Praise God
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/9d/0b/139d0b59-6832-f460-565b-41e1b1bab7d6/mzaf_14275243268091394926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/13/7b/62137b3f-7722-59f5-2ee1-b5aff9426869/21UMGIM64738.rgb.jpg/600x600bb.jpg
+- titulo: All Of The Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/e0/87/5ee087b4-f690-5c91-1bb0-1849499b5f68/mzaf_11440367090716997153.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/74/da/d174dacf-5782-dfe2-19f7-ce037dcd0237/00602527584935.rgb.jpg/600x600bb.jpg
+- titulo: Good Morning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/53/34/b55334dc-45c3-dcc5-5b0c-b3e880b69785/mzaf_16441568084654417704.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/600x600bb.jpg
+- titulo: Mercy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/05/56/4e05564c-8eba-953a-f62e-c15c5ea9e810/mzaf_3870953683508129012.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fb/89/da/fb89da0d-1920-2cef-a965-8421d11e28cc/00602537164431.rgb.jpg/600x600bb.jpg
+- titulo: CARNIVAL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/43/8e/56438ef0-615f-a7f2-012f-bfdc64a73c1d/mzaf_5462242079286767709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/f7/6f/f6f76fcf-dc13-4d21-e34a-42351a63eb49/355402.jpg/600x600bb.jpg

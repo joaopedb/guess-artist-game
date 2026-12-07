@@ -1,0 +1,36 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Panda
+revisado: true
+revisar: []
+estreia: 2024
+origem: SP
+formacao: solo
+genero: Sertanejo
+cor: '#b35627'
+parecidos:
+- icaro-e-gilmar
+- fred-fabricio
+- diego-arnaldo
+- hugo-guilherme
+- cleber-cauan
+- diego-victor-hugo
+- clayton-romario
+- guilherme-benuto
+- ze-neto-cristiano
+- humberto-ronaldo
+fontes:
+  musicbrainz: 795d01b8-a840-4f98-bbdc-42ad29f29c4a
+  deezer: 12721175
+faixas:
+- titulo: 10 SEGUNDOS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/40/69/374069f7-1e64-0ac5-033d-074a1a6702f9/mzaf_7568591068505639882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/70/53/f57053e9-927f-5bec-4c6a-40e0f0f1be64/196874100226.jpg/600x600bb.jpg
+- titulo: Alguns Defeitos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/d3/d6/45d3d6d6-666b-016d-13ed-e66c54ba2fe5/mzaf_7453360318536316666.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/36/60/053660f2-7d18-4ac9-f09f-d3cc8213d36a/26UMGIM11673.rgb.jpg/600x600bb.jpg
+- titulo: Nem Balancei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/e8/24/3de8245e-d8f2-d30a-1b63-f90b4ec83076/mzaf_16716254467670650669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/80/e3/0880e398-f788-4232-5000-225e742ac2a0/4381101.jpg/600x600bb.jpg
+- titulo: Agora / Um Sonho Louco / Não Posso Ter Medo de Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/ea/91/46ea914b-382f-4a94-13fb-73c6fda99185/mzaf_4009391657372903102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/19/fc/a119fc8b-3dd4-9673-efb8-e3367da967a1/0.jpg/600x600bb.jpg

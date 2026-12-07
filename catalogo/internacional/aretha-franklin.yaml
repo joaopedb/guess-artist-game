@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Aretha Franklin
+revisado: true
+revisar: []
+estreia: 1961
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#fb0102'
+parecidos:
+- stevie-wonder
+- marvin-gaye
+- james-brown
+- otis-redding
+- diana-ross
+- the-temptations
+- barry-white
+fontes:
+  musicbrainz: 2f9ecbed-27be-40e6-abca-6de49d50299e
+  deezer: 2059
+faixas:
+- titulo: I Say a Little Prayer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/da/7f/54da7f8c-2aa5-0333-a39c-41877259935b/mzaf_8906233326486724034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/3e/ca/683eca66-cff0-9f78-d63c-1e4ed7912801/603497987856.jpg/600x600bb.jpg
+- titulo: Respect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/e2/93/dbe2937a-f85b-ee1d-9a29-db95be5498f3/mzaf_13347005897562275360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/0d/c0/470dc076-70e9-be30-07e5-ecee641a7604/603497902460.jpg/600x600bb.jpg
+- titulo: (You Make Me Feel Like) A Natural Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/3c/35/183c35dc-eea2-eed4-98d7-e65ed1328f6b/mzaf_17977095094999115810.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/a7/ac/e3a7aca0-48e1-0882-8e25-3d68f7ba3a72/603497896646.jpg/600x600bb.jpg
+- titulo: Joy To The World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/23/b0/3c23b0b5-e18c-4569-34ce-e30382373a6b/mzaf_16419110229021855362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/600x600bb.jpg
+- titulo: Rolling In the Deep (The Aretha Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/e9/a6/12e9a65c-11cf-0993-6c37-b1004fc94bca/mzaf_10052961946801603487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/98/3a/b2/983ab27d-537a-9ea6-15d3-8b82ee5cf44a/886444812429.jpg/600x600bb.jpg
+- titulo: Think
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/5b/aa/535baa8c-acfc-ea5f-e2a2-61e0751e3803/mzaf_16361304394230201360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/f9/f4/7cf9f44b-f47e-224b-1b40-bcdf1f9bcbbb/603497896653.jpg/600x600bb.jpg
+- titulo: Ain't No Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/db/dc/a9dbdc93-7afa-3112-6cb7-cf6c5dde7b3c/mzaf_779502386755837003.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/3e/ca/683eca66-cff0-9f78-d63c-1e4ed7912801/603497987856.jpg/600x600bb.jpg
+- titulo: Sisters Are Doin' It for Themselves
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/7d/0a/e77d0a22-2cf2-084e-c16e-a578ed303966/mzaf_12248799725997215428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b8/19/92/b8199262-ae7a-00b6-d34a-25b594ed1541/886444346740.jpg/600x600bb.jpg
+- titulo: Day Dreaming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ca/ea/9fcaea23-15e4-7213-417e-e19acb50d4af/mzaf_8203509179977402462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/68/3e/ca/683eca66-cff0-9f78-d63c-1e4ed7912801/603497987856.jpg/600x600bb.jpg
+- titulo: Jump To It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/14/be/7214beea-d24a-30ce-02fe-cfa2d3eb6a37/mzaf_13407920390806483478.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/d5/45/15d54510-9cec-ed7d-b9ba-8ef65881b378/886446990934.jpg/600x600bb.jpg
+- titulo: One Step Ahead
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/af/de/1dafded3-bbbd-b755-f550-817d62c2225a/mzaf_4162094850364132121.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/69/44/44/6944441e-022c-e7d2-3172-caf5cf282f75/dj.fjihqbfw.jpg/600x600bb.jpg
+- titulo: People Get Ready
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/35/ea/6435ea6f-bd74-39d4-3d6f-b700e64a383b/mzaf_1073678676133019555.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/a7/ac/e3a7aca0-48e1-0882-8e25-3d68f7ba3a72/603497896646.jpg/600x600bb.jpg
+- titulo: Baby, I Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/a1/5e/fea15ec0-8477-52b3-05f5-1c398b266eb3/mzaf_18253877984694299024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/95/7a/29957a1b-8ce0-a155-3764-c63a701ba704/603497845064.jpg/600x600bb.jpg
+- titulo: Rock Steady
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/78/71/d9787199-629d-2aaf-886f-a5359adc7283/mzaf_1222769625166223309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6c/f0/0e/6cf00ef2-2eaa-5f77-20b6-57c21016e987/603497896363.jpg/600x600bb.jpg
+- titulo: Let It Be
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/99/15/d99915ce-0002-5760-73e8-d6f3f344e4aa/mzaf_10184743057779671501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/f0/6d/2a/f06d2a45-3cb1-83a0-60f8-b91fe0a80707/V4HttpAssetRepositoryClient-ticket.gmafdzwo.jpg-7630974754079702168.jpg/600x600bb.jpg
+- titulo: Save Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/df/89/86df89be-43f1-b474-58f7-6fe2942d8b24/mzaf_4047701885511040279.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/31/ee/d131eec4-614c-d661-b580-3dc32b8547e8/603497896622.jpg/600x600bb.jpg

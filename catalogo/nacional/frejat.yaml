@@ -1,0 +1,91 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Frejat
+revisado: true
+revisar: []
+estreia: 2001
+origem: RJ
+formacao: solo
+genero: Rock
+cor: '#52756d'
+parecidos:
+- nando-reis
+- biquini-cavadao
+- barao-vermelho
+- skank
+- os-paralamas-do-sucesso
+- jota-quest
+- pato-fu
+- titas
+- nenhum-de-nos
+- lulu-santos
+- capital-inicial
+- cassia-eller
+- ira
+- engenheiros-do-hawaii
+- legiao-urbana
+- kid-abelha
+- lobao
+fontes:
+  musicbrainz: 68fc9097-a2c9-4b49-94e2-009047a67a98
+  deezer: 65290
+faixas:
+- titulo: Segredos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/a1/3e/a9a13ed8-233e-6346-a261-f63783716bce/mzaf_9128660510810455643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b9/72/0c/b9720ca5-fbfc-bd65-682b-d7968793302d/dj.ebdmbqkp.jpg/600x600bb.jpg
+- titulo: Amor pra recomeçar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/09/69/9f096925-520a-3e2e-1936-c0e0dee210b0/mzaf_4669864383176038073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b9/72/0c/b9720ca5-fbfc-bd65-682b-d7968793302d/dj.ebdmbqkp.jpg/600x600bb.jpg
+- titulo: Homem não chora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/33/2c/be332c00-fe45-5d1e-4729-bd0816915a61/mzaf_13582863303316889339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b9/72/0c/b9720ca5-fbfc-bd65-682b-d7968793302d/dj.ebdmbqkp.jpg/600x600bb.jpg
+- titulo: Por Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/4b/2c/9d4b2cb2-e607-8e00-bf6f-add57e6d281d/mzaf_12513002967680082703.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5d/14/28/5d1428cc-91f5-7b11-046a-762240236646/Cover.jpg/600x600bb.jpg
+- titulo: O Poeta Está Vivo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/a2/73/50a2734e-a7ee-a162-7e84-adc40ba81012/mzaf_4799892553582242845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ae/d0/b4/aed0b403-c4c1-11a4-bea0-cdfc0af1c81c/0.jpg/600x600bb.jpg
+- titulo: Pro Dia Nascer Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/5d/7f/7c5d7fa9-d189-0c88-f33f-34b44a6cb78d/mzaf_4130962923877219545.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/06/4d/61064ddd-ddef-d6c5-a5cb-19f89d4e161d/886448199069.jpg/600x600bb.jpg
+- titulo: Quase uma traição
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/1c/14/9f1c14e3-802b-09dd-76d5-2a30b27ae048/mzaf_4943341547009025189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/97/fa/1797fa3f-adfe-d3b5-087a-c704882dcad4/26c371cd-b22d-482d-9dec-d49ed2ed9b85.jpg/600x600bb.jpg
+- titulo: Túnel do tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/6d/d5/f3/6dd5f3e5-0ad1-1acc-fd50-7a39832ab1a7/mzaf_6761197420726013249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/79/40/047940a7-32d0-8e5e-ead8-954d1bd64a2e/643443403566.jpg/600x600bb.jpg
+- titulo: Poema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/1e/90/da1e9089-ce78-64be-3d04-884a4e5175c6/mzaf_6072602341007376487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/aa/b2/6aaab2f4-9296-c7a1-197d-21ded84db3cf/7891162275190.png/600x600bb.jpg
+- titulo: Eu não sei dizer te amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/f2/17/ebf21711-f987-d5e4-d829-bdb040453d0a/mzaf_15995187376346808769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b9/72/0c/b9720ca5-fbfc-bd65-682b-d7968793302d/dj.ebdmbqkp.jpg/600x600bb.jpg
+- titulo: Cartas e Versos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/8c/e9/a18ce94c-7798-291a-9f89-fae66adba501/mzaf_440486563171387757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b4/3c/8c/b43c8cf9-2fd2-ac6e-ca12-990b60d3aea9/0.jpg/600x600bb.jpg
+- titulo: Quando o amor era medo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/0f/f7/8b0ff7e9-7a61-acd2-5fdf-a942c5f96eac/mzaf_13760047540014614013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5c/22/6b/5c226b77-4f55-4925-e5db-e33b8800d6ec/190296938092.jpg/600x600bb.jpg
+- titulo: Sobre nós dois e o resto do mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/54/69/61/546961c7-04eb-fde1-767a-687b401af97a/mzaf_12148335238865857008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/04/79/40/047940a7-32d0-8e5e-ead8-954d1bd64a2e/643443403566.jpg/600x600bb.jpg
+- titulo: Todo Amor Que Houver Nessa Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/67/a7/fb67a7a6-0b33-c167-f7fe-56c775ffb86e/mzaf_5826251976677847499.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/53/f3/28/53f328f2-d9b7-c017-ed19-af89096d4430/0.jpg/600x600bb.jpg
+- titulo: Fim de Tarde Com Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/0e/4e/ae/0e4eae93-ea9e-4614-8bd2-58b416a58a19/mzaf_10930346769794154235.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b6/eb/af/b6ebaf99-e8a2-42d6-345b-1221c0d7a12a/0.jpg/600x600bb.jpg
+- titulo: Dos Pés à Cabeça
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/06/7b/75067bf3-8b63-2447-6fb6-331f80e7e174/mzaf_16744050241305479098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/cf/d5/e4cfd596-66d0-2505-60d7-df42a0f3a9b5/0.jpg/600x600bb.jpg
+- titulo: Medo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ca/37/6a/ca376a5c-5924-89fb-fc70-b175cf67a5c2/mzaf_15302728106338880721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0b/bc/46/0bbc4677-a8bd-be9c-2c3c-921014434b78/886449876778.jpg/600x600bb.jpg
+- titulo: Som e fúria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/15/3e/e3/153ee3db-bfe5-2ed2-558a-8cf0aba50f9d/mzaf_18416682961132378603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b9/72/0c/b9720ca5-fbfc-bd65-682b-d7968793302d/dj.ebdmbqkp.jpg/600x600bb.jpg
+- titulo: Nada além
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/15/98/78159839-0703-7130-828b-c5bda72c5d18/mzaf_10589101251365834642.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0e/21/81/mzi.kthlznmq.jpg/600x600bb.jpg
+- titulo: Mais que perfeito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/47/7b/91/477b9107-1a63-6ff5-e18c-75ec6417f698/mzaf_2584663689019753558.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/5c/22/6b/5c226b77-4f55-4925-e5db-e33b8800d6ec/190296938092.jpg/600x600bb.jpg

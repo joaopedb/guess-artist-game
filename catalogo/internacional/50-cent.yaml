@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: 50 Cent
+revisado: true
+revisar: []
+estreia: 1999
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#2f343c'
+parecidos:
+- 2pac
+- snoop-dogg
+- the-notorious-b-i-g
+- lil-wayne
+fontes:
+  musicbrainz: 8e68819d-71be-4e7d-b41d-f1df81b01d3f
+  deezer: 66
+faixas:
+- titulo: In Da Club
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/4f/c2/e64fc255-835e-508c-0953-8ef45df8b20a/mzaf_3511000253693868339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: Candy Shop
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/28/34/89283483-6638-2900-0628-231ba138d274/mzaf_7274887507315714996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/33/d8/55/33d855a6-09b5-973f-ea9c-f8fcd33ca45c/00600753359013.rgb.jpg/600x600bb.jpg
+- titulo: Ayo Technology
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/0b/39/bc0b3965-8acf-5816-5ffa-8a69f819d1df/mzaf_9321026399728547627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: P.I.M.P.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/36/d6/4236d60e-e7aa-8117-a743-ed237b6e851e/mzaf_1219475877330260716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: Many Men (Wish Death)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/d0/b7/20d0b795-73be-80f7-e90b-353df4663a3b/mzaf_18053076224242331588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: 21 Questions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/83/62/21836260-a34d-e67f-b5fd-0c5ec9523aef/mzaf_5931653268085317865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: Just A Lil Bit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/f7/43/fdf7434e-e70e-f83d-b30c-c84e79f1abf4/mzaf_12796524825917011001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: You Don't Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/48/7a/da487a14-7f21-4438-3b7f-9b6235dec06d/mzaf_10539333423516996175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/11/05/3b/11053bca-b7cb-40d1-75ae-bcedde19d762/00602517181441.rgb.jpg/600x600bb.jpg
+- titulo: Window Shopper
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/1f/67/7b1f6795-3aa7-4580-8113-5d5aaf97db4f/mzaf_1047395615884606121.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: Baby By Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/8f/27/8a8f2771-5a48-09b5-4497-3f1635ace7b9/mzaf_3863142471923678223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/90/36/b4903654-91f0-98a1-7b7d-d00159cfda1f/20UMGIM71623.rgb.jpg/600x600bb.jpg
+- titulo: Disco Inferno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/c1/38/37c138b1-67a0-689a-1de5-c6ab5ab6dc24/mzaf_8232271925685827468.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/02/60/21/02602126-09b8-da9f-b70a-3313a4885854/06UMGIM20890.rgb.jpg/600x600bb.jpg
+- titulo: I'll Still Kill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/33/1f/05331fa7-60f4-24e2-350f-0aad39e40bc1/mzaf_16296553276424047182.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: If I Can't
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/85/80/94858092-10e8-9618-18d7-a7350e05ceb7/mzaf_6566952765500497837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: Patiently Waiting
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/74/94/a8749482-341b-7242-012a-0dfa5f0fb591/mzaf_10956467609816536462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: Wanksta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/f5/56/86f556bf-7942-913e-eea6-72a2735aa69c/mzaf_9749821742971068987.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: Hustler's Ambition
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/86/73/7b8673aa-851c-d131-7749-86e1cbb03621/mzaf_966183958942099510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/05/99/52/05995244-97d5-3f3d-7c7d-638aa87e68c3/17UMGIM08624.rgb.jpg/600x600bb.jpg
+- titulo: What Up Gangsta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/58/71/34587170-04bb-0e43-484a-72d2edca5df4/mzaf_3420804658120549876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/600x600bb.jpg
+- titulo: I'll Whip Ya Head Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/ed/38/12ed3896-53d9-9b18-4169-4a40ebb81596/mzaf_9362270216722159761.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/79/5d/a7/795da779-84bc-7431-2462-5b7ff31a6479/00602498866054.rgb.jpg/600x600bb.jpg

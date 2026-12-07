@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Toto
+revisado: true
+revisar: []
+estreia: 1978
+origem: US
+formacao: banda
+genero: Rock
+cor: '#c52b37'
+parecidos:
+- genesis
+- phil-collins
+- tina-turner
+- rod-stewart
+- joe-cocker
+- elton-john
+- simply-red
+- simple-minds
+- dire-straits
+- tears-for-fears
+- prince
+fontes:
+  musicbrainz: aab5c954-cabe-432e-899e-1c4f99757327
+  deezer: 215
+faixas:
+- titulo: Africa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/3d/07/bb3d07a3-b3af-2c99-5c9f-eb72796268c2/mzaf_11871467005041854011.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/600x600bb.jpg
+- titulo: I'll Be Over You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/d8/5f/84d85fe0-ba37-4440-4cd2-fe07f5c970e9/mzaf_14680344835020074629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/12/a1/8d/mzi.qoismzlq.jpg/600x600bb.jpg
+- titulo: Rosanna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/bb/d6/8dbbd6f5-6888-7bed-7074-0dd0a8f874cd/mzaf_7520844852973795770.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/600x600bb.jpg
+- titulo: Lea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/46/e3/ab46e3c0-3e85-19c7-9a1b-06ea1f826e24/mzaf_1023629211485178923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ed/db/ce/eddbcee0-b314-69ae-39d2-6085ebcfacd5/074644027327.jpg/600x600bb.jpg
+- titulo: Georgy Porgy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/a8/a4/f3a8a4c9-d2e2-9419-d62c-d791d83f0bd8/mzaf_9877167056939494704.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/a9/ea/a1a9eaef-2d81-c2c6-9a03-82c3cbc9e598/074643531726.jpg/600x600bb.jpg
+- titulo: I Won't Hold You Back
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/b9/48/83b948c5-9088-2055-dc22-e72cf5d4fc62/mzaf_13638156779983520647.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/95/1d/aa/951daa9c-de23-1084-dfe6-33161442a1ef/886445421378.jpg/600x600bb.jpg
+- titulo: Stop Loving You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/3c/12/7b3c12ce-ad6c-a9c6-1e7e-7d350bebd9eb/mzaf_12481725498167077845.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/f4/c7/43f4c790-9fb6-9c2b-3496-47fc6176cc30/074644087321.jpg/600x600bb.jpg
+- titulo: I Will Remember
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/7b/e8/c77be8ba-a4ad-c6a8-b10b-68e30dbca9fb/mzaf_1943634045781804193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7e/80/d4/7e80d4f5-4784-a9b7-c1fa-2f92890a5e15/886444641500.jpg/600x600bb.jpg
+- titulo: I'll Supply the Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/e9/11/80e91184-cf4d-0bad-9bb9-271c1b2e1843/mzaf_14850658173814282165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/a9/ea/a1a9eaef-2d81-c2c6-9a03-82c3cbc9e598/074643531726.jpg/600x600bb.jpg
+- titulo: Don't Chain My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/8d/1f/578d1f9e-70aa-3a82-ef1a-460c42d1b271/mzaf_2870999000307403615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d9/9c/30/d99c3087-0206-252f-5e16-5651a0868ad8/886448349730.jpg/600x600bb.jpg
+- titulo: Child's Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/30/be/b730be62-7068-f2c6-fa40-c6acaab47e6c/mzaf_16064291712201682710.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/a9/ea/a1a9eaef-2d81-c2c6-9a03-82c3cbc9e598/074643531726.jpg/600x600bb.jpg
+- titulo: '99'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/63/3b/2c633b63-f665-600b-403f-c1b5ec9f22eb/mzaf_663278748869537757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/99/22/ed99223c-1b16-302f-96f3-662ea6787e72/074643622929.jpg/600x600bb.jpg
+- titulo: Make Believe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ba/18/89ba18ee-4343-c773-6d2d-0cc21d79377f/mzaf_8596169902791252858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/69/ce/d2/69ced240-07a7-2a04-bbab-2afbacf30809/074643772822.jpg/600x600bb.jpg
+- titulo: Girl Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/aa/13/a8aa1310-aaf3-fb90-e9e1-a9a90eab033a/mzaf_450291820154332350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/a9/ea/a1a9eaef-2d81-c2c6-9a03-82c3cbc9e598/074643531726.jpg/600x600bb.jpg
+- titulo: Mad About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/97/ae/8a97ae4d-d936-52ec-7dfd-6a3ae920e2f5/mzaf_13343027965840219953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c5/7b/b6/c57bb6d4-8012-bd82-887c-f6f8b40c3a7d/886448349747.jpg/600x600bb.jpg
+- titulo: Till the End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/a4/d8/85a4d8b9-0111-acbd-b6fe-10ae31bb9a85/mzaf_12312574289269370427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ed/db/ce/eddbcee0-b314-69ae-39d2-6085ebcfacd5/074644027327.jpg/600x600bb.jpg
+- titulo: Falling In Between
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/00/2f/88002f5a-da66-b224-7ff3-b35e0cad1e5e/mzaf_5180108787359615429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/41/78/bf/mzi.butvitfx.jpg/600x600bb.jpg
+- titulo: Pamela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/fb/7a/bcfb7a38-85c5-5f31-6d27-727c59963a22/mzaf_4303140826270750640.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/f4/c7/43f4c790-9fb6-9c2b-3496-47fc6176cc30/074644087321.jpg/600x600bb.jpg
+- titulo: These Chains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/8a/b8/0a8ab8c4-530e-c398-eac8-dbf3e2c1b9dc/mzaf_219118524920816262.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/f4/c7/43f4c790-9fb6-9c2b-3496-47fc6176cc30/074644087321.jpg/600x600bb.jpg

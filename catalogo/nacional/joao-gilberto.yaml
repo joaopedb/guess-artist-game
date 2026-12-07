@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: João Gilberto
+revisado: true
+revisar: []
+estreia: 1952
+origem: BA
+formacao: solo
+genero: Pop
+cor: '#ae5538'
+parecidos:
+- elis-regina
+- vinicius-de-moraes
+- toquinho
+fontes:
+  musicbrainz: 286ec4c2-b5ca-4f85-b331-280a6d73dd14
+  deezer: 5168
+faixas:
+- titulo: Wave
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/44/44/63444456-76f5-7429-b872-d5672df68581/mzaf_5017624385285298667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/63/15/75/mzi.zlcacvwt.jpg/600x600bb.jpg
+- titulo: Corcovado (Quiet Nights Of Quiet Stars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/91/31/5a913105-95e9-6669-1b1c-a3fe18560077/mzaf_8444170522757703263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg/600x600bb.jpg
+- titulo: Chega de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6f/fa/c3/6ffac34d-2198-9328-be77-575f36963cc1/mzaf_1738506871461884145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/d4/ff/6e/d4ff6ece-4118-aa9a-c098-42ecce3e2ba2/888831244523.jpg/600x600bb.jpg
+- titulo: Desde Que O Samba E Samba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/d1/0a/7ed10a40-662a-a831-b034-34dd15760c13/mzaf_5480299612473598920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/a3/1f/06a31f7a-73a1-2c5a-97d8-e7f0a5dac37e/19UMGIM64044.rgb.jpg/600x600bb.jpg
+- titulo: O Pato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/96/a3/f096a378-93fa-efdf-f5ac-0b22d16000a5/mzaf_9719870918073914545.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/59/6b/d8596b81-784c-9257-81b8-91f411f1125a/da46d606-d410-4a30-a688-2ecbdc7c5366.jpg/600x600bb.jpg
+- titulo: Caminhos Cruzados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/56/88/005688d0-c5f5-9308-c02c-bcd78ee81164/mzaf_2817404179237938181.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/63/15/75/mzi.zlcacvwt.jpg/600x600bb.jpg
+- titulo: Só Danço Samba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/4c/70/304c7061-6048-c696-df9d-5f8e0304f325/mzaf_14269353803027628681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/c5/97/14c597a3-22c8-d2a9-dc49-0f8b1496f776/14UMGIM16822.rgb.jpg/600x600bb.jpg
+- titulo: The Girl From Ipanema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/3b/27/e93b2721-7cac-6bdf-99ff-3a8d82bfb047/mzaf_5923480656059840825.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/54/04/b8/5404b8fd-3dbf-9fe1-0513-4611c4dec84e/06UMGIM14182.rgb.jpg/600x600bb.jpg
+- titulo: Sorriu Para Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/d9/04/95d90489-0704-7cdb-5804-d06db33bee0b/mzaf_245335159939368318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/10/81/83/108183c5-7cb0-d9ae-163a-aecd170f2344/00042284818827.rgb.jpg/600x600bb.jpg
+- titulo: Doralice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/cf/ac/c8cface0-d561-84ed-2e1d-e68596cdfa57/mzaf_3776509778664767854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/59/6b/d8596b81-784c-9257-81b8-91f411f1125a/da46d606-d410-4a30-a688-2ecbdc7c5366.jpg/600x600bb.jpg
+- titulo: Palpite Infeliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/45/9c/f7/459cf727-5229-fdde-7414-ac611d61be54/mzaf_4406248899453008799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/10/81/83/108183c5-7cb0-d9ae-163a-aecd170f2344/00042284818827.rgb.jpg/600x600bb.jpg
+- titulo: Vivo Sohando (Stereo Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/57/d5/9457d59c-3860-a8f1-f192-497f5d4a9eb9/mzaf_655916602110165204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/02/d2/f2/02d2f25c-bcc6-65f4-6005-a2352286b082/06UMGIM15384.rgb.jpg/600x600bb.jpg
+- titulo: Para Machuchar Meu Coracao
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/7e/20/da7e2057-1fd6-5331-56e0-645c3c796ffe/mzaf_14546118237770114272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/1f/b2/801fb2e6-dba7-4ef4-f01f-136ca8cf0927/06UMGIM14618.rgb.jpg/600x600bb.jpg
+- titulo: '''S Wonderful'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/c7/fc/fbc7fc5c-e1e4-8ec9-a3d0-548bfd74ce85/mzaf_5814010979788212894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/63/15/75/mzi.zlcacvwt.jpg/600x600bb.jpg
+- titulo: Da Cor Do Pecado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/e7/4d/57e74d76-5f5c-4635-72f3-21c309507f2c/mzaf_2286211678620350350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/a3/1f/06a31f7a-73a1-2c5a-97d8-e7f0a5dac37e/19UMGIM64044.rgb.jpg/600x600bb.jpg
+- titulo: Nao Vou Pra Casa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/f6/d9/cdf6d935-cc86-197e-581e-167b1804b8d5/mzaf_16441950671241986497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/a3/1f/06a31f7a-73a1-2c5a-97d8-e7f0a5dac37e/19UMGIM64044.rgb.jpg/600x600bb.jpg
+- titulo: Eu Vim Da Bahia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/8c/a8/e28ca8a7-fe33-9707-8d91-90c22e962f69/mzaf_1501765111729315804.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/a3/1f/06a31f7a-73a1-2c5a-97d8-e7f0a5dac37e/19UMGIM64044.rgb.jpg/600x600bb.jpg
+- titulo: Você Vai Ver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/a4/5c/c8a45ce8-80da-7d34-c4ea-3005064add59/mzaf_7442979901967395773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/06/a3/1f/06a31f7a-73a1-2c5a-97d8-e7f0a5dac37e/19UMGIM64044.rgb.jpg/600x600bb.jpg
+- titulo: Insensatez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/25/60/47/25604759-6f7d-e239-b7a0-07f5e0637ec6/mzaf_8535864904805093756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/20/90/3f/20903fc6-1a7c-0ed6-2f1f-7122b74c9669/888831268987.jpg/600x600bb.jpg

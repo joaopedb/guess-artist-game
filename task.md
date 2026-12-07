@@ -22,7 +22,7 @@ Objetivo: um projeto vazio que roda, testa e checa tipos.
 - [x] Vitest configurado (para `shared/` e Functions)
 - [x] `curadoria/` com projeto Python e pytest
 - [x] `.env.example` e `README.md` com os comandos para rodar localmente
-- [ ] CI no GitHub Actions: testes e checagem de tipos a cada push
+- [x] CI no GitHub Actions: testes e checagem de tipos a cada push
 
 **Pronto quando**: `npm run dev` abre uma página em localhost, uma Function de teste responde, `npm test` e `pytest` passam, e o CI fica verde no GitHub.
 
@@ -102,22 +102,24 @@ Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7
 
 - [ ] Nacional: 90 sorteáveis e 250 palpitáveis
 - [ ] Internacional: 90 sorteáveis e 250 palpitáveis
+- [x] Pista de Gênero (regra, API, grid e `preencher-generos` na curadoria)
+- [ ] Gênero revisado em todos os artistas dos dois Modos
 
 **Pronto quando**: `validar` confirma os mínimos nos dois Modos.
 
 ## Fase 7: extras do servidor
 
-- [ ] "X% acertaram hoje" e média de tentativas na revelação
-- [ ] Resumo agregado por desafio (jogaram, acertaram, média)
-- [ ] Rotina mensal que apaga partidas com mais de 90 dias
+- [x] "X% acertaram hoje" e média de tentativas na revelação
+- [x] Resumo agregado por desafio (jogaram, acertaram, média)
+- [x] Rotina mensal que apaga partidas com mais de 90 dias
 
 **Pronto quando**: os números aparecem na revelação e a limpeza roda localmente sem perder os resumos.
 
 ## Fase 8: automação
 
-- [ ] `validar` no CI
-- [ ] GitHub Actions: sorteio dos desafios com 30 dias de antecedência
-- [ ] Verificação diária dos previews dos próximos 7 dias: troca pela próxima faixa válida do top 20 e abre issue no GitHub
+- [x] `validar` no CI
+- [x] GitHub Actions: sorteio dos desafios com 30 dias de antecedência
+- [x] Verificação diária dos previews dos próximos 7 dias: troca pela próxima faixa válida do top 20 e abre issue no GitHub
 
 **Pronto quando**: os workflows rodam com sucesso contra o D1 local ou de teste.
 
@@ -127,6 +129,6 @@ Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7
 - [ ] D1 remoto, migrações e publicação do catálogo
 - [ ] Regra de rate limiting por IP na Cloudflare
 - [ ] Domínio (`whosing.com.br` ou `whosing.app`)
-- [ ] Automações da fase 8 apontando para o D1 remoto
+- [ ] Automações da fase 8 apontando para o D1 remoto (cadastrar os secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` no GitHub)
 
 **Pronto quando**: o site está no ar no domínio, com desafios sorteados para os próximos 30 dias.

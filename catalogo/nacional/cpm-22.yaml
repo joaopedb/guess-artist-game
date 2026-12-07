@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: CPM 22
+revisado: true
+revisar: []
+estreia: 1996
+origem: SP
+formacao: banda
+genero: Rock
+cor: '#ae890a'
+parecidos:
+- detonautas
+- charlie-brown-jr
+- raimundos
+- nx-zero
+- pitty
+- capital-inicial
+- jota-quest
+fontes:
+  musicbrainz: a305918f-ce88-4834-a134-3381e34ad4e8
+  deezer: 13544
+faixas:
+- titulo: Um Minuto Para O Fim Do Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/bf/ce/9fbfce91-2832-df06-1435-a00821363f73/mzaf_10044038289952695525.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/b8/cf/89b8cf1f-3027-0aa6-0e89-ccf545dbc7cf/15UMGIM40141.rgb.jpg/600x600bb.jpg
+- titulo: Dias Atrás
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/ef/ed/c7efedc8-3024-57c3-cdb5-d0a4324c198e/mzaf_12368977824661444756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/be/d0/50bed019-3833-5740-0566-5edacc2065d6/06UMGIM28391.rgb.jpg/600x600bb.jpg
+- titulo: Não Sei Viver Sem Ter Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/f3/1c/12f31c79-48f1-c5b9-c852-343d9615efc5/mzaf_3162435204390894152.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/34/89/483489bb-2a89-8c5e-7bc4-80af20605819/00602537555703.rgb.jpg/600x600bb.jpg
+- titulo: Que País É Este
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/39/09/66/39096615-44bc-011d-e285-fcf83be5e8ff/mzaf_16543754640166625716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/6c/65/a06c65f1-6f5a-05e3-a9b8-6e6a61f763ea/18UMGIM12126.rgb.jpg/600x600bb.jpg
+- titulo: Tarde De Outubro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/f8/09/32f80986-3feb-384a-588a-e6154ec00c4c/mzaf_12744097067347957920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg
+- titulo: Regina Let's Go!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/48/da/a448da9a-5f21-0c81-405d-3f0e9b7ee77c/mzaf_15674225492203952708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg
+- titulo: Irreversível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/70/57/d47057c1-6085-691b-127b-2ebd71f7e680/mzaf_15316365144884977026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/34/89/483489bb-2a89-8c5e-7bc4-80af20605819/00602537555703.rgb.jpg/600x600bb.jpg
+- titulo: O Mundo Dá Voltas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/ec/a9/73eca99f-0cd3-e0eb-46f0-89107e8f7f4c/mzaf_11016135748686146742.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg
+- titulo: Ontem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/50/e5/8250e5fc-9cef-28fa-ff73-10f1af71d7c1/mzaf_9121856830491875827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/be/d0/50bed019-3833-5740-0566-5edacc2065d6/06UMGIM28391.rgb.jpg/600x600bb.jpg
+- titulo: Desconfio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/7f/4a/cb7f4a0d-9833-9b2c-12e9-98d45d6fbc67/mzaf_17765133698219395649.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/34/89/483489bb-2a89-8c5e-7bc4-80af20605819/00602537555703.rgb.jpg/600x600bb.jpg
+- titulo: Apostas & Certezas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/83/1c/ac831c6d-023b-bd6e-4a47-88a73b5fe8f2/mzaf_17425176103371792039.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/a4/60/8da460a5-6b22-dfaa-3e15-d8b00776dfd0/03259120067166.rgb.jpg/600x600bb.jpg
+- titulo: Anteontem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/29/5a/14295a1e-9c84-2b4e-9a2a-24175fec0c28/mzaf_5508586734041201830.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg
+- titulo: Não Vá Embora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/7d/ca/8b7dca15-0e75-61ac-94a7-011ae7dafeaa/mzaf_17234606140477289382.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/a4/60/8da460a5-6b22-dfaa-3e15-d8b00776dfd0/03259120067166.rgb.jpg/600x600bb.jpg
+- titulo: Felicidade Instantânea
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/70/88/6a7088a0-45af-2ba2-dfc3-7dc8f39c5820/mzaf_6655044607020200203.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8d/a4/60/8da460a5-6b22-dfaa-3e15-d8b00776dfd0/03259120067166.rgb.jpg/600x600bb.jpg
+- titulo: Atordoado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/38/2f/87382f39-ae2d-3928-9b36-10c3762d2350/mzaf_17149255452454058565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/be/d0/50bed019-3833-5740-0566-5edacc2065d6/06UMGIM28391.rgb.jpg/600x600bb.jpg
+- titulo: 60 Segundos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/72/ba/0a72ba17-6c7e-c224-1f17-9f2c80398b10/mzaf_469989423875500692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg
+- titulo: Sonhos E Planos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/bd/89/a9bd898a-488f-c461-5a72-fc862aa55fd6/mzaf_9197306062620182986.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/34/89/483489bb-2a89-8c5e-7bc4-80af20605819/00602537555703.rgb.jpg/600x600bb.jpg
+- titulo: Vidas Que Se Encontram
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/88/6f/90/886f900e-8c76-b91c-4d00-0fcec28694c9/mzaf_12138833296511537689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/3a/e8/9b3ae80f-28dd-f345-b6f8-55d20cb8cd6f/17UM1IM23327.rgb.jpg/600x600bb.jpg
+- titulo: Nossa Música
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/26/50/6d2650b7-4882-3b0c-4038-828788a25fd3/mzaf_1989937270644624564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/48/34/89/483489bb-2a89-8c5e-7bc4-80af20605819/00602537555703.rgb.jpg/600x600bb.jpg
+- titulo: A Velha História
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/ed/0d/c7ed0d9d-fc8e-e3bf-82a6-2cc2ae10f320/mzaf_14379923442271696512.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/e2/75/dbe275b5-2460-9543-aac1-ffaf94cd8406/06UMGIM69285.rgb.jpg/600x600bb.jpg

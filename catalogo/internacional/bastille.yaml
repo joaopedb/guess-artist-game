@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bastille
+revisado: true
+revisar: []
+estreia: 2011
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#8d7057'
+parecidos:
+- onerepublic
+- ellie-goulding
+- james-bay
+- george-ezra
+- the-fray
+- imagine-dragons
+- foxes
+- halsey
+- the-script
+fontes:
+  musicbrainz: 7808accb-6395-4b25-858c-678bbb73896b
+  deezer: 1352097
+faixas:
+- titulo: Pompeii
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/16/a7/f816a7bf-d4a1-b20d-bf8e-a70b57d57fdc/mzaf_6364677058976941188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/29/7e/cf/297ecf27-cda8-b045-0a7a-22414a9408a6/13UABIM73980.rgb.jpg/600x600bb.jpg
+- titulo: Things We Lost In The Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/ce/93/2ace93ca-e73b-46c0-223c-9e0c44fc22e0/mzaf_2863552070555251832.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/af/2e/85af2ef8-2273-27eb-63ec-c5f81129992d/13UAEIM08407.rgb.jpg/600x600bb.jpg
+- titulo: Good Grief
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/cb/8c/adcb8c78-2477-d6c4-029f-bcadd35429a0/mzaf_17481759059518802862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/20/08/63/20086312-e5d1-55ea-6f8a-8945c4f93144/16UMGIM34328.rgb.jpg/600x600bb.jpg
+- titulo: No Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/f7/5e/f5f75e3c-ff9d-801f-3bf6-5b6c6e0d1e40/mzaf_11431707780307933198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a1/1b/6e/a11b6e09-4814-05ad-20a9-e03cacf55d0e/23UMGIM13659.rgb.jpg/600x600bb.jpg
+- titulo: Run Into Trouble
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/2e/f1/6d2ef13e-1348-99dc-8fbe-dbfa0f17dc11/mzaf_8598852550690152999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/78/87/8d788751-5f7f-ab8e-8ba7-387b578b8377/22UMGIM19947.rgb.jpg/600x600bb.jpg
+- titulo: Happier (Stripped)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/19/da/2419da51-8323-976e-478c-a03672d20380/mzaf_18083432910787594719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9a/1a/fe/9a1afee1-e3ed-b85f-cee3-3f74b45e5272/cover.jpg/600x600bb.jpg
+- titulo: Of The Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1a/4d/e6/1a4de6b0-e3b4-642d-7a6d-a0e366f7603d/mzaf_16355624437425143070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/e6/22/7be62208-142d-67d1-a07f-24e38197a19c/00602537602544.rgb.jpg/600x600bb.jpg
+- titulo: Those Nights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/02/1c/f2021cb0-4042-be49-1a4e-c30c65a2cfb2/mzaf_2432506265006796008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/47/bd/4347bde5-5e1f-c9fb-94a1-4b4b68466940/00602567792857.rgb.jpg/600x600bb.jpg
+- titulo: Pompeii MMXXIII
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/e6/63/b8e663f7-0749-3510-42ed-c1dad295589b/mzaf_16946277315288806102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/05/9d/4b/059d4b50-6078-d33a-2e7f-71bf389fed04/23UMGIM98388.rgb.jpg/600x600bb.jpg
+- titulo: Oblivion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/d6/a7/f4d6a7a0-a00b-5dee-bd96-9d973e704bf9/mzaf_5189450561726826261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/af/2e/85af2ef8-2273-27eb-63ec-c5f81129992d/13UAEIM08407.rgb.jpg/600x600bb.jpg
+- titulo: Head Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/ad/bf/8dadbf24-98ea-dfbc-cd94-e752bf4d0ae9/mzaf_884935969721233311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d0/79/fc/d079fcb9-7814-ecec-1670-8ca4cd7a10d3/196871698788.jpg/600x600bb.jpg
+- titulo: Another Place
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/3f/f2/343ff2a4-c619-752d-e15a-bf51b6a3c882/mzaf_500971087026994287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/03/67/560367f9-1b84-fb75-1e46-c959a793915a/19UMGIM81078.rgb.jpg/600x600bb.jpg
+- titulo: Send Them Off!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/d6/59/69d659cc-70c3-2b91-11da-6841acb1ff3b/mzaf_11643151231305183759.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e7/1c/5c/e71c5c65-7300-ff97-0979-7cc167ac157c/00602557199109.rgb.jpg/600x600bb.jpg
+- titulo: SAVE MY SOUL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/40/ae/8240aeb0-0007-c1c2-7be7-c2e13d0ddc1a/mzaf_2001176647467756734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/98/0a/8e980a42-e5fe-933b-5000-947c2d220121/25UM1IM72135.rgb.jpg/600x600bb.jpg
+- titulo: WHAT YOU GONNA DO???
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/6c/81/436c81e0-1c66-e572-16a5-ca1cc1fd2141/mzaf_3605362038256121228.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/f4/90/06f49028-8d61-878a-ed19-eef54ec6928d/20UMGIM59833.rgb.jpg/600x600bb.jpg
+- titulo: Remains (Bastille Vs. Rag’N’Bone Man Vs. Skunk Anansie)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/c0/19/95c0196f-a08c-04a8-82ec-7b553f3324bd/mzaf_14163563093844139067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/67/fd/7367fd59-a55a-3b86-2f78-fd0faee78fb4/00602547103956.rgb.jpg/600x600bb.jpg
+- titulo: Joy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/32/8a/f8328a97-9aa2-df89-9841-9eae691e8a47/mzaf_9016301886598350406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/47/bd/4347bde5-5e1f-c9fb-94a1-4b4b68466940/00602567792857.rgb.jpg/600x600bb.jpg
+- titulo: Back To The Future
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/fc/03/04fc0356-80a9-781d-2fd0-b0ffb80ff770/mzaf_10200026813840840663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/6c/57/0f6c57b3-effa-13a2-bf4c-8fd43c01a306/21UMGIM74882.rgb.jpg/600x600bb.jpg
+- titulo: Doom Days
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/b7/9c/0db79c14-6d01-3476-ad6b-be03b7cce453/mzaf_8749914176238602506.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/29/38/75/293875a5-cfb5-216a-3005-f63080966b14/19UM1IM03365.rgb.jpg/600x600bb.jpg
+- titulo: Bad Blood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/e0/4c/41e04c4f-0c1e-7785-27da-3c8d6d4538f1/mzaf_4732996357664832737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/4e/94/5c4e94fa-1d82-8004-babb-04c61365aa0d/14UMGIM33777.rgb.jpg/600x600bb.jpg

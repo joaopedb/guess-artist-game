@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kelly Clarkson
+revisado: true
+revisar: []
+estreia: 2002
+origem: US
+formacao: solo
+genero: Pop
+cor: '#9d8879'
+parecidos:
+- meghan-trainor
+- p-nk
+- miley-cyrus
+- leona-lewis
+- christina-aguilera
+- katy-perry
+- jessie-j
+- olly-murs
+- anne-marie
+- taylor-swift
+- christina-perri
+- onerepublic
+- demi-lovato
+- rita-ora
+fontes:
+  musicbrainz: d339efbb-77b9-4147-ba9e-59f2f24550b2
+  deezer: 68
+faixas:
+- titulo: Because of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/e8/8c/21e88c85-0a7c-c9d5-8d70-8f6f9014c65d/mzaf_12962252855820215890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: Breakaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/36/fa/9436fa11-f017-4b23-dc42-19094f3a920d/mzaf_15450038107070964198.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: Stronger (What Doesn't Kill You)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/47/97/f6479794-a7d8-dfa3-ecdb-cf680923f662/mzaf_17077084551344436556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/68/81/4f/mzi.wrtaopaz.jpg/600x600bb.jpg
+- titulo: Since U Been Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/e7/24/8de72427-cabf-27c4-563f-5be2e83da122/mzaf_8282882240981789361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: Behind These Hazel Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/d3/86/12d386c0-ec2d-00a4-a8d7-d7e6e091df16/mzaf_14999665117742405946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: Already Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/67/2f/ab672f66-cf3c-a5ca-747d-d03047d0e733/mzaf_3629147354610608473.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/a2/b5/cda2b5dc-b689-cbe6-0499-2777f4c30c47/884977029543.jpg/600x600bb.jpg
+- titulo: Santa, Can’t You Hear Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/24/c3/1e24c334-5ef8-09d0-1750-8d94f462bead/mzaf_8386206723066463035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f3/64/21/f364211c-b57f-6b12-190d-7b53e9e1c58f/075679708595.jpg/600x600bb.jpg
+- titulo: My Life Would Suck Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/d7/25/56d72577-6b67-dd4d-5638-2e5d9580a0cd/mzaf_17386183347255894030.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cd/a2/b5/cda2b5dc-b689-cbe6-0499-2777f4c30c47/884977029543.jpg/600x600bb.jpg
+- titulo: Heartbeat Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/be/4a/a3be4aee-5d97-9429-d5df-90c0e7b02684/mzaf_10736424856292325367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/55/eb/d055eb9b-32cc-0d86-a362-04a4768d1476/886445791709.jpg/600x600bb.jpg
+- titulo: Happier Than Ever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/27/ce/87/27ce8766-127d-0a24-b36f-00b32e41482e/mzaf_13686003302866069300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/48/69/d7/4869d7c3-3059-1086-74c4-c97358269c01/075679742919.jpg/600x600bb.jpg
+- titulo: Anytime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/88/81/8c/88818c23-866e-30e5-c544-c8f589c17311/mzaf_5997690175632683723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/a6/47/3d/dj.ngqwauyp.jpg/600x600bb.jpg
+- titulo: Piece by Piece (Idol Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/56/85/b75685d7-cb81-4003-ef7c-52b357070283/mzaf_5863131887761797993.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/3e/ff/8d3effc1-1563-34a7-1c0b-e591b310fff5/886445783483.jpg/600x600bb.jpg
+- titulo: Dark Side
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/ce/3a/d7ce3a9c-90df-7a41-1458-3c41a5d5e81e/mzaf_4204057014414309357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/68/81/4f/mzi.wrtaopaz.jpg/600x600bb.jpg
+- titulo: Walk Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/13/8d/34138d4a-6775-8c7c-c3a0-64ba290c50fe/mzaf_8640342615706396561.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/4c/e9/9f4ce950-bdfe-dfe2-29e5-662cb4fcb75e/mzaf_1438353154121388953.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/7e/c5/e37ec5d7-725b-695c-333c-ee0deb5adcc6/dj.mveioodu.jpg/600x600bb.jpg
+- titulo: You For Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/66/ea/fe66ea71-11da-5253-8d6d-005da6a785aa/mzaf_4920635062722888779.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bb/aa/00/bbaa0092-fe48-d431-97c6-6ae829095240/075679629968.jpg/600x600bb.jpg
+- titulo: Love So Soft
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/d7/71/97d77174-0e6f-762a-a984-bfba8afc2d8e/mzaf_1304183642766335571.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e8/9e/2d/e89e2d96-7ed8-ff05-3a95-512b4adb7da5/075679887177.jpg/600x600bb.jpg
+- titulo: Catch My Breath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/ab/37/c6ab376d-24ee-9607-a247-e09bcb08107a/mzaf_7309772670865243174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/ce/a9/15cea900-61c0-7f24-05ed-f8894a76453d/886443680135.jpg/600x600bb.jpg
+- titulo: Broken & Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/9c/58/f49c58ba-9fa7-3a9d-7ab1-59a01ebb1099/mzaf_9789628701579152732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/69/fb/85/69fb858c-bd25-c837-288f-2aa50d58a175/075679853165.jpg/600x600bb.jpg

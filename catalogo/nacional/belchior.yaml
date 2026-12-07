@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Belchior
+revisado: true
+revisar: []
+estreia: 1974
+origem: CE
+formacao: solo
+genero: MPB
+cor: '#b35038'
+parecidos:
+- fagner
+- ze-ramalho
+- geraldo-azevedo
+- ney-matogrosso
+- alceu-valenca
+- milton-nascimento
+- zeca-baleiro
+- gonzaguinha
+- elba-ramalho
+- erasmo-carlos
+fontes:
+  musicbrainz: d51c2d7f-921e-4f24-9fe7-92efc5189708
+  deezer: 95768
+faixas:
+- titulo: Sujeito De Sorte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/89/36/c5893666-fc4a-7bbf-d1a3-f5318b8e4c19/mzaf_13453612694060040950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Coração selvagem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/3c/fd/643cfd2f-390d-0ea1-2a76-fb8a2ca2432a/mzaf_8302071296960667866.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c1/e2/e6/c1e2e60b-de3b-457e-3c72-43e0e5ffc3fd/190296926815.jpg/600x600bb.jpg
+- titulo: Apenas Um Rapaz Latino Americano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/ac/a3/e5aca323-6db8-9277-2a62-f1b83282ad03/mzaf_2773797615598641439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Na hora do almoço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/0c/c9/ed0cc902-e7c7-5391-88bd-c3514a431f74/mzaf_12522669685896537844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/b2/dc/4db2dc05-5083-bfaf-c89b-2b95025e02f7/8720923820821.png/600x600bb.jpg
+- titulo: Como Nossos Pais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/dd/40/d5dd40ed-934c-ef3b-4127-e81d51d63c2c/mzaf_17218270270370124705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Tudo outra vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/21/f7/3a21f7f3-16b0-778c-7042-182133b3c9da/mzaf_15357477777047543334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/c8/ea/68/c8ea6896-fe72-9899-7cec-e3f74da5ad8a/706301613368.jpg/600x600bb.jpg
+- titulo: Comentário a respeito de John
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/f3/62/77f36277-e9ad-3bc0-c041-d9ac2e83db11/mzaf_3944261918013728735.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/45/78/e4/4578e4e9-865b-5619-e268-8e841ade8470/mzm.elplbdcx.jpg/600x600bb.jpg
+- titulo: Alucinação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/8d/c4/b28dc4d1-b708-9b0b-e4a2-5a11454d4920/mzaf_17118654835217146483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Velha Roupa Colorida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/cc/12/86cc123f-e8c9-7539-7320-c8ac06e58879/mzaf_16829201594384957604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: A Palo Seco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/5c/ec/bb5cec59-498e-2fac-4ad6-6e1bc02b56b5/mzaf_1663041515337032051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Divina comédia humana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/a7/1e/44a71e82-ed89-b633-7e2c-2972be2609f3/mzaf_6043517830472248973.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/f1/23/e9f12380-a136-7ddb-05f6-20d2f81699ed/mzi.kactqfrg.jpg/600x600bb.jpg
+- titulo: Fotografia 3 X 4
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/50/07/e350072e-beb5-4657-9992-ffcae2964683/mzaf_3984487803089892689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Aparências
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/f6/59/09f659a2-390d-cd3d-1d00-515d5794c5c8/mzaf_18111878829591534946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/c6/e5/e6c6e580-631c-aaa8-a20a-f6eef94e5885/7891916116632_cover.jpg/600x600bb.jpg
+- titulo: Conheço o meu lugar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9b/5a/8a/9b5a8a3a-7be2-fe65-c0ae-52e2c8b64aef/mzaf_7417551821971492444.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2b/66/f8/2b66f863-a4fe-dde8-4f72-24c2629eedd0/190296928482.jpg/600x600bb.jpg
+- titulo: Como O Diabo Gosta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/2e/74/512e7458-d37a-6069-bd2c-069d9ff025f5/mzaf_8972976212813097664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Medo de avião
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/b3/36/ffb33659-dcb8-80a0-6e8a-50ff4cd4a34d/mzaf_6277554811001441495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/45/78/e4/4578e4e9-865b-5619-e268-8e841ade8470/mzm.elplbdcx.jpg/600x600bb.jpg
+- titulo: Paralelas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/a7/f6/43a7f6e0-47ab-93cb-179c-302aca9233f1/mzaf_2516951721766483625.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e9/f1/23/e9f12380-a136-7ddb-05f6-20d2f81699ed/mzi.kactqfrg.jpg/600x600bb.jpg
+- titulo: Todo sujo de batom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/50/16/b850163c-bdcf-ee11-221b-e06bd2aabbc0/mzaf_8982306955385457032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/84/92/f2/8492f277-d16b-70ca-2bea-93ea60c099d0/190296939389.jpg/600x600bb.jpg
+- titulo: Não Leve Flores
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/5a/25/f85a252e-7dcb-7c4f-7346-0c4f0a3ccbc7/mzaf_3097172597703447243.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/5f/e9/755fe9d2-604e-445c-59af-94c0df0ce301/06UMGIM66777.rgb.jpg/600x600bb.jpg
+- titulo: Pequeno mapa do tempo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/43/94/f3439446-eabd-d406-1d73-ed9c06a83936/mzaf_2796241597507144667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c1/e2/e6/c1e2e60b-de3b-457e-3c72-43e0e5ffc3fd/190296926815.jpg/600x600bb.jpg

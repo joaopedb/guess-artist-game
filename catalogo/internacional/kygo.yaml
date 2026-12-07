@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kygo
+revisado: true
+revisar: []
+estreia: 2013
+origem: 'NO'
+formacao: solo
+genero: Eletrônica
+cor: '#b07443'
+parecidos:
+- lost-frequencies
+- robin-schulz
+- avicii
+- the-chainsmokers
+- david-guetta
+- jonas-blue
+- r3hab
+- clean-bandit
+- galantis
+- martin-garrix
+fontes:
+  musicbrainz: ba0e7638-0cd6-4ff4-8987-c3e224d22c23
+  deezer: 4768753
+faixas:
+- titulo: Before You Know It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/0c/bd/090cbd5a-05fe-29d7-57ad-8541695b8679/mzaf_12485848050635630176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/5c/26/025c2676-168b-c922-c195-fdb653016df5/196874851777.jpg/600x600bb.jpg
+- titulo: Heaven On Your Mind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/0c/54/580c54b2-b21f-de46-9777-3b9182c5ec32/mzaf_11821752112289455878.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/51/87/0b51872e-7744-5278-5bf7-bcd7d851b210/196874401378.jpg/600x600bb.jpg
+- titulo: Firestone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/64/a8/bc64a8a8-48da-5d67-eb22-89417be45474/mzaf_6992635100301487107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e4/f3/23/e4f323a7-29fd-a429-4dc9-dbdd5c5e5b6a/mzm.nzvdusow.jpg/600x600bb.jpg
+- titulo: It Ain't Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/29/ae/1c29aec4-dc88-cc55-d635-bee1f8b1488e/mzaf_7703806769142431542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3f/8e/44/3f8e4469-ea05-29d7-99b9-e3aec73ecc32/886446357423.jpg/600x600bb.jpg
+- titulo: Stole the Show
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/30/a6/8330a66e-0504-86b8-e68c-8d1877f7273c/mzaf_2388799246746699037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/7e/9c/a4/7e9ca4ca-c541-c4a0-6dd7-2aa8f135337f/886445785074.jpg/600x600bb.jpg
+- titulo: Born To Be Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/5d/13/cc5d139e-9615-ee3b-0442-e7054b4d546d/mzaf_5974366410696635994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/14/c6/7514c685-209f-baff-888a-9cecd34992f6/886447165485.jpg/600x600bb.jpg
+- titulo: That's When You Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/05/bf/4905bff1-cc29-13ed-d968-fdebbcb2bbee/mzaf_12900935524225391072.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/ca/c8/3ecac8ff-de7e-84f6-40e0-e2caff0e1a21/196874276068.jpg/600x600bb.jpg
+- titulo: Whatever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/bd/15/74bd15c5-aca1-ce7d-7e77-87a017c08be4/mzaf_13302091439089206588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/a9/67/27a967ed-baae-a9ce-e2c2-9cd2b67fb199/196871557825.jpg/600x600bb.jpg
+- titulo: Higher Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/6e/05/a86e05be-5867-4a9b-2405-20112559a8dc/mzaf_11987274194025787353.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/ba/7c/b0ba7c36-f16d-5036-311a-610720a7e697/886447806180.jpg/600x600bb.jpg
+- titulo: Lose Somebody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/f2/35/92f2359a-4a93-7b15-65de-4f1d36aef70e/mzaf_9756001338374981797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/45/0d/7e450def-fa0d-02c1-5cff-206534f88faf/886448458449.jpg/600x600bb.jpg
+- titulo: Like It Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/c8/f9/48c8f9c7-5db6-8ce8-2de8-d8cb03f4e036/mzaf_7979068304512680071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e7/2e/88/e72e88ee-7918-1c4c-c3dc-abfcc15a4ea4/886448329435.jpg/600x600bb.jpg
+- titulo: Save My Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/58/c5/8e58c5b3-0920-0bc8-cc3e-e8a44718d7e1/mzaf_7960489783605936010.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/e8/4c/0ce84c2b-de2d-1fe9-fd5a-e545c5431283/196874106358.jpg/600x600bb.jpg
+- titulo: Take Me Back
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/f1/c4/4af1c4a8-733e-aa4a-71f1-bf97988b5593/mzaf_16792772597773455549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/2e/f3/602ef331-7505-ad02-6249-6422059811f8/196874566572.jpg/600x600bb.jpg
+- titulo: Stars Will Align
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/ff/15/bcff155e-16b3-2baa-fe9f-20a6c38f633c/mzaf_265688303603511490.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/12/e5/8612e530-3164-6788-cd85-ed8952615b98/196872481006.jpg/600x600bb.jpg
+- titulo: Chasing Paradise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/62/fc/a762fc09-fcf5-4e47-efa2-04a0adfa1992/mzaf_4697012390398767101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/a2/c1/f2a2c11b-4c63-41d2-b2bf-51b488b6479c/196872819632.jpg/600x600bb.jpg
+- titulo: Remind Me to Forget
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/e9/c2/27e9c2a5-3f32-1ad4-c9dc-a8c84329f47e/mzaf_9444648203100487580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ff/7c/fb/ff7cfb7d-653f-2933-26f7-54b05e59c2d1/886447007105.jpg/600x600bb.jpg
+- titulo: Happy Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/cf/1c/b2cf1c63-7427-7696-facf-f46b03e7e58a/mzaf_16477636678681656225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d2/3d/26/d23d26d2-e8d6-6099-7fb1-fadcb97cfdcd/886447347713.jpg/600x600bb.jpg
+- titulo: What's Love Got to Do with It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/98/88/669888a3-c36f-38fc-68ac-52913d3b21fb/mzaf_9905505033448750371.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/e6/59/1de659b5-daf7-1d50-bbb4-db00a11b49e2/886448616818.jpg/600x600bb.jpg
+- titulo: Hot Stuff
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/fc/80/76fc8049-cfb7-a5c8-ac5a-27a96f16f198/mzaf_2668795222796186092.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6e/26/b9/6e26b94f-9b64-5bed-6df6-90c4c61bd952/886448694410.jpg/600x600bb.jpg

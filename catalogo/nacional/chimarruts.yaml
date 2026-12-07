@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Chimarruts
+revisado: true
+revisar: []
+estreia: 2002
+origem: RS
+formacao: banda
+genero: MPB
+cor: '#7c6b40'
+parecidos:
+- planta-e-raiz
+- maskavo
+- armandinho
+- natiruts
+- cidade-negra
+fontes:
+  musicbrainz: e47b4614-d421-4ade-a79f-64bf03faa23c
+  deezer: 242996
+faixas:
+- titulo: Do Lado de Cá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/0c/48/0a0c481a-98f9-349d-2840-829ae2c204eb/mzaf_5628016855190279815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Meu Erro (Bônus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/39/50/4739502f-7c4a-ea21-66b5-768bf8d6184e/mzaf_17292091231002250259.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Saber Voar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/ed/02/8eed02cf-e460-9ac6-fd69-d28184728e9b/mzaf_9848112481450006238.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/c1/d0/3ec1d012-553f-44ab-96d6-d2d80eb843ec/13UABIM00429.rgb.jpg/600x600bb.jpg
+- titulo: Pra Ela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b2/b7/7c/b2b77c7c-5a21-762c-aaf2-078b39a8ef76/mzaf_10838058400280647873.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/c1/d0/3ec1d012-553f-44ab-96d6-d2d80eb843ec/13UABIM00429.rgb.jpg/600x600bb.jpg
+- titulo: Novo Começo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/7b/13/0c7b1365-aaa6-b413-6efb-4a33853aa90e/mzaf_13923030596956227320.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Dia Especial
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/63/bf/1563bf99-101b-6322-e67d-d8131cdb71ad/mzaf_4188677067432767010.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Quando O Amor Bate À Porta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/22/8a/80228a23-5bec-89c9-74f1-b9123d9c2b3a/mzaf_13878534010271971065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Iemanjá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/bf/64/23bf64db-0b9b-3ed9-c5fc-ac399fb2b74d/mzaf_12362358539401180256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/c1/d0/3ec1d012-553f-44ab-96d6-d2d80eb843ec/13UABIM00429.rgb.jpg/600x600bb.jpg
+- titulo: Em Busca Da Fé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/04/0e/cf040e3f-b75c-834b-a668-06d83d6033b2/mzaf_17487211647784771335.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Cabelo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/63/a9/2b63a9a0-5c17-4c8b-9622-b937acff6612/mzaf_758586668656689309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/66/37/cf/6637cf5e-41c9-9dfa-ec72-38a762cbfcfd/0.jpg/600x600bb.jpg
+- titulo: Chapéu de Palha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fe/3a/33/fe3a33a9-abcd-443a-2dbc-76f23d1d09a2/mzaf_17397864793654924145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/c1/d0/3ec1d012-553f-44ab-96d6-d2d80eb843ec/13UABIM00429.rgb.jpg/600x600bb.jpg
+- titulo: Brisa Positiva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8d/46/69/8d466955-06bd-298e-0668-b97082120cdb/mzaf_12796336347120429974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7c/ef/b3/7cefb30c-c8cc-9aee-6396-632522d8917c/0.jpg/600x600bb.jpg
+- titulo: Sinto a Liberdade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/72/52/07/72520738-dc97-22c2-c695-3d0f0896e211/mzaf_14659973087598804022.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/fa/79/84/fa798420-01f0-e2dd-abe4-ef390c122931/0.jpg/600x600bb.jpg
+- titulo: Versos Simples
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2f/28/80/2f28800a-4b2c-81f6-226e-41918c9fd317/mzaf_18121593048135786455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3e/c1/d0/3ec1d012-553f-44ab-96d6-d2d80eb843ec/13UABIM00429.rgb.jpg/600x600bb.jpg
+- titulo: Outono
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/71/eb/ba71ebfc-9cf6-69c7-7dde-bbb66e4d5e32/mzaf_14873006564609492944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Outro Verão (Bônus)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bc/f8/20/bcf82056-b355-0da2-665c-d4bdacc4f200/mzaf_15554189294926314284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/83/99/37/83993709-0745-b512-585b-572fccc6f6c9/05099962656153.jpg/600x600bb.jpg
+- titulo: Pode Ir Agora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/88/b6/1c88b684-48a3-aa84-682e-4d086770283e/mzaf_10745350109561442258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/33/1b/8a331b62-9b53-0809-7a5b-ea35c7fce189/13UABIM72868.rgb.jpg/600x600bb.jpg
+- titulo: Enquanto Eu Dormia (Bônus)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/e3/67/53e36735-307e-e184-9c4c-8fc39579bab2/mzaf_6112296047968089960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/83/99/37/83993709-0745-b512-585b-572fccc6f6c9/05099962656153.jpg/600x600bb.jpg
+- titulo: Deixa Que Corra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/1d/61/ef1d61d3-f397-60bb-80fb-d18f6742d855/mzaf_2199024279165304332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/66/37/cf/6637cf5e-41c9-9dfa-ec72-38a762cbfcfd/0.jpg/600x600bb.jpg
+- titulo: Sentido sul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/f4/0f/aff40f50-b26e-a7f9-de9e-94b3a2df8d37/mzaf_5401794562437283893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/48/bd/76/mzi.yfntrbcu.jpg/600x600bb.jpg

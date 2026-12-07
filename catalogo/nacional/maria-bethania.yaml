@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Maria Bethânia
+revisado: true
+revisar: []
+estreia: 1965
+origem: BA
+formacao: solo
+genero: MPB
+cor: '#3d1c13'
+parecidos:
+- gal-costa
+- caetano-veloso
+- gilberto-gil
+- ney-matogrosso
+- elis-regina
+- toquinho
+- adriana-calcanhotto
+- gonzaguinha
+- djavan
+- milton-nascimento
+fontes:
+  musicbrainz: b3998c06-04e6-4b1d-bd2a-d5b83572ae7b
+  deezer: 15588
+faixas:
+- titulo: Ogum Me Rodeia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/34/1f/32341f37-e1b5-fca6-6559-3dc18a41b269/mzaf_13015625378817568126.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/bf/6a/3abf6a92-7a22-5cdb-209b-54f2e38cf623/26UMGIM96099.rgb.jpg/600x600bb.jpg
+- titulo: Cheiro De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/ab/e2/03abe2c1-618f-f39e-7264-a5abe86eca4e/mzaf_7562569226752325500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/71/a5/a671a5b0-529d-1b9c-9d0c-3c6270de9c0c/00042283828728.rgb.jpg/600x600bb.jpg
+- titulo: As Canções Que Você Fez Pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/df/4a/96df4a07-60bf-6981-4f2a-7ed9e5f1419c/mzaf_6877329750270395053.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/81/a9/d881a91a-2154-3ed5-9557-10d389735f6d/06UMGIM57195.rgb.jpg/600x600bb.jpg
+- titulo: Fera Ferida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/39/7e/90397e7b-97a6-28d7-c625-0c0c8bebb635/mzaf_1565964763280923710.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/81/a9/d881a91a-2154-3ed5-9557-10d389735f6d/06UMGIM57195.rgb.jpg/600x600bb.jpg
+- titulo: Olha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/89/99/358999cf-f728-b9f0-9ba1-3c0969025d6d/mzaf_17436760455413123443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/81/a9/d881a91a-2154-3ed5-9557-10d389735f6d/06UMGIM57195.rgb.jpg/600x600bb.jpg
+- titulo: Brincar De Viver
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/6a/a6/fc6aa6e8-e96b-fffb-1cd2-e958fc225e18/mzaf_1231396331390105829.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/d4/2d/d0d42d18-3bc3-3fff-3564-5fa80cb0c9bc/06UMGIM28592.rgb.jpg/600x600bb.jpg
+- titulo: Gostoso Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/ab/a5/edaba5ca-2246-cbf5-883c-21b11adce022/mzaf_1394760297165004458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/96/7b/34/mzi.ecmbrlro.jpg/600x600bb.jpg
+- titulo: Onde Estará O Meu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ae/ad/57/aead5726-96ec-91e2-e8e0-2fff8e13ff16/mzaf_1855417400507664111.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/b2/51/a3/b251a3f4-f189-c635-d582-f0a453f20cfa/00724385417450.jpg/600x600bb.jpg
+- titulo: Alguém Me Avisou
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/91/13/9f9113c9-d3d0-1226-0a0f-cf73479a884a/mzaf_4166958676174012905.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/d4/2d/d0d42d18-3bc3-3fff-3564-5fa80cb0c9bc/06UMGIM28592.rgb.jpg/600x600bb.jpg
+- titulo: Casinha Branca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/67/57/f5/6757f589-629d-f55a-65a8-b81d44a56bc5/mzaf_15095345366489646816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/76/02/ca/7602ca65-d056-1a45-40ef-a24cd4cd5e19/190374800693.jpg/600x600bb.jpg
+- titulo: Tocando Em Frente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/85/01/278501a2-74cb-916b-78f4-e267e4f65707/mzaf_3517885250651938217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/da/38/d0/da38d004-321a-6876-9980-5a6ebad89373/17UM1IM26141.rgb.jpg/600x600bb.jpg
+- titulo: O Meu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/9a/86/6a9a8665-6739-7442-54f4-09ed365ebbfc/mzaf_5005226422666417502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/1d/ed/921dede5-6f9b-152a-6ef9-d00dba28c941/19UMGIM18894.rgb.jpg/600x600bb.jpg
+- titulo: Reconvexo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/14/ec/a114ec2d-fa1c-d9c8-fd06-2aff6c6e99fd/mzaf_17172317266708809944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/06/4c/41/064c41e7-3e3a-8122-046c-21aaa4ffb851/00042283892828.rgb.jpg/600x600bb.jpg
+- titulo: Olhos Nos Olhos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/81/66/a28166fa-b5b5-6835-d5f9-de49184b6861/mzaf_16704863171672544591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/2c/2f/e92c2f93-69ab-19e2-bd2f-c4fa488a3733/06UMGIM42457.rgb.jpg/600x600bb.jpg
+- titulo: Chega de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/46/8f/de468ffd-e75e-8802-2e95-cb35aa91f295/mzaf_11860586145103223911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/13/2b/ac132bb0-0935-aaf3-084c-e502e80f81e5/7908730011712.jpg/600x600bb.jpg
+- titulo: Tigresa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/22/66/2b2266b6-31ec-1ad6-4ad2-7f3e5a36b547/mzaf_7892439625098362234.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2f/64/14/2f64142f-bf4e-bf87-92b5-7f6ae20b993d/00602577104053.rgb.jpg/600x600bb.jpg
+- titulo: Jesus Cristo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/5a/bb/e85abbe1-bdda-2c32-2389-9cfc12861054/mzaf_14788027778462179852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/01/4b/89/014b8975-3490-cbef-7bb8-f9920be8e653/00731451803123.rgb.jpg/600x600bb.jpg
+- titulo: Sonho Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/e0/3c/d1e03ce0-8cae-3da7-c16d-f905cd8ffecb/mzaf_11292758461651733964.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/1d/ed/921dede5-6f9b-152a-6ef9-d00dba28c941/19UMGIM18894.rgb.jpg/600x600bb.jpg

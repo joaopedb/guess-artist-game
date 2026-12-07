@@ -1,0 +1,276 @@
+# Candidatos ao catálogo Nacional (gerado em 2026-12-04).
+# Um artista por linha. Apague quem não quiser e acrescente quem faltar; depois o `buscar` roda em cima deste arquivo.
+# Origem: rede = relacionado de artistas do piloto no Deezer (lig. = quantos o citam), ranking = Deezer, sugestão = completar épocas e gêneros.
+# Já no catálogo (piloto): não aparecem aqui.
+
+## rede
+Zé Neto & Cristiano
+Marcos & Belutti
+Matheus & Kauan
+Israel & Rodolffo
+Biquini Cavadão
+Diego & Victor Hugo
+Nenhum De Nós
+Lauana Prado
+Felipe Araújo
+Cleber & Cauan
+Luan Santana
+Thiaguinho
+Hugo & Guilherme
+Lobão
+Ney Matogrosso
+Gal Costa
+Ira!
+João Bosco & Vinícius
+Joao Neto & Frederico
+Yasmin Santos
+Fernando & Sorocaba
+Nando Reis
+Maria Bethânia
+Elis Regina
+Gustavo Mioto
+Chico Buarque
+Frejat   # ex-Barão Vermelho
+Guilherme & Benuto
+Humberto & Ronaldo
+Sorriso Maroto
+Dilsinho
+George Henrique & Rodrigo
+Detonautas
+Ferrugem
+Henrique & Diego
+Luísa Sonza
+Milton Nascimento
+Naiara Azevedo
+Gloria Groove
+Murilo Huff
+Lulu Santos
+Ultraje A Rigor
+Kid Abelha
+Cássia Eller
+Toquinho
+IZA
+Blitz
+Marisa Monte
+Adriana Calcanhotto
+Lucas Lucco
+Pitty
+Diego & Arnaldo
+Turma do Pagode
+RPM
+Vanessa da Mata
+Pabllo Vittar
+Natiruts
+Raimundos
+Gonzaguinha
+Zé Felipe
+Cristiano Araújo
+Péricles
+Thaeme & Thiago
+Zeca Baleiro
+Bruno & Marrone
+Grupo Menos É Mais
+PRISCILLA
+Lexa
+João Gomes
+Bruninho & Davi
+Rodriguinho
+Cidade Negra
+CPM 22
+Clayton & Romário
+Jefferson Moraes
+Mumuzinho
+Ana Carolina
+Manu Gavassi
+Pixote
+PEDRO SAMPAIO
+Zélia Duncan
+Imaginasamba
+Luíza & Maurílio
+Jão
+Rita Lee
+Gabriel o Pensador
+Vitinho
+Cazuza
+Paula Mattos
+POCAH
+Maria Gadú
+Marcelo D2
+Léo Santana
+GIULIA BE
+Exaltasamba
+Emicida
+Maneva
+Ícaro e Gilmar
+Maria Cecília & Rodolfo
+DENNIS
+Naldo Benny
+Marvvila
+Armandinho
+Vitão
+Munhoz & Mariano
+Alceu Valença
+Edson & Hudson
+Lenine
+Thiago Brava
+Jeito Moleque
+Rebecca
+Di Propósito
+Vinicius de Moraes
+Marina Sena
+Planet Hemp
+Bom Gosto
+Liniker
+NX Zero
+Criolo
+Marina Lima
+Ana Cañas
+Doce Encontro
+Suel
+Preta Gil
+Los Hermanos
+Chimarruts
+Guilherme e Santiago
+Gaab
+Gabi Luthai
+Kamisa 10
+Maskavo
+Tiee
+DUDA BEAT
+Silva
+Planta E Raiz
+PH e Michel
+MC Marcinho
+Os Travessos
+Jorge Vercillo
+Geraldo Azevedo
+PK
+Grupo Clareou
+Marcelo Falcao   # ex-O Rappa
+Tribalistas   # Marisa Monte + Arnaldo Antunes + Carlinhos Brown
+Pique Novo
+Melody
+Fred & Fabrício
+UM44K
+Fred & Gustavo
+Valesca Popozuda
+Teatro Mágico
+
+## ranking
+MC Ryan SP
+Panda
+Felipe e Rodrigo
+Zé Vaqueiro
+MC Jvila
+Natanzinho Lima
+Wesley Safadão
+Ana Castela
+MC Meno K
+NATTAN
+Filipe Ret
+Luan Pereira
+Mc Don Juan
+Hungria
+Mc IG
+Mc GP
+Mc Livinho
+DG e Batidão Stronda
+Rey Vaqueiro
+Zezé Di Camargo & Luciano
+Mari Fernandez
+Xand Avião
+Simone Mendes
+Orochi
+Netto Brito
+
+## sugestão
+Tim Maia
+Jorge Ben Jor
+Roberto Carlos
+Erasmo Carlos
+Raul Seixas
+Os Mutantes
+Tom Jobim
+João Gilberto
+Novos Baianos
+Secos & Molhados
+Belchior
+Fagner
+Zé Ramalho
+Elba Ramalho
+Luiz Gonzaga
+Dominguinhos
+Fábio Jr.
+Roupa Nova
+14 Bis
+Sandra de Sá
+Seu Jorge
+Ed Motta
+Paulinho da Viola
+Zeca Pagodinho
+Alcione
+Beth Carvalho
+Martinho da Vila
+Fundo de Quintal
+Arlindo Cruz
+Diogo Nogueira
+Raça Negra
+Só Pra Contrariar
+Molejo
+Belo
+Alexandre Pires
+Harmonia do Samba
+Ivete Sangalo
+Claudia Leitte
+Daniela Mercury
+Chiclete com Banana
+Asa de Águia
+É o Tchan
+Olodum
+Timbalada
+Carlinhos Brown
+Psirico
+Chitãozinho & Xororó
+Leandro & Leonardo
+Leonardo   # ex-Leandro & Leonardo
+Daniel
+Sérgio Reis
+Almir Sater
+Simone & Simaria
+Banda Calypso
+Calcinha Preta
+Aviões do Forró
+Falamansa
+Mastruz com Leite
+Reginaldo Rossi
+Wando
+Amado Batista
+Sandy & Junior
+Kelly Key
+Wanessa Camargo
+Mamonas Assassinas
+Nação Zumbi   # no Deezer as músicas com Chico Science podem estar como "Chico Science & Nação Zumbi"
+Pato Fu
+Racionais MC's
+Sabotage
+Djonga
+Baco Exu do Blues
+Matuê
+BK
+Xamã
+L7NNON
+Kevin o Chris
+MC Kevinho
+MC Hariel
+Anavitória
+Melim
+Lagum
+Vitor Kley
+Tiago Iorc
+Ana Vilela
+Atitude 67
+Projota
+Rouge
+
+## fora da lista
+# removido: FM O Dia (é uma rádio, não um artista)

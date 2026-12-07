@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mastruz com Leite
+revisado: true
+revisar: []
+estreia: 1992
+origem: CE
+formacao: banda
+genero: Forró/Piseiro
+cor: '#3b124a'
+parecidos: []
+fontes:
+  musicbrainz: df4aace3-a8dc-43fe-9e02-2b67fd5904dd
+  deezer: 1498442
+faixas:
+- titulo: Saga de um Vaqueiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/41/cc/ce41ccaa-8f0f-ce92-e6ea-7ca8d45d5729/mzaf_18073875692010638617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/91/0c5f91ed-f595-a85f-0b0e-738905e20df6/0.jpg/600x600bb.jpg
+- titulo: Tatuagem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/53/ec/c253ecfd-69f1-c491-87d7-2758eac7b150/mzaf_10275898515137244238.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/91/0c5f91ed-f595-a85f-0b0e-738905e20df6/0.jpg/600x600bb.jpg
+- titulo: Razões
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a9/bc/cf/a9bccf84-a30c-b90e-85c6-937f338495f2/mzaf_551405999867982018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/53/35/ab53354c-a4de-e9f2-d548-3d406c29dae8/0.jpg/600x600bb.jpg
+- titulo: Bomba de Cabaré
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/3c/ef/45/3cef456d-7132-ba18-c153-c3bd4e952a7b/mzaf_12399015442983795008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/b3/fe/9fb3fe9a-c054-e368-1a99-269f8910e6eb/0.jpg/600x600bb.jpg
+- titulo: Baião / Qui Nem Jiló / Paraíba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/ca/2d/52ca2d86-5e37-b949-3244-b3cd211b6cc2/mzaf_16888823199405605757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/dd/4e/c5dd4ee1-e738-4037-67d9-ba6facc140f6/0.jpg/600x600bb.jpg
+- titulo: São João de Todos os Tempos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/c0/6a/a2c06a5f-9b07-c624-b64a-e8f5d43c337f/mzaf_726339532404714604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/78/87/9b/78879b1c-0c2b-7d58-08f4-86599ce3a1ba/0.jpg/600x600bb.jpg
+- titulo: Minha Verdade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/3e/55/f93e555f-7dcf-f6ba-402d-a76806fbe9a0/mzaf_2941435023897308080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/91/0c5f91ed-f595-a85f-0b0e-738905e20df6/0.jpg/600x600bb.jpg
+- titulo: Moto Taxi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/aa/c7/73aac746-55bb-a22a-ab54-d5f87bcac874/mzaf_16121823069145673907.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a9/3c/ee/a93cee49-bd85-3b03-3081-f9ca89f9b267/0.jpg/600x600bb.jpg
+- titulo: Cara Metade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/3e/50/743e502d-2703-deef-a5da-81833cfef547/mzaf_7757524741707459372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/ca/40/58ca40f5-6cc5-cfc3-9209-25b67cf16dc7/0.jpg/600x600bb.jpg
+- titulo: Meu Vaqueiro Meu Peão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f7/66/b1f76636-acc9-ddbb-d2d0-f09b0bb9000b/mzaf_12340706140365418990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bd/b5/4e/bdb54ec9-700f-15d4-da61-a44cc65e10e3/0.jpg/600x600bb.jpg
+- titulo: Massa de Mandioca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/c0/79/93c0794e-700e-1a18-dee6-477e5114f185/mzaf_5543438064082081202.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/91/0c5f91ed-f595-a85f-0b0e-738905e20df6/0.jpg/600x600bb.jpg
+- titulo: Raízes do Nordeste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/59/ad/bc59ad06-45e3-26cc-930f-eb7ae38ab416/mzaf_2969324953449102777.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/ca/40/58ca40f5-6cc5-cfc3-9209-25b67cf16dc7/0.jpg/600x600bb.jpg
+- titulo: Brincar de Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/12/35/e4/1235e4e7-b73a-9148-4e4d-c3acb3419f59/mzaf_1253485415812108607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/94/24/e8/9424e89a-13ea-6b00-567f-bea4fd8504a8/0.jpg/600x600bb.jpg
+- titulo: Anjo de Guarda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/f1/5f/f2f15f9a-3d1c-96aa-20b7-f07ab9a34521/mzaf_12426132234139945089.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0c/5f/91/0c5f91ed-f595-a85f-0b0e-738905e20df6/0.jpg/600x600bb.jpg
+- titulo: Dor de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/3c/37/7e3c3745-bea0-9d21-f568-214019a7940f/mzaf_16923309578755846890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d5/e2/d8/d5e2d84c-ad60-3f1d-38ee-7afa9caf9e1f/0.jpg/600x600bb.jpg
+- titulo: Olhinhos de Fogueira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/67/63/29676394-c6bb-7cd1-6254-d561d0548732/mzaf_9211305903264020378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/fd/bd/52fdbd1b-bb51-8c17-28a0-f7c84e61438a/0.jpg/600x600bb.jpg
+- titulo: Vem pro Meu Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f8/2e/1d/f82e1d93-5e39-618e-58dc-12994fe3d456/mzaf_17493941853698229443.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0a/ff/5a/0aff5ab2-cff2-b6ec-d1a2-f8dcb06dfe9a/0.jpg/600x600bb.jpg
+- titulo: Medo de Te Perder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ba/2d/12/ba2d12b9-4c7c-681d-b7a2-e582ac092e21/mzaf_1524280386068403251.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fb/f9/3d/fbf93d96-a071-9fde-0c53-9d61a231ab43/0.jpg/600x600bb.jpg
+- titulo: Noda de Caju / Flor do Mamulengo / Os Dez Mandamentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/77/7a/08777a56-0bc7-a20a-ae21-70904dfe3fff/mzaf_15367643188444689672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/78/87/9b/78879b1c-0c2b-7d58-08f4-86599ce3a1ba/0.jpg/600x600bb.jpg

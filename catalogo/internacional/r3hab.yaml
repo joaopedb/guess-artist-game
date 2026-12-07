@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: R3HAB
+revisado: true
+revisar: []
+estreia: 2009
+origem: NL
+formacao: solo
+genero: Eletrônica
+cor: '#ed5c15'
+parecidos:
+- steve-aoki
+- tiesto
+- afrojack
+- martin-garrix
+- robin-schulz
+fontes:
+  musicbrainz: eb0fbe2c-6eb7-40bc-900b-3e056c158125
+  deezer: 1353625
+faixas:
+- titulo: All Around The World (La La La)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/dd/24/45dd2430-d9a2-a267-82df-13e37c9a740d/mzaf_7962784362833322027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/68/35/8e/68358e3c-0839-5f63-bb9b-87674054bea2/19UMGIM29187.rgb.jpg/600x600bb.jpg
+- titulo: Believe (Shooting Stars)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/83/a5/3983a58a-05b9-68d8-0e15-b5332d53bcc1/mzaf_13287146310855617079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/c7/9b/9cc79bc0-0ba2-b53a-e4b1-77e16a92c90d/24UM1IM09562.rgb.jpg/600x600bb.jpg
+- titulo: Rock My Body
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/70/a0/f870a030-b660-8c0a-18d0-9a029370509e/mzaf_13053782575594568732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/ca/3a/6dca3a41-7d07-38a7-9210-608bfede5739/5054197645273.jpg/600x600bb.jpg
+- titulo: Hi Hello
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/99/14/669914db-7fc5-c08d-9439-710a0d453637/mzaf_7605414752302869024.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/14/d3/eb14d3ea-e010-2bb7-02a9-5ceef7bf2f6c/26SYMIM36012.rgb.jpg/600x600bb.jpg
+- titulo: Smells Like Teen Spirit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/6e/46/e76e4637-60d4-6fda-ad9e-6e2f0d294922/mzaf_2040805930068483870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/da/6d/21da6dc2-c9cc-7a6b-30de-7eaf81f8b2be/5054526607361.png/600x600bb.jpg
+- titulo: SLEEP TONIGHT (THIS IS THE LIFE)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/23/44/64234457-1c66-83f4-f221-66ed7a8304bb/mzaf_8720592670065544387.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/98/2a/0d/982a0da4-ca50-fcf2-54f8-89884c39473e/196871913911.jpg/600x600bb.jpg
+- titulo: One Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/7b/82/9f7b827c-52ed-fe00-5fae-3cbcb72e2b1d/mzaf_18004367506865601981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/45/c6/e145c615-e6e0-beee-28e2-0afa1fd6f976/850000984509_1.jpg/600x600bb.jpg
+- titulo: My Pony
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/38/50/51/385051ee-79b3-4759-2b58-23318b6697e2/mzaf_10572910568817225340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/28/69/58/28695807-03f8-ff2f-b452-e7b75abde871/5056494979228.png/600x600bb.jpg
+- titulo: Revolution (Radio Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/22/92/ea229254-734f-26de-0198-aea2d37c2321/mzaf_5149618967815708668.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/db/f3/f2/dbf3f241-6c91-98bf-3e34-87cfb412a1a0/8712944451054.jpg/600x600bb.jpg
+- titulo: Loca Loca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/f2/18/7ff218a4-9ed7-6b22-4e13-42b4af1acbe3/mzaf_7524963043188698284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/05/4e/00/054e0065-2b36-479e-7f6a-3498fc36f4c7/23UM1IM35050.rgb.jpg/600x600bb.jpg
+- titulo: Flames
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/d0/e9/03d0e947-1d2b-37f3-bd37-82cae1bf84e3/mzaf_13689141294434857643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/51/0d/06510d28-d09c-e4bc-aa28-d6294dc1ae3a/5054526644212.png/600x600bb.jpg
+- titulo: Waterfall
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a9/e9/b9/a9e9b926-c8b6-937a-929e-cd1cd126e85a/mzaf_3539465701228234820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/2d/08/742d0842-0611-e344-75b4-73fd67470f31/23UMGIM64806.rgb.jpg/600x600bb.jpg
+- titulo: Lullaby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/f1/0a/faf10a1e-b3f3-83fa-33d5-8e193f044266/mzaf_12023505009227246718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/08/fe/b508feb2-2fd4-35e3-b0ce-5c46f147704f/5054526455634.png/600x600bb.jpg
+- titulo: All My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/28/bf/4f28bfd5-0be8-dba4-1c02-3d2832faa738/mzaf_9530240058605169675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/37/fa/b537fa19-baab-0cdd-8650-6fd0cbe723fc/8721215448235.png/600x600bb.jpg
+- titulo: Sunny
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/69/dc/4269dc1c-dff6-a757-d363-b2bf383c2124/mzaf_13412639627026164853.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/7f/7c/377f7ce2-eafd-9475-060a-2e191e1bc853/196873263052.jpg/600x600bb.jpg
+- titulo: Flashlight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ed/0b/0b/ed0b0b16-d11f-7308-57b0-557ec04040b8/mzaf_1525497064001865674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/ee/6e/4a/ee6e4af8-b690-5979-6ee1-6293e5abdb70/0.jpg/600x600bb.jpg
+- titulo: Watch my heart go...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/cf/e7/67cfe7b7-3df6-b873-bd20-1aad84199206/mzaf_10697907610209417667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/eb/c4/59ebc44e-11cc-5f55-1331-31c07eed2aac/26UMGIM05942.rgb.jpg/600x600bb.jpg
+- titulo: Ghost town...
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/29/91/5e29919b-ddab-b8fa-e8ad-debaad056a26/mzaf_2199317958113670044.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/eb/c4/59ebc44e-11cc-5f55-1331-31c07eed2aac/26UMGIM05942.rgb.jpg/600x600bb.jpg
+- titulo: Burnin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/e2/59/31e2591b-23b5-429a-64f2-f8e3cc5b7eca/mzaf_6909518563503145431.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg

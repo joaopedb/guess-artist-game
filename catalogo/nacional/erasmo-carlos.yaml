@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Erasmo Carlos
+revisado: true
+revisar: []
+estreia: 1966
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#d86217'
+parecidos:
+- tim-maia
+- caetano-veloso
+- gilberto-gil
+- ney-matogrosso
+- gal-costa
+- toquinho
+- sandra-de-sa
+- milton-nascimento
+- belchior
+- fagner
+- elis-regina
+- djavan
+fontes:
+  musicbrainz: c7c9fa4d-262b-45c1-9477-237849654948
+  deezer: 183051
+faixas:
+- titulo: É Preciso Dar Um Jeito, Meu Amigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/f9/92/20f9921d-13d1-1f2e-1c3a-2d54c89f8c6c/mzaf_6711202327955999105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/0c/5e/0a0c5eff-1760-1894-1de8-dd8aabdaecf6/00731458925224.rgb.jpg/600x600bb.jpg
+- titulo: Mais um Na Multidão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/08/40/d60840b7-f133-83ed-181a-a661c22a3e42/mzaf_13829216987884522654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/cf/65/f3/cf65f3c9-b862-3181-8fc1-b065fb411ee4/7898324300714.jpg/600x600bb.jpg
+- titulo: Do Fundo Do Meu Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/fc/52/a6fc5276-c230-6716-dbba-64d93dd1aee8/mzaf_1559925594371156211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5e/6b/91/5e6b9191-55e2-98e5-5e69-52a747cfae52/00731453124929.rgb.jpg/600x600bb.jpg
+- titulo: A Carta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a3/e7/a2/a3e7a2e9-ed7b-8026-beaf-c460feb5eca1/mzaf_6782282558191543538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a6/77/16/mzi.ryrjncsi.jpg/600x600bb.jpg
+- titulo: Sentado À Beira do Caminho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/24/6b/bb246b32-6eb0-7bcb-6f2f-cd4b2ab78520/mzaf_10544506090009156287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/3f/bc/993fbc3f-81cc-b7aa-220e-18fa036120a6/196873519555.jpg/600x600bb.jpg
+- titulo: Mulher (Sexo Fragil)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/4d/98/dd4d985d-7f13-8ad9-c563-a132b3a43145/mzaf_6396557555223892618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6c/d1/e6/6cd1e65d-ea87-9e35-3ad9-c14c318d5068/18UMGIM35633.rgb.jpg/600x600bb.jpg
+- titulo: Gente Aberta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/e2/28/bce22822-aeed-9439-07db-7f37c582a5c0/mzaf_3787928362578105358.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/0c/5e/0a0c5eff-1760-1894-1de8-dd8aabdaecf6/00731458925224.rgb.jpg/600x600bb.jpg
+- titulo: Tema de não quero ver você triste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/f8/1d/27f81dda-faba-2558-0f29-e2e53a4b4ca9/mzaf_15306041973072161410.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/e6/0e/49e60eee-084f-6ce0-9287-3132740c7fc1/7898420126539.jpg/600x600bb.jpg
+- titulo: Mesmo Que Seja Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/67/8e/47/678e4792-161a-4e53-b0ab-1d36f3947ede/mzaf_15091287112376266883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/eb/fa/fcebfa83-f090-03d5-306d-6a093bd6a630/12UMGIM00080.rgb.jpg/600x600bb.jpg
+- titulo: Além Do Horizonte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/be/fc/e2/befce2f4-344f-9687-94ee-029d8663cd36/mzaf_3507020945330519888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a8/4b/64/a84b64b2-d4fb-86a1-99fe-f4b0896c49a1/7891430333324.jpg/600x600bb.jpg
+- titulo: Convite para Nascer de Novo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/f5/f9/8cf5f938-d7ff-2e4b-3224-534f9e6d04f0/mzaf_9071619262779990425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/76/03/ca/7603ca1d-b0f8-5d95-a939-7f7edae8b345/7891430460129.jpg/600x600bb.jpg
+- titulo: Vem Quente Que Eu Estou Fervendo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/21/0d/c0210d21-94b3-7e9e-94f8-96b8cc8fd1df/mzaf_10266783455054473135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/46/17/ac461743-bea0-412b-69ae-23a6ff1efac3/196873519425.jpg/600x600bb.jpg
+- titulo: Olha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fb/f1/4f/fbf14f6e-1036-bf0f-6162-890d574e5943/mzaf_16212743163153253067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/e6/0e/49e60eee-084f-6ce0-9287-3132740c7fc1/7898420126539.jpg/600x600bb.jpg
+- titulo: É Preciso Dar Um Jeito, Meu Amigo / A Vida Irrita A Arte
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fd/cb/26fdcb8c-bc0a-3238-02ab-de459dcdcb48/mzaf_7894958544643502531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/33/5b/08335b7c-075b-7ca3-df45-4405100942a5/26UMGIM53634.rgb.jpg/600x600bb.jpg
+- titulo: Dois Animais Na Selva Suja Da Rua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/bd/cd/e5bdcda9-fce5-1b80-555a-aeb3900fad59/mzaf_14346772732586047286.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b1/be/6f/b1be6fff-f02d-fe6e-1b35-d0d2483b46d8/7891430250775.jpg/600x600bb.jpg
+- titulo: Sou Uma Criança, Não Entendo Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/ea/17/ffea179d-ebf4-f253-9a54-66867b7dd7f5/mzaf_10596195959558401583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d8/e6/a7/d8e6a76b-511e-412d-1231-f621f504982e/00602537609284.rgb.jpg/600x600bb.jpg
+- titulo: Minha Superstar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/fe/fb/51fefb17-6f7a-dbff-4ba4-0247bc073568/mzaf_3752235824715822521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/cf/65/f3/cf65f3c9-b862-3181-8fc1-b065fb411ee4/7898324300714.jpg/600x600bb.jpg
+- titulo: Filho Único
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/33/04/653304d1-2908-39b1-0e5a-21a5e64d381c/mzaf_4305366655904560932.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/8c/03/d6/8c03d68f-2089-b271-f910-83ca1d1e5da9/00731458925422.rgb.jpg/600x600bb.jpg
+- titulo: 26 Anos De Vida Normal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/98/41/3098416c-ffb7-1f11-8e4c-89b3b2c16a26/mzaf_1258354996242783584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/0c/5e/0a0c5eff-1760-1894-1de8-dd8aabdaecf6/00731458925224.rgb.jpg/600x600bb.jpg

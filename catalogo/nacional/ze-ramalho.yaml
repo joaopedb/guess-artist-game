@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Zé Ramalho
+revisado: true
+revisar: []
+estreia: 1974
+origem: PB
+formacao: solo
+genero: MPB
+cor: '#ab4542'
+parecidos:
+- fagner
+- geraldo-azevedo
+- alceu-valenca
+- belchior
+- elba-ramalho
+- zeca-baleiro
+- gilberto-gil
+- gonzaguinha
+- erasmo-carlos
+- ney-matogrosso
+fontes:
+  musicbrainz: 5e2c3b33-b734-41ba-ac71-2148338840f6
+  deezer: 215594
+faixas:
+- titulo: Entre A Serpente E A Estrela (Amarillo By Money)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/f3/d5/45f3d599-c67c-4996-c3c9-aed16f34e942/mzaf_6281448229750843147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/2a/7e/7b2a7e15-121f-874e-cde5-d47400c89e2d/mzi.bzmzifba.jpg/600x600bb.jpg
+- titulo: Ai Que Saudade D'Ocê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/36/a9/6b/36a96b6c-6003-4910-b4f9-20095139a745/mzaf_3741839963629051459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2b/09/84/2b0984dd-e26e-77ae-3e87-b0f658e9e0fd/743215284024.jpg/600x600bb.jpg
+- titulo: Admirável Gado Novo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/27/20/8827200b-fb43-a314-a13a-d71f7faab058/mzaf_7895143064929923409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/2a/7e/7b2a7e15-121f-874e-cde5-d47400c89e2d/mzi.bzmzifba.jpg/600x600bb.jpg
+- titulo: Romance no Deserto (Romance in Durango)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/b4/a3/23b4a344-6024-16c2-4eb3-47063f97a31e/mzaf_17546047404166347469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/c5/f9/bcc5f91a-5514-0710-6576-bf416005dff0/886444771030.jpg/600x600bb.jpg
+- titulo: Disparada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/07/25/e8072516-6992-4f8f-a6d4-7e5323c8ba5c/mzaf_2808869530180033253.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2b/09/84/2b0984dd-e26e-77ae-3e87-b0f658e9e0fd/743215284024.jpg/600x600bb.jpg
+- titulo: Beira-Mar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/cb/b3c2cbf9-1045-4719-ba24-4548b078b6a1/mzaf_8310997212731220036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg
+- titulo: Vila do Sossêgo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/b1/15/afb11516-9986-ccbf-0890-b9a059bebf9c/mzaf_17079780078678078951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/16/cd/ad16cd41-8b03-8886-a84f-cb263543537e/196872570076.jpg/600x600bb.jpg
+- titulo: Avôhai
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4f/8d/e6/4f8de64e-d605-15a3-f6d2-a0aeaa827072/mzaf_1075997324604326450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/ea/ff/32eaff99-8a8e-9372-f98b-95f4bf6d7e13/886447867778.jpg/600x600bb.jpg
+- titulo: Kryptônia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/99/72/76/99727610-a513-5c38-c29b-1684679a1569/mzaf_11355511997416915707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0f/3c/5a/0f3c5a07-2155-3690-205b-b5a906a1d3c4/193483260280.jpg/600x600bb.jpg
+- titulo: Mistérios da Meia Noite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/7b/21/027b21c8-2554-f6e4-4ed3-6147cac1cf43/mzaf_6056981127780809897.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5d/24/1f/5d241f43-d7c4-91f1-7ff4-ad508cfbc183/886447867785.jpg/600x600bb.jpg
+- titulo: Garoto de Aluguel (Taxi Boy)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/f7/78/79f77897-3e3b-1128-d37e-35659825d027/mzaf_14305289304683234471.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg
+- titulo: Batendo na Porta do Céu (Knockin' on Heaven's Door)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/b4/ee/34b4ee63-7609-b1e3-8918-7d42389a0852/mzaf_5764729249819620614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/42/0e/68/420e6813-7d5d-67ee-289d-d5ae361d3734/13UABIM07251.rgb.jpg/600x600bb.jpg
+- titulo: Cidadão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/3a/b6/fa3ab643-e8cd-bba7-b80b-0eac676acecc/mzaf_8389912422371801174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a8/bc/13/a8bc1392-0fcf-1115-f726-5a0807d9694c/886447458105.jpg/600x600bb.jpg
+- titulo: Jardim das Acácias II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/35/0a/bf350ab5-5475-665a-9b8b-f396e296521d/mzaf_8312063405655270659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/16/cd/ad16cd41-8b03-8886-a84f-cb263543537e/196872570076.jpg/600x600bb.jpg
+- titulo: Canção Agalopada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/dc/fe/19dcfe0e-79b4-7147-89d6-8f46b30113f8/mzaf_8934611065500011684.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg
+- titulo: Metamorfose Ambulante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/b3/b1/8bb3b175-f016-fa58-a583-7489618a1f65/mzaf_13550604384444120280.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/fe/d2/58fed256-2416-7503-3584-730fcc8e3cba/196871473330.jpg/600x600bb.jpg
+- titulo: Eternas Ondas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/24/8c/d4248c58-5358-cb64-6bb1-b8776cb40ed8/mzaf_5843218786957069674.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg
+- titulo: Mulher Nova, Bonita e Carinhosa, Faz o Homem Gemer Sem Sentir Dor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/df/7e/4cdf7e56-598c-cc87-ab73-34cd114e6344/mzaf_11079169503236775870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg
+- titulo: Frevo Mulher
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/0f/12/ba0f12a7-3c79-be4c-0aff-d7dfa0566032/mzaf_8957195439061463776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/7d/e6/587de66b-7ce6-ce81-6a95-a0e6ad35b9b0/mzi.rkdemkhh.jpg/600x600bb.jpg

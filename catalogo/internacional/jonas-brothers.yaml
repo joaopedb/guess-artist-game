@@ -1,0 +1,86 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Jonas Brothers
+revisado: true
+revisar: []
+estreia: 2006
+origem: US
+formacao: banda
+genero: Pop
+cor: '#a8c8cc'
+parecidos:
+- nick-jonas
+- the-vamps
+- miley-cyrus
+- anne-marie
+- demi-lovato
+- katy-perry
+- charlie-puth
+- meghan-trainor
+- shawn-mendes
+- liam-payne
+- taylor-swift
+- little-mix
+fontes:
+  musicbrainz: 6e019bc6-5c23-4935-94f0-4a896631d846
+  deezer: 15888
+faixas:
+- titulo: Only Human
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/ab/f9/6cabf9b3-39da-0d8c-548f-bc800c9258a5/mzaf_635091151044214256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/16/12/bd161229-f5c7-d21d-caed-ed9302d52168/19UMGIM38391.rgb.jpg/600x600bb.jpg
+- titulo: Burnin' Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/dd/41/15dd4181-dcc6-55a2-106f-2a608c158d02/mzaf_4693837835530897688.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/08/00/b008004b-edf1-463a-2696-59fa9c4c4d0f/25UMGIM81762.rgb.jpg/600x600bb.jpg
+- titulo: When You Look Me In The Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/d2/d1/a2d2d16b-b3a8-8a3b-88d4-fcb088a3d985/mzaf_6444907598350796592.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/dd/2a/86dd2a18-4d27-c81f-835d-3edb8841749b/602517746626.jpg/600x600bb.jpg
+- titulo: Slow Motion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/a3/50/fda350f2-e70c-ae40-419b-daaea95e64c2/mzaf_16220623266628101112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/6c/cc/356ccceb-c850-e128-ae98-41850e056ddf/25UMGIM02040.rgb.jpg/600x600bb.jpg
+- titulo: S.O.S.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/e4/6a/d7e46a11-d921-e9a8-db2e-06c68e730de6/mzaf_3836484311386225341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/dd/2a/86dd2a18-4d27-c81f-835d-3edb8841749b/602517746626.jpg/600x600bb.jpg
+- titulo: Love Me To Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/f2/56/4ef2563a-7430-30e0-b291-3509b27dcfe3/mzaf_2705390219234963915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/8c/51/dd8c51d9-716a-6fe4-2077-e13870246bd0/25UMGIM38676.rgb.jpg/600x600bb.jpg
+- titulo: No Time To Talk
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/5c/db/865cdb75-0717-faf4-9eb5-6bcf24db85c1/mzaf_16835462245483866614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/de/82/41de82ac-fdcb-d193-b5ce-250fa98af952/25UMGIM80734.rgb.jpg/600x600bb.jpg
+- titulo: Hold On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/98/3f/bc983f9e-9ef9-3795-f961-d9df46c815fa/mzaf_14747575230879427633.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/dd/2a/86dd2a18-4d27-c81f-835d-3edb8841749b/602517746626.jpg/600x600bb.jpg
+- titulo: Backwards
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/2b/e1/ac2be182-9e2b-1a42-b9c2-b1bddab8d628/mzaf_1049862610668647014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/de/82/41de82ac-fdcb-d193-b5ce-250fa98af952/25UMGIM80734.rgb.jpg/600x600bb.jpg
+- titulo: Lovebug
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e1/c6/23e1c619-7e1d-8d34-b44b-3c4ca6a035b7/mzaf_15795338037384760574.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/f8/50/e2f850ce-1e94-ac5a-4ee5-1eb1ebe7ab0c/050087125189.jpg/600x600bb.jpg
+- titulo: Loved You Better
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/54/41/8854410b-6120-91b9-e30f-f1a028476c26/mzaf_12777035560150144384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/de/82/41de82ac-fdcb-d193-b5ce-250fa98af952/25UMGIM80734.rgb.jpg/600x600bb.jpg
+- titulo: Waffle House
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2b/2b/222b2b0a-1869-1cd7-78e9-9a580c3b4021/mzaf_11094488699092927392.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/b3/12/6ab31268-87e3-1813-9d01-308d577fdd29/23UMGIM17702.rgb.jpg/600x600bb.jpg
+- titulo: I Can’t Lose
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/06/87/8c068722-45e8-f29f-e4c2-75a808e28023/mzaf_7130303527239149142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/de/82/41de82ac-fdcb-d193-b5ce-250fa98af952/25UMGIM80734.rgb.jpg/600x600bb.jpg
+- titulo: Do It Like That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a0/cc/f7/a0ccf70c-84d6-ed8e-777c-113ebc72a553/mzaf_13491194394599295397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/9a/b9/329ab917-2584-70fb-22ee-5a57d5884e11/196922571367_Cover.jpg/600x600bb.jpg
+- titulo: L.A. Baby (Where Dreams Are Made Of)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/50/b8/2b50b807-61c8-9920-6307-a2f86bd539f2/mzaf_3701601208162605656.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/23/25/8e232597-f22a-aaf4-573c-941f46efdff7/00050087167479.rgb.jpg/600x600bb.jpg
+- titulo: Like It's Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/46/96/88469686-df97-ed5f-f77d-e0b9d145b4a5/mzaf_13808921652563433889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/600x600bb.jpg
+- titulo: Listen When Sad
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/2b/33/c52b33d0-253c-3f48-9f78-ccbca23c3550/mzaf_10630655363974208073.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/17/04/a6170440-db15-27d9-2925-cba99e4f3436/1290822.jpg/600x600bb.jpg
+- titulo: X
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/57/47/7257471a-ba88-aad8-897c-c3e506609e04/mzaf_5171651713257388889.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/27/bd/ce27bd6b-3cdf-b86f-2aa4-b3cedb3a406a/20UMGIM25072.rgb.jpg/600x600bb.jpg
+- titulo: Paranoid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/cc/5f/f3cc5faf-dd9e-ad14-de05-4db88f1e5197/mzaf_7810598305369310582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/08/00/b008004b-edf1-463a-2696-59fa9c4c4d0f/25UMGIM81762.rgb.jpg/600x600bb.jpg
+- titulo: Vacation Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/92/b7/d992b76d-1aa6-7eaa-50ac-10ede2fadbe0/mzaf_3192727286423080961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/08/00/b008004b-edf1-463a-2696-59fa9c4c4d0f/25UMGIM81762.rgb.jpg/600x600bb.jpg

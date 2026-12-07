@@ -1,0 +1,61 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Labrinth
+revisado: true
+revisar: []
+estreia: 2010
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#392211'
+parecidos:
+- billie-eilish
+- ellie-goulding
+- alessia-cara
+- lana-del-rey
+- sam-smith
+- charlie-puth
+- tom-odell
+- the-weeknd
+fontes:
+  musicbrainz: dc99e6fd-c710-4f79-b74b-127b4d0b7849
+  deezer: 794548
+faixas:
+- titulo: Never Felt So Alone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/d3/e5/4cd3e55a-3e15-9ddf-4840-d10864f98f70/mzaf_1717480209813730835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/81/ae/f581ae00-fd31-cc21-2d17-72e93e8d953c/196871037792.jpg/600x600bb.jpg
+- titulo: 'Still Don''t Know My Name (From "Euphoria: Season 1" Soundtrack)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/24/88/01248853-b547-51e7-1453-3d15e1156b4f/mzaf_8601458320172187942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/f4/05/6ff40578-72c8-e9ed-5413-96dc4874cc86/886447932223.jpg/600x600bb.jpg
+- titulo: All For Us (from the HBO Original Series Euphoria)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/29/65/3e2965a3-eef9-c513-952c-af55c8f57ed9/mzaf_17469689629727910482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/34/fc/1d/34fc1d8d-62ad-4676-afe6-a85491cb88ff/19UMGIM70965.rgb.jpg/600x600bb.jpg
+- titulo: 'Formula (From "Euphoria: Season 1" Soundtrack)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/7b/7c/1e7b7cf8-380d-3346-a744-18e8516eedf0/mzaf_14190664060370808301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/f4/05/6ff40578-72c8-e9ed-5413-96dc4874cc86/886447932223.jpg/600x600bb.jpg
+- titulo: Jealous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/0b/db/dd0bdb53-8197-da2e-d3bc-7e73780abe66/mzaf_16958870047245020086.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/8d/66/618d66e6-c256-ef8f-d068-ead507f47609/886444898225.jpg/600x600bb.jpg
+- titulo: I'm Tired (Bonus Track)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/b7/83/92b78319-1b03-2b55-df45-bced110b3614/mzaf_12526706016205829678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/91/0e/46/910e4600-84e8-383c-4afe-b70d5e35c0c6/196589065728.jpg/600x600bb.jpg
+- titulo: 'Forever (From "Euphoria: Season 1" Soundtrack)'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/02/10/030210fe-0b1a-07d4-5308-f3dda6c8ceee/mzaf_11848202415257180702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6f/f4/05/6ff40578-72c8-e9ed-5413-96dc4874cc86/886447932223.jpg/600x600bb.jpg
+- titulo: Fragile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/8b/9b/db8b9b9f-a813-6ba8-cff2-d2dd8af0a62a/mzaf_15745869969622778952.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/7e/9c/a4/7e9ca4ca-c541-c4a0-6dd7-2aa8f135337f/886445785074.jpg/600x600bb.jpg
+- titulo: SHUT YOUR DAMN 95.7892
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/03/eb/a203eb63-d62c-4cc9-566c-8d0e5d325211/mzaf_14887305269478914909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/c8/81/77c8817a-c3d8-8328-7d0d-00fb3e3ba64b/196874491027.jpg/600x600bb.jpg
+- titulo: PROSTITUTE
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/04/86/8a048635-e970-ecfa-4aa0-2f3dd47a61bb/mzaf_13540698927382219513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/c8/81/77c8817a-c3d8-8328-7d0d-00fb3e3ba64b/196874491027.jpg/600x600bb.jpg
+- titulo: Skeletons (Lexi Needed a Break)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/00/ee/1200eebf-137a-ac63-c511-97eaba125311/mzaf_15864529723538640940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/91/0e/46/910e4600-84e8-383c-4afe-b70d5e35c0c6/196589065728.jpg/600x600bb.jpg
+- titulo: No Ordinary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/46/8a/32468a82-8510-da40-81b1-3ae110d4f9a6/mzaf_3211521151682343772.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/7a/12/3a7a12dc-4cce-67b7-2736-70d5a00feed4/886448811251.jpg/600x600bb.jpg
+- titulo: Covering
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/f2/71/68f271a4-9912-a7b3-6c48-cb768f782c53/mzaf_3795051590831275591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f5/81/ae/f581ae00-fd31-cc21-2d17-72e93e8d953c/196871037792.jpg/600x600bb.jpg

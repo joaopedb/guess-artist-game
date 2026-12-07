@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Donna Summer
+revisado: true
+revisar: []
+estreia: 1969
+origem: US
+formacao: solo
+genero: Pop
+cor: '#306097'
+parecidos:
+- diana-ross
+- kool-the-gang
+- earth-wind-fire
+- bee-gees
+- lionel-richie
+- barry-white
+fontes:
+  musicbrainz: b60527cc-54f3-4bbe-a01b-dcf34c95ae14
+  deezer: 3521
+faixas:
+- titulo: Hot Stuff
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/3a/3e/953a3e7e-72ca-25df-9122-20820f06c806/mzaf_1555464119560609521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/a7/b0/66a7b03a-c02c-73c2-c7f2-f2afdf05a8dc/06UMGIM04498.rgb.jpg/600x600bb.jpg
+- titulo: Bad Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/11/6d/97116d51-e71e-397a-6bf6-a58310b4a107/mzaf_7213467455991430835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/a7/b0/66a7b03a-c02c-73c2-c7f2-f2afdf05a8dc/06UMGIM04498.rgb.jpg/600x600bb.jpg
+- titulo: I Feel Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/f2/f0/f6f2f08a-a788-a354-b5ed-b4a71f8a58da/mzaf_11155681679719877923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/82/13/19/8213190b-60a9-95cd-9cc0-0948e08a085a/06UMGIM05259.rgb.jpg/600x600bb.jpg
+- titulo: Last Dance (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/43/48/134348ee-9cae-675b-55cd-53a987695fe8/mzaf_2923811279662877375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: On The Radio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/a0/10/fba0107d-f2c7-a804-f741-0e49b42f9a11/mzaf_18354764978785513834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: She Works Hard For The Money
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6a/1a/db6a1a41-0bd6-7bf6-07d5-20d649acec78/mzaf_5860417414216748741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/06/4d/8a064df7-5dcd-b5ab-0753-f2e8143172c8/06UMGIM02287.rgb.jpg/600x600bb.jpg
+- titulo: Love To Love You Baby (Single Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/07/ed/d907ed14-e308-fe75-b296-6f3a83721567/mzaf_6182338301124513939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: Our Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/d3/af/12d3af42-475a-1ffe-05b1-8b67a6d88b12/mzaf_5019339214153974501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/3d/23/b03d231f-3099-5409-cb9d-c7bdce71343b/06UMGIM02285.rgb.jpg/600x600bb.jpg
+- titulo: MacArthur Park (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/09/c8/c509c8e6-811e-e37f-e20d-f75c8090a984/mzaf_1587618380291467296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: No More Tears (Enough Is Enough)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/a6/fd/46a6fd0e-7d28-3407-b2d8-292ee94d37c1/mzaf_9136510433204137863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/2d/ca/4c2dcade-3398-8031-d802-c516e6fbb1f8/5060446076064.png/600x600bb.jpg
+- titulo: I Don't Wanna Get Hurt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/d1/18/08d1185c-dbdd-112e-fda0-de7c5fec242f/mzaf_3057498888002151455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/48/9c/6a489c6a-8485-06d5-9e42-6a9ef9dcdad9/5032698644896.jpg/600x600bb.jpg
+- titulo: On My Honor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/86/03/8486032c-3a82-df02-9790-e2892d7c97d1/mzaf_2232310936266884210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: There Will Always Be A You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/59/0c/e0590c2c-b5bd-0c08-6936-0aea667aa304/mzaf_9279885542636338278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/40/d0/58/40d05880-a8f1-0e07-9172-d0302c7ef65d/06UMGIM15219.rgb.jpg/600x600bb.jpg
+- titulo: Could It Be Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/e1/3e/42e13e85-37bd-184b-9d65-c137091fbfc0/mzaf_11953064139588218798.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d4/81/6c/d4816c29-65e6-9e18-cd0f-5f0bafdc9705/00602567831273.rgb.jpg/600x600bb.jpg
+- titulo: Love's About to Change My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/eb/31/30eb3115-fa26-fac8-11b5-cf982b68e095/mzaf_1895939375600677781.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6a/48/9c/6a489c6a-8485-06d5-9e42-6a9ef9dcdad9/5032698644896.jpg/600x600bb.jpg
+- titulo: I Will Go With You (Con Te Partiro) (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/d4/67/ecd46789-12dc-da38-9695-39ff55fd037b/mzaf_14707677586670175634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/36/98/d6/mzi.ljykjqtm.jpg/600x600bb.jpg
+- titulo: Romeo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/f1/4d/2bf14df0-47fd-5d7b-75fe-a42e21091856/mzaf_9996731817404661428.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/43/2f/30/432f3041-739f-949f-6e08-0f9dfbbd509e/cover.jpg/600x600bb.jpg
+- titulo: I Remember Yesterday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/13/dd/7113dda5-89cb-c696-8aec-c49db1cf9da0/mzaf_6233472121516151635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/34/97/2a/34972a69-2ca4-f1e6-e5a3-fe6c44993c97/18UMGIM13499.rgb.jpg/600x600bb.jpg
+- titulo: Heaven Knows
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/cb/bf/31cbbf52-0463-83cd-3c5c-32d8b3d1b551/mzaf_16563005789270226249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/01/1a/ea011afd-d661-bb4e-914e-715f2b144c89/00602527605166.rgb.jpg/600x600bb.jpg

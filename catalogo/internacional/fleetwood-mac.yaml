@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fleetwood Mac
+revisado: true
+revisar: []
+estreia: 1968
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#828380'
+parecidos:
+- eric-clapton
+- the-rolling-stones
+- elton-john
+- billy-joel
+- bob-dylan
+- rod-stewart
+- david-bowie
+- the-who
+- neil-young
+- bruce-springsteen
+- jimi-hendrix
+- joe-cocker
+- the-doors
+fontes:
+  musicbrainz: bd13909f-1c29-4c27-a874-d4aaf27c5b1a
+  deezer: 169
+faixas:
+- titulo: Dreams (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/90/9f/b7909f76-de40-5350-0561-7dc95a2bbf6d/mzaf_8805702250746464027.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/600x600bb.jpg
+- titulo: The Chain (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/66/43/d36643bf-45b5-11a0-fb40-faaf598aea16/mzaf_15130539192261012187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/2d/4a/962d4a9b-db1b-fcbb-ced6-e8e1d149dd0b/603497813698.jpg/600x600bb.jpg
+- titulo: Everywhere
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/99/d8/d999d8b6-dbd7-a418-23b7-205b9b284392/mzaf_13069957188222082320.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/7a/2f/077a2f8e-d348-34be-fd5f-f7b655e1dc7c/603497872893.jpg/600x600bb.jpg
+- titulo: Silver Springs (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/ac/1f/12ac1f8a-a3ca-8e49-4d5a-b0e5460938f3/mzaf_6633595999647848631.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/600x600bb.jpg
+- titulo: Go Your Own Way (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/37/68/d1376853-ec1e-cce0-4ac9-2e98fc9d9c51/mzaf_7672022765745493173.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/13/ba/4d13bac3-d3d5-7581-2c74-034219eadf2b/081227970949.jpg/600x600bb.jpg
+- titulo: Seven Wonders (2017 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/24/b6/0824b6ba-7bbf-cb35-55a7-3d5b7f6b07eb/mzaf_6731478896689587208.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/7a/2f/077a2f8e-d348-34be-fd5f-f7b655e1dc7c/603497872893.jpg/600x600bb.jpg
+- titulo: Gypsy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/47/01/9e470171-94ed-1e65-e846-7ce38c69edb2/mzaf_8168409245960002310.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/cf/39/a1cf3997-0227-2235-2eee-0585e757dbfe/603497876129.jpg/600x600bb.jpg
+- titulo: You Make Loving Fun (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/7f/cb/227fcbb2-d4a7-d6b1-cb5a-9e71c50f608d/mzaf_1191947649475790469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/600x600bb.jpg
+- titulo: Little Lies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b9/8e/6fb98ecf-6cb9-2127-b171-0fc7e0db5229/mzaf_14043629361759092347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/7a/2f/077a2f8e-d348-34be-fd5f-f7b655e1dc7c/603497872893.jpg/600x600bb.jpg
+- titulo: Sara
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/da/23/feda23d3-87db-9141-6a97-2977347ff77a/mzaf_16767346698256206667.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/40/0b/3a/400b3a82-aede-24ee-3ccf-5dd87ae9e246/mzm.pezktmdt.jpg/600x600bb.jpg
+- titulo: Don't Stop (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/3d/e4/a43de4fc-c9a3-ab60-ceb6-2cbdcdf9bf16/mzaf_10883165285257822213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/2d/4a/962d4a9b-db1b-fcbb-ced6-e8e1d149dd0b/603497813698.jpg/600x600bb.jpg
+- titulo: Rhiannon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/38/17/18381745-9189-f9e8-8063-b4e8d1cbf79a/mzaf_16998426666674148154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/64/cc/0b/64cc0b3b-92fb-66cf-1240-e2afba504e4b/603497863105.jpg/600x600bb.jpg
+- titulo: Gold Dust Woman (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/a1/bc/e3a1bce0-47bc-f6be-1e18-bf1253d0e7e9/mzaf_4082174660549720233.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/600x600bb.jpg
+- titulo: Hold Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/7f/f8/5e7ff878-4d89-a219-c7d6-a66744993b60/mzaf_13733513109564347542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a1/cf/39/a1cf3997-0227-2235-2eee-0585e757dbfe/603497876129.jpg/600x600bb.jpg
+- titulo: Big Love (2017 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/07/12/380712d6-58c8-06fb-f575-f185c6b7e162/mzaf_4476636700671964091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/07/7a/2f/077a2f8e-d348-34be-fd5f-f7b655e1dc7c/603497872893.jpg/600x600bb.jpg
+- titulo: Black Magic Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/56/60/bc56606f-4cba-e054-e2eb-5ab71a8d0936/mzaf_16032603365191350847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/bb/ef/e6/mzi.rhiywuek.jpg/600x600bb.jpg
+- titulo: Second Hand News (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/61/89/8c61893d-2c91-dd12-68c8-5e374bcb334e/mzaf_15263400962228283650.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/2d/4a/962d4a9b-db1b-fcbb-ced6-e8e1d149dd0b/603497813698.jpg/600x600bb.jpg
+- titulo: Thrown Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/1f/18/af1f1835-ac21-d346-cbbf-5a92d038d8d0/mzaf_4835471410881434350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/85/77/ca/8577ca24-ec4c-a34e-8605-7301a81f170c/dj.whbpbill.jpg/600x600bb.jpg
+- titulo: I Don't Want to Know (2004 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/ff/02/c1ff0263-545a-4fa6-6f12-62e6aba30315/mzaf_11901537349449063219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d3/94/13/d39413b7-f646-e6a6-17b6-de58e899ddc2/603497848416.jpg/600x600bb.jpg
+- titulo: Hypnotized
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/27/d4/a127d493-cacc-dfd8-a67e-a8474d74bde7/mzaf_9791723737382566628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/e6/0d/a3/e60da31e-47ae-4a1f-5dec-63175337ddc0/603497869893.jpg/600x600bb.jpg

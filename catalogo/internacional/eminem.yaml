@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Eminem
+revisado: true
+revisar: []
+estreia: 1988
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#9e7d58'
+parecidos:
+- dr-dre
+- 50-cent
+- snoop-dogg
+- wiz-khalifa
+fontes:
+  musicbrainz: b95ce3ff-3d05-4e87-9e01-c97b66af13d4
+  deezer: 13
+faixas:
+- titulo: Lose Yourself
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/5a/61/135a6154-8ca2-0523-1fa2-f4ac0ea9e1e7/mzaf_13242749689945681184.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/23/fc/0823fcd9-cb44-695b-32bf-b3bf51d9f800/00606949351229.rgb.jpg/600x600bb.jpg
+- titulo: Mockingbird
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/02/04/010204d9-0ec4-9f71-586c-4776a579b1cb/mzaf_6978124395926668013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/49/2c/16/492c1618-544d-2587-094c-009b059ba96f/00602567850359.rgb.jpg/600x600bb.jpg
+- titulo: Without Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/7d/60/607d6038-10dd-1d8d-83c7-c7029e709da3/mzaf_13336706630570276296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/5c/e6/dd5ce621-f7d2-f767-7a08-e7a7eaa7870b/00602537526994.rgb.jpg/600x600bb.jpg
+- titulo: Till I Collapse
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/8f/f1/cf8ff198-b736-395b-6b3f-877048ea5384/mzaf_11538452963444220646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/5c/e6/dd5ce621-f7d2-f767-7a08-e7a7eaa7870b/00602537526994.rgb.jpg/600x600bb.jpg
+- titulo: Not Afraid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/4a/89/684a89b3-3421-d4fd-a120-8970af9f8292/mzaf_7689170473332549856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/c5/c5/0ac5c519-5587-6d80-2629-04b9d45dfcd1/00602527394510.rgb.jpg/600x600bb.jpg
+- titulo: Love The Way You Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/08/b0/9608b02b-3bd8-f457-8237-24b3fc21a330/mzaf_16695151160591345982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/c5/c5/0ac5c519-5587-6d80-2629-04b9d45dfcd1/00602527394510.rgb.jpg/600x600bb.jpg
+- titulo: Stan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e8/29/dae829f1-6d2f-1586-eec6-18ad342ae162/mzaf_8655433564349456575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/ac/03/eaac03e5-8e9d-847e-d5b9-af7dee6a970b/00606949063221.rgb.jpg/600x600bb.jpg
+- titulo: Superman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/f1/43/36f143ec-c74f-21e3-5f87-9f1cfa9a8551/mzaf_4097592747624522309.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/5c/e6/dd5ce621-f7d2-f767-7a08-e7a7eaa7870b/00602537526994.rgb.jpg/600x600bb.jpg
+- titulo: The Real Slim Shady
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/a8/fe/54a8fe16-03e8-b88d-f5b8-f52cee216825/mzaf_7303311571415241049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/27/79/d5/2779d529-ff10-c15d-1c50-08cd46dd1237/06UMGIM17625.rgb.jpg/600x600bb.jpg
+- titulo: The Monster
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/50/70/0a50704f-4221-920b-e19c-2a666fb0dbef/mzaf_4770707600410146116.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/00/35/65/0035653b-6949-3dc5-0c8e-dbe9deb9f82b/23UM1IM11434.rgb.jpg/600x600bb.jpg
+- titulo: Sing For The Moment
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/38/09/cc3809a2-8de5-5f14-3d09-c597e09e913a/mzaf_14445739072863588894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dd/5c/e6/dd5ce621-f7d2-f767-7a08-e7a7eaa7870b/00602537526994.rgb.jpg/600x600bb.jpg
+- titulo: You Don't Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/48/7a/da487a14-7f21-4438-3b7f-9b6235dec06d/mzaf_10539333423516996175.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/11/05/3b/11053bca-b7cb-40d1-75ae-bcedde19d762/00602517181441.rgb.jpg/600x600bb.jpg
+- titulo: Cleanin' Out My Closet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/94/5b/f1945b6c-f1ef-349b-8aa7-e59899147476/mzaf_6450854501845553556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c9/02/cd/c902cdef-e179-5b70-8142-112a2abe7f27/22UMGIM49875.rgb.jpg/600x600bb.jpg
+- titulo: Forever (Explicit Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/90/ba/1590ba4e-4ece-ce55-8112-67e037a41a00/mzaf_12505302275485919893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b2/eb/92/b2eb92ce-84f7-9ccd-709f-063c30de71c3/00602527307749.rgb.jpg/600x600bb.jpg
+- titulo: Venom (Music From The Motion Picture)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/43/58/80435818-b30a-f803-7223-1b5d672c6fb1/mzaf_10216962504935024926.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/59/69/b659695a-a783-06c5-6893-8e265a7d97dd/22UMGIM76227.rgb.jpg/600x600bb.jpg
+- titulo: Godzilla
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/cb/4b/24cb4b71-82c0-b9f1-2909-c7d26fbc2bd8/mzaf_5678222191537417317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/bc/d4/40bcd443-b755-eddd-af20-3fef52b794ed/20UM1IM15659.rgb.jpg/600x600bb.jpg
+- titulo: Rap God
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/6d/05/0f6d0556-6fb9-c0ee-ea5b-c08f5b0e5880/mzaf_11226521513197111611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/50/a2/d5/50a2d5a8-8ba5-c8a0-421c-70635bf9e80d/00602537542710.rgb.jpg/600x600bb.jpg
+- titulo: Just Lose It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/f7/e5/1ff7e583-3f9e-de83-00cb-da9ca190fbc5/mzaf_10566160251906075066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/49/2c/16/492c1618-544d-2587-094c-009b059ba96f/00602567850359.rgb.jpg/600x600bb.jpg
+- titulo: No Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/57/8a/cf578a94-1efa-b230-6a01-646cbf82432f/mzaf_3618146371773584700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/c5/c5/0ac5c519-5587-6d80-2629-04b9d45dfcd1/00602527394510.rgb.jpg/600x600bb.jpg
+- titulo: 8 Mile (From "8 Mile" Soundtrack)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/7b/81/817b8151-ceab-ccbe-a45a-9b8157808f6b/mzaf_2802384996744992155.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/23/fc/0823fcd9-cb44-695b-32bf-b3bf51d9f800/00606949351229.rgb.jpg/600x600bb.jpg

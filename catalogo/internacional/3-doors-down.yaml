@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: 3 Doors Down
+revisado: true
+revisar: []
+estreia: 2000
+origem: US
+formacao: banda
+genero: Rock
+cor: '#58332b'
+parecidos:
+- nickelback
+- papa-roach
+- stone-sour
+- linkin-park
+fontes:
+  musicbrainz: 2386cd66-e923-4e8e-bf14-2eebe2e9b973
+  deezer: 340
+faixas:
+- titulo: Here Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/ba/ea/e8baeaa3-9a5a-e109-cbd1-0585417318c2/mzaf_5481165857237274141.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/c0/0d/0ac00d65-4327-29b1-6a1e-4f1e2684d758/06UMGIM23627.rgb.jpg/600x600bb.jpg
+- titulo: Kryptonite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/12/d7/4c12d750-14f9-6ebd-a4da-a79bc8b83e41/mzaf_17986687241844066254.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/2a/58/612a58ca-af10-cc8f-07ef-b3368ebc9564/07UMGIM12238.rgb.jpg/600x600bb.jpg
+- titulo: When I'm Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/37/69/3d3769de-9a6f-3b60-e021-ade119803ce9/mzaf_12339776600920625646.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/c1/03/0bc10342-a863-560f-15ef-0348f49d23e6/12UMGIM57106.rgb.jpg/600x600bb.jpg
+- titulo: Away From The Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/de/1d/57de1dfb-a1a5-f2fb-f0c8-7e548bc4ccf8/mzaf_3389568002918571465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/c0/0d/0ac00d65-4327-29b1-6a1e-4f1e2684d758/06UMGIM23627.rgb.jpg/600x600bb.jpg
+- titulo: Let Me Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/e7/25/f0e725f6-17b0-f33f-f4b8-74cc6174534f/mzaf_11274248601295887177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/c1/03/0bc10342-a863-560f-15ef-0348f49d23e6/12UMGIM57106.rgb.jpg/600x600bb.jpg
+- titulo: Be Like That
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/fb/d0/74fbd009-42be-ca57-6197-767823df0551/mzaf_4600805716029969856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/61/2a/58/612a58ca-af10-cc8f-07ef-b3368ebc9564/07UMGIM12238.rgb.jpg/600x600bb.jpg
+- titulo: Landing In London
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e0/7e/16/e07e161c-9df7-cb3e-60e8-0f23198d890f/mzaf_4287329202237467841.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/4e/e0/774ee07a-7804-6f6d-9835-7305722a812f/06UMGIM32619.rgb.jpg/600x600bb.jpg
+- titulo: It's Not My Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/ef/39/0aef39ad-027a-7c26-46df-510b6d6e3264/mzaf_7576127819217193653.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/df/54/83df5421-f42f-867a-03cd-02be70f95aaf/08UMGIM07024.rgb.jpg/600x600bb.jpg
+- titulo: Loser
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/71/56/14/71561413-fd46-e6b7-e8f9-b1fa5d20b069/mzaf_8343747307630697219.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/30/f9/1c/30f91cfc-af26-d285-cfe2-97222e10b228/00602567830344.rgb.jpg/600x600bb.jpg
+- titulo: In The Dark
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/d9/b7/27d9b797-2c9d-c0b1-297d-56e6fada5774/mzaf_11258900365281396103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/06/75/600675b5-b664-2eb9-ff87-509c78f2ee7a/15UMGIM79640.rgb.jpg/600x600bb.jpg
+- titulo: Heaven (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/63/77/1b6377bc-37bf-29e9-83d3-47e25a6e9bef/mzaf_174922644949428611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/12/3b/e5123bf6-d957-2eca-2e23-5f995f08eb80/11UMGIM13778.rgb.jpg/600x600bb.jpg
+- titulo: Let Me Be Myself (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/0a/43/e50a438d-5ac5-86f9-ce04-726711e0d0e1/mzaf_13810900352283889217.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/df/54/83df5421-f42f-867a-03cd-02be70f95aaf/08UMGIM07024.rgb.jpg/600x600bb.jpg
+- titulo: The Road I'm On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/c8/3a/1ec83ab4-d789-ce9d-6882-7f056b41ba02/mzaf_1263206396512411705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/c0/0d/0ac00d65-4327-29b1-6a1e-4f1e2684d758/06UMGIM23627.rgb.jpg/600x600bb.jpg
+- titulo: Inside Of Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/e1/da/03e1da26-6a90-6c8e-b6ad-b247c913286f/mzaf_12355008673030813333.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/06/75/600675b5-b664-2eb9-ff87-509c78f2ee7a/15UMGIM79640.rgb.jpg/600x600bb.jpg
+- titulo: When You're Young (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/2c/7d/222c7d55-73c7-ab5e-788c-4f04042e157f/mzaf_180443058155172702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e5/12/3b/e5123bf6-d957-2eca-2e23-5f995f08eb80/11UMGIM13778.rgb.jpg/600x600bb.jpg
+- titulo: Goodbyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/9b/99/ab9b9902-ddbf-f92e-f2a3-a695b312d13a/mzaf_8396576544969359559.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0b/c1/03/0bc10342-a863-560f-15ef-0348f49d23e6/12UMGIM57106.rgb.jpg/600x600bb.jpg
+- titulo: Behind Those Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/e4/b6/cce4b69b-9093-78a3-c429-05466d07f7e4/mzaf_4199558079885470887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5a/fe/9b/5afe9bbb-0c5e-dc60-4795-56bb03d9c6e2/06UMGIM20888.rgb.jpg/600x600bb.jpg
+- titulo: Changes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/7e/db/c57edb34-4322-de69-699b-ddc597cd6ee4/mzaf_8062826341053287905.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/c0/0d/0ac00d65-4327-29b1-6a1e-4f1e2684d758/06UMGIM23627.rgb.jpg/600x600bb.jpg
+- titulo: I Feel You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/da/61/d3da6149-612e-4da1-2e4e-54c3da1bfe14/mzaf_7392486443849989261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/73/c8/2173c8e4-cec9-da9b-f4fa-2db019d845da/23UMGIM84847.rgb.jpg/600x600bb.jpg

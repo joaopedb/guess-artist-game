@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: George Ezra
+revisado: true
+revisar: []
+estreia: 2013
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#634441'
+parecidos:
+- ed-sheeran
+- james-bay
+- passenger
+- james-blunt
+- onerepublic
+- rag-n-bone-man
+- coldplay
+- lewis-capaldi
+- p-nk
+- jason-mraz
+- the-script
+fontes:
+  musicbrainz: 2c5e2a98-d9ea-46b5-9618-d9bb4863a920
+  deezer: 5241932
+faixas:
+- titulo: Budapest
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/f6/0d/3af60d37-eb81-6b26-f316-788dfb22961b/mzaf_12574826627344428201.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/e1/72/24e1722e-c15e-b57d-c8e7-65e0493da082/dj.kajsgkun.jpg/600x600bb.jpg
+- titulo: Shotgun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/fc/e8d2fc70-afa6-230b-4e0f-32f1f99ea8b1/mzaf_18434333048034740247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/600x600bb.jpg
+- titulo: Hold My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/17/81/54178109-e97d-9858-820e-f9c7dad4f8ea/mzaf_15113591218006924837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/600x600bb.jpg
+- titulo: Green Green Grass
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/95/d3/db95d38e-8d49-d238-266a-0e736e00f7a1/mzaf_7713331809683951568.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/c7/b6/93c7b66d-ca9c-f3d3-4dbc-d7934c73b003/886449854882.jpg/600x600bb.jpg
+- titulo: Blame It on Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/3b/59/463b5974-72e3-1498-0dee-b62860109fad/mzaf_7722551740298020737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/e1/72/24e1722e-c15e-b57d-c8e7-65e0493da082/dj.kajsgkun.jpg/600x600bb.jpg
+- titulo: Barcelona
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/8a/b6/968ab6ac-9f78-8cc1-96ec-9979e1b8b7df/mzaf_16878338936259451816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/12/76/8d12761c-a28a-08bb-6900-eb899ff5538a/886444560290.jpg/600x600bb.jpg
+- titulo: Anyone For You (Tiger Lily)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/4f/3e/924f3ed7-f317-4b1f-b803-717a363169b3/mzaf_1005757826676085715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/c7/b6/93c7b66d-ca9c-f3d3-4dbc-d7934c73b003/886449854882.jpg/600x600bb.jpg
+- titulo: Dance All Over Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/5b/4b/ec/5b4bece1-cae5-8adb-f71e-3c210e0162c4/mzaf_12585934255038138782.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a6/91/1b/a6911be3-fd18-0f4b-0ee4-582507ef5377/196589531780.jpg/600x600bb.jpg
+- titulo: Listen to the Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/74/d5/1b74d514-93b6-cad8-9cf7-72b99d67fa3c/mzaf_6207242855905852935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/12/76/8d12761c-a28a-08bb-6900-eb899ff5538a/886444560290.jpg/600x600bb.jpg
+- titulo: Don't Matter Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/b9/cc/2cb9ccc8-13d0-06ee-7b6c-a65900c7ffab/mzaf_15730498798136699820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/600x600bb.jpg
+- titulo: In The Morning
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/16/96/5e1696ee-f648-ebaa-dab5-468751d8422c/mzaf_6813385921887832904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/c7/b6/93c7b66d-ca9c-f3d3-4dbc-d7934c73b003/886449854882.jpg/600x600bb.jpg
+- titulo: Pretty Shining People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/43/a7/5143a7ae-161f-3e09-e047-1ef238ba73ee/mzaf_2114659572959313967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/47/cf/b047cf32-2af6-7ed5-754e-e4eed488be27/886446561875.jpg/600x600bb.jpg
+- titulo: I Went Hunting
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/b7/ff/15b7ffcd-d942-d15c-0eb6-e17d86817092/mzaf_6184907789196840328.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/93/c7/b6/93c7b66d-ca9c-f3d3-4dbc-d7934c73b003/886449854882.jpg/600x600bb.jpg
+- titulo: Did You Hear the Rain?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/57/e2/af57e24d-7fbf-0a67-e0f1-9b38df56349b/mzaf_16807472719633919936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/36/a8/19/36a8199e-68b4-6a01-e322-a7f898da8ca7/dj.luchzqrj.jpg/600x600bb.jpg
+- titulo: Cassy O'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/61/52/ab6152b9-5ba0-3462-5ffd-77aca63f595c/mzaf_626860233403094664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/b8/2f/e4b82fde-5b5b-4aa3-3aee-3a79d39111b0/dj.kccvtmmg.jpg/600x600bb.jpg
+- titulo: Angry Hill
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/ac/7b/70ac7bec-e093-eb53-e329-93bd44985c79/mzaf_7053880611337010241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/36/a8/19/36a8199e-68b4-6a01-e322-a7f898da8ca7/dj.luchzqrj.jpg/600x600bb.jpg
+- titulo: Leaving It Up to You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/96/74/849674c9-7533-3cdf-3499-c9e29f6f3f5f/mzaf_5315247866371763485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/24/e1/72/24e1722e-c15e-b57d-c8e7-65e0493da082/dj.kajsgkun.jpg/600x600bb.jpg
+- titulo: Breakaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/da/7c/57da7cb4-a159-f935-4f48-e5eb7470546c/mzaf_1965305664618602157.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/12/76/8d12761c-a28a-08bb-6900-eb899ff5538a/886444560290.jpg/600x600bb.jpg

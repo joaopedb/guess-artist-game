@@ -1,0 +1,60 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pique Novo
+revisado: true
+revisar: []
+estreia: 1997
+origem: SP
+formacao: banda
+genero: Pagode/Samba
+cor: '#362041'
+parecidos:
+- pixote
+- exaltasamba
+- doce-encontro
+- bom-gosto
+- pericles
+- grupo-clareou
+- os-travessos
+fontes:
+  musicbrainz: 242c87c1-bd7f-4b5f-9a60-b18910946701
+  deezer: 1561230
+faixas:
+- titulo: Lugares
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/78/d0/6d78d03b-8809-28d9-58b5-04a1328fa380/mzaf_14375019301841085512.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/4d/00/444d008e-b7c5-b9cd-c6d6-a7f7c837af09/7908067182734.png/600x600bb.jpg
+- titulo: Ex é Ex
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/01/b3/bd01b36e-27b8-93ca-5b18-035fa8eef28a/mzaf_16995819522272741068.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/6b/e5/296be565-112d-42e8-cf1c-64c672a446f3/23UM1IM64456.rgb.jpg/600x600bb.jpg
+- titulo: Nosso Lance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/42/53/0a42537c-2eec-f327-b967-eca53ea2b487/mzaf_12004379277005241295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/c1/8b/72c18bb0-1a62-a4db-1d7b-5fe783275c87/0.jpg/600x600bb.jpg
+- titulo: Talvez / Supra Sumo do Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/26/e0/f9/26e0f902-2dbb-fbfd-8967-505a158b27be/mzaf_15121658672710595174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/87/5d/48/875d4867-17c2-a64b-acf7-ee1df175a124/886447828236.jpg/600x600bb.jpg
+- titulo: Eu Tenho Muito Mais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/98/42/a2/9842a2c9-9551-85dc-13d0-5c84895f0589/mzaf_1282974109316052531.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/36/58/bf/3658bff8-5f88-ba22-13f2-2a32f0db5c69/23UMGIM17140.rgb.jpg/600x600bb.jpg
+- titulo: Diz Pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/44/ce/52/44ce526b-ad83-2a2e-204c-b4b3006607a4/mzaf_1179973374103026405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/51/ef/e5/51efe537-02a4-e182-d727-03ae9979d97f/0.jpg/600x600bb.jpg
+- titulo: Supra Sumo Do Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8b/3b/b1/8b3bb134-2711-9f55-ce51-02d432969526/mzaf_15287466239256864945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/44/4d/00/444d008e-b7c5-b9cd-c6d6-a7f7c837af09/7908067182734.png/600x600bb.jpg
+- titulo: Chega De Sofrer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/54/94/3c/54943c8d-c4ff-8e06-be57-8b49492dfb5f/mzaf_6430461787811586240.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/41/4d/87414db4-2c58-5f1b-7e13-7f0820b0fff2/7908067182741.png/600x600bb.jpg
+- titulo: Tô Carente Meu Bem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/fe/27/d2/fe27d25b-5ea4-3971-04a1-7034c9e5226e/mzaf_17577844378685511710.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/41/4d/87414db4-2c58-5f1b-7e13-7f0820b0fff2/7908067182741.png/600x600bb.jpg
+- titulo: Batucada Boa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/8f/f5/148ff5b2-57f5-daa8-e8fd-b8c04781ed8a/mzaf_4566192098799832191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/53/54/4b/53544b58-361c-c6a1-88fe-b578078c595a/7899340745367.png/600x600bb.jpg
+- titulo: Búzios e Tarô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/59/e9/69/59e9699e-4b2a-6c2c-05af-3378009e230d/mzaf_1014745305604571756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/9a/d7/2a9ad78b-04f6-7de6-7331-4167ffe4b24c/0.jpg/600x600bb.jpg
+- titulo: Meu coração é todo seu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/9a/7d/5c9a7d32-7081-4837-19fe-c205ca0937c7/mzaf_10263731497207647165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/d7/12/1dd7128d-36dd-9676-ad7e-13603385be52/7908067109403.png/600x600bb.jpg
+- titulo: Pra Te Conquistar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7a/f9/e9/7af9e956-688f-8f9d-a445-04719845cdbd/mzaf_11472504165227583136.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/41/4d/87414db4-2c58-5f1b-7e13-7f0820b0fff2/7908067182741.png/600x600bb.jpg

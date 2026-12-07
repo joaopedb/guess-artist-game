@@ -1,0 +1,71 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Papa Roach
+revisado: true
+revisar: []
+estreia: 1994
+origem: US
+formacao: banda
+genero: Rock
+cor: '#b36b48'
+parecidos:
+- three-days-grace
+- linkin-park
+- breaking-benjamin
+- nickelback
+- stone-sour
+- disturbed
+fontes:
+  musicbrainz: c5eb9407-caeb-4303-b383-6929aa94021c
+  deezer: 89
+faixas:
+- titulo: Last Resort
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/ec/cb/9eeccb3f-4841-11c3-c41f-6da7fa6fffb9/mzaf_7791496244830273981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/c6/81/c2c6818b-0b09-9378-caf3-608cc6fe36d7/19UM1IM12014.rgb.jpg/600x600bb.jpg
+- titulo: Between Angels And Insects
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/43/fd/9343fd4c-6a00-04f7-8908-89ede8fdd1cc/mzaf_472169992696316615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/c6/81/c2c6818b-0b09-9378-caf3-608cc6fe36d7/19UM1IM12014.rgb.jpg/600x600bb.jpg
+- titulo: Scars
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/24/d8/cb24d85b-28e0-1eee-3a0e-759686eee84d/mzaf_13020315759945709395.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/19/d3/d919d339-32cf-3fe6-2914-5ebef1b9d861/15UMGIM34104.rgb.jpg/600x600bb.jpg
+- titulo: Getting Away With Murder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/ce/1b/1dce1bd3-ed13-1bfc-7bc2-ab7537e9913e/mzaf_20068346601374176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/19/d3/d919d339-32cf-3fe6-2914-5ebef1b9d861/15UMGIM34104.rgb.jpg/600x600bb.jpg
+- titulo: Blood Brothers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/63/17/aa631705-7802-6293-bc1d-d9a613c8e8ec/mzaf_1292933761622835887.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/1b/c7/141bc710-5495-7f17-67b8-b97395eed60b/18UMGIM85521.rgb.jpg/600x600bb.jpg
+- titulo: Kill The Noise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/27/43/3d27430b-572b-206d-2926-7fee8c28dc24/mzaf_8510643088426162571.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/09/0d/8c090d3b-784b-8c5c-ba4c-8d51c241fb87/190296346095.jpg/600x600bb.jpg
+- titulo: Help (Remastered 2020)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/25/63/0025638e-77c1-7e93-7c59-10c620a4d99d/mzaf_2011728296301093921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/5d/fc/e35dfc5d-68a9-b432-c66c-cfadf08fa591/849320093701.png/600x600bb.jpg
+- titulo: Even If It Kills Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/8f/16/208f1670-45c6-c56a-a1a0-f6020e673794/mzaf_17826181326382686091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/3d/17/673d17bd-61b5-e2a2-8d77-ce5d5793192f/5034644549545.jpg/600x600bb.jpg
+- titulo: Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/f0/f1/3bf0f16a-c8f4-e8b4-71e2-d91823cc9fab/mzaf_12788559731856831061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/cc/bd/f9ccbdc3-ba14-6ab1-d613-e550cb41322d/10UMGIM06817.rgb.jpg/600x600bb.jpg
+- titulo: Wake Up Calling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/c0/b5/bec0b5bb-9b15-3516-f46e-c46f9e6e0bea/mzaf_8175177608706715846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/e6/fe/0ee6fe07-1a13-bd2d-aa4b-81229b9990ca/5026854385068.jpg/600x600bb.jpg
+- titulo: The Ending
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/b7/d7/49b7d7f2-4949-07cd-5249-f28a821b8ec0/mzaf_5502231497430322148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/5d/fc/e35dfc5d-68a9-b432-c66c-cfadf08fa591/849320093701.png/600x600bb.jpg
+- titulo: Broken Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/46/a7/9b46a7ad-7253-f11c-777a-a4e8ee842449/mzaf_8922208234903116614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a8/38/cb/a838cb0f-8c4a-e1f2-7795-0a3542012bf2/849320018155.png/600x600bb.jpg
+- titulo: Gravity (Remastered 2020)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/fa/ed/f5faed93-5354-6055-1175-c1708f0d02d3/mzaf_950561061025536803.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/5d/fc/e35dfc5d-68a9-b432-c66c-cfadf08fa591/849320093701.png/600x600bb.jpg
+- titulo: Leave a Light On (Talk Away The Dark)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/b8/45/acb84570-8531-ebe5-d359-8b43214fd505/mzaf_1760984172117361365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/84/92/9b8492ca-cb96-d415-efa6-db1b391c049e/5054197999390.jpg/600x600bb.jpg
+- titulo: Hollywood Whore
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/22/51/f6/2251f6a3-0bbc-821e-b671-4f2ea0ba08b7/mzaf_13809895466033078337.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/22/dd/8b/22dd8bf2-9ddc-7bc7-9ae1-e0f120fa7ac1/00602517934320.rgb.jpg/600x600bb.jpg
+- titulo: Dead Cell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/59/ad/f059ad7c-a5f9-56b1-d527-7c60ffa3641b/mzaf_2224942841487512237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/b1/33/24b13358-2166-0feb-a947-ffe23a943541/190296796036.jpg/600x600bb.jpg
+- titulo: Falling Apart (Remastered 2020)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/c0/2a/38c02aea-334a-2a8c-fdd1-d36eafa5625a/mzaf_6318289107492937052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/5d/fc/e35dfc5d-68a9-b432-c66c-cfadf08fa591/849320093701.png/600x600bb.jpg

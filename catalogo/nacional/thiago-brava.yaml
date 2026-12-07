@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Thiago Brava
+revisado: true
+revisar: []
+estreia: 2018
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#5d1e1c'
+parecidos:
+- lucas-lucco
+- bruninho-davi
+- fernando-sorocaba
+- naiara-azevedo
+- thaeme-thiago
+- paula-mattos
+- marcos-belutti
+- matheus-kauan
+- munhoz-mariano
+- henrique-diego
+- humberto-ronaldo
+- yasmin-santos
+- fred-gustavo
+- felipe-araujo
+- cleber-cauan
+- israel-rodolffo
+fontes:
+  musicbrainz: 6345c3f4-0270-4946-94d7-7a4e8bf379a9
+  deezer: 4512754
+faixas:
+- titulo: Dona Maria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/2c/d5/d82cd5b1-0c37-265a-694c-30c8d8dd724f/mzaf_14322976744549905594.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/35/e7/b335e78b-8c62-e20f-b767-b46b855734a7/8718857597117.png/600x600bb.jpg
+- titulo: Já que me ensinou a beber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/0f/5c/d00f5c95-0507-5bae-88f9-ac7127f98d42/mzaf_3424525639858275289.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/0a/98/e20a98e2-05ae-ff51-88fe-f5b813b3d26d/190296855740.jpg/600x600bb.jpg
+- titulo: Lei do Desapego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d0/71/fb/d071fbd0-dcf0-676b-0fae-bee4b75f47e8/mzaf_15734017698187602882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ad/d0/c4/add0c412-568b-174f-9ca0-eae56496f96d/alb_360oarro_490337_alta.jpg/600x600bb.jpg
+- titulo: Amiga Parceira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/b6/f7/a7b6f7af-ee02-d6f3-88d5-aa1b276c7cfc/mzaf_4071451994017606299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/ff/c9/7f/ffc97fa7-6953-e4cb-7955-b11f550f382c/8445162142755.jpg/600x600bb.jpg
+- titulo: Desce da Caminhonete
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/81/ba/5d81ba2b-4e7a-ef5e-880b-bf9d08c796b0/mzaf_4121630200688961268.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/36/1a/90361a85-3144-5bca-5448-deae837d4096/8447053031124.jpg/600x600bb.jpg
+- titulo: Caindo Um Toró
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/95/4b/85954bf1-a5af-a80d-77a2-18f76f2d057f/mzaf_8075261314862580013.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/05/fd/1b05fd4e-22b7-6b99-83fc-3f0dd4796f66/8447053107614.jpg/600x600bb.jpg
+- titulo: Vai Vendo / Pac Man / Princesinha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/4c/6a/a64c6a32-4f52-bd09-ea49-bf350521ade1/mzaf_4751070717201747672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/93/08/499308a1-49f6-8120-c215-8dc41e8aec27/2739785.jpg/600x600bb.jpg
+- titulo: 360 Arrocha do Poder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/b7/c8/7cb7c80a-853d-7aa1-e44d-006d4004f4f8/mzaf_4372246017679319498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/8f/96/98/8f969893-b176-f8d0-451f-0f31de1da103/194491089672.jpg/600x600bb.jpg
+- titulo: Namora Bobo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/13/e5/18/13e51822-4e79-7b89-f888-01506d1553c0/mzaf_11239227222486673489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/02/48/9f/02489f79-fb28-7096-c944-77bd4c9be297/7891430025373.jpg/600x600bb.jpg
+- titulo: Festa Boa / Zuar e Beber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/79/23/1b792341-4d0c-21eb-59c0-df7e1a282cb6/mzaf_3298696591527102263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/93/08/499308a1-49f6-8120-c215-8dc41e8aec27/2739785.jpg/600x600bb.jpg
+- titulo: Vem Ni Mim Dodge Ram / Fiorino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/53/ea/3153ead8-bddd-418c-f392-feaa20205210/mzaf_8349921218019687626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/01/92/9c01925f-d56d-09df-7d06-1a024f3ca084/2162514.jpg/600x600bb.jpg
+- titulo: Tigrinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/75/71/a97571bf-5177-e73e-6b88-a04f5466915d/mzaf_7925743898204144786.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/69/16/6b6916e9-6598-09d3-e2ce-e6e8b707b4b0/8447053069189.jpg/600x600bb.jpg
+- titulo: Amiga Parceira / O Grave Bater
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/38/42/193842e9-5dcc-5d55-9dee-1a05dfeadcf7/mzaf_12300369641015142542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/93/08/499308a1-49f6-8120-c215-8dc41e8aec27/2739785.jpg/600x600bb.jpg
+- titulo: Faz Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/b8/7d/3eb87dd6-ddd7-7c4e-9a18-9f2bf1489b0d/mzaf_5036694404120218639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/b2/6c/44b26ced-167f-2b33-031d-600e03cffa93/7899083311232.png/600x600bb.jpg
+- titulo: Me Chamou de Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/3d/c6/503dc6c4-50c0-7064-acd0-49d30cd150c5/mzaf_11245289493540245769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/f9/2a/d8f92a45-b8c7-8e7a-43cd-1615b382a9ff/8445162736770.jpg/600x600bb.jpg
+- titulo: Churrasco do Milhão - Bandida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/6f/8e/1b6f8e75-0f02-d4b3-3fe1-277457f43d6d/mzaf_9310015753323699023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/e3/2f/80e32f9f-9db0-213a-422c-62c2b4505a5a/8445162852005.jpg/600x600bb.jpg
+- titulo: Nunca Mais Eu Vou Dormir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/79/0c/9c/790c9cd3-b3a5-f72c-f9cf-f1aea611dba1/mzaf_13304729357865596368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music82/v4/89/76/6d/89766db8-bea3-4d9d-6839-e8fc38210bae/cover.jpg/600x600bb.jpg
+- titulo: Dona Maria / Lei do Desapego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/b5/51/37b5510f-6818-460c-18ed-98fe20760130/mzaf_17990231740449387265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/93/08/499308a1-49f6-8120-c215-8dc41e8aec27/2739785.jpg/600x600bb.jpg

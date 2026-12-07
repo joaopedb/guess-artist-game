@@ -1,0 +1,68 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Tom Odell
+revisado: true
+revisar: []
+estreia: 2012
+origem: GB
+formacao: solo
+genero: Indie/Alternativo
+cor: '#402151'
+parecidos:
+- birdy
+- passenger
+- james-bay
+fontes:
+  musicbrainz: fee6a7fb-80d9-4290-a171-e48f1f20e381
+  deezer: 4044787
+faixas:
+- titulo: Another Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/b7/cf/3bb7cff0-d4a2-fc17-75b8-21c944b281f4/mzaf_2956687567908031543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/22/91/9d/22919d50-e52d-819f-7f69-9aac6cea2866/886445574616.jpg/600x600bb.jpg
+- titulo: Black Friday (pretty like the sun)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/99/d3/c199d38b-a03b-28c6-6d4d-912a57612bf7/mzaf_10980292846647395613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/a7/49/39a749b9-f198-58ea-2198-a214d6c168b7/00198704029172_Cover.jpg/600x600bb.jpg
+- titulo: When I Close My Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/53/ad/2c53ad69-4f05-741a-1bc1-e220bd53967f/mzaf_14511473803885935067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/92/51/0d925102-3d88-ac49-f73c-3685340addd9/198704881954_Cover.jpg/600x600bb.jpg
+- titulo: Heal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/03/75/ba0375fa-b682-baa5-548e-869cd3cef850/mzaf_17749432082149475680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4c/5a/c7/4c5ac7cf-28b6-1281-9477-906e7ba12304/886443847835.jpg/600x600bb.jpg
+- titulo: Can't Pretend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/a8/bc/1ca8bc19-cfc3-06ab-59bc-06311bf6c7d3/mzaf_6919275455991495292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/0f/e6/91/0fe69147-c039-3bff-4ca8-47c658a67b8e/dj.xlohehiv.png/600x600bb.jpg
+- titulo: Answer Phone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/c0/85/a9c0859b-b970-0ac3-7520-77e6ddd115b7/mzaf_2387832040700488812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/48/93/85/48938501-ee2b-477a-1f64-45feb9e938dd/00196922645136_Cover.jpg/600x600bb.jpg
+- titulo: Long Way Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/5e/d0/265ed0be-7f7d-7029-0ba4-9b78a7088345/mzaf_8522228596791538334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4c/5a/c7/4c5ac7cf-28b6-1281-9477-906e7ba12304/886443847835.jpg/600x600bb.jpg
+- titulo: True Colours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/5f/3a/a95f3a95-ab0d-752b-79b0-aac2c2c78fae/mzaf_14115629029242315292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/19/2b/97/192b97cf-4e5e-470f-4065-8fce2db0dac7/dj.eyxaslws.jpg/600x600bb.jpg
+- titulo: Can Old Lovers Ever Just Be Friends?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/c5/a7/26c5a754-ccd3-2918-ef78-951e1fd7c59f/mzaf_7632146851930045462.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/2c/d6/252cd6c9-7417-7deb-26bb-c1cc1dd8a21b/198704489044_Cover.jpg/600x600bb.jpg
+- titulo: The End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/02/5e/83025efe-6300-ebb0-43b1-f3da53f7cd56/mzaf_17065261600687752220.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/48/93/85/48938501-ee2b-477a-1f64-45feb9e938dd/00196922645136_Cover.jpg/600x600bb.jpg
+- titulo: Why Do I Always Want The Things That I Can't Have
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/7d/36/d47d3614-4c67-3930-0497-2ee278c01ede/mzaf_16974810745883892403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/2c/d6/252cd6c9-7417-7deb-26bb-c1cc1dd8a21b/198704489044_Cover.jpg/600x600bb.jpg
+- titulo: Don't Cry, Put Your Head On My Shoulder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/41/2e/c0412ec0-403e-0c07-87b2-866f5f4e2082/mzaf_4665772351209259149.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/2c/d6/252cd6c9-7417-7deb-26bb-c1cc1dd8a21b/198704489044_Cover.jpg/600x600bb.jpg
+- titulo: Don't Let Me Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/53/fb/5653fb24-d966-9a87-1808-c2a17a240779/mzaf_15477989667860385556.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/26/53/aa26530e-f1a0-6687-fcba-b7ebdb76b60b/198704447471_Cover.jpg/600x600bb.jpg
+- titulo: I Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ac/26/13ac260c-5c44-2a07-6da0-01961eb7f53c/mzaf_2794791720187016713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/0f/e6/91/0fe69147-c039-3bff-4ca8-47c658a67b8e/dj.xlohehiv.png/600x600bb.jpg
+- titulo: Grow Old with Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/d6/85/2dd685ec-0396-2fbc-a92c-f30365b90739/mzaf_17196787244515276989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/20/6f/65/206f659f-42a0-69b9-ea4d-ab2fb01a3752/886444146616.jpg/600x600bb.jpg
+- titulo: Can We Just Go Home Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/5d/2a/875d2a40-73fe-4476-15a1-26df4fcf6cd8/mzaf_3720080464993693444.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/2c/d6/252cd6c9-7417-7deb-26bb-c1cc1dd8a21b/198704489044_Cover.jpg/600x600bb.jpg
+- titulo: Over
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/71/8a/cd718a0b-706a-ec27-7952-db39c050e0c0/mzaf_15596174517664746521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/44/d5/8b44d5a3-813e-e97c-8368-e2cfa4f6f7bc/25UM2IM07654.rgb.jpg/600x600bb.jpg

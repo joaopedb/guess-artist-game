@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: One Direction
+revisado: true
+revisar: []
+estreia: 2010
+origem: GB
+formacao: banda
+genero: Pop
+cor: '#ac3835'
+parecidos:
+- taylor-swift
+- little-mix
+- the-vamps
+- niall-horan
+- shawn-mendes
+- louis-tomlinson
+- katy-perry
+- olly-murs
+- nick-jonas
+- jonas-brothers
+- demi-lovato
+- miley-cyrus
+- selena-gomez
+- anne-marie
+- liam-payne
+- maroon-5
+- james-arthur
+fontes:
+  musicbrainz: 1a425bbd-cca4-4b2c-aeb7-71cb176c828a
+  deezer: 1007876
+faixas:
+- titulo: What Makes You Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/e7/f5/e9e7f53e-60e8-2bce-feb4-e3079185c458/mzaf_7622514308352111638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/df/cb/30/mzi.mjhgrhdm.jpg/600x600bb.jpg
+- titulo: Night Changes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/0b/95/ec0b9501-fa6e-a789-ef22-aa6b64c54329/mzaf_15278239933131766406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/62/2d/19/622d19da-eb88-022c-2bc5-d843657defe8/886444549851.jpg/600x600bb.jpg
+- titulo: Drag Me Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/1a/ae/be1aaef9-4493-ad7a-3dfa-d84f0d095dc6/mzaf_15552895106210973679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/600x600bb.jpg
+- titulo: Steal My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f5/fb/2df5fb2d-e299-654a-d83b-e82b80e7f004/mzaf_12691315588940985591.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/e4/98/14e49846-57a9-dc8d-6fa3-5e03ccf3606c/dj.ljogvxod.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/8d/3d/b48d3d7e-2bc3-1c8b-8306-e623f0e9c5b3/mzaf_18378313682085912880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/0f/63/e20f6346-a985-ee79-49d3-64180d09aa7d/886445356250.jpg/600x600bb.jpg
+- titulo: Best Song Ever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/e9/b4/efe9b4d8-d943-f1a2-601a-5b7ee547a5c3/mzaf_18043122961647698021.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/66/75/88/6675882c-3685-2b6b-f9de-c6d3e06602b5/dj.fuklqvvg.jpg/600x600bb.jpg
+- titulo: Little Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/81/00/6881002d-fb9a-7eea-4ec6-032de2e4153d/mzaf_15294806068282596090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/49/8d/49498da7-d2f6-24a8-8f5c-6d76119b07e7/886443503175.jpg/600x600bb.jpg
+- titulo: Right Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/05/3b/f2053b95-50a5-6ab0-cc7a-8ddbe68b10f7/mzaf_5926780739100615611.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/66/75/88/6675882c-3685-2b6b-f9de-c6d3e06602b5/dj.fuklqvvg.jpg/600x600bb.jpg
+- titulo: Kiss You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bc/f9/42bcf9f6-f4cc-6a14-111d-17c69be62ea1/mzaf_12089028647987448957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b0/36/5c/b0365c80-52f1-5698-5644-10802ba93472/886443503168.jpg/600x600bb.jpg
+- titulo: One Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/90/40/0790404a-1f08-b889-eaf9-81a797eb22f1/mzaf_2771510477518651320.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/ab/a3/cbaba308-bcbf-41bf-28d0-b2597558388d/mzi.kotnyfuk.jpg/600x600bb.jpg
+- titulo: One Way or Another (Teenage Kicks)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/d9/80/4fd98004-36ca-7b6e-d99a-a5687ef00ae7/mzaf_15263944123461747399.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/41/72/c9/4172c981-1933-ce55-0213-bab06a505239/dj.yeabmhdl.jpg/600x600bb.jpg
+- titulo: '18'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/cc/f3/49ccf3b1-204c-9db8-ad8c-83928a7cbfa5/mzaf_14305222560233955362.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/e4/98/14e49846-57a9-dc8d-6fa3-5e03ccf3606c/dj.ljogvxod.jpg/600x600bb.jpg
+- titulo: History
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/0d/30/650d3045-8c3e-8d39-ec5a-47590d6ca63e/mzaf_14086237768381656737.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/600x600bb.jpg
+- titulo: They Don't Know About Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/9c/68/6f9c686a-4f88-d9d6-a138-0ecce3c389ab/mzaf_944098303925856496.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/49/8d/49498da7-d2f6-24a8-8f5c-6d76119b07e7/886443503175.jpg/600x600bb.jpg
+- titulo: No Control
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/c7/71/62c771be-eebf-018c-147c-763bce2390ed/mzaf_9286965153948544843.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/e4/98/14e49846-57a9-dc8d-6fa3-5e03ccf3606c/dj.ljogvxod.jpg/600x600bb.jpg
+- titulo: What a Feeling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/01/26/390126d7-7dde-21a6-03fb-3f04bd7f0f7a/mzaf_6508615056529383622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/45/ac/db/45acdb3d-1a85-52e3-43d5-195f8f58067d/mzm.qyfviqnb.jpg/600x600bb.jpg
+- titulo: Midnight Memories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/f9/94/8df994e4-11dd-29e7-f421-fa6b8cc19d92/mzaf_8051305229076335197.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/66/75/88/6675882c-3685-2b6b-f9de-c6d3e06602b5/dj.fuklqvvg.jpg/600x600bb.jpg
+- titulo: C'mon, C'mon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/15/fa/5515fa85-a097-5814-5294-106a0d7d7bce/mzaf_19110119781466635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/49/49/8d/49498da7-d2f6-24a8-8f5c-6d76119b07e7/886443503175.jpg/600x600bb.jpg
+- titulo: Fireproof
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/69/9c/f5699cc3-5bc5-e745-35a5-47b1392f278b/mzaf_11770931673887558192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/e4/98/14e49846-57a9-dc8d-6fa3-5e03ccf3606c/dj.ljogvxod.jpg/600x600bb.jpg

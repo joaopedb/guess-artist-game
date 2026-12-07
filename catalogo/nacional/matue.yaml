@@ -1,0 +1,47 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Matuê
+revisado: true
+revisar: []
+estreia: 2016
+origem: CE
+formacao: solo
+genero: Rap
+cor: '#02333a'
+parecidos:
+- filipe-ret
+- xama
+- orochi
+fontes:
+  musicbrainz: be42aaaa-9703-41dc-b2eb-de03e30f83b9
+  deezer: 11329214
+faixas:
+- titulo: A Morte do Autotune
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/c7/be/58c7be7e-fd0e-3476-724d-3e5347db08e2/mzaf_7760129259289699239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/17/26/7017261e-a298-2e06-fb78-fe45f2366c80/718598411657.jpg/600x600bb.jpg
+- titulo: Vampiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/c8/99/61c899d6-9af7-4530-f3dc-e346f25ab48b/mzaf_10098937995166482207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/e2/41/65e241fa-3319-80b6-d011-ffc22f60368d/886449853229.jpg/600x600bb.jpg
+- titulo: Isso é Sério
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/53/43/7f53433b-01cf-015d-3528-0d2a1cff5347/mzaf_8657577923632026397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/ac/95/9cac9567-6ffa-e640-d619-46564733b11f/196874248850.jpg/600x600bb.jpg
+- titulo: Anos Luz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/ba/4b/78ba4bc5-d161-b5ef-ea24-0cdc2eed6780/mzaf_7131760049991023311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/ff/51/7dff51b0-dc2d-d19d-7c65-0e24cf373482/7898630310407.jpg/600x600bb.jpg
+- titulo: Crack com Mussilon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/2c/5e/0b2c5e30-b7d5-6ea8-a217-e3be28431c6a/mzaf_13751463028170402835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/ac/95/9cac9567-6ffa-e640-d619-46564733b11f/196874248850.jpg/600x600bb.jpg
+- titulo: JAPONÊS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/89/02/858902fa-e739-efe9-157b-cdc740b81935/mzaf_2994407216720575087.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/05/2d/b7052d92-982a-5874-59da-2a74f357f5ed/5026854296791.jpg/600x600bb.jpg
+- titulo: Imagina esse Cenário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/b6/8f/b1b68f7d-804a-6223-9d37-4b2ec5f82c63/mzaf_1127696653446388968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/ac/95/9cac9567-6ffa-e640-d619-46564733b11f/196874248850.jpg/600x600bb.jpg
+- titulo: '333'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/4b/64/754b64cb-588a-0c58-60fb-c7ca357608d7/mzaf_16360759053239824398.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/ac/95/9cac9567-6ffa-e640-d619-46564733b11f/196874248850.jpg/600x600bb.jpg
+- titulo: Groupies
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/36/20/6c3620e6-a76e-490a-3dca-19a6c7797d57/mzaf_8547190077995660005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/70/20/92702045-d228-32ae-fbdc-ba3ea1ccfe62/886449559404.jpg/600x600bb.jpg
+- titulo: '1993'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/8d/95/cb8d9566-19e5-887a-1ba5-00351d4b0809/mzaf_8573975445940093369.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/ac/95/9cac9567-6ffa-e640-d619-46564733b11f/196874248850.jpg/600x600bb.jpg

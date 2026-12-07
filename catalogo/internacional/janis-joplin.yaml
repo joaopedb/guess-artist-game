@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Janis Joplin
+revisado: true
+revisar: []
+estreia: 1967
+origem: US
+formacao: solo
+genero: Rock
+cor: '#2c1027'
+parecidos:
+- the-doors
+- the-rolling-stones
+- jimi-hendrix
+- bob-dylan
+- joe-cocker
+- eric-clapton
+- neil-young
+- creedence-clearwater-revival
+- the-who
+- david-bowie
+fontes:
+  musicbrainz: 76c9a186-75bd-436a-85c0-823e3efddb7f
+  deezer: 1658
+faixas:
+- titulo: Piece of My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/04/09/53040957-2ec1-9b02-5b88-10e434eb5c9d/mzaf_4467467590289872865.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/21/1a/49211a25-d869-faa8-9c2b-bd8b48104c39/196871933919.jpg/600x600bb.jpg
+- titulo: Cry Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/6d/1c/cc6d1c93-7b49-9882-b923-18b4da5266e7/mzaf_15650581125238312907.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg/600x600bb.jpg
+- titulo: Me and Bobby McGee
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/1f/7d/d71f7d99-814a-e9c4-2093-26227915d01a/mzaf_3099168616896303081.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg/600x600bb.jpg
+- titulo: Maybe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/02/ec/6c02ec3e-0abc-2274-3fa0-ab2119fe1ccb/mzaf_2485375557267490373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8f/a2/b5/8fa2b508-23b9-0c2d-173c-9a009165d2f9/886445695687.jpg/600x600bb.jpg
+- titulo: Move Over
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/8b/23/988b23bf-190e-6734-690b-d9e97be27b7f/mzaf_3750458901468726967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/16/9d/87/169d87fe-76ee-1c50-d186-14ac71ab237e/886443610538.jpg/600x600bb.jpg
+- titulo: Kozmic Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/36/d0/9936d082-8fa6-e275-bede-4c0d8e6c9d14/mzaf_8760009076480914289.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8f/a2/b5/8fa2b508-23b9-0c2d-173c-9a009165d2f9/886445695687.jpg/600x600bb.jpg
+- titulo: Summertime
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/70/ee/8f70ee52-c217-028b-6257-d987e41f0891/mzaf_16749975126189459505.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6e/5c/8e/6e5c8e88-9a43-991c-6795-dc249941b1b6/886447856208.jpg/600x600bb.jpg
+- titulo: Try (Just a Little Bit Harder)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/b6/fa/d7b6fa82-7578-609f-a665-6b91ef58f4ce/mzaf_18182798375584766565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8f/a2/b5/8fa2b508-23b9-0c2d-173c-9a009165d2f9/886445695687.jpg/600x600bb.jpg
+- titulo: Little Girl Blue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/8d/28/7a8d28ea-aec0-6add-9180-46a63e3c2d49/mzaf_4105660754151763414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/90/c0/c3/90c0c36c-e6f1-f1f0-c189-abb9028a67f2/886445632071.jpg/600x600bb.jpg
+- titulo: A Woman Left Lonely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/8c/63/e58c6378-62d9-e91c-ddb5-e87e86fb5a98/mzaf_17663943717138609069.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ab/f1/75/abf1751a-71a8-a4f2-198c-e2b08f6af38f/886443364363.jpg/600x600bb.jpg
+- titulo: To Love Somebody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/c5/a7/61c5a7bb-a235-c9ef-1f47-254e0a33303e/mzaf_2110191769499712618.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/77/e5/05/mzi.wpgmdbsr.jpg/600x600bb.jpg
+- titulo: Work Me, Lord
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/bd/7d/4cbd7d09-6eeb-7aa0-28f7-74b1cbb86f34/mzaf_11861718639773990858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/90/c0/c3/90c0c36c-e6f1-f1f0-c189-abb9028a67f2/886445632071.jpg/600x600bb.jpg
+- titulo: One Good Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/f9/ba/d8f9ba9f-72f9-b10a-6170-a3cfb4df61f2/mzaf_9903181790650065025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/77/e5/05/mzi.wpgmdbsr.jpg/600x600bb.jpg
+- titulo: Get It While You Can
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/96/22/8a962237-a64f-7d13-ba56-0da3bcd00ffa/mzaf_17718487238546787638.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/90/c0/c3/90c0c36c-e6f1-f1f0-c189-abb9028a67f2/886445632071.jpg/600x600bb.jpg
+- titulo: Trust Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/b0/f2/f7b0f2ce-d927-61cb-1e77-49427d09c0ce/mzaf_5019098896070655944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/77/e5/05/mzi.wpgmdbsr.jpg/600x600bb.jpg
+- titulo: Bye, Bye Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/7e/66/f17e666e-9fce-becc-6812-ae99b8aaf3ba/mzaf_10574099711073751984.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/77/e5/05/mzi.wpgmdbsr.jpg/600x600bb.jpg
+- titulo: As Good As You've Been to This World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/04/14/7404140f-1b48-4b5d-901d-edba2a728f00/mzaf_10784848687424521037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/32/51/c43251b4-03ff-97a8-fe48-b2e5a09b388f/mzi.fduetheq.jpg/600x600bb.jpg
+- titulo: Down On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/40/da/ad40da7e-7a20-f652-8f3f-aa27fafaacbb/mzaf_13643433387779440123.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/90/c0/c3/90c0c36c-e6f1-f1f0-c189-abb9028a67f2/886445632071.jpg/600x600bb.jpg
+- titulo: I Need a Man to Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/f9/f8/eef9f818-0538-08c6-d360-5a3e95041758/mzaf_4110223461264823848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/e2/34/62/mzi.jgefriek.jpg/600x600bb.jpg
+- titulo: Half Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/34/49/da344937-aa70-6399-b359-55df68b39bd6/mzaf_1700511837968182105.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/82/d8/c7/82d8c7e8-e4d5-a98c-2e0c-85efebd58f24/dj.jnsyrcqp.jpg/600x600bb.jpg

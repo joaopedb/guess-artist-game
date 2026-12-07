@@ -1,0 +1,72 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Doja Cat
+revisado: true
+revisar: []
+estreia: 2012
+origem: US
+formacao: solo
+genero: Hip-hop
+cor: '#fe85c1'
+parecidos:
+- sza
+- ariana-grande
+- the-weeknd
+- rihanna
+- beyonce
+- lizzo
+- charli-xcx
+- nicki-minaj
+- katy-perry
+- lil-nas-x
+fontes:
+  musicbrainz: 5df62a88-cac9-490a-b62c-c7c88f4020f4
+  deezer: 5578942
+faixas:
+- titulo: Say So
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/47/3c/ff473c7d-528e-0086-de52-6028bcb62973/mzaf_9830857886973437464.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/03/40/f30340af-55d6-11bb-f59c-b03705360715/886447991831.jpg/600x600bb.jpg
+- titulo: Streets
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/2e/9f/192e9f88-8cac-e010-714e-5c1d43b9c957/mzaf_17943970501948063061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/03/40/f30340af-55d6-11bb-f59c-b03705360715/886447991831.jpg/600x600bb.jpg
+- titulo: Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/49/e8/0549e844-101c-56c7-b6ec-c04892c40b23/mzaf_1389493261873050246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/f3/28/14f32832-b9d9-1ba1-e20a-18c2ff8b6a80/886449410873.jpg/600x600bb.jpg
+- titulo: Candy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/c7/c6/b6c7c6a1-98e5-5832-f7d3-3af1166544f9/mzaf_14903667729610831375.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/15/6c/e0/156ce08e-26a5-49f5-8b3e-50da7e87c384/886447027912.jpg/600x600bb.jpg
+- titulo: Need to Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/6c/3a/db6c3a23-540c-7fec-c097-bc9287729124/mzaf_5146110042136752935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/f3/28/14f32832-b9d9-1ba1-e20a-18c2ff8b6a80/886449410873.jpg/600x600bb.jpg
+- titulo: Paint The Town Red
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/23/bb/2823bb59-5a20-ed07-6772-2fe8477b373a/mzaf_2330059410084787188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/7b/8b/2a7b8b05-e5b0-bbef-c0a5-ebd27254e501/196871437684.jpg/600x600bb.jpg
+- titulo: You Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/74/34/b17434a9-d395-96aa-0dc1-7442fa1c1fb6/mzaf_3245101079114307267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/14/f3/28/14f32832-b9d9-1ba1-e20a-18c2ff8b6a80/886449410873.jpg/600x600bb.jpg
+- titulo: Jealous Type
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/57/d8/0157d84b-6198-f1c8-ca85-412348f2b591/mzaf_7937007093794159312.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/91/88/bf918805-a8ba-64a9-adbc-c874ee5b8c5d/196873432113.jpg/600x600bb.jpg
+- titulo: Agora Hills
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/c6/ba/acc6ba90-3121-ff16-8ab4-d221051859a1/mzaf_1904304759637972827.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/19/9a/88199aa8-5850-837d-e118-aeb0fd4ff228/196872097481.jpg/600x600bb.jpg
+- titulo: So High
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/ac/47/3dac47f3-10e9-e930-ae58-712687cabb08/mzaf_13981477547959077987.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4f/97/78/4f977857-ca52-297b-f309-2909d0167772/886444516570.jpg/600x600bb.jpg
+- titulo: MOOO!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/39/a2/8039a233-33dc-a26c-45e7-d61fa1b727a6/mzaf_8120587879017819440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/af/f3/6c/aff36c0a-404d-18e5-882b-74fca1d5fa2b/886447274965.jpg/600x600bb.jpg
+- titulo: motive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/15/12/bd1512b8-6c0c-ef16-1fe7-714e0d711931/mzaf_1430234546342282128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a8/8e/f9/a88ef97a-74c3-bedf-0574-ea0b83b40a38/20UMGIM94965.rgb.jpg/600x600bb.jpg
+- titulo: Been Like This
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/8d/d4/458dd483-7648-0de6-0743-7909bc83b09f/mzaf_11799467204481040055.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4f/4b/ee/4f4bee71-d197-67ab-2a42-913dc416df0d/886449138869.jpg/600x600bb.jpg
+- titulo: Freak
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/ac/3c/4aac3c1b-e7f4-a329-bcea-4ae878b77485/mzaf_7066471862042970161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8f/7e/03/8f7e0329-198e-a1ff-ef07-8e95c1f0607c/886448674047.jpg/600x600bb.jpg
+- titulo: Rules
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/e3/fa/a3e3fa68-3e39-4345-607f-e67fa2ec2a66/mzaf_12638854146101598976.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/03/40/f30340af-55d6-11bb-f59c-b03705360715/886447991831.jpg/600x600bb.jpg
+- titulo: Get Into It (Yuh)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/d3/9a/3cd39a00-755c-f994-a43d-abdb6e44736d/mzaf_17422131038734063754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4f/4b/ee/4f4bee71-d197-67ab-2a42-913dc416df0d/886449138869.jpg/600x600bb.jpg

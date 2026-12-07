@@ -1,0 +1,88 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: OneRepublic
+revisado: true
+revisar: []
+estreia: 2004
+origem: US
+formacao: banda
+genero: Pop
+cor: '#926263'
+parecidos:
+- the-script
+- ed-sheeran
+- maroon-5
+- bastille
+- the-fray
+- imagine-dragons
+- james-arthur
+- ellie-goulding
+- coldplay
+- olly-murs
+- sia
+- p-nk
+- mike-posner
+- train
+fontes:
+  musicbrainz: c33c2065-b1c3-4406-b066-d33a9e2ea71a
+  deezer: 74398
+faixas:
+- titulo: Apologize
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/37/33/513733ff-35ad-3c3b-ec9b-58bca043cdcf/mzaf_16105026195794716754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/1e/bb/2d1ebb31-91a9-a465-97a4-0a2e74b6fca3/00602537201457.rgb.jpg/600x600bb.jpg
+- titulo: I Ain't Worried
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/a1/3d/1ea13da1-8ac6-e603-ec6f-3f6d5b89f8f3/mzaf_8445589109258687921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/14/14/e6141444-6597-4c3a-7ad1-86304528acf4/22UMGIM45569.rgb.jpg/600x600bb.jpg
+- titulo: Need Your Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/36/38/64363870-4839-d282-f102-43c8d262eca9/mzaf_12176440330555562569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/48/95/ce489586-c2cf-7fab-d30f-1bb8d3e67289/4099964214680.jpg/600x600bb.jpg
+- titulo: Secrets
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/d6/24/b2d624c0-ace3-c053-3b4d-4d260b6cb1a5/mzaf_11594944483116831378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/f6/11/f9f611bc-9eb3-0e2f-5fe7-fa1e5133e8d2/16UMGIM63217.rgb.jpg/600x600bb.jpg
+- titulo: If I Lose Myself (Alesso vs OneRepublic)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/b9/64/a9b964e7-3567-19f4-c75b-ae0776ea804a/mzaf_7464749153000269732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ec/f6/b6/ecf6b67a-c8f0-4f1c-faa4-83667013eb0d/15UMGIM17353.rgb.jpg/600x600bb.jpg
+- titulo: RUNAWAY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/2b/32/a62b32b0-7ec1-87b4-63d7-5d079430357f/mzaf_9900248579693812306.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/61/9e/4c619ed5-1f87-0fb8-0cc3-ecdb2d3189d3/23UMGIM52349.rgb.jpg/600x600bb.jpg
+- titulo: Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/74/3b/db743b18-6e31-e893-2f90-23835e20f7ac/mzaf_17757235395137982269.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/5b/8b/9f5b8bcb-8edf-c065-b25d-3872b0d50d92/19UMGIM85967.rgb.jpg/600x600bb.jpg
+- titulo: Good Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/8a/b9/1d8ab9ac-f995-e53a-44e4-5a31af4d3047/mzaf_6482196416237960224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2d/1e/bb/2d1ebb31-91a9-a465-97a4-0a2e74b6fca3/00602537201457.rgb.jpg/600x600bb.jpg
+- titulo: Lose Somebody
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/d0/6c/3fd06c22-ae94-10d9-9e79-1929be299205/mzaf_11163463614035911020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ed/22/47/ed224791-804d-4cde-9192-eb54ee073b7a/886448470502.jpg/600x600bb.jpg
+- titulo: Sunshine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/b7/98/b0b79896-4419-d64e-6856-8ed9ed1c7948/mzaf_8163387499813156687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/3a/99/853a99f5-f575-27b4-345b-c029512889fa/21UM1IM35756.rgb.jpg/600x600bb.jpg
+- titulo: Rescue Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/31/d7/3231d7f5-7a94-6f33-5be7-043bd33a80ba/mzaf_8160567856128636185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/5b/8b/9f5b8bcb-8edf-c065-b25d-3872b0d50d92/19UMGIM85967.rgb.jpg/600x600bb.jpg
+- titulo: I Lived
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/22/87/972287a9-32da-3f57-8ba8-8f0021aa822c/mzaf_3173660311986049816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cb/eb/26/cbeb26a5-15fd-a9e7-0eff-5ee97e28e7c7/13UMGIM15044.rgb.jpg/600x600bb.jpg
+- titulo: Stop And Stare
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/e8/e5/73e8e5c6-f0ac-816a-2d89-f92cdbd3288e/mzaf_4144341970056064103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/9d/c8/639dc80e-51b2-3d5c-ccd2-6b8c7ba69065/26UMGIM06914.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful Colors (from Kaiju No. 8)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/51/95/c25195b7-773a-85d1-0828-73d69b2c93e8/mzaf_305451098977366564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/cc/2c/b0cc2c14-a96f-b87c-7ed4-bfda6eaf2e9d/4099964187359.jpg/600x600bb.jpg
+- titulo: Wherever I Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/e3/63/dde363ba-9c38-8df2-ff7a-c24648f62842/mzaf_15019626675118853890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/bb/84/3fbb847d-34e3-fa3b-5a42-e1ff5a7b1075/26UM1IM21402.rgb.jpg/600x600bb.jpg
+- titulo: Chasing Paradise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/62/fc/a762fc09-fcf5-4e47-efa2-04a0adfa1992/mzaf_4697012390398767101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/a2/c1/f2a2c11b-4c63-41d2-b2bf-51b488b6479c/196872819632.jpg/600x600bb.jpg
+- titulo: All The Right Moves
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/41/00/dd410052-d900-0174-f5c7-cf826386dcb9/mzaf_7078525964837009527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/f6/11/f9f611bc-9eb3-0e2f-5fe7-fa1e5133e8d2/16UMGIM63217.rgb.jpg/600x600bb.jpg
+- titulo: In Your Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/94/5c/24945c7b-6c79-6135-4335-3dfbe9a896ac/mzaf_417422239703669690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/25/aa/be25aa7a-ebe3-25ea-cb93-31c4e8cc2fe6/26UMGIM56989.rgb.jpg/600x600bb.jpg
+- titulo: I Don't Wanna Wait
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/fe/ac/7efeacaf-c784-fa14-0fe2-47e10d539fce/mzaf_11010954265500932963.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/b6/16/25b61681-2645-e164-86f9-6817410f1987/5021732266897.jpg/600x600bb.jpg
+- titulo: Nobody (from Kaiju No. 8)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/9b/14/b59b1431-4908-3b7a-fd4d-bb86d193ca6a/mzaf_1746474897586183065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/90/51/6d90513a-88ed-e5f2-20ab-669dd2aa6f7b/24UMGIM28945.rgb.jpg/600x600bb.jpg

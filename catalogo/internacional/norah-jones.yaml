@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Norah Jones
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: solo
+genero: Pop
+cor: '#252744'
+parecidos: []
+fontes:
+  musicbrainz: 985c709c-7771-4de3-9024-7bda29ebe3f9
+  deezer: 810
+faixas:
+- titulo: Don't Know Why
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/40/1b/ec401b94-f065-e718-5594-ba454534e9fb/mzaf_5073922107001451440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg
+- titulo: Sunrise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/50/49/2d5049cd-24d9-73a9-b0f2-2a69cfec5337/mzaf_10789591133834750192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/bf/bd/16bfbd53-3e83-c840-bdf6-053326af381b/05099946404855.rgb.jpg/600x600bb.jpg
+- titulo: Turn Me On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/0a/fd/a80afdbe-daed-ef07-119a-041377a01cba/mzaf_16936423843271419818.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg
+- titulo: Come Away With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/a3/e0/9da3e061-4232-d2b1-ff70-754629f37bef/mzaf_8831322408586665295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg
+- titulo: April's Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/1d/7e/ba1d7ef7-c8ed-683c-5eb6-a83cf4254e02/mzaf_15171469447183524454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/e5/e6/ede5e69e-ac9f-0c2c-d792-739b05d0e5ba/26UM1IM07661.rgb.jpg/600x600bb.jpg
+- titulo: Those Sweet Words
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/48/ff/7c48ffe4-b053-a519-5690-2f1a7970972a/mzaf_9604722607383385846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/32/0a/e6/320ae656-e1d6-a49d-eead-06a84d3987ce/19UMGIM49910.rgb.jpg/600x600bb.jpg
+- titulo: Carry On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/a2/1e/e6a21e3d-cc18-3f54-86e9-6eb5e1f15c16/mzaf_15856479634001356836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/8e/42/ef8e426f-787e-2c5b-f896-dd3556d5e437/00602547954428.rgb.jpg/600x600bb.jpg
+- titulo: Spring Can Really Hang You Up The Most (Demo)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/60/c0/3560c052-1b19-b3fd-4804-2495f4bc256a/mzaf_4598311023522449894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/7b/02/807b023b-fb9e-de08-4c62-dd45d7d2317e/22UMGIM10696.rgb.jpg/600x600bb.jpg
+- titulo: Happy Pills
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/28/9c/c6289cdf-cc09-5739-5af6-33152bb53202/mzaf_3743704986661456038.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/b3/16/4db316d9-7b7f-9395-52fc-ef727f7c1a3c/13UMGIM63922.rgb.jpg/600x600bb.jpg
+- titulo: Shoot The Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/1f/9b/a41f9b6e-60a1-1163-fe45-cb3b1cee3c3e/mzaf_14604310311236390561.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg
+- titulo: What Am I To You?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/ea/30/30ea30e8-c90d-b906-c39d-37f17ffbbadb/mzaf_14220637516078902402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/bf/bd/16bfbd53-3e83-c840-bdf6-053326af381b/05099946404855.rgb.jpg/600x600bb.jpg
+- titulo: Seven Years
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/f1/f3/44f1f388-5b94-0e92-638e-b3cb6e12b158/mzaf_2102989040936688174.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg
+- titulo: How I Weep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/6b/1b/896b1bdd-3aa0-6fb9-a0c0-9bba5b2904d3/mzaf_8110962072567849498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ce/c3/9b/cec39bff-8ab9-6b9c-46cc-0543e6cafba7/20UMGIM85797.rgb.jpg/600x600bb.jpg
+- titulo: Chasing Pirates
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/dd/f0/bfddf066-78c3-34e3-4d15-e4cb56552bd0/mzaf_6888105079258670299.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/10/63/c9/1063c916-9987-fad6-5053-a1052e0208a0/19UMGIM60321.rgb.jpg/600x600bb.jpg
+- titulo: Summertime Blue
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/af/51/8caf51ca-0b31-fc46-29a8-3caebb0a5f13/mzaf_6628175909875534844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/5f/38/8e5f38f9-fa59-66a9-77cd-759b131253c3/25UMGIM80997.rgb.jpg/600x600bb.jpg
+- titulo: Thinking About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/a7/f0/29a7f03e-b84f-665e-e2e6-ef7b5ff2ab5f/mzaf_3686066710647254291.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/48/c4/c5/48c4c5cf-2216-707d-7b05-12172a2a8d00/00094638111450.jpg/600x600bb.jpg
+- titulo: Running
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/82/17/e082176c-b188-71a2-fa6e-205c235c5c24/mzaf_9736157452983184951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3d/9b/fe/3d9bfe63-59df-3537-ef56-5e2d0092e6d0/23UM1IM66299.rgb.jpg/600x600bb.jpg
+- titulo: Christmas Don't Be Late
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/90/f9/1c90f9ea-0ebf-4353-9e8b-8f9145e5fbb8/mzaf_5885109243423365461.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/8a/6c/ec8a6cbb-faef-7cbc-0bd3-ecf169f7db21/22UMGIM17730.rgb.jpg/600x600bb.jpg
+- titulo: Christmas Time Is Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/f2/34/cdf2344e-38c0-4c6c-c71a-5b168eb80d83/mzaf_1762632895297406966.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ec/8a/6c/ec8a6cbb-faef-7cbc-0bd3-ecf169f7db21/22UMGIM17730.rgb.jpg/600x600bb.jpg
+- titulo: Cold Cold Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/be/b1/57beb180-4407-85ae-cbc5-83b6535c3b09/mzaf_6232651664928080014.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/a0/8d/a0a08df2-390b-ad05-0d32-6673bcf7a2a9/13UABIM02784.rgb.jpg/600x600bb.jpg

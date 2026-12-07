@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marina Lima
+revisado: true
+revisar: []
+estreia: 1979
+origem: RJ
+formacao: solo
+genero: Pop
+cor: '#9f3a31'
+parecidos:
+- rita-lee
+- zelia-duncan
+- lulu-santos
+- zeca-baleiro
+- adriana-calcanhotto
+- ney-matogrosso
+- cazuza
+- marisa-monte
+- gilberto-gil
+- cassia-eller
+- djavan
+- 14-bis
+- caetano-veloso
+- gal-costa
+fontes:
+  musicbrainz: 026128bb-a1c3-49cd-bdb0-3526057d3f32
+  deezer: 204899
+faixas:
+- titulo: À Francesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/37/5f/22375f76-12c1-a5c6-ed76-412fb325ce0a/mzaf_3680738947535608834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/38/00/46/380046af-1c34-ffef-7d10-595270f85a5f/00042283829824.rgb.jpg/600x600bb.jpg
+- titulo: Fullgás
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e1/fb/8d/e1fb8df9-8a8f-271a-7a79-992b993c2320/mzaf_17539036171015142680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/f9/21/60f92145-16a8-54e3-5267-9e4743f638aa/12UMGIM12137.rgb.jpg/600x600bb.jpg
+- titulo: Não Sei Dançar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/51/69/745169f7-9547-7b5e-7a85-2c6ab4cdf3ed/mzaf_2606466250129993949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/04/e7/8d04e776-ab1d-37c5-6699-3153557c665b/00094635431551.jpg/600x600bb.jpg
+- titulo: Acontecimentos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/cc/5e/80cc5e76-191b-4c16-84fe-a485a8d5460c/mzaf_6893523218438321680.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/04/e7/8d04e776-ab1d-37c5-6699-3153557c665b/00094635431551.jpg/600x600bb.jpg
+- titulo: Nada Por Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/0b/ff/630bff6c-7246-5ac0-9c2c-52702fe876c3/mzaf_8566668316374514564.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/ec/9d/bdec9d4f-ee39-824e-ea6e-6932ca634eaf/17UMGIM09280.rgb.jpg/600x600bb.jpg
+- titulo: Uma Noite E 1/2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/fa/a5/29/faa52906-5fb6-ba5a-00d6-55b50d85bf5f/mzaf_14577395973599987896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/f9/21/60f92145-16a8-54e3-5267-9e4743f638aa/12UMGIM12137.rgb.jpg/600x600bb.jpg
+- titulo: Pessoa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/0b/4f/0d0b4f8d-fb62-cec1-c3d5-9418eb14a58b/mzaf_8438255475303359056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bd/84/b1/bd84b19f-5732-d712-651e-6d754be2704e/00602577111044.rgb.jpg/600x600bb.jpg
+- titulo: Mesmo Que Seja Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/8b/cf/f38bcf88-80dc-f97a-b334-f555986e2123/mzaf_408871021783570932.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/67/4e/25674e08-381b-e84f-c617-0893215997f6/18UMGIM35646.rgb.jpg/600x600bb.jpg
+- titulo: O Chamado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e8/09/ba/e809baeb-012c-8a30-b608-4377fc2f7fa1/mzaf_13501436926782512575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/3b/93/633b9347-91f0-07b3-7e16-ffcf09f2f98a/20UM1IM12054.rgb.jpg/600x600bb.jpg
+- titulo: Charme Do Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/70/e4/7870e4c1-db6c-b93f-5b5c-1b32dac21bed/mzaf_14147882415254032732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e8/36/b3/e836b33e-bc8a-5be7-41db-21d8aaae69a2/00602547818584.rgb.jpg/600x600bb.jpg
+- titulo: Virgem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/0c/50/e90c50f7-3b55-c432-faac-46367438753f/mzaf_17979552345895754272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/93/1a/c2931ad6-8b9a-b8d4-6654-8e3f29bbb4bb/16UMGIM22570.rgb.jpg/600x600bb.jpg
+- titulo: Me Chama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/c4/7b/98c47b0c-b4ac-8dd4-98e4-94f9749405b1/mzaf_286430955482123741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/67/4e/25674e08-381b-e84f-c617-0893215997f6/18UMGIM35646.rgb.jpg/600x600bb.jpg
+- titulo: Eu Te Amo Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/51/f0/5451f066-2fd7-2b69-06d5-e8cef0802dc3/mzaf_5119583248490617343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e2/2f/4c/e22f4ce1-bfc6-b364-35fa-57b9fc61c2ed/00042282601124.rgb.jpg/600x600bb.jpg
+- titulo: Preciso Dizer Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/c7/67/77c767c8-bb24-7e99-5956-957ce5dcd04a/mzaf_1744278471598012179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/91/f9/4b/91f94bc0-081e-273c-133c-c493fc9c4b6f/11UMGIM42560.rgb.jpg/600x600bb.jpg
+- titulo: Nem Luxo, Nem Lixo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/14/c3/a1/14c3a14d-1ffb-283e-d049-f68330b6dec0/mzaf_8212614905166429828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/71/94/6e/71946e37-1bfa-944b-f72c-642d6c3c42e0/00724354021350.jpg/600x600bb.jpg
+- titulo: Nosso Estranho Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5b/56/ea/5b56ea07-c60b-66f3-d26f-3ebcc8fe8e08/mzaf_2589371146369888361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/20/c2/0a/20c20a10-a72d-d3d6-e094-fc81ee8bca46/00731453270022.rgb.jpg/600x600bb.jpg
+- titulo: Veneno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/b9/57/02b957e9-f135-e610-6418-201ed7a75ca8/mzaf_1665491814927767177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/67/4e/25674e08-381b-e84f-c617-0893215997f6/18UMGIM35646.rgb.jpg/600x600bb.jpg
+- titulo: Pé Na Tabua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/af/a9/e6afa9c4-4199-c076-ce0d-512f980ea83c/mzaf_2535443230169761315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/67/4e/25674e08-381b-e84f-c617-0893215997f6/18UMGIM35646.rgb.jpg/600x600bb.jpg
+- titulo: Grávida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/91/eb/8f91ebc6-339a-af86-f24b-03dec6d68294/mzaf_1143134633340475489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8d/04/e7/8d04e776-ab1d-37c5-6699-3153557c665b/00094635431551.jpg/600x600bb.jpg

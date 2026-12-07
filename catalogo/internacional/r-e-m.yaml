@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: R.E.M.
+revisado: true
+revisar: []
+estreia: 1981
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#04b5c7'
+parecidos:
+- u2
+- inxs
+- david-bowie
+- the-cure
+- the-cranberries
+- simple-minds
+- bruce-springsteen
+- billy-idol
+- the-police
+fontes:
+  musicbrainz: ea4dfa26-f633-4da6-a52a-f49ea4897b58
+  deezer: 129
+faixas:
+- titulo: Losing My Religion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ee/70/06ee70ca-c0f6-783c-1935-e0be0f3228d4/mzaf_1437283987200939868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/9c/f6/d49cf63f-a412-5737-9392-1576c297b475/00888072396272.rgb.jpg/600x600bb.jpg
+- titulo: Shiny Happy People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/81/63/6181632a-cce3-3e27-4560-d0318cae5d83/mzaf_4992045831064717339.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8b/7e/73/8b7e73c2-d4d1-14b1-1df1-04e65861dde9/00888072013698.rgb.jpg/600x600bb.jpg
+- titulo: The One I Love (Remastered 2006)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/a8/3d/37a83d5a-d5aa-ebc8-f4c2-bbb6d75ec761/mzaf_7383390931518842357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a8/cb/98/a8cb9832-eefc-8e71-7ead-751b33eba05d/13ULAIM54717.rgb.jpg/600x600bb.jpg
+- titulo: Imitation Of Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/70/f3/7570f34a-24b6-f098-e678-6636165c7784/mzaf_6521669198115618284.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/a8/48/3fa848e7-4e81-20d8-5d13-9bd147ab6b59/14CMGIM02906.rgb.jpg/600x600bb.jpg
+- titulo: Drive
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/e6/07/8de6070e-081f-cc54-86ae-1a4214f19e64/mzaf_17190317603154427758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/1a/9b/971a9bf7-b6dc-8712-ac3a-1d4351512c8b/17CRGIM03466.rgb.jpg/600x600bb.jpg
+- titulo: It's The End Of The World As We Know It (And I Feel Fine) (Remastered 2006)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/b9/a6/0fb9a643-5c57-d7a3-3fd4-eff6f5c9caf8/mzaf_10965821163490556048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/a9/b3/e8a9b351-578c-12b7-4cc4-791b90fac17b/00602537796731.rgb.jpg/600x600bb.jpg
+- titulo: Man On The Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/71/e3/e771e355-82c0-acde-72bb-2b9d48e56d97/mzaf_2781172863202927414.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/1a/9b/971a9bf7-b6dc-8712-ac3a-1d4351512c8b/17CRGIM03466.rgb.jpg/600x600bb.jpg
+- titulo: Orange Crush
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/d4/7d/fbd47d3c-3eb3-9298-7058-290c20739860/mzaf_3259767529411768527.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/47/5b/6e475b78-c25f-e456-8fbc-7e55cf620bc5/00888072396111.rgb.jpg/600x600bb.jpg
+- titulo: Radio Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/65/a4/dc65a4ef-185c-5ab4-c1b2-f9de7a9c64b2/mzaf_699857294653961851.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8b/7e/73/8b7e73c2-d4d1-14b1-1df1-04e65861dde9/00888072013698.rgb.jpg/600x600bb.jpg
+- titulo: Near Wild Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/7d/e5/4f7de5d8-1c9f-5965-9f8f-e01bb749914b/mzaf_3712568323608967715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/ae/86/05ae8650-7bce-2377-8959-78ea033a99d9/00888072013711.rgb.jpg/600x600bb.jpg
+- titulo: The Sidewinder Sleeps Tonite
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/b6/25/81b625ad-83f3-6f9f-ef46-7c7265ae7260/mzaf_4888531472648910009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2b/24/23/2b24235a-8006-16df-a745-026ae0a45456/00888072019270.rgb.jpg/600x600bb.jpg
+- titulo: Stand (Remastered 2013)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/d7/d2/5bd7d288-5f79-8f03-3714-b669f8335b7a/mzaf_421200436047483418.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/25/78/4b2578c0-eab0-fd43-743b-9a757e5a8b24/00888072396098.rgb.jpg/600x600bb.jpg
+- titulo: Überlin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/30/ee/a430ee0e-e0e3-6474-760d-c8b04c1aa7e0/mzaf_17902121148358361204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2b/24/23/2b24235a-8006-16df-a745-026ae0a45456/00888072019270.rgb.jpg/600x600bb.jpg
+- titulo: Daysleeper
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/d0/bf/b9d0bf10-fe11-b983-d3a1-d0e83fc543fe/mzaf_18260293134491515609.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/9c/f6/d49cf63f-a412-5737-9392-1576c297b475/00888072396272.rgb.jpg/600x600bb.jpg
+- titulo: E-Bow The Letter (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/ef/4b/c4ef4b8e-742a-11c0-0d7e-37506702ffbf/mzaf_17686806343963570463.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/b6/ad/27b6ad7a-ede9-1aaf-4d95-a1bb36152615/21CRGIM27592.rgb.jpg/600x600bb.jpg
+- titulo: Nightswimming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/e7/2f/bde72f57-ca4c-b2a6-d3ac-0725c2f105cd/mzaf_14772831111754347600.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/1a/9b/971a9bf7-b6dc-8712-ac3a-1d4351512c8b/17CRGIM03466.rgb.jpg/600x600bb.jpg
+- titulo: Bad Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/97/88/ec9788a8-9d2d-b070-84d3-e7ba83bdcd9d/mzaf_16471896985877726295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/27/91/f1/2791f1ed-7ee7-9edc-b4e5-3b148aea0cdf/00888072396289.rgb.jpg/600x600bb.jpg
+- titulo: Half A World Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/5c/33/975c3346-68bf-07f5-36bf-789c9ee4da5d/mzaf_1212840329372618892.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/ae/86/05ae8650-7bce-2377-8959-78ea033a99d9/00888072013711.rgb.jpg/600x600bb.jpg
+- titulo: Texarkana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/a3/c4/d9a3c42e-cfa3-a8f3-9dce-975dadcb72d5/mzaf_4380109647300037859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/ae/86/05ae8650-7bce-2377-8959-78ea033a99d9/00888072013711.rgb.jpg/600x600bb.jpg

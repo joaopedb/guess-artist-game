@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Evanescence
+revisado: true
+revisar: []
+estreia: 1998
+origem: US
+formacao: banda
+genero: Rock
+cor: '#294362'
+parecidos:
+- linkin-park
+- nickelback
+- 3-doors-down
+- thirty-seconds-to-mars
+- green-day
+- disturbed
+- limp-bizkit
+- three-days-grace
+- papa-roach
+- system-of-a-down
+- stone-sour
+fontes:
+  musicbrainz: f4a31f0a-51dd-4fa7-986d-3095c40c5ed9
+  deezer: 98
+faixas:
+- titulo: Bring Me To Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/b9/60/d2b96000-fd12-4645-106e-48238d264995/mzaf_4464035852986978967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: Going Under
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/1b/85/0d1b8523-849c-8f1f-8c4d-aaad0832e9ca/mzaf_11337901333319032213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: My Immortal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/e1/43/fce143f6-e9d4-72cc-687e-22fc2413afc6/mzaf_13937501123752221001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: Call Me When You're Sober
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/ad/20/28ad20a5-b15a-5e1c-086f-db4f4196980a/mzaf_11452620991112507903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/62/7e/72627ec6-772c-7229-6cc4-6ded693506fd/00601501412004.rgb.jpg/600x600bb.jpg
+- titulo: Everybody's Fool
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/e4/c4/28e4c4bd-5bf0-27f5-73f0-847786f57034/mzaf_5340363167226970679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/49/1a/52491ac9-cef8-4a6a-1a16-a1c01ad44abc/14CMGIM00930.rgb.jpg/600x600bb.jpg
+- titulo: Lithium
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/1e/aa/9a1eaaa5-fe17-d17d-e4a8-33eb40c93133/mzaf_5165043641067331989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/62/7e/72627ec6-772c-7229-6cc4-6ded693506fd/00601501412004.rgb.jpg/600x600bb.jpg
+- titulo: Who Will You Follow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2d/15/102d1543-3cc2-a1bb-9c6f-e59032810b5b/mzaf_8165184411899824784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: Tourniquet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/8a/29/6b8a2967-5b91-d64e-bc0e-e26a1b535b09/mzaf_14865270294576088911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Sacrifice
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/39/6b/40396b5d-c2af-17a5-679a-92373f92d91d/mzaf_10355603891954845312.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/72/62/7e/72627ec6-772c-7229-6cc4-6ded693506fd/00601501412004.rgb.jpg/600x600bb.jpg
+- titulo: Tell Me When You've Had Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/86/d4/9886d480-4c51-fb8c-e919-ebf415970e94/mzaf_4758143344790611798.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: Afterlife (from the Netflix Series "Devil May Cry")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/ab/29/88ab29b8-491d-1140-0e50-54f61316400b/mzaf_3752390409854512521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/68/a0/2d68a07b-aaa1-3749-f38a-11b2f28e2756/810123165964.png/600x600bb.jpg
+- titulo: Taking Over Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/0c/39/ce0c3989-f323-13c0-0dcf-f4c68e48017d/mzaf_11950956569656276752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/49/1a/52491ac9-cef8-4a6a-1a16-a1c01ad44abc/14CMGIM00930.rgb.jpg/600x600bb.jpg
+- titulo: Sanctuary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/4f/2e/784f2e00-ec3b-67ad-7ef9-0064bb8db4aa/mzaf_7988264698319172589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: Haunted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/81/ec/b881ec6b-9fbc-956c-3c18-76465eb22241/mzaf_2051540666304053607.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: Imaginary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/d1/e3/99d1e360-be29-a91e-296f-fb3ffdc0896d/mzaf_12009838728299073034.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/4c/21/104c21e6-9ef0-4d3a-d1bd-d47167f121e5/00601501406300.rgb.jpg/600x600bb.jpg
+- titulo: Self Destruct
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/9a/c4/2f9ac473-bc16-bb56-4317-d42762ebf9dd/mzaf_2307106362014938885.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: Beautiful Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/cf/12/70cf121e-5b40-ba1c-a862-89c20342f688/mzaf_12560381356510193210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: Rapture
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/6d/ff/0a6dff8f-4bd4-47e9-0883-0b0eaf3eb639/mzaf_9020047916960579831.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: About Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/69/5c/92695c4b-5dcf-b223-624b-9de663521f28/mzaf_2538482822714976936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/5d/d3/de5dd337-b9fe-18ad-56cf-4efad9cbb633/4099964251289.jpg/600x600bb.jpg
+- titulo: My Last Breath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/6d/a8/4e6da8c9-6ac4-43f5-51ee-c4246f2f89ca/mzaf_10314811358151737914.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/49/1a/52491ac9-cef8-4a6a-1a16-a1c01ad44abc/14CMGIM00930.rgb.jpg/600x600bb.jpg

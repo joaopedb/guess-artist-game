@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: David Guetta
+revisado: true
+revisar: []
+estreia: 1994
+origem: FR
+formacao: solo
+genero: Eletrônica
+cor: '#8f5832'
+parecidos:
+- calvin-harris
+- tiesto
+- avicii
+- robin-schulz
+- afrojack
+- r3hab
+- steve-aoki
+- lost-frequencies
+- bob-sinclar
+- jonas-blue
+- martin-garrix
+- alesso
+fontes:
+  musicbrainz: 302bd7b9-d012-4360-897a-93b00c855680
+  deezer: 542
+faixas:
+- titulo: Gone Gone Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/9c/f8/de9cf8f9-e3fd-b399-21f7-e92002a02a23/mzaf_3950602187708118154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/1b/01/ac1b0190-eef2-043f-dc65-89217875dc4d/5026854057859.jpg/600x600bb.jpg
+- titulo: Flames
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/7a/0f/fc7a0fce-1d30-3fa6-1a99-1dde69c3c552/mzaf_6020837383284900699.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/b3/17/2db317b9-71f2-b01a-8deb-ada74bb8933d/190295654917.jpg/600x600bb.jpg
+- titulo: Save Me Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/ab/c6/42abc61d-71d6-d13b-e8dd-18e300011ada/mzaf_18082298693695774608.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/36/55/2a36551e-fef3-e879-831e-4e3c458e19d7/5026854741932.jpg/600x600bb.jpg
+- titulo: Say My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3e/bc/a73ebcda-1e45-36ab-fd04-9150d608c426/mzaf_7005706670738466859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/14/b3/d114b316-2b51-4052-1fa8-f764475669c2/190295570378.jpg/600x600bb.jpg
+- titulo: Golden (David Guetta REM/X)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/61/78/f5617800-f9dd-e394-d343-05de354f784f/mzaf_10472259513173251012.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/11/41/a0114185-5801-526e-1af4-14415dc67a8b/25UMGIM96740.rgb.jpg/600x600bb.jpg
+- titulo: I'm Good (Blue)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/4e/bd/3a4ebd86-16fa-4804-d39b-04e62e596735/mzaf_1434980429612457583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/32/d2/9c/32d29c8a-e0a2-a629-7889-23c12ead0595/5054197344749.jpg/600x600bb.jpg
+- titulo: Sad Girls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b9/11/b8b91128-4953-deb3-dfd2-03cc0db0d590/mzaf_14845401165037101969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/e8/e4/c2e8e4f4-3f2a-d265-3512-c44a1e11459f/199316476927_cover.jpg/600x600bb.jpg
+- titulo: Love Don't Let Me Go
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/91/d5/9691d536-c378-eeaf-32ae-6b0305666c28/mzaf_8697966350306131199.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/76/02/307602ed-2f35-7966-04df-fb44b8b99364/dj.zgifnppb.jpg/600x600bb.jpg
+- titulo: DON'T YOU WORRY
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/71/69/ee716969-5306-652f-e34b-c3c84881814d/mzaf_8883394412938746971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/d3/af/00d3af07-4932-0b60-72f9-2411623cc62a/196589007094.jpg/600x600bb.jpg
+- titulo: You And I, Me And You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/05/e8/6605e854-0a62-3eec-87ba-4da068c8b4e5/mzaf_5743759290914312237.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f4/ce/81f4ce8e-4ee2-64f4-aa3e-4001daa667f8/1200220041756.jpg/600x600bb.jpg
+- titulo: The World Is Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a4/f9/c0a4f954-dca6-37c6-725f-ce5784b9159b/mzaf_7019156908547389497.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/03/97/80/039780d5-6bd5-11db-566c-761668de20eb/724357197052.jpg/600x600bb.jpg
+- titulo: Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/eb/ee/57/ebee577e-4c5a-8635-4c71-c0feeb42337f/mzaf_8299896618211217408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/78/63/c0/7863c02a-9b09-d0cd-a9e0-d7a863457530/5054197414893.jpg/600x600bb.jpg
+- titulo: Shine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/00/23/9c00239a-1317-cc30-4000-ee71e2c42056/mzaf_4114524066849887824.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/10/b4/8610b422-9eaf-dccc-bb90-68751386deeb/1134279.jpg/600x600bb.jpg
+- titulo: DNA (More Than A Game)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/41/90/a5419035-0220-5659-3ebd-dd5ddc3c39e6/mzaf_8966816918801402549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/05/0d/d9050d21-6132-1409-c8dc-d2a9180cbdda/26UMGIM74703.rgb.jpg/600x600bb.jpg
+- titulo: Upside Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/f1/e0/64f1e0c7-3e3a-9ab3-24d5-62df694cde2c/mzaf_12934273497227677741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/1b/06/511b06b9-aef1-433b-a0ff-14c383c5e023/199806966266.jpg/600x600bb.jpg
+- titulo: Forever Young
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/55/23/a25523c7-d643-40a7-d4f8-4cf8419e28b8/mzaf_7703568311703844290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/bc/81/4bbc8125-172f-89ae-e2d4-b0c9ed702337/5021732519450.jpg/600x600bb.jpg
+- titulo: Perfect (Exceeder)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/90/96/90909659-3dc5-cdad-601f-93fa8930c103/mzaf_3463735796353872702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d4/b7/f7/d4b7f74b-4837-8621-7183-e2dded557f26/8718522452185.png/600x600bb.jpg
+- titulo: Love Is Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/a5/c7/6fa5c7a0-4463-0f90-9c7d-58f8cd9b95d0/mzaf_7117612521497185834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8f/79/ff/8f79ff50-80e6-69b2-1206-06573cc1ca59/094639804955.jpg/600x600bb.jpg

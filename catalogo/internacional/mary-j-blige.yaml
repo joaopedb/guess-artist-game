@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mary J. Blige
+revisado: true
+revisar: []
+estreia: 1992
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#922333'
+parecidos:
+- usher
+- brandy
+- aaliyah
+- toni-braxton
+- boyz-ii-men
+- tlc
+- janet-jackson
+fontes:
+  musicbrainz: db76c5ca-d555-4f09-b1db-baa1b713d875
+  deezer: 152
+faixas:
+- titulo: Family Affair
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/b4/a1/1db4a1c1-3052-bbc2-f94b-cf85f05e8ceb/mzaf_5597565720171979084.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/d2/80/cfd2802e-9369-5b3e-5232-3abb3a4363ce/15UMGIM00598.rgb.jpg/600x600bb.jpg
+- titulo: One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/a1/ec/4aa1ecdc-e2e5-176d-bf42-d1026d99d7da/mzaf_13638037160073435256.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/d0/84/8ed08455-44e9-718c-d2a3-2997ea329b12/15UMGIM00591.rgb.jpg/600x600bb.jpg
+- titulo: Be Without You (Kendu Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/fd/52/09fd52a7-847b-238f-5820-300e712895b7/mzaf_14477967215197233589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/d0/84/8ed08455-44e9-718c-d2a3-2997ea329b12/15UMGIM00591.rgb.jpg/600x600bb.jpg
+- titulo: As
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/0f/da/b50fda65-5e54-97a8-b9fa-b594f65adac5/mzaf_12266281513114671048.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/46/95/8946959a-e959-f22d-ced2-745feb799454/mzm.upagbaeg.jpg/600x600bb.jpg
+- titulo: Mary Jane (All Night Long)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/db/cc/16dbcc76-d92f-b7f0-f6e4-6679364804ce/mzaf_3794713660652509987.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f8/8c/9a/f88c9a3f-64cd-9a3a-3a82-f2a7f732ce9c/19UMGIM98447.rgb.jpg/600x600bb.jpg
+- titulo: I Can Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/66/8f/f4668fb0-6691-bd65-e733-01b68ac94fd2/mzaf_3147923452709972227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/ea/ef/daeaef2b-fa13-0ebd-354b-9f39048373f3/075679732101.jpg/600x600bb.jpg
+- titulo: Real Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/6b/57/036b5709-6719-2338-6b16-ae6839a5a585/mzaf_14492009803429737835.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/f5/fe/b6f5fec0-3c9f-a853-815e-6515d9d8e0fa/00602547109644.rgb.jpg/600x600bb.jpg
+- titulo: Share My World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/45/c1/1445c10a-035e-bd6d-c4eb-84f64bef3846/mzaf_5694616859362328213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/05/b8/8005b825-34b2-c0dd-3ecf-cfbe7baf10b1/06UMGIM21088.rgb.jpg/600x600bb.jpg
+- titulo: Rainy Dayz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/7d/ab/4f7daba5-4340-3285-f58e-db4e359851e4/mzaf_15867187836204519863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/aa/4a/47/aa4a470a-e6bd-4ad3-6ed0-fddfe34b6a29/00602547111364.rgb.jpg/600x600bb.jpg
+- titulo: Mr. Wrong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/91/52/189152de-0728-feb1-764d-c141e269dc40/mzaf_13846946225612106508.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e1/a1/9a/e1a19a8c-8fdc-a114-6c86-7cd334384d79/00602547208248.rgb.jpg/600x600bb.jpg
+- titulo: MJB Da MVP (Alternate Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/36/d5/4d36d551-fa38-8435-adc1-e3667ec4707a/mzaf_14603042145948011329.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/d0/84/8ed08455-44e9-718c-d2a3-2997ea329b12/15UMGIM00591.rgb.jpg/600x600bb.jpg
+- titulo: No More Drama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/b7/37/b1b737e2-b87b-4801-3500-abd18cbe633f/mzaf_17681858697818855192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/d2/80/cfd2802e-9369-5b3e-5232-3abb3a4363ce/15UMGIM00598.rgb.jpg/600x600bb.jpg
+- titulo: Take Me As I Am
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ab/bb/61abbb6c-e9de-3acb-0ef8-683c699a60f7/mzaf_10446976072319954956.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/d0/84/8ed08455-44e9-718c-d2a3-2997ea329b12/15UMGIM00591.rgb.jpg/600x600bb.jpg
+- titulo: Be Happy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/1b/27/901b2745-53a8-2c4d-a742-b96ccd9f8b11/mzaf_1333436606786387164.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/f6/43/74f643ad-5dc2-9550-82dd-90d7c6f2d420/15UMGIM00600.rgb.jpg/600x600bb.jpg
+- titulo: Just Fine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/3f/77/d73f778a-1780-3673-a245-347cba678ede/mzaf_3873926561368536185.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/00/75/0e/00750e92-5272-64a8-5332-8420ba09d7aa/15UMGIM00470.rgb.jpg/600x600bb.jpg
+- titulo: The One (Main)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/50/f3/1550f34f-97a8-551b-e5af-7b5395ac3aca/mzaf_15716082052028217908.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/2d/51/682d5109-5034-26e5-fcb7-caaa887838d3/00602527146331.rgb.jpg/600x600bb.jpg
+- titulo: We Ride (I See The Future)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/e7/3c/75e73cfc-f6b4-8e6c-9caf-edee4afc3acb/mzaf_13506158228613147292.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ab/a6/86/aba686c3-4e0b-30de-cbf3-baa2386e55ac/00602517184442.rgb.jpg/600x600bb.jpg
+- titulo: Not Gon' Cry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/5f/b1/395fb1bf-a04f-4eb1-4404-f4b3703aa7ca/mzaf_525278869529685129.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/f6/43/74f643ad-5dc2-9550-82dd-90d7c6f2d420/15UMGIM00600.rgb.jpg/600x600bb.jpg
+- titulo: Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/4f/f2/114ff24c-e842-5670-e560-e79b04d9c5fe/mzaf_17879263050410570023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/05/b8/8005b825-34b2-c0dd-3ecf-cfbe7baf10b1/06UMGIM21088.rgb.jpg/600x600bb.jpg

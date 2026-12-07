@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Edson & Hudson
+revisado: true
+revisar: []
+estreia: 1993
+origem: SP
+formacao: dupla
+genero: Sertanejo
+cor: '#946c70'
+parecidos:
+- bruno-marrone
+- joao-bosco-vinicius
+- chitaozinho-xororo
+- zeze-di-camargo-luciano
+- leonardo
+- marcos-belutti
+fontes:
+  musicbrainz: 476c7722-2642-4f2e-a17d-4eadda9ea18d
+  deezer: 242123
+faixas:
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Porta-Retrato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ba/97/9fba9790-2a48-fc5a-3514-e519c2f05ab3/mzaf_6592343441920209421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/51/53/4c/51534cf2-7196-45e2-d4b9-825465baf01c/7898324301056.jpg/600x600bb.jpg
+- titulo: Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/05/cd/6505cdea-a12e-1d5d-f6aa-6d77d5796868/mzaf_7316477770646683412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/1c/9c/58/1c9c58ae-2ba4-0f60-8dab-2c063fefac23/7898324301797.jpg/600x600bb.jpg
+- titulo: Por Te Amar Assim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/80/e5/cd80e5b6-f621-1ac4-608f-e64e47b57c95/mzaf_16226257565234388230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/a1/d0/c2a1d0a2-0d40-c288-6681-f0aa06f311b8/0.jpg/600x600bb.jpg
+- titulo: Sou Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8b/aa/c3/8baac338-8f9c-da6b-a6cc-eb91eaf0b2eb/mzaf_1833689927690222753.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f9/1d/33/f91d333f-0dfa-c902-d044-754348c22ed7/5059033104662.png/600x600bb.jpg
+- titulo: O Grande Amor da Minha Vida (Convite de Casamento)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d4/7c/81/d47c81ac-bfbf-8175-18fa-8935f0163a6e/mzaf_2379537719728738480.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/45/a6/32/45a63256-cfb9-71cc-d273-278d9d7e0329/5059435484065.png/600x600bb.jpg
+- titulo: Deixa Eu Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/af/2d/e5/af2de586-a597-ece3-7260-532b6ec7091e/mzaf_2218823933766170970.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/02/ce/04/02ce04e9-0db5-6548-a121-bedcd9c727f9/7898324300547.jpg/600x600bb.jpg
+- titulo: Mil Razões para Chorar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/9c/6e/4c9c6e69-7248-d8fe-a6c8-e6b890757c15/mzaf_11692356954628681179.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/22/ff/3f22ff25-65ea-e61a-c3cb-84da55266c14/17UM1IM18198.rgb.jpg/600x600bb.jpg
+- titulo: Meu Anjo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a7/ef/c6/a7efc6c5-6b5a-1af6-cfcb-29a96e2de77f/mzaf_18282165204944183061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/6b/a4/e7/6ba4e70e-e6c8-4b2b-f40e-9404757d4a4e/7898324308666.jpg/600x600bb.jpg
+- titulo: Carrie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/5e/2f/fc5e2fb0-caa6-fdf3-2e6c-ae4458fc0c8e/mzaf_8608571136288873205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/20/f8/e720f8e4-3c44-d383-0348-d2062a125e3e/0.jpg/600x600bb.jpg
+- titulo: Minha Estrela Perdida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/b8/96/9fb896b0-b27c-deb1-1c1f-11f2bc1f2d9c/mzaf_12661774782466949407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/f0/5e/b8f05e37-c342-4475-752f-f866c68fbf15/5059033120617.png/600x600bb.jpg
+- titulo: Galopeira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/40/ce/ee40ce95-c388-58d4-0fdd-d910b897876b/mzaf_14762526683494831160.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/ee/be/51eebef6-8d43-08fa-25d2-9cbecb9e9a2c/0.jpg/600x600bb.jpg
+- titulo: Foi Deus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/0c/f9/bb0cf941-7e72-5fc0-fbc8-95eb3990104f/mzaf_5757916982607026621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3f/22/ff/3f22ff25-65ea-e61a-c3cb-84da55266c14/17UM1IM18198.rgb.jpg/600x600bb.jpg
+- titulo: Amor Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2b/be/5e/2bbe5e4a-8be5-1af3-5af3-5c9219ab7c11/mzaf_8019254526026867586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/ab/a9/2caba976-e76b-3256-0706-25815c92e89e/16UMGIM79821.rgb.jpg/600x600bb.jpg
+- titulo: É o Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/23/27/9e23277b-84ad-51cc-807e-ff1caae300c6/mzaf_6142072977340731773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/49/db/3649db94-f36b-5d47-2b98-5ef105003e7c/1200220512997.jpg/600x600bb.jpg
+- titulo: Te Quero Pra Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/5c/b5/6b5cb5d1-6ed0-d84c-3abb-47cb9b79d43b/mzaf_17363994062244197469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/6c/b4/56/dj.lilbapej.jpg/600x600bb.jpg
+- titulo: Liguei pra Dizer Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/cc/db/4dccdbca-1c99-be61-d9ea-6d0c5693952b/mzaf_18086652935213048856.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/31/19/66311931-ab16-6ed6-eb71-745acabcc547/7899340742588.png/600x600bb.jpg
+- titulo: Galera Coração
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/58/3c/4f583c95-affb-5c0e-3c13-143d23b07002/mzaf_10863149934383957376.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/97/2a/b1/972ab1a8-ca21-f75d-263b-902349ab6909/00724386086051.jpg/600x600bb.jpg

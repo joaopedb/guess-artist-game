@@ -4,8 +4,19 @@ revisar: []
 estreia: 2013
 origem: RJ
 formacao: solo
+genero: Funk
 cor: '#bc3f74'
-parecidos: []
+parecidos:
+- gloria-groove
+- naldo-benny
+- thiaguinho
+- ferrugem
+- sorriso-maroto
+- mc-marcinho
+- leo-santana
+- pericles
+- marvvila
+- luisa-sonza
 fontes:
   musicbrainz: cf71e106-1003-4390-8477-cf268229df66
   deezer: 73396

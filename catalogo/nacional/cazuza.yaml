@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Cazuza
+revisado: true
+revisar: []
+estreia: 1985
+origem: RJ
+formacao: solo
+genero: Rock
+cor: '#873b35'
+parecidos:
+- rita-lee
+- cassia-eller
+- barao-vermelho
+- nando-reis
+- lulu-santos
+- os-paralamas-do-sucesso
+- kid-abelha
+- lobao
+- titas
+- pato-fu
+- marina-lima
+- zeca-baleiro
+- frejat
+- zelia-duncan
+- skank
+- engenheiros-do-hawaii
+fontes:
+  musicbrainz: e554daf4-4ad0-438f-a7f9-832519451fd2
+  deezer: 14578
+faixas:
+- titulo: Exagerado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/5f/dc/de5fdc5c-745e-e4bc-1caf-41bdfa3fd8d7/mzaf_4385639578853288756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/64/93/4a64932a-f81d-508e-e3b9-f1a78e0f179f/7891430418229.jpg/600x600bb.jpg
+- titulo: Codinome Beija-Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/9a/61/879a6136-db22-f3bc-2fac-217622a4fdda/mzaf_6124719112461439243.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/2a/24/302a244d-f158-b0d5-8dbd-5da5bf679296/21UMGIM69154.rgb.jpg/600x600bb.jpg
+- titulo: O Tempo Não Pára
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/88/91/fb8891bb-e4ea-c7c1-7a4c-f3f97da923b9/mzaf_5633993363483932603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/2a/24/302a244d-f158-b0d5-8dbd-5da5bf679296/21UMGIM69154.rgb.jpg/600x600bb.jpg
+- titulo: Faz Parte Do Meu Show
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/bb/4c/a3bb4c4b-3f5b-7c7f-1647-412ac4079df3/mzaf_10171684232502284693.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Preciso Dizer Que Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/8c/4a/758c4ac7-d3f9-8d97-cff2-73ae856f2dbe/mzaf_12062146584624081221.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f2/19/aa/f219aa31-bd54-bf20-3c40-f41bd42aa018/00731453318328.rgb.jpg/600x600bb.jpg
+- titulo: Ideologia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/bf/1e/b0bf1ef3-294c-8bea-493d-fb3effabb2ed/mzaf_12535731583880865180.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Boa Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/86/51/80865176-ba78-78fc-5e61-2f1e1c3252a4/mzaf_12325607860008546445.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/64/93/4a64932a-f81d-508e-e3b9-f1a78e0f179f/7891430418229.jpg/600x600bb.jpg
+- titulo: O Nosso Amor A Gente Inventa (Estória Romântica)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/de/e6/2bdee6ad-8ca3-f7e7-1714-2b104d74a5f5/mzaf_6699147367904122288.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/30/2a/24/302a244d-f158-b0d5-8dbd-5da5bf679296/21UMGIM69154.rgb.jpg/600x600bb.jpg
+- titulo: Brasil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/ea/1b/a6ea1bb4-a119-fe29-68b5-92f2f9c78f7c/mzaf_16992028741593194565.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Um Trem Para As Estrelas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/b8/41/cab8415e-7f97-d2ea-d4a5-2a6da3babc47/mzaf_12394523474852697534.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Exagerado 3.0
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/4a/11/f04a118f-b158-8d02-70f8-9be012aa196c/mzaf_8175650223761536472.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/78/3b/20/783b208e-b096-3224-74b7-3e7ab459d6a9/889845152972.jpg/600x600bb.jpg
+- titulo: Poema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/e2/93/75e29398-0f36-c70f-0746-a45331e1b0a5/mzaf_13571190351734234661.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/1c/03/e01c03dd-d271-7c09-14c8-8d862f0562b8/8721634486986.jpg/600x600bb.jpg
+- titulo: Blues Da Piedade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/d8/88/61d88884-e58e-322c-30cf-4a90f6fda5db/mzaf_6597588105787970429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Quase Um Segundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/e2/6b/e7e26b83-0672-c254-c527-03079c53e933/mzaf_9402487030705810402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7e/d8/08/7ed8083d-817c-95d2-fed6-5847439560dd/00602527831466.rgb.jpg/600x600bb.jpg
+- titulo: Minha Flor Meu Bebê
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/ba/72/49ba72cf-d9b3-d5e0-8a41-84cf7ded680f/mzaf_4374492153003793397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/5d/60/4c5d60e3-065c-d1eb-c3e1-3e1fc2f3ed5a/06UMGIM51789.rgb.jpg/600x600bb.jpg
+- titulo: Pro Dia Nascer Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2d/f7/2f/2df72f74-fb72-442e-52dc-6aec245794ce/mzaf_1917105301199361393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cc/c3/69/ccc36982-9f21-cfb7-d579-542d79e82093/7891430798475.jpg/600x600bb.jpg
+- titulo: Burguesia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/b6/99/38b699e6-7517-b298-d0f7-33b9513e39d9/mzaf_6663243046009714325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/91/e0/25/91e0254a-24b1-6961-c4a3-490712a1e103/12UMGIM31474.rgb.jpg/600x600bb.jpg
+- titulo: Mal Nenhum
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/8b/53/6f8b536b-fd9f-5a38-9ff1-52e2a7509dc8/mzaf_5490676415822667644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/64/93/4a64932a-f81d-508e-e3b9-f1a78e0f179f/7891430418229.jpg/600x600bb.jpg
+- titulo: Solidão Que Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/60/0c/8b/600c8bdb-fc2f-fd22-bd02-77558b06b931/mzaf_11431988562863339427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/2d/f3/802df394-1551-d877-687e-657b524835b6/00602527831398.rgb.jpg/600x600bb.jpg
+- titulo: Vai À Luta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4d/19/e0/4d19e0b9-6ec6-2b13-0734-462ae82330d1/mzaf_6116305645421196448.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/80/2d/f3/802df394-1551-d877-687e-657b524835b6/00602527831398.rgb.jpg/600x600bb.jpg

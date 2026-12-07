@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: ABBA
+revisado: true
+revisar: []
+estreia: 1973
+origem: SE
+formacao: banda
+genero: Pop
+cor: '#112128'
+parecidos:
+- elton-john
+- bee-gees
+- tina-turner
+- billy-joel
+- rod-stewart
+- cyndi-lauper
+- madonna
+- eurythmics
+fontes:
+  musicbrainz: d87e52c5-bb8d-4da8-b941-9f4928627dc8
+  deezer: 180
+faixas:
+- titulo: The Winner Takes It All
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/e2/51/c7e2513b-11c1-b526-6bbe-f50622f3f5a4/mzaf_11725907458015662363.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Gimme! Gimme! Gimme! (A Man After Midnight)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/15/3d/5a153d97-6516-6002-2b38-4fec70a10c32/mzaf_10077693738786116788.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Lay All Your Love On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/7e/1a/887e1adb-9dcc-9209-101e-9387d91da7d2/mzaf_11067009176177951626.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Mamma Mia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/11/b6/b611b634-d2ea-3413-19be-b3c19daddfe5/mzaf_11228048896593074702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/5d/a4/8a5da415-562c-c7f3-0801-2bd251947ac3/14UMGIM07609.rgb.jpg/600x600bb.jpg
+- titulo: Slipping Through My Fingers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/a2/05/48a205de-b29e-1445-0f48-3cbab8742e36/mzaf_12204015604604127569.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/9b/13/e09b134a-0de4-f95d-d751-cf10cea4f343/12UMGIM11986.rgb.jpg/600x600bb.jpg
+- titulo: Super Trouper
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/ef/9e/30ef9edb-4ad8-e5f8-9f20-720ccd37d345/mzaf_14725690186696240733.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/bb/30/03bb30c3-e87f-d935-3906-2c44d6cc440e/14UMGIM07613.rgb.jpg/600x600bb.jpg
+- titulo: Chiquitita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/4b/af/514baf9b-5d3d-19cf-4915-a7785573772f/mzaf_16998229618069690732.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Fernando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/22/79/b522799b-e19d-2975-c261-cd8deae94675/mzaf_10941159588845924360.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Voulez-Vous
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/4b/60/fa4b609a-bb4f-94fb-2566-35ecc7a3560d/mzaf_9356375676176225723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/47/d2/9d47d24b-c35d-5db2-0fe7-3a07670adc44/14UMGIM07612.rgb.jpg/600x600bb.jpg
+- titulo: Money, Money, Money
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/8c/bf/2f8cbfd9-99d3-1170-6c89-9008c9a9e43e/mzaf_6607536838342376275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: I Have A Dream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/80/ca/5980ca2b-b1db-9b83-678e-b587defea174/mzaf_3373435835788442820.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Waterloo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/7c/00/c67c008a-125e-816b-d605-13029848a14d/mzaf_9917084468265042979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Knowing Me, Knowing You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/81/b7/5581b736-7f2d-6dc5-01af-9b91301b017e/mzaf_4879544640006031812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: One Of Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/72/ff/6572ff6d-6b3a-1965-d1de-b93924db7253/mzaf_6745632053613095023.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: Angeleyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/82/c1/5c82c159-7afc-cd1b-34f1-d5c8af75598d/mzaf_7833888302704886635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/91/85/209185b3-1d46-8671-f6e5-3803aae8448e/08UMGIM07603.rgb.jpg/600x600bb.jpg
+- titulo: Does Your Mother Know
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/e0/97/dbe09759-0878-4d23-b446-5a6d8515afcc/mzaf_14273801930035431465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/2a/8b/1d2a8bba-d28a-adb6-6cde-a82479f0ba9e/24UMGIM87777.rgb.jpg/600x600bb.jpg
+- titulo: SOS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/a9/24/01a9241a-49ec-e6a3-c584-cfdca8b8d35e/mzaf_13486166582984391338.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/f8/a6/60f8a6bc-e875-238d-f2f8-f34a6034e6d2/14UMGIM07615.rgb.jpg/600x600bb.jpg
+- titulo: I Do, I Do, I Do, I Do, I Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/a0/c0/b0a0c060-c961-570a-c71e-e97c3b029c79/mzaf_866922729266813275.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/5d/a4/8a5da415-562c-c7f3-0801-2bd251947ac3/14UMGIM07609.rgb.jpg/600x600bb.jpg
+- titulo: Honey, Honey
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/ef/18/c9ef18dc-f685-76ab-dede-e54f2411dff6/mzaf_10574608324319404372.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ab/86/f0/ab86f0fe-0d40-db93-ab3a-73daa28efa4a/14UMGIM06318.rgb.jpg/600x600bb.jpg
+- titulo: Our Last Summer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/ed/db/2eeddb3e-5bc5-ff1e-61a0-1c912d953a32/mzaf_4269693771471863663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/03/bb/30/03bb30c3-e87f-d935-3906-2c44d6cc440e/14UMGIM07613.rgb.jpg/600x600bb.jpg

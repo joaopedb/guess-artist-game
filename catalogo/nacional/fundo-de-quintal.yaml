@@ -1,0 +1,75 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fundo de Quintal
+revisado: true
+revisar: []
+estreia: 1980
+origem: RJ
+formacao: banda
+genero: Pagode/Samba
+cor: '#bd8f46'
+parecidos:
+- zeca-pagodinho
+- arlindo-cruz
+- beth-carvalho
+- diogo-nogueira
+fontes:
+  musicbrainz: 04f71d27-a65f-4516-acc0-e078839b4db0
+  deezer: 144342
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/eb/2a/16eb2a1d-1dc7-0ac9-c2bd-80fcd22d3b1d/mzaf_15466973342722187177.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9c/b2/ea/9cb2ead5-edda-3d9d-8346-fc9962536b4c/884977478761.jpg/600x600bb.jpg
+- titulo: O Show Tem Que Continuar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/ed/41/73ed41eb-2e2b-89df-669f-70b3ac789ef3/mzaf_7463271848968234959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/47/c3/f2/47c3f2d9-3501-807c-39d2-78a4c42acbf7/7891430055271.jpg/600x600bb.jpg
+- titulo: Sonho Meu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/27/de/7727de16-2b04-b83f-d480-2f800a12191a/mzaf_16428210506606716171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/59/03/f2/5903f2a0-91ab-83d8-9230-ec1dce0b1283/0.jpg/600x600bb.jpg
+- titulo: A Amizade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/1d/69/fc1d697b-e150-1c84-f82a-611f72580363/mzaf_11019520077220303760.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bf/61/f1/bf61f156-80d8-8589-c7be-e882faa54405/884977478778.jpg/600x600bb.jpg
+- titulo: Amor Dos Deuses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/ef/1a/10ef1acc-0018-f053-eca1-613654aae28d/mzaf_3264607865450874331.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/57/24/46/57244661-e310-3091-4b38-98d29b6f08e8/7891430046675.jpg/600x600bb.jpg
+- titulo: Nosso Grito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/8a/3b/238a3bfc-31d9-6e1e-0610-c38983b9dc35/mzaf_12067108531218143994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/11/2a/2a/112a2aa7-3749-76c0-2787-68e95bcd6b07/0.jpg/600x600bb.jpg
+- titulo: A Batucada Dos Nossos Tantãs / Do Fundo Do Nosso Quintal
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/9f/f4/1f9ff475-885d-6857-b27c-d6e1b0381ebb/mzaf_9419436310070668459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/67/30/4b/67304bf7-2ecc-05e5-b06a-06fd2fee4e9b/dj.lwmzmtwu.jpg/600x600bb.jpg
+- titulo: Te Gosto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/c2/4c/77c24cea-2f8a-05c5-66ae-77872eabf99b/mzaf_8698188516720459226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/e2/e0/72/e2e0728a-8d0a-a328-cd40-7b3bbb3fdc66/mzm.jtxnfhtc.jpg/600x600bb.jpg
+- titulo: Livre para Sonhar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/bd/27/77bd277e-3b0a-83d0-424a-1d611ead6775/mzaf_3401930321593197738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/55/79/35/55793578-7a3f-407a-4db0-6a4b26637ceb/7891430054878.jpg/600x600bb.jpg
+- titulo: Vai Lá, Vai Lá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/f4/87/86f48734-2c06-9fff-8cd5-4fada31e2b7e/mzaf_16345758690713651807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/c0/36/9d/c0369d4f-b5fd-f263-5ca2-594d208da63d/7891430051273.jpg/600x600bb.jpg
+- titulo: Fada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/b8/37/cab83745-7903-cb74-e453-edde329fa48e/mzaf_11463939430559376454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/57/24/46/57244661-e310-3091-4b38-98d29b6f08e8/7891430046675.jpg/600x600bb.jpg
+- titulo: Velocidade da Luz / Verdade / Hoje Eu Vou Pagodear
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/5b/d9/445bd969-bb74-fc22-8460-7e0a1716f44a/mzaf_9709904726064529427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/ce/90/b7ce906c-593d-413a-c7d3-a15e1966bf51/0.jpg/600x600bb.jpg
+- titulo: Ela Só Quer Samba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/1a/bd/861abd66-71d0-989b-3c2a-51c66378b2d5/mzaf_1641454878480645424.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bf/61/f1/bf61f156-80d8-8589-c7be-e882faa54405/884977478778.jpg/600x600bb.jpg
+- titulo: Facho de esperança / Momento infeliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/5f/83/815f83d1-380b-ceb2-2ec2-d23b277e4790/mzaf_14953252951569753267.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/cd/45/20/cd4520f4-c8b8-7c7c-dd38-9e2dda5c06c8/5054197742675.jpg/600x600bb.jpg
+- titulo: Não Tá Nem Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/34/6f/cd346f07-44ea-735e-67a6-a81d15d6844e/mzaf_16737907044545863430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/0c/31/f8/mzi.lzxvuvuu.jpg/600x600bb.jpg
+- titulo: Um Lindo Sonho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/10/b3/96/10b396c3-82e3-9056-cea9-c0caa8a1cf33/mzaf_12341643002955496231.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/d4/14/bdd41400-e75f-79f8-eb8d-2b66ae481a1e/7891430028176.jpg/600x600bb.jpg
+- titulo: Trem das Onze
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/56/d1/fd56d145-3322-d07d-7019-3dc20e352bde/mzaf_13514201932695592904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/9c/b2/ea/9cb2ead5-edda-3d9d-8346-fc9962536b4c/884977478761.jpg/600x600bb.jpg
+- titulo: Falso Herói
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/bf/17/22/bf17223b-4ec2-e3bc-af99-2d8124968463/mzaf_13073363780891732093.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/a9/a5/89/a9a5894b-1b1a-878f-a2e8-41d295fc81a8/7891430130978.jpg/600x600bb.jpg
+- titulo: Só Felicidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/bc/47/4ebc4732-e331-24c4-5dd2-2729c82c76e3/mzaf_8721486906079634245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/7b/d1/52/7bd152bf-1296-88ab-64fb-8358e6db1af9/886447117040.jpg/600x600bb.jpg

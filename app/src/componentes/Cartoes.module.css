@@ -9,6 +9,7 @@
 .resultado { font-weight: 600; margin-top: 6px; display: flex; gap: 6px; align-items: center; }
 .venceu { color: var(--exact); }
 .perdeu { color: var(--muted); }
+.global { display: flex; align-items: center; justify-content: center; gap: 6px; margin: -4px 0 16px; color: var(--dim); font-size: 14px; }
 .faixas { display: grid; gap: 4px; max-height: 240px; overflow: auto; padding: 6px; border-radius: var(--r-modal-in); background: oklch(0% 0 0 / 0.2); margin-bottom: 16px; }
 .faixa { display: grid; grid-template-columns: 34px 22px 1fr; gap: 8px; align-items: center; padding: 4px 8px 4px 4px; border-radius: 10px; text-align: left; }
 .faixa:hover { background: oklch(100% 0 0 / 0.06); }

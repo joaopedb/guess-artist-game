@@ -1,0 +1,80 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Halsey
+revisado: true
+revisar: []
+estreia: 2014
+origem: US
+formacao: solo
+genero: Indie/Alternativo
+cor: '#8a5858'
+parecidos:
+- bebe-rexha
+- kesha
+- anne-marie
+- selena-gomez
+- zara-larsson
+- demi-lovato
+- ellie-goulding
+- miley-cyrus
+- alessia-cara
+- charlie-puth
+- madison-beer
+- rita-ora
+fontes:
+  musicbrainz: 3377f3bb-60fc-4403-aea9-7e800612e060
+  deezer: 5292512
+faixas:
+- titulo: Without Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/96/ee/a196ee27-727a-7911-6207-8d2904aac4c1/mzaf_5972923977565050863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/50/2f/09502f77-c2c9-0ae0-7e21-945a6bc80119/19UMGIM75722.rgb.jpg/600x600bb.jpg
+- titulo: Him & I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/2d/1d/042d1d6a-237f-bd01-3a78-0a09fadf5642/mzaf_64293819865683491.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c9/31/af/c931af71-5406-8302-b412-aba9f48a3b3f/886446765860.jpg/600x600bb.jpg
+- titulo: Eastside
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/8e/91/3a8e917b-9559-d7e7-5a62-919fdb178717/mzaf_4349098345550292616.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/70/5a/63705a33-79bc-b8b3-d50f-341dee3dfa32/00602567961376.rgb.jpg/600x600bb.jpg
+- titulo: Bad At Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/4d/64/2d4d6491-e5b4-3ea9-2930-1cd0f5f2f6ea/mzaf_2807144303843628195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/08/3a/89083aea-7a15-fdf5-9490-f7600d89794f/00602567079309.rgb.jpg/600x600bb.jpg
+- titulo: Stay With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/43/d6/4b43d6d4-c348-c23f-2ff5-b45221e6cf81/mzaf_1058972697384827327.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/15/00/e31500be-a7e3-99e7-dea9-a350c784a636/196589073754.jpg/600x600bb.jpg
+- titulo: Be Kind
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/29/06/192906c8-21b0-5b24-2ba4-5d26b667c922/mzaf_4674866565653615990.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/86/18/da861828-b1b1-fffc-49db-02693e57391e/00602507150303_Cover.jpg/600x600bb.jpg
+- titulo: Could Have Been Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/ba/b5/c5bab5e9-3c57-d81a-4adc-4ac28c87a839/mzaf_11848415052513185120.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/26/50/cb265000-12db-fc54-65e1-67a0dd62fc69/22UMGIM54358.rgb.jpg/600x600bb.jpg
+- titulo: Colors
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/8e/14/d18e1448-bf45-2267-1dea-5df206bcfc26/mzaf_2649418679139889412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/600x600bb.jpg
+- titulo: Now Or Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/fe/54/1bfe548a-1e7b-b9c6-632d-2178da4f718f/mzaf_4155172588526105982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/0f/fa/0a0ffabf-43c3-c076-6d33-132c65859b33/17UMGIM86564.rgb.jpg/600x600bb.jpg
+- titulo: Sorry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/c2/96/29c296e7-383f-9969-b002-ef7767e5a8b4/mzaf_9368520260512343689.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/0f/fa/0a0ffabf-43c3-c076-6d33-132c65859b33/17UMGIM86564.rgb.jpg/600x600bb.jpg
+- titulo: Not Afraid Anymore
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/66/5f/8a665ffe-c5cd-eb73-0e68-c50bb5d4dd61/mzaf_10505963158975207426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/9b/1e/e59b1eaa-92d3-df4b-73f2-9bd798feb630/17UMGIM01263.rgb.jpg/600x600bb.jpg
+- titulo: Gasoline
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/9b/07/609b079e-9e41-9d1b-911a-30e2a1e6b110/mzaf_6261363173910939270.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/ce/42/2ace4296-25a5-09c5-7727-b96e64bea074/25UMGIM93932.rgb.jpg/600x600bb.jpg
+- titulo: Graveyard
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/fa/25/47fa257f-fb5f-076e-8af5-63adf2b83003/mzaf_6837304830765743018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/22/b3/2d22b3a8-2666-d609-443f-dc6e348c7ef6/19UMGIM75011.rgb.jpg/600x600bb.jpg
+- titulo: Castle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/4f/e5/d64fe54d-8136-2003-e073-6c471ff43cf5/mzaf_4451154653301414546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/600x600bb.jpg
+- titulo: Control
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/4f/2d/574f2dd5-7a05-6a88-3a60-4b3fc435fdad/mzaf_8216478330747537846.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/600x600bb.jpg
+- titulo: New Americana
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/de/88/64de884c-af82-fe28-4517-cc25c5842738/mzaf_18021619264852499809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ae/36/55/ae3655f6-2e9e-8261-e1d8-db09739f4b6e/15UMGIM28494.rgb.jpg/600x600bb.jpg
+- titulo: Strangers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/a1/54/0ba1546e-cfef-325c-4e18-161f49a1346b/mzaf_6164216748683522629.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0a/0f/fa/0a0ffabf-43c3-c076-6d33-132c65859b33/17UMGIM86564.rgb.jpg/600x600bb.jpg
+- titulo: Lilith (Diablo IV Anthem)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/8c/6b/a78c6b38-e260-644d-d8c1-a35f9a1f9756/mzaf_4450061222360489403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/e4/c6/2fe4c65a-4726-aaae-9fb4-e0114ef80e06/23UMGIM44277.rgb.jpg/600x600bb.jpg

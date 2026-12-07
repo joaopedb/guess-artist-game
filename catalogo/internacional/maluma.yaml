@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Maluma
+revisado: true
+revisar: []
+estreia: 2011
+origem: CO
+formacao: solo
+genero: Hip-hop
+cor: '#2f0c07'
+parecidos:
+- karol-g
+- j-balvin
+- daddy-yankee
+fontes:
+  musicbrainz: e8979f75-9110-4df8-ac70-898898d080d1
+  deezer: 1424602
+faixas:
+- titulo: AGUA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/25/25/68252528-b966-9c70-2b3c-a4d397c522f2/mzaf_71869784811297307.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/30/88/51308852-2879-70b1-6028-a5a589a692c9/196874698495.jpg/600x600bb.jpg
+- titulo: Felices los 4
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/68/2b/1f682b66-43c5-2540-bd4b-239932fa3d6f/mzaf_16668446898156246156.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/86/a0/d886a0f9-dcdf-fe85-6d6c-9382b63305d1/886446853161.jpg/600x600bb.jpg
+- titulo: Clandestino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/53/dd/b953dd89-f605-80c8-8ea6-1963e61f87bd/mzaf_15754516316179468373.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/7c/a1/927ca1c3-fdda-de97-5e20-ca5be6b9baad/886447117767.jpg/600x600bb.jpg
+- titulo: Hawái
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/6b/f5/bd6bf5b3-3c87-280d-3f1c-19d8d57f9057/mzaf_8304789786178793654.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/4a/ab/6f4aab37-196a-3df8-a584-baf24772ed59/886448614913.jpg/600x600bb.jpg
+- titulo: Borro Cassette
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/84/23/aa842334-6448-0d73-e90c-4bb4c37abb56/mzaf_7191446844767872910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/17/51/051751c2-d6cd-c466-9e0d-c185d8e22897/886445195026.jpg/600x600bb.jpg
+- titulo: 11 PM
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/ed/e7/c0ede7e2-bb51-6bd5-7054-3e6573c3d6ea/mzaf_11498644195854132382.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/09/c5/c2/09c5c2c4-b022-bcbe-a3ab-7e85e1d7084d/886447616321.jpg/600x600bb.jpg
+- titulo: Cosas Pendientes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/48/07/d048077f-a1c8-086c-6a70-75f6fe04005e/mzaf_15464161538116318417.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/51/1e/0e511e91-3327-6fe2-c0cf-b0ef3a34d941/196872618396.jpg/600x600bb.jpg
+- titulo: Sobrio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/1e/f0/9e1ef02b-6aef-ecd6-667d-51e37b354d2e/mzaf_15383829365459588095.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/e4/51/4ae45108-7b84-7013-a3b1-c81c217e1254/886449393008.jpg/600x600bb.jpg
+- titulo: El Perdedor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/ee/44/81ee443a-8cbb-f513-98d2-1daa11abf681/mzaf_18242604875471628123.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/17/51/051751c2-d6cd-c466-9e0d-c185d8e22897/886445195026.jpg/600x600bb.jpg
+- titulo: Amigos Con Derechos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/2e/92/192e9209-d9c8-9fab-02b9-06ec5a7adc6a/mzaf_9386258688101088184.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/61/14/0d/61140d05-f412-e626-a64e-04e053bcba02/886447352823.jpg/600x600bb.jpg
+- titulo: COCO LOCO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/2c/0fac2cef-2fdf-2325-dc69-08cf2021f434/mzaf_2836700986612194100.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/f1/70/3ff170d9-6455-7d32-bbbc-d2ab58cf747d/196871133418.jpg/600x600bb.jpg
+- titulo: POR QUÉ SERÁ
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/2d/37/692d3752-ebf9-875d-6da3-c23f5ff04de5/mzaf_6399388839119956921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/9f/1b/059f1bdf-edb4-54cf-8c8b-c5002ebb465b/3617387066344.jpg/600x600bb.jpg
+- titulo: Hola Señorita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/12/c7/0d12c77a-a7b9-0b33-979e-203a6680217a/mzaf_8251385943451105169.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/bb/f3/2fbbf3b8-6e8b-057b-3706-91d77f7a8d19/cover.jpg/600x600bb.jpg
+- titulo: Sin Contrato
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/cc/62/1ccc629c-9637-033d-a82f-133ce10d6977/mzaf_16301608161003932318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/05/17/51/051751c2-d6cd-c466-9e0d-c185d8e22897/886445195026.jpg/600x600bb.jpg
+- titulo: Créeme
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/3c/7f/e83c7f34-2fa5-ac0f-7a74-fd054d6081bf/mzaf_8586809792181082343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/3c/36/423c3606-2ea7-fe23-9d74-b29e8ddbef7f/19UMGIM28164.rgb.jpg/600x600bb.jpg
+- titulo: Qué Pena
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/8b/23/348b2350-6b07-28a1-e620-45e60b2df9c0/mzaf_583697348212304393.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/3b/cf/bb/3bcfbb5d-2e9b-406a-ef6d-f5b7d1711089/886447705353.jpg/600x600bb.jpg
+- titulo: El Préstamo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/8d/f2/348df26c-92ac-0b31-7ccf-cd6b9fd4c464/mzaf_1985307302736610319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/86/a0/d886a0f9-dcdf-fe85-6d6c-9382b63305d1/886446853161.jpg/600x600bb.jpg
+- titulo: Aloha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/99/f9/3f99f928-2571-f776-c97b-ad30b17a8242/mzaf_6461256155974182341.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/21/48/10214887-05b3-2fe8-c891-1b19b66be77c/196006302054.jpg/600x600bb.jpg
+- titulo: Mala Mía
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d9/80/49/d9804904-95c8-ff06-ad7e-05523dd6e6b0/mzaf_12298971257712881900.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/8c/88/a68c88d6-d618-94c9-7cbd-5a2cd77107c5/886447487624.jpg/600x600bb.jpg

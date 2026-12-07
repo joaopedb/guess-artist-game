@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Frank Sinatra
+revisado: true
+revisar: []
+estreia: 1946
+origem: US
+formacao: solo
+genero: Pop
+cor: '#2385c6'
+parecidos: []
+fontes:
+  musicbrainz: 197450cd-0124-4164-b723-3c22dd16494d
+  deezer: 617
+faixas:
+- titulo: My Way
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/d9/f6/cbd9f62d-6703-54f8-d95f-fdc1d7efe0b5/mzaf_9714336434027105951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Fly Me To The Moon (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/f9/97/eaf9978b-8c6c-832d-0ddf-d8eaf3b7b689/mzaf_16921229612381047353.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6c/8c/bd/6c8cbdd2-14c2-7e8d-f2ad-06634ce4a9ce/00602537565191.rgb.jpg/600x600bb.jpg
+- titulo: That's Life (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/46/54/b34654a7-764b-bda7-f229-04d398f38286/mzaf_15245759595571522721.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Theme From New York, New York (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/eb/c2/c3ebc24c-87be-dfb9-5ec1-cd1b0ab0a16f/mzaf_5082436954140784103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Somethin' Stupid (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/38/ad/ce38ad4b-d47d-a173-8e8a-bbb5b168745c/mzaf_1747039875016207109.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: The Girl From Ipanema (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/73/d6/b773d6fa-4c3e-a419-7a9b-d9fe507b0b44/mzaf_9909320063130525202.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/7b/09/6d7b090c-dae3-f7d8-7adf-9484b82160c9/15UMGIM08561.rgb.jpg/600x600bb.jpg
+- titulo: White Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/11/15/3c1115f6-3e05-87de-6360-6f789bdcd467/mzaf_14943650834995462035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/ec/01/07ec011d-f158-eb3d-f521-b35f5e4189ab/886444694155.jpg/600x600bb.jpg
+- titulo: The World We Knew (Over And Over)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/27/3a/2d273aa1-7350-9d46-544a-4556ec6d58d3/mzaf_3850088611733835419.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ef/bd/64/efbd64ab-6a7c-80e0-ca85-02fb0d282720/00602537570713.rgb.jpg/600x600bb.jpg
+- titulo: Jingle Bells
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/27/d4/1127d456-8296-3394-cb8a-2358f89669d9/mzaf_15914360940364407200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b2/dd/ff/b2ddffc3-a222-6046-e40b-ddc154c9020b/13UAAIM05202.rgb.jpg/600x600bb.jpg
+- titulo: Strangers In The Night (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/b9/e4/a7b9e491-e61b-592f-e2ec-5de0e0a60f00/mzaf_10882959264762021474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Let It Snow! Let It Snow! Let It Snow! (with The B. Swanson Quartet)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/21/58/0b215888-6a09-3e56-307f-a2bb5f41cec0/mzaf_11266219864475288643.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bf/94/ee/bf94ee66-ddcd-5c07-79cf-d138136e9381/886448049852.jpg/600x600bb.jpg
+- titulo: New York, New York
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/60/18/3d601875-015e-0d8c-bf6c-c8e435634f5a/mzaf_5391873567364552515.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/69/b0/03/69b0030d-67c2-23e0-d2b8-deefc1e627bb/00602537604746.rgb.jpg/600x600bb.jpg
+- titulo: The Way You Look Tonight (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/03/c1/2903c1f6-40fe-c555-ee08-f3380483e5b4/mzaf_17478164473477413296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/37/1a/3a371a7e-33fe-85db-0616-0c57ef26fb42/13UAEIM06265.rgb.jpg/600x600bb.jpg
+- titulo: Moon River
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/5a/7c/bb5a7cb0-795f-f2c9-c4fb-ab25f88350d8/mzaf_5808645085196932696.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/96/53/df/9653dfc3-fda7-c824-29f7-2e5a32192d61/00602537566488.rgb.jpg/600x600bb.jpg
+- titulo: It Had To Be You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/00/93/5700938f-57df-890a-5fc0-2965a7c75a33/mzaf_971469635586312489.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/f5/88/98f58803-e9fa-988d-969b-6a37cb189ad2/13UAEIM72135.rgb.jpg/600x600bb.jpg
+- titulo: Wave
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/95/40/5d9540d6-cfb7-6b76-0afe-2fd946267d7a/mzaf_7471770454469938872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f7/93/fa/f793faf8-cfc7-882c-bc92-cc80da8a40dc/00602537557967.rgb.jpg/600x600bb.jpg
+- titulo: I've Got You Under My Skin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/c5/63/03c563f3-da9c-39dd-6b38-042428511477/mzaf_1362176521401549303.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9d/ae/86/9dae867b-e8dc-5e83-9079-bacd32aa1da7/15UMGIM78881.rgb.jpg/600x600bb.jpg
+- titulo: Night and Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/a9/c6/bca9c69a-4c30-fa42-1a5d-bebe296d3b8b/mzaf_18234803064047380407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/8d/89/cf8d89b3-8613-bf5d-5937-d8be6ef1687e/00602537556212.rgb.jpg/600x600bb.jpg
+- titulo: My Way Of Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/83/e4/a183e441-7090-120c-f878-6b2fc79c17d9/mzaf_13927001990745457441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7c/b1/78/7cb17858-ebb3-cb32-24c5-381442902676/00602537566471.rgb.jpg/600x600bb.jpg
+- titulo: Come Fly With Me (2008 Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/65/c9/a365c9e1-ea87-f34f-b9c2-256070e2ace1/mzaf_3211241848906981767.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e9/2b/63/e92b631e-1f03-c857-2893-7194b85a010b/13UABIM31178.rgb.jpg/600x600bb.jpg

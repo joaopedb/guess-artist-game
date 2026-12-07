@@ -1,0 +1,48 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Fred & Fabrício
+revisado: true
+revisar: []
+estreia: 2021
+origem: GO
+formacao: dupla
+genero: Sertanejo
+cor: '#5c3333'
+parecidos:
+- diego-arnaldo
+- clayton-romario
+- guilherme-benuto
+- hugo-guilherme
+- cleber-cauan
+- panda
+- diego-victor-hugo
+- humberto-ronaldo
+- jefferson-moraes
+- joao-bosco-vinicius
+- icaro-e-gilmar
+- israel-rodolffo
+- george-henrique-rodrigo
+fontes:
+  musicbrainz: e3059e0e-17c1-4642-9e12-10c6734b857d
+  deezer: 152317532
+faixas:
+- titulo: Agora / Um Sonho Louco / Não Posso Ter Medo de Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/ea/91/46ea914b-382f-4a94-13fb-73c6fda99185/mzaf_4009391657372903102.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/19/fc/a119fc8b-3dd4-9673-efb8-e3367da967a1/0.jpg/600x600bb.jpg
+- titulo: As Lágrimas Vão Te Afogar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/c1/f5/aec1f5c0-5433-4eeb-4fe7-23c606574a35/mzaf_7500229483891824999.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/ba/30/aaba30b0-b4a1-c95f-4c90-004807e0e4b3/196874324301.jpg/600x600bb.jpg
+- titulo: Quando Um Grande Amor Se Faz (Sertanejo Série A | Vol.1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/22/c3/5122c3d0-cc89-c506-0c02-91cc4b3d81f9/mzaf_17798213925412913790.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/7f/08/957f08b1-3c2c-ff0c-9a04-5abd82e48b87/6e592fbb-6713-4658-b2e2-468c52e8de19.jpg/600x600bb.jpg
+- titulo: Já Não Sei Mais Nada / Juras de Amor (Sertanejo Série A | Vol.1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/a3/e5/23a3e5f8-7f65-f3fb-e0f5-f687455d97d9/mzaf_16601238038858297880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/7f/08/957f08b1-3c2c-ff0c-9a04-5abd82e48b87/6e592fbb-6713-4658-b2e2-468c52e8de19.jpg/600x600bb.jpg
+- titulo: Pra Não Pensar em Você / Alguém / Só Pro Meu Prazer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/ca/73/3aca734a-5a4c-b0f9-9fb3-e847e31c2e07/mzaf_5253261922605371474.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/ac/ef/88acefbc-7d91-5ab5-5f12-550aa6a0c7ed/d0ef2987-1b51-4829-859c-af8d5c08bf42.jpg/600x600bb.jpg
+- titulo: Pecado de Amor / Pare
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/95/b1/ee95b12b-7972-08af-6f6b-b3b37bc740df/mzaf_18442069023115688266.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/ac/ef/88acefbc-7d91-5ab5-5f12-550aa6a0c7ed/d0ef2987-1b51-4829-859c-af8d5c08bf42.jpg/600x600bb.jpg
+- titulo: Hoje a Noite / Me Usa (Sertanejo Série A | Vol.1)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/30/04/05300483-36e4-2194-a04a-d7d72a3502ba/mzaf_10154697225571378817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/95/7f/08/957f08b1-3c2c-ff0c-9a04-5abd82e48b87/6e592fbb-6713-4658-b2e2-468c52e8de19.jpg/600x600bb.jpg

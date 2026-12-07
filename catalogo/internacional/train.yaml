@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Train
+revisado: true
+revisar: []
+estreia: 1996
+origem: US
+formacao: banda
+genero: Indie/Alternativo
+cor: '#708a77'
+parecidos:
+- the-script
+- onerepublic
+- james-blunt
+- snow-patrol
+- the-fray
+- olly-murs
+fontes:
+  musicbrainz: bfd5aec5-62a2-4560-a316-7c46c17babda
+  deezer: 685
+faixas:
+- titulo: Hey, Soul Sister
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b2/3b/22b23b2d-db40-0fa1-b714-140aff15ecbe/mzaf_699506205855316636.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/e8/28/fae8283a-ad10-a642-1d41-a4b3402da4ba/884977817027.jpg/600x600bb.jpg
+- titulo: Drive By
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/03/d9/bf03d90a-5e1e-e923-8938-29e09a6debb0/mzaf_8292110340608368498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/a0/0e/08a00ef4-fa4d-8338-77cf-b6d82f66e4f4/886443385948.jpg/600x600bb.jpg
+- titulo: Drops of Jupiter (Tell Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/ac/9d/66ac9dde-e1b8-0f0e-f62c-d1da58197639/mzaf_3991580136101746704.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/22/ae/1c22ae8d-a7e7-cfc5-c2c8-ef5b38c9fa03/5099706988823.jpg/600x600bb.jpg
+- titulo: Calling All Angels
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/cf/29/eccf299b-910a-dd76-8a12-c49ef0c5f7e7/mzaf_6880383040990276513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/48/64/274864b5-8f36-bbc9-3656-9f6dbfc130ab/mzi.jarujdtj.jpg/600x600bb.jpg
+- titulo: Marry Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/e3/83/f1e38302-bfd2-468e-e220-14ab85695f78/mzaf_3119294315149472041.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/da/9e/1dda9e42-4856-110f-4d0f-41017cd5b986/886447325964.jpg/600x600bb.jpg
+- titulo: 50 Ways to Say Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/f5/7d/e3f57d3f-6ebd-0803-a188-eadf9ca85773/mzaf_16793414260515505705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/a0/0e/08a00ef4-fa4d-8338-77cf-b6d82f66e4f4/886443385948.jpg/600x600bb.jpg
+- titulo: Angel in Blue Jeans
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/b4/7f/aab47f46-37fe-6163-1983-ac2d46dfa883/mzaf_16403454825738304791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/33/9b/50339bee-dc78-fb67-8e13-b8537ebb25f2/886444722834.jpg/600x600bb.jpg
+- titulo: Ordinary
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/69/ca/2b69ca4b-ed0a-5d22-2ecb-fc1c4cf3b0c2/mzaf_15976113455246983431.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/56/27/54/56275470-381f-7c29-0e6e-c025a758c05a/mzi.jiangydr.jpg/600x600bb.jpg
+- titulo: Play That Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/0e/1c/480e1cd8-f77d-994c-f4fa-d32f7cfa4fcb/mzaf_4561545759274204705.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/7f/97/4f7f97cb-6b27-1dbd-f726-645cbf2c59f8/886446140391.jpg/600x600bb.jpg
+- titulo: Mississippi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/97/15/0a97154c-2a73-7d83-bc41-55f7e01e4c45/mzaf_12311909628739609627.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1c/22/ae/1c22ae8d-a7e7-cfc5-c2c8-ef5b38c9fa03/5099706988823.jpg/600x600bb.jpg
+- titulo: If It's Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/ae/9e/e6ae9ee9-efb7-e237-0842-8b3d2aef1482/mzaf_11436193311261225218.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1d/da/9e/1dda9e42-4856-110f-4d0f-41017cd5b986/886447325964.jpg/600x600bb.jpg
+- titulo: Free
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/c2/9c/76c29c9f-8eac-9d4b-5107-39ec6d3ba1ce/mzaf_9861075536989302025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/3c/61/7b/mzi.nupumagt.jpg/600x600bb.jpg
+- titulo: This Ain't Goodbye
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/4a/cd/a84acd08-dd10-b9d8-f197-f154ffd947f9/mzaf_7818094550521619687.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/e8/28/fae8283a-ad10-a642-1d41-a4b3402da4ba/884977817027.jpg/600x600bb.jpg
+- titulo: Meet Virginia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/a8/e6/31a8e63d-d801-746f-c738-6a0e6c8cb3e8/mzaf_17783339259071544199.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/3c/61/7b/mzi.nupumagt.jpg/600x600bb.jpg
+- titulo: Mermaid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/fa/5f/ecfa5f5c-5dfa-d65b-2c0d-10a30834b98b/mzaf_2272452570307700793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/a0/0e/08a00ef4-fa4d-8338-77cf-b6d82f66e4f4/886443385948.jpg/600x600bb.jpg
+- titulo: Sing Together
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/af/50/6aaf5013-7765-52d9-7468-a4b6e093da43/mzaf_3751428603461361883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/a0/0e/08a00ef4-fa4d-8338-77cf-b6d82f66e4f4/886443385948.jpg/600x600bb.jpg
+- titulo: Long Yellow Dress
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/6b/b7/f66bb7f6-a5f7-5f83-3b32-4d165e9b121a/mzaf_14568143819944774007.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/5b/2b/205b2bff-bff8-9c29-dd0e-2d48e2a02cf2/196872026207.jpg/600x600bb.jpg
+- titulo: Parachute
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/c7/cf/e5c7cfae-46c4-2f6b-e31c-ba6214b3e5ad/mzaf_11093806966634972620.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fa/e8/28/fae8283a-ad10-a642-1d41-a4b3402da4ba/884977817027.jpg/600x600bb.jpg

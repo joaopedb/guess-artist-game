@@ -1,0 +1,87 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alicia Keys
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#8f7368'
+parecidos:
+- john-legend
+- mary-j-blige
+- robin-thicke
+- justin-timberlake
+- kelly-rowland
+- h-e-r
+- mariah-carey
+- usher
+- brandy
+- christina-aguilera
+- beyonce
+- whitney-houston
+- toni-braxton
+fontes:
+  musicbrainz: 8ef1df30-ae4f-4dbd-9351-1a32b208a01e
+  deezer: 228
+faixas:
+- titulo: If I Ain't Got You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/5f/c1/9f5fc1a7-7425-5977-9043-397711cc2979/mzaf_4168898642890651412.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/da/79/54/da795456-b48d-8688-5382-9e8715add4a3/886447497814.jpg/600x600bb.jpg
+- titulo: No One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/aa/89/a9aa895f-8d42-7b41-1e78-a6a61ce9d278/mzaf_16211339139828813615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5a/f5/74/5af57484-7c25-534a-cc79-bbc9ac672090/196589936479.jpg/600x600bb.jpg
+- titulo: Girl on Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/0b/dd/600bdd5f-031d-d404-f776-c981fcdf3f41/mzaf_10924302464946730977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/66/bd/a766bd53-e015-62e7-fbbc-ab7dd628a989/886443653634.jpg/600x600bb.jpg
+- titulo: Fallin'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/22/91/392291b5-39f1-8189-3a9b-924361e70776/mzaf_5017281125172140671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/4d/55/bb4d552c-04d8-29ba-1b41-6ff8bcd199a5/808132000222.jpg/600x600bb.jpg
+- titulo: Empire State of Mind (Part II) Broken Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/8b/bf/718bbf31-1d7b-cfb3-fe89-854e3559fb62/mzaf_11219918876155668792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/b2/cc/4db2ccbb-dedb-f913-0d0b-8698af046799/886444985840.jpg/600x600bb.jpg
+- titulo: You Don't Know My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/53/c8/9853c8b1-74e0-d381-bdf3-4559d7709ab4/mzaf_9014429202288867301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/07/c6/c207c6ee-e3f1-cad2-1259-69a3ebd08b5c/828765571227.jpg/600x600bb.jpg
+- titulo: Brand New Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/38/39/7f38391f-c4b5-87d5-e55f-5d1094a46a41/mzaf_4934378508233183550.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ed/2f/0f/ed2f0fc2-9f20-dd60-fcff-712207d53f94/886443098961.jpg/600x600bb.jpg
+- titulo: Try Sleeping with a Broken Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/04/6e/c3046ed1-b3f3-d802-f2b2-4166770041c6/mzaf_15088737431175077104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/77/66/b77766d8-c73f-8a5d-376d-926db33475f7/884977002508.jpg/600x600bb.jpg
+- titulo: Finally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/c9/0f/46c90fad-94a4-38af-fb78-47d4d9620ab1/mzaf_4684079044506555403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ac/d7/b9/acd7b9e5-3ba4-f3de-bea2-3c22bd282fa6/24UMGIM91381.rgb.jpg/600x600bb.jpg
+- titulo: Un-thinkable (I'm Ready)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/4f/db/414fdb88-9d0b-3115-1b43-2e1fd89f6323/mzaf_8123139385188743977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/77/66/b77766d8-c73f-8a5d-376d-926db33475f7/884977002508.jpg/600x600bb.jpg
+- titulo: Us
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/78/67/2578670a-225f-4f43-b875-17a4140124ec/mzaf_12763766171997701686.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/df/a1/eedfa175-ac3f-9675-38a0-fd173495ad1b/00602567747604.rgb.jpg/600x600bb.jpg
+- titulo: Doesn't Mean Anything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/d2/2f/8fd22fa8-21ad-1cda-7f20-7db8e8962468/mzaf_9492456351227484106.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/85/46/a9/8546a9f2-c5ed-1006-c42f-8d3dd1ce34ca/884977404579.jpg/600x600bb.jpg
+- titulo: Karma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/fd/cc/05fdccf5-9e39-cdaa-13db-a4885428e45e/mzaf_14151068758726899711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c2/07/c6/c207c6ee-e3f1-cad2-1259-69a3ebd08b5c/828765571227.jpg/600x600bb.jpg
+- titulo: Calma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/25/2a/6f252a50-5517-f86c-4147-d7d8b50303af/mzaf_14856060168296617467.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1c/4c/e3/1c4ce3ed-6753-a624-cb05-cff4ae3f2ec4/886447638347.jpg/600x600bb.jpg
+- titulo: A Woman's Worth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/fb/62/d9fb6248-770b-a41a-7178-1331caa2c781/mzaf_10084407089445514949.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/fb/6c/1ffb6c53-b00f-6c73-8403-149ebdff9059/196874427750.jpg/600x600bb.jpg
+- titulo: Teenage Love Affair
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/ea/e7/a2eae7bc-c085-bbe6-5909-f50ad4a0e871/mzaf_6453059023935901635.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/88/df/c788dffe-d06f-8923-ad61-a6194daf6616/888880809919.jpg/600x600bb.jpg
+- titulo: Like You'll Never See Me Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/77/3c/43773c09-5c82-9e41-0a8e-331382c13be2/mzaf_14993532077541506662.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/88/df/c788dffe-d06f-8923-ad61-a6194daf6616/888880809919.jpg/600x600bb.jpg
+- titulo: City of Gods
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/e9/d7/a8e9d7f9-d2b1-5ea9-af1a-c767d074317e/mzaf_13066717422600501694.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/c2/b1/89c2b15a-3bd5-a4c2-c4b0-90bf51b35b2c/610012584124.png/600x600bb.jpg
+- titulo: We Are Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/53/88/d7538872-49bb-eac6-c836-90050cdb0953/mzaf_2469692962399987178.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/36/24/ae/3624ae56-4bef-7714-21f9-bc21c1527436/886444835879.jpg/600x600bb.jpg
+- titulo: That's How Strong My Love Is
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/ae/bb/7baebb3d-57c0-d77f-ec3a-7a0dbfef65ff/mzaf_17914790946304698070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/77/66/b77766d8-c73f-8a5d-376d-926db33475f7/884977002508.jpg/600x600bb.jpg

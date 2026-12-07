@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lost Frequencies
+revisado: true
+revisar: []
+estreia: 2014
+origem: BE
+formacao: solo
+genero: Eletrônica
+cor: '#8e3c1d'
+parecidos:
+- robin-schulz
+- david-guetta
+- tiesto
+- avicii
+- kygo
+- calvin-harris
+- jonas-blue
+- martin-garrix
+- r3hab
+- clean-bandit
+fontes:
+  musicbrainz: ea7260de-e1b1-43f1-bb11-f78274a36308
+  deezer: 5866223
+faixas:
+- titulo: Where Are You Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/8a/af/fb8aaff1-10d0-8bc0-0339-88f1d3461e51/mzaf_11564294262882764378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/25/79/2a/25792aaa-fe16-c718-27fa-c3b1781780fb/886449449668.jpg/600x600bb.jpg
+- titulo: Are You With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/84/b2/3b84b2f6-e00d-b658-c219-e2845da8fb29/mzaf_10468113439395181747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/c4/e7/dec4e72f-f529-9fbe-5988-709903ce30c2/8718522046919.png/600x600bb.jpg
+- titulo: Wait All Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/ae/75/9eae753d-4460-f512-a2b4-77ef8b9fcd62/mzaf_9560274317170502138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/d4/42/8bd442a0-2d56-664e-403e-e1872d3a6e6a/196874900055.jpg/600x600bb.jpg
+- titulo: Reality
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/81/9b/35819b08-522d-4fbc-bffd-61f89d9709c4/mzaf_4510328972182480346.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/e2/d8/5ce2d8ba-890d-5266-b97b-77eb73fee1ac/8718522061936.png/600x600bb.jpg
+- titulo: Sweet Disposition (a moment, a love)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/38/7e/59387e09-ccab-61d7-42a4-1432fc47787e/mzaf_8643771066632388077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/57/e9/7a57e9bf-0985-c076-0156-eb245823c91d/196873129174.jpg/600x600bb.jpg
+- titulo: Black Friday (pretty like the sun)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/99/d3/c199d38b-a03b-28c6-6d4d-912a57612bf7/mzaf_10980292846647395613.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/a7/49/39a749b9-f198-58ea-2198-a214d6c168b7/00198704029172_Cover.jpg/600x600bb.jpg
+- titulo: So Much Beauty (Around Us)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/7e/68/ad7e6879-adf4-43eb-783b-d274651b18ab/mzaf_17150457061469545718.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/ef/f5/6ceff509-4e03-1636-5cb4-66ea98a82ab4/196874151730.jpg/600x600bb.jpg
+- titulo: The Feeling
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/ed/29/b9ed29a1-ae2f-de55-25dd-916f1bca56cc/mzaf_2764927971524950692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/13/43/1b/13431b37-0e7b-29ed-53fa-5a7b59092b75/196871163484.jpg/600x600bb.jpg
+- titulo: Beautiful Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/f9/3f/26f93f41-faac-b297-7a87-fa286c7ac0bc/mzaf_5655659409817938584.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/b5/13/f6b513e9-534e-47fb-3825-7bb45636a712/8718522095108.png/600x600bb.jpg
+- titulo: Crazy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/7e/89/b47e898d-5883-10f6-4cbe-fedde3a7b260/mzaf_11248876480806272730.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/db/8d/d9db8d6c-3c6f-2cf0-cb7d-f727eb7eb678/8718522185267.png/600x600bb.jpg
+- titulo: Freestyler (Rock The Microphone)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/f3/a6/50f3a638-f0d9-3c43-ebd0-22a27cd72c28/mzaf_5686262357580537876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/47/c5/c947c5f8-436b-6a5a-4458-d520485c51f6/196872423600.jpg/600x600bb.jpg
+- titulo: Paraiso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/f6/d7/bff6d765-97b0-857e-1883-a13d8cb76010/mzaf_6521322277465428817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/df/74/1ddf7436-254a-97d4-f04c-762fc03b8ded/196874698372.jpg/600x600bb.jpg
+- titulo: Dance In The Sunlight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/60/5d/aa605d27-298d-ec8c-48c1-9b3c086719f0/mzaf_12324875825235948357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/df/6c/abdf6cec-b46a-6a2a-8d7e-91cff013e811/196872950298.jpg/600x600bb.jpg
+- titulo: Rise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/0b/1b/aa0b1b0e-b0df-1bfe-1b9e-44822a6a2dd3/mzaf_4345684693980699545.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/da/69/12da697e-0f20-ec52-c9ff-ffb27a5bd0fe/886449086832.jpg/600x600bb.jpg
+- titulo: Love Is The Only Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/4e/4b/8f4e4b39-3787-bee3-bab6-acc3cb1c54a0/mzaf_321497754823121965.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/5d/ea/945deac1-e107-a508-6697-a07b79282461/196872858532.jpg/600x600bb.jpg
+- titulo: Summer Skies (Love To Cry)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/c0/b0/f3c0b0da-d3aa-8241-1808-8a70d0ec4b80/mzaf_3553250569462793020.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/ab/4d/ebab4da0-2945-b47c-ab3e-1eeca57e5d5b/196873430249.jpg/600x600bb.jpg
+- titulo: Don't Leave Me Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/6c/d0/726cd00b-7462-9efd-9baa-686cdf97ae45/mzaf_12065156965269520209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/15/37/2615371f-7844-650f-63a8-08a3631b65ef/8718522328329.png/600x600bb.jpg
+- titulo: Don't Forget (About Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/70/a8/2570a827-7483-e99f-4fcb-347e5b5762f6/mzaf_12776830184185241125.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/30/e7/a130e7db-c807-7d2d-6e61-8cb804fa80fe/196874780947.jpg/600x600bb.jpg
+- titulo: Beat Of My Heart (Deluxe Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/dd/47/b6dd4731-63ea-9b2e-7f5a-fff16ccb2ff9/mzaf_13825924977460700010.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/b4/47/00b447f5-3967-cd13-9c92-4ed08f914e59/8718522293184.png/600x600bb.jpg
+- titulo: Head Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/f1/31/edf13145-6eb4-6932-de03-3ef7cb1f2903/mzaf_13242394219185091904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b9/6f/e6b96f91-de19-37b7-bd78-51ea713ad28a/196871892698.jpg/600x600bb.jpg

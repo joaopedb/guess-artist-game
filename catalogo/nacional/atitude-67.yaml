@@ -1,0 +1,60 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Atitude 67
+revisado: true
+revisar: []
+estreia: 2018
+origem: MS
+formacao: banda
+genero: Pagode/Samba
+cor: '#6a2f32'
+parecidos:
+- dilsinho
+- thiaguinho
+- jeito-moleque
+- sorriso-maroto
+- turma-do-pagode
+- pericles
+- ferrugem
+- pixote
+- rodriguinho
+- di-proposito
+fontes:
+  musicbrainz: ce26bfb5-946b-44db-bf0a-b1f43b07c704
+  deezer: 12515948
+faixas:
+- titulo: Sonho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/e2/95/69e295fa-0df2-3f22-e297-95564f02ee08/mzaf_16638881765715191644.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/70/48/7e704827-bdc2-f271-b83f-7dba393e3cb8/20UMGIM34418.rgb.jpg/600x600bb.jpg
+- titulo: Saideira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/07/34/af07347b-9282-9dbc-8547-d8ade36726bc/mzaf_17260725477673760211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/55/9a/0e/559a0eb0-0d0d-15ab-6085-aed8e87887d6/17UM1IM31025.rgb.jpg/600x600bb.jpg
+- titulo: Tão Linda
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/81/0e/d9810e43-2b9b-a1e6-c863-69ca739b4c55/mzaf_15373605330270346262.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/4f/65/394f6524-010f-ce2d-0ca2-e235126b61ad/19UMGIM61097.rgb.jpg/600x600bb.jpg
+- titulo: Clássico (90)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/24/8a/54248a39-a437-3da9-f12e-3408ab6a257a/mzaf_16801811253008439572.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/fe/e2/93fee2ef-a883-eaab-bd66-7ea563638571/0.jpg/600x600bb.jpg
+- titulo: Estações
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/d4/11/a0d411b2-ab47-72bf-5f82-f4325363c4aa/mzaf_2147561658510121548.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/86/34/80/86348091-8a29-cb36-15a3-d45d6d8036c7/195081141008.jpg/600x600bb.jpg
+- titulo: Vou Revelar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/cd/e8/0d/cde80d0f-1318-5797-ffb8-f1cb1cda2d03/mzaf_418439476239129008.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/1b/dc/531bdc10-856e-3170-90e6-84a2e4258694/20UM1IM04911.rgb.jpg/600x600bb.jpg
+- titulo: Xote Dos Milagres
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/29/97/df2997bb-c3ab-560f-5b74-e8efecb9df26/mzaf_13182381889587633138.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/54/38/4f/54384f1f-f0c2-b29f-a2e1-ee056f231d6c/20UMGIM48457.rgb.jpg/600x600bb.jpg
+- titulo: Fissuras de um Casal / Não Precisa Mudar / Patricinha do Olho Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/08/81/120881d0-7340-450a-9c0b-3d3c181a3353/mzaf_3113526151367354040.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/ce/90/b7ce906c-593d-413a-c7d3-a15e1966bf51/0.jpg/600x600bb.jpg
+- titulo: Imagina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b9/e7/ea/b9e7eacb-938c-9bb4-a348-ab46c14b7915/mzaf_3511739644950620409.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/f7/45/f8f745ee-0cf1-46a3-bc07-3577b4ec1d82/23UM1IM05550.rgb.jpg/600x600bb.jpg
+- titulo: MTG Cerveja De Garrafa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/f5/b4/b4f5b42f-d9e7-41a5-1ca7-9165ee39422c/mzaf_15649181542069932630.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/32/f8/8132f8c9-e057-95c2-b8a5-dcdd5df48df6/24UMGIM79048.rgb.jpg/600x600bb.jpg
+- titulo: Chora Me Liga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/c9/c3/a9c9c3f5-02ef-f208-25b9-2fa5dab177b0/mzaf_15610562873092743077.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6c/aa/cc/6caacc2f-7c1f-bf71-fc0b-30eb9b14deda/20UMGIM52088.rgb.jpg/600x600bb.jpg
+- titulo: Eu Que Lute Pra Prestar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/86/a3/f4/86a3f4d6-df70-66f5-623e-70cb83b038d3/mzaf_9462667346790850403.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/35/67/b8/3567b84e-b08e-b32b-4d0a-0fef126e946c/20UMGIM52119.rgb.jpg/600x600bb.jpg

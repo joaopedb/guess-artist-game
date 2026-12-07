@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Temptations
+revisado: true
+revisar: []
+estreia: 1964
+origem: US
+formacao: banda
+genero: R&B/Soul
+cor: '#a6956a'
+parecidos:
+- marvin-gaye
+- stevie-wonder
+- aretha-franklin
+- james-brown
+fontes:
+  musicbrainz: d8df96ae-8fcf-4997-b3e6-e5d1aaf0f69e
+  deezer: 2730
+faixas:
+- titulo: My Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/b3/ef/99b3ef00-3e74-5dfa-0d2e-4128ef5a9f0c/mzaf_12879689053309664622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/84/2d/f1/842df19d-e5f4-3b9f-9405-6779bbc43fe0/06UMGIM07353.rgb.jpg/600x600bb.jpg
+- titulo: Just My Imagination (Running Away With Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/23/93/9723931c-448b-b5a2-2ae7-d430f1ab447e/mzaf_7479344813286897328.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e5/43/ed/e543edd7-788e-bff7-d3b0-5e7473eed0f0/06UMGIM58102.rgb.jpg/600x600bb.jpg
+- titulo: Ain't No Mountain High Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/6e/ea/7b6eea12-5e03-ce2e-942c-b66042dbe5f0/mzaf_10132537092805208549.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5d/e0/6a/5de06a64-a2d7-06a0-663a-2cbd6497cb4a/00602498838822.rgb.jpg/600x600bb.jpg
+- titulo: Papa Was A Rollin' Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/01/4e/b4014ef9-356b-14ab-6e91-7af10ba08fa8/mzaf_5389976477103756577.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/01/63/180163fe-62de-ca9d-9b81-6838a92435b9/19UMGIM38506.rgb.jpg/600x600bb.jpg
+- titulo: Treat Her Like A Lady
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/d4/7b/e2d47bb9-005e-3157-51ee-119743488369/mzaf_7593235027104987492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/f4/6e/90f46e35-2dc0-649b-a52b-995d06f39a36/06UMGIM15675.rgb.jpg/600x600bb.jpg
+- titulo: Rudolph The Red-Nosed Reindeer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/50/54/cc50542d-fc69-10fd-d1c8-b70a8067e005/mzaf_5660792405765216500.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/13/75/42/137542f3-16ed-b91f-1ef5-4fc2d48f6046/13UAEIM13806.rgb.jpg/600x600bb.jpg
+- titulo: I Wonder Who She's Seeing Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/e6/bc/99e6bcb0-85a8-f26c-860b-266693b63aaf/mzaf_5224672301865501857.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4e/4f/28/4e4f2897-0f56-c5fb-d29b-5693c5fe77cd/00737463624626.rgb.jpg/600x600bb.jpg
+- titulo: Get Ready
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/8d/6a/0c8d6a3a-6dce-8cc0-970b-80aebe13156b/mzaf_16803234785410169408.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/15/12/e1/1512e168-a8c3-6506-7434-cb9660162ec7/06UMGIM03509.rgb.jpg/600x600bb.jpg
+- titulo: Silent Night
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/85/dd/6a85ddd3-9d35-fb5d-9089-3ce516abd896/mzaf_12543382511258564725.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d2/6c/61/d26c61db-b9b1-0d5e-fc6d-bef989e4c9d6/13UAEIM14951.rgb.jpg/600x600bb.jpg
+- titulo: My Christmas Tree
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/6a/b3/496ab3fb-635f-1735-329c-fcdb84c722b2/mzaf_18294696948188146297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/13/75/42/137542f3-16ed-b91f-1ef5-4fc2d48f6046/13UAEIM13806.rgb.jpg/600x600bb.jpg
+- titulo: Stay
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/17/41/1a1741d8-51d9-6b12-3cd5-61e23545df15/mzaf_7859425681847989037.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/75/ae/1a75aebc-d050-3300-4b3b-40f08886107c/00731453093720.rgb.jpg/600x600bb.jpg
+- titulo: Ain't Too Proud To Beg
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/b8/11/15b81154-93a0-497a-573d-98b23782acd7/mzaf_12688571560075577554.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/f4/6e/90f46e35-2dc0-649b-a52b-995d06f39a36/06UMGIM15675.rgb.jpg/600x600bb.jpg
+- titulo: The House of Rising Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/55/2a/8c552ae4-2e4c-9195-7023-a9c74a6c2fe4/mzaf_1629049518712870715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/26/4c/af/264caf7f-a2e4-5e3e-bc69-0bb6e9ecc437/Varios_Saudades..._7898056311712.jpg/600x600bb.jpg
+- titulo: Papa Was A Rolling Stone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/db/1f/c6db1f18-96ef-1e2a-f92e-33ffebaa14b7/mzaf_10667754967696026466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/43/b1/4f/43b14fec-5519-3aae-2567-0fc699d7bc65/06UMGIM20355.rgb.jpg/600x600bb.jpg
+- titulo: Ball Of Confusion (That's What The World Is Today) (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/0f/5a/ff0f5ad8-5bd7-4aaf-06d7-8b0282a8d921/mzaf_15601580808322230982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/18/01/63/180163fe-62de-ca9d-9b81-6838a92435b9/19UMGIM38506.rgb.jpg/600x600bb.jpg
+- titulo: Thinking Out Loud
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/d8/22/1ad822e9-5997-d608-aa74-dbeb93a7ccda/mzaf_18009061129219341163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/21/f6/8b/21f68b73-d540-1551-53af-fecbcfd0616d/00602567424338.rgb.jpg/600x600bb.jpg
+- titulo: Read Between the Lines
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/57/cb/b3/57cbb3db-8e2d-9d09-1e23-33017b2b0cd9/mzaf_6550319135103189276.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3e/79/1a/3e791ac0-f2d3-3832-dda9-84832c540ae0/603497857722.jpg/600x600bb.jpg
+- titulo: I'll Keep My Light In My Window
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/cc/26/02cc26b3-0a2f-bf3e-73a4-9ae7816aa9ae/mzaf_14141181210285867168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ae/dd/21/aedd213f-319d-b418-5e6f-cc9043ca002e/00050109611928.rgb.jpg/600x600bb.jpg
+- titulo: I Wish It Would Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/fa/e5/25fae5d7-afaa-e28a-01e4-41e9411c683b/mzaf_2668247679156740891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/f4/6e/90f46e35-2dc0-649b-a52b-995d06f39a36/06UMGIM15675.rgb.jpg/600x600bb.jpg
+- titulo: Stay With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/4c/1a/9d4c1a2d-8496-1af8-20ca-230c925654b3/mzaf_13783862182748894158.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/21/f6/8b/21f68b73-d540-1551-53af-fecbcfd0616d/00602567424338.rgb.jpg/600x600bb.jpg

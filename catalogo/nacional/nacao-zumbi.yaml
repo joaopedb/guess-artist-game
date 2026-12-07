@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Nação Zumbi
+revisado: true
+revisar: []
+estreia: 1994
+origem: PE
+formacao: banda
+genero: Rock
+cor: '#c1704a'
+parecidos:
+- lenine
+- o-rappa
+fontes:
+  musicbrainz: e3954b21-0d05-45ea-a057-e8cc4c9b1ab5
+  deezer: 99156
+faixas:
+- titulo: Maracatu Atômico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/97/d6/be/97d6bec9-95e5-a2a7-59f8-87aabb3b4b93/mzaf_2965275908283407448.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ae/14/03/ae1403b9-3235-1df4-4eb7-e05d78a2db15/5099747925528.jpg/600x600bb.jpg
+- titulo: Um Sonho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/79/81/8e7981c4-a5dc-d388-03ef-c629d3203f1e/mzaf_4584285951886118447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/5d/8e/665d8eb8-6076-da75-7d64-33c1aa06e8f9/7891430345327.tif/600x600bb.jpg
+- titulo: Da Lama ao Caos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/a8/18/22/a8182286-5e64-b7d1-41fb-ad0c543b75d9/mzaf_10312342876560001295.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9d/12/98/9d12987a-d210-c45d-151c-f165a54ff2d4/cover.jpg/600x600bb.jpg
+- titulo: A Praieira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/0b/43/f20b438e-3cc6-6238-b7b6-f122e689d043/mzaf_7059841437365174891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg/600x600bb.jpg
+- titulo: Manguetown
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/85/b7/25/85b725ca-c139-e521-c6f1-335382a2e348/mzaf_4096415833494292033.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ae/14/03/ae1403b9-3235-1df4-4eb7-e05d78a2db15/5099747925528.jpg/600x600bb.jpg
+- titulo: A Vida é Guerra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/6e/c5/816ec5ea-cd0f-2c59-43db-12dc258e0854/mzaf_7458631755310016365.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Entremundos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/18/39/ed1839f9-35ed-3953-f5b9-0eb7a46c268e/mzaf_16020521647792483485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: A Cidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/ae/0d/baae0de5-3c4d-221f-de9e-cf60b5bb835f/mzaf_15704017673865905560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg/600x600bb.jpg
+- titulo: Romântica Aventura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/8d/80/8d8d804a-5dee-281c-9414-095855bd3b67/mzaf_1744540362108719200.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Descaminho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/18/a8/7f18a8cc-b843-8ce6-391c-fd0e1fd9c456/mzaf_17887252024589901855.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Ciranda Acesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/b7/db/8bb7dbc7-3047-02e0-1e19-55c30b3769d9/mzaf_17980372665959670756.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Rios, Pontes e Overdrives
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/d8/08/a7d808d9-7132-bb67-dc6a-58c12270b787/mzaf_4582946214952942790.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg/600x600bb.jpg
+- titulo: Como Antes Já Foi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/ba/6f/08ba6fe4-b8a1-4669-51ed-03689f74223e/mzaf_17783919000897000390.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Baião Zumbi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/00/3a/ac003a09-3d0a-98cd-16ee-a2bbf9b4042c/mzaf_16009253607219967681.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Outro Carnaval
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/e7/75/4ce775ef-9227-8755-e727-e224c3d533a9/mzaf_10205181224609168634.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: Estados Alterados
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/64/5e/b0645e1d-2b39-ac20-47d6-e88a1494b415/mzaf_4308005036479060706.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/67/b7/ee67b7bc-bab6-16a1-93b0-d6769ca159ba/cover.jpg/600x600bb.jpg
+- titulo: O Cidadão Do Mundo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/91/f7/32/91f73206-30ad-8e24-7890-5633d542554e/mzaf_3030318510921860465.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6a/26/eb/6a26ebaa-fab5-368f-90f2-2b87c8aae29f/886443272996.jpg/600x600bb.jpg
+- titulo: Risoflora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/f8/14/32f8143b-3712-9803-5502-f2c1eec5031b/mzaf_8575493948069693754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/a4/8b/69a48bad-2a30-14be-f0f4-b72cf8766f25/884977330298.jpg/600x600bb.jpg
+- titulo: Novas Auroras
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b5/f4/c5/b5f4c58c-50b7-c874-d821-88c8a3f323e8/mzaf_3330901074791299423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/5d/8e/665d8eb8-6076-da75-7d64-33c1aa06e8f9/7891430345327.tif/600x600bb.jpg

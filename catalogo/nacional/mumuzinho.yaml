@@ -1,0 +1,65 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Mumuzinho
+revisado: true
+revisar: []
+estreia: 2012
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#331f1b'
+parecidos:
+- pericles
+- turma-do-pagode
+- tiee
+- ferrugem
+- bom-gosto
+- pixote
+- grupo-clareou
+- thiaguinho
+- sorriso-maroto
+- doce-encontro
+- jeito-moleque
+- pique-novo
+- exaltasamba
+- rodriguinho
+- di-proposito
+fontes:
+  musicbrainz: 02889713-e8cf-4325-ba1e-1824fd3989ca
+  deezer: 1646315
+faixas:
+- titulo: Fulminante
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/e2/12/73e212b7-2944-d629-f8ed-3405cf8d9103/mzaf_6143480162998469775.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/27/54/dc275444-99e7-ba06-75f1-8b554f4debd6/18UMGIM44466.rgb.jpg/600x600bb.jpg
+- titulo: Coração De Pedra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/68/25/a6682552-8da0-22af-208d-2a6d0dd94637/mzaf_2175058917407460189.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/9d/07/0d9d0709-b1b5-c19d-40aa-1a787c102068/25UM2IM00784.rgb.jpg/600x600bb.jpg
+- titulo: Playlist
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/17/65/171765ca-ec27-289b-1d69-2c89f1d9cc70/mzaf_8955193711766796094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/45/b4/82/45b4828c-89e2-44df-5cd7-9af46cd0299f/22UM1IM32938.rgb.jpg/600x600bb.jpg
+- titulo: Curto Circuito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ee/50/b4/ee50b443-1910-f7ca-8422-b3051dfda2c5/mzaf_2501834378019798324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/50/9f/9c509f23-0aa4-d8e4-2e63-e686cfdc1986/13UAAIM43736.rgb.jpg/600x600bb.jpg
+- titulo: Arrasta Pra Cima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f7/2a/0c/f72a0c03-d3f5-528d-5afa-2b03f8294f0e/mzaf_14595604484220704796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/ab/d6/f8abd6cb-1948-8239-d2d9-5f91debce07b/196292335255.jpg/600x600bb.jpg
+- titulo: Terminei Gostando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/bf/d4/23bfd4be-1d1e-1728-0836-b7a17f563379/mzaf_15809955884972385316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/f8/f0/0bf8f0e3-e5fe-7643-09fc-cc243fde2290/cover.jpg/600x600bb.jpg
+- titulo: Mantra
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/4d/c8/494dc889-2bfd-506f-9627-11b0b7c07268/mzaf_10540961269717780263.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c1/61/8c/c1618c88-558f-7d16-3273-d1442fa65ac9/20UMGIM02134.rgb.jpg/600x600bb.jpg
+- titulo: Calma
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/79/b0/df79b01d-da11-4c8a-bef6-9f9c33dcca84/mzaf_15677290692587814230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/96/9f/2d969f2e-aab5-9523-cbc4-c70a8e30bc78/12UMGIM32324.rgb.jpg/600x600bb.jpg
+- titulo: Dengo Nego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/af/88/9b/af889b5f-5589-8ae5-ae11-3a0270436ba3/mzaf_9339004084645159071.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e1/47/2e/e1472e2a-b6d9-2482-559b-19499290cb10/00602567302308.rgb.jpg/600x600bb.jpg
+- titulo: Desafio / Pra Ver o Sol Brilhar / Louca Paixão / É Tão Bonito
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/35/1c/20351c33-2862-e1cb-2cc2-3a2a713b750c/mzaf_10683166386941258182.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg
+- titulo: Apaixonado / Me Apaixonei Pela Pessoa Errada / Paparico
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/6c/d7/606cd75c-e81f-6440-a44a-1b49bd6223b0/mzaf_8875846309785285226.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0f/4d/1d/0f4d1df0-3f3c-9f71-5204-a44fb9eaf292/0.jpg/600x600bb.jpg
+- titulo: Frases De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/34/ec/f0/34ecf0a9-cd95-d324-7f40-02e3bd82a623/mzaf_12527301308709068758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0a/16/cd/0a16cd7e-f67b-3cd0-0228-a4f4e9aedbb9/15UMGIM07432.rgb.jpg/600x600bb.jpg

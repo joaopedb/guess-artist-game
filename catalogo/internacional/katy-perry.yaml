@@ -1,0 +1,94 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Katy Perry
+revisado: true
+revisar: []
+estreia: 2001
+origem: US
+formacao: solo
+genero: Pop
+cor: '#c0876d'
+parecidos:
+- lady-gaga
+- dua-lipa
+- selena-gomez
+- miley-cyrus
+- jessie-j
+- rihanna
+- ellie-goulding
+- britney-spears
+- maroon-5
+- zara-larsson
+- kesha
+- demi-lovato
+- sia
+- ava-max
+- p-nk
+- little-mix
+- ariana-grande
+- rita-ora
+- meghan-trainor
+- bebe-rexha
+fontes:
+  musicbrainz: 122d63fc-8671-43e4-9752-34e846d62a9c
+  deezer: 144227
+faixas:
+- titulo: Legendary Lovers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/c1/a8/18c1a8e3-a59e-cf93-f39a-3a69ad1a48d0/mzaf_15041925356192754079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/21/81/36218129-51b4-df22-cafb-8e9503b53147/13UAAIM70445.rgb.jpg/600x600bb.jpg
+- titulo: Roar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/a8/76/21a87607-1fe3-2bd2-753c-0b4b73c22b90/mzaf_9666996724668759977.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/21/81/36218129-51b4-df22-cafb-8e9503b53147/13UAAIM70445.rgb.jpg/600x600bb.jpg
+- titulo: Dark Horse
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/e3/1b/40e31b6c-cd87-65f2-1e3b-1e3b3e309cee/mzaf_13817266177057732407.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b4/d0/9a/b4d09a1e-c7f1-de72-bab3-ff2b2be3981b/13UAAIM70445.rgb.jpg/600x600bb.jpg
+- titulo: The One That Got Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/65/e0/c165e08a-84ab-a71a-f212-f686ebe868f8/mzaf_10188871424072181738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/57/b3/3157b3d9-6551-e44e-46c0-488686998a05/13UABIM58339.rgb.jpg/600x600bb.jpg
+- titulo: I Kissed A Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/69/b0/5c69b016-1a00-e621-04a8-5d761f2335ae/mzaf_3913064685979901325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/0c/75/b00c753b-62e1-2e3a-b7f1-50f2aa525afa/23UMGIM67793.rgb.jpg/600x600bb.jpg
+- titulo: Last Friday Night (T.G.I.F.)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/00/19/7000196f-5d5e-e386-0510-7c7c2b018b41/mzaf_2256411845517045352.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/57/b3/3157b3d9-6551-e44e-46c0-488686998a05/13UABIM58339.rgb.jpg/600x600bb.jpg
+- titulo: California Gurls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/8a/5e/ed8a5ecf-117a-ac20-c3e7-74b79ba23c77/mzaf_15567236028816246619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/75/97/31/759731eb-b429-dfe3-c41f-34435998d102/13UABIM57845.rgb.jpg/600x600bb.jpg
+- titulo: Wide Awake
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/d7/2b/6bd72b85-de4d-a3d7-7496-9190a235bddd/mzaf_12871370393848855065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/57/b3/3157b3d9-6551-e44e-46c0-488686998a05/13UABIM58339.rgb.jpg/600x600bb.jpg
+- titulo: E.T.
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/69/91/b4699159-fe90-2df7-98c4-18d98bc48a97/mzaf_5926960773909183080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/75/97/31/759731eb-b429-dfe3-c41f-34435998d102/13UABIM57845.rgb.jpg/600x600bb.jpg
+- titulo: Teenage Dream
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/2c/91/a22c913c-8ce5-8ea8-a127-9cb23389b564/mzaf_9814539638313377959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/75/97/31/759731eb-b429-dfe3-c41f-34435998d102/13UABIM57845.rgb.jpg/600x600bb.jpg
+- titulo: Part Of Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/81/79/1e8179d2-0228-1d2c-73b4-5e5b5154612e/mzaf_8737639734321437430.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/5f/75/025f7599-f64d-db4f-4609-1bd9e4ccbef2/26UMGIM57800.rgb.jpg/600x600bb.jpg
+- titulo: Chained To The Rhythm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/78/1a/60/781a60d1-bdd7-8cde-aed8-71ddf7a0939a/mzaf_16384848122978523514.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/27/cf/22/27cf2223-93bb-de8c-5e73-b01f1fb7b9d6/00602557562675.rgb.jpg/600x600bb.jpg
+- titulo: Unconditionally
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/e7/a6/39e7a691-414f-6ad7-f8a8-7a23a6e8f9ec/mzaf_6901712793497115205.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/21/81/36218129-51b4-df22-cafb-8e9503b53147/13UAAIM70445.rgb.jpg/600x600bb.jpg
+- titulo: Harleys In Hawaii
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/5d/25/045d25a6-4101-5b28-3810-f407b2cf9ab8/mzaf_486992445422383032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fd/8f/a4/fd8fa48c-55bd-5eca-b375-98cb2f98bb7a/19UMGIM91148.rgb.jpg/600x600bb.jpg
+- titulo: Thinking Of You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/ca/2c/89ca2c59-4a94-efaa-ddf0-9e1c06a18a6d/mzaf_15506145895822330911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/a6/c4/b7a6c4e3-f44b-6877-0fe1-e20becce9717/13UABIM53168.rgb.jpg/600x600bb.jpg
+- titulo: Watch It Burn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/42/6d/f0426dd6-86d2-4ceb-20b2-81bcd4ad95fe/mzaf_10211337251788281965.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/74/a5/ed74a5da-e03d-84d3-8045-c750730073a5/26UMGIM41929.rgb.jpg/600x600bb.jpg
+- titulo: Swish Swish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/1e/31/b91e3129-c297-d03a-8309-9bd1d4cb92e5/mzaf_12761073197261394159.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cd/02/d2/cd02d2ff-8df5-48a4-c90b-0a703c5d9ac1/00602557993127.rgb.jpg/600x600bb.jpg
+- titulo: Bon Appétit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/e8/dd/46e8dd3f-8139-31cc-1883-2953018de590/mzaf_10411193486190247989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c1/07/9d/c1079dd2-8dfb-ea19-64c9-4f3b200c5e3b/00602557697391.rgb.jpg/600x600bb.jpg
+- titulo: When I'm Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/d8/76/bed87684-4de6-b379-d331-45a681a87021/mzaf_11724827176087098896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6e/dc/f4/6edcf458-2366-8f48-24d9-3f81f5974342/21UM1IM48639.rgb.jpg/600x600bb.jpg
+- titulo: This Is How We Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/24/e6/4e24e6da-4e6d-e2fb-3ba8-f30e846ea76f/mzaf_11096674676894144118.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/21/81/36218129-51b4-df22-cafb-8e9503b53147/13UAAIM70445.rgb.jpg/600x600bb.jpg

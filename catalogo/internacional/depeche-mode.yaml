@@ -1,0 +1,82 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Depeche Mode
+revisado: true
+revisar: []
+estreia: 1981
+origem: GB
+formacao: banda
+genero: Indie/Alternativo
+cor: '#2197c6'
+parecidos:
+- the-cure
+- simple-minds
+- tears-for-fears
+- pet-shop-boys
+- duran-duran
+- inxs
+- u2
+- eurythmics
+fontes:
+  musicbrainz: 8538e728-ca0b-4321-b7e5-cff6565dd4c0
+  deezer: 545
+faixas:
+- titulo: Enjoy the Silence
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/55/3b/b3553bd2-3e14-81ec-a0d8-faaed9cb7b61/mzaf_8487979419264567469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/aa/ea/faaaead6-7626-dd2d-11e0-85d3895bbfb2/5099960662750.jpg/600x600bb.jpg
+- titulo: Never Let Me Down Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/f1/ee/c6f1ee48-318c-057f-5477-a3fd42d776e3/mzaf_301378208729202563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/84/e0/fb84e05f-3b17-11a7-250b-139d403c10bc/886445705096.jpg/600x600bb.jpg
+- titulo: Strangelove
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/73/02/ea73024c-09ab-4b13-3559-e3547a6172f2/mzaf_5246845638976796738.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/84/e0/fb84e05f-3b17-11a7-250b-139d403c10bc/886445705096.jpg/600x600bb.jpg
+- titulo: Just Can't Get Enough
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/01/a6/df01a693-b844-6575-c41f-4410397c51b6/mzaf_16786502216973236959.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/19/b8/13/19b81309-d81c-66f7-25b5-ecf545bc2db7/0094635797954.jpg/600x600bb.jpg
+- titulo: People Are People
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/ed/46/6fed4623-976e-6b7d-2996-dd3a62caef73/mzaf_15593282871376453466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/18/68/6e/18686e0d-2f83-2424-87fe-190d513920e3/0094637006351.jpg/600x600bb.jpg
+- titulo: Personal Jesus
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/da/1e/a5da1e54-0d7c-0622-98cd-39938f69bf7b/mzaf_10238680678427184128.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/0e/66/5c0e66c0-d383-5641-3ec0-4bdb629c49ad/886445705119.jpg/600x600bb.jpg
+- titulo: It's No Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a4/5f/7aa45fd8-c901-ebc8-6353-96d72784f9d6/mzaf_3665819471537297150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c1/c7/6d/c1c76d38-2d53-4fbf-6382-24467ebda3e1/886445705133.jpg/600x600bb.jpg
+- titulo: Policy of Truth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/4b/7b/f84b7b23-3eb9-8d47-0013-13df6c524d8a/mzaf_9032172341357374796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/0e/66/5c0e66c0-d383-5641-3ec0-4bdb629c49ad/886445705119.jpg/600x600bb.jpg
+- titulo: Precious
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/de/c4/e3dec42d-c8f7-6c56-fc9a-7a56ea9dbca8/mzaf_17267778019521614536.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a2/97/bf/a297bf95-cf90-d236-fb2c-a73f27b444c8/0094634225854.jpg/600x600bb.jpg
+- titulo: Shake the Disease
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/7c/68/9a7c6851-c52b-8b72-9528-3ce5916ee189/mzaf_12046801843549727025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/16/47/f4/1647f447-7c79-d8a6-5af7-7bea3379ea02/886444899369.jpg/600x600bb.jpg
+- titulo: Behind the Wheel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/ce/4f/02ce4fd0-66cf-b44d-6ed9-f54024051513/mzaf_17569456032778447334.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/84/e0/fb84e05f-3b17-11a7-250b-139d403c10bc/886445705096.jpg/600x600bb.jpg
+- titulo: Ghosts Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/4f/bc/914fbc82-5f4c-ca7d-1f46-f24627e5f605/mzaf_1300859945975221991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/e3/01/b9e3017a-e072-d408-c017-488a2a8609e7/196589699763.jpg/600x600bb.jpg
+- titulo: Everything Counts
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/34/31/253431b9-0099-6716-c56b-188be45c72d5/mzaf_12535854036001575713.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6a/f7/04/6af704dc-dce7-6e9b-8099-d1ef38e1ec0f/0724347387357.jpg/600x600bb.jpg
+- titulo: Enjoy The Silence 2004
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b7/b1/eab7b13e-f89d-8407-04b1-72b03a5e8767/mzaf_9147975714344663066.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/cc/d9/22/ccd92272-994d-93c6-4bf4-a80ed2c5027c/0724387455955.jpg/600x600bb.jpg
+- titulo: Stripped
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/88/0a/0a880af1-2ea7-fb37-b603-2c7a525856b9/mzaf_1810219979384188156.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/aa/ea/faaaead6-7626-dd2d-11e0-85d3895bbfb2/5099960662750.jpg/600x600bb.jpg
+- titulo: World In My Eyes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/04/26/6a0426fc-1f26-e6df-5edb-ab9554963cb4/mzaf_13779603313649474061.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/45/10/5a451014-5575-6a76-681a-ce8b61297f97/886446905594.jpg/600x600bb.jpg
+- titulo: A Question of Lust (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/3d/6b/363d6b17-3bde-c2ef-856e-a8307c6b5356/mzaf_3803226370776144513.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/aa/ea/faaaead6-7626-dd2d-11e0-85d3895bbfb2/5099960662750.jpg/600x600bb.jpg
+- titulo: Wrong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/97/be/4d97bec3-0836-aafc-8733-ff0f025341c1/mzaf_13701477476471765979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/8e/22/4e8e22bb-38d5-9b53-cc14-0bbc864c3fac/5099969965159.jpg/600x600bb.jpg
+- titulo: Halo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/2f/c2/172fc292-34be-3d88-4d18-245db74ed0bf/mzaf_3590540725019120145.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/e8/37/6ce837a3-d2d6-d1d0-1586-a3205c9813a1/0094636010359.jpg/600x600bb.jpg
+- titulo: Walking in My Shoes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/18/5e/5c185ee6-f406-c868-8bfe-c3bc76d78249/mzaf_15023869232813674005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d0/e0/ed/d0e0edf6-68d3-d385-5067-4317d47f70f0/0094637006757.jpg/600x600bb.jpg

@@ -4,13 +4,27 @@ revisar: []
 estreia: 2011
 origem: CA
 formacao: solo
+genero: R&B/Soul
 cor: '#8e1301'
 parecidos:
 - rihanna
+- doja-cat
 - dua-lipa
+- g-eazy
+- charlie-puth
+- sza
+- sam-smith
 - maroon-5
+- calvin-harris
+- katy-perry
 - coldplay
-- ed-sheeran
+- drake
+- post-malone
+- miguel
+- tory-lanez
+- partynextdoor
+- justin-bieber
+- clean-bandit
 fontes:
   musicbrainz: c8b03190-306c-4120-bb0b-6f2ebfc06ea9
   deezer: 4050205

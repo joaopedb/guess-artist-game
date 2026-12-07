@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lynyrd Skynyrd
+revisado: true
+revisar: []
+estreia: 1973
+origem: US
+formacao: banda
+genero: Rock
+cor: '#624c45'
+parecidos:
+- deep-purple
+- zz-top
+- the-rolling-stones
+- aerosmith
+- the-who
+- creedence-clearwater-revival
+- jimi-hendrix
+- led-zeppelin
+- the-doors
+fontes:
+  musicbrainz: c544ed4d-2390-4442-a83e-1ea2883b09c8
+  deezer: 816
+faixas:
+- titulo: Simple Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/3c/47/433c475a-c6e2-600a-c056-dfdf8003fddf/mzaf_15232046890087309380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/00/f3/5700f331-2d06-7f5d-cb98-43970fd52874/14UMGIM00860.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Home Alabama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/83/05/df830577-1f01-5cd8-0121-be1d211e0fb6/mzaf_6134975832316471112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/92/68/419268e6-fead-2932-d11e-53bda648b00b/08UMGIM12184.rgb.jpg/600x600bb.jpg
+- titulo: Free Bird
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/bb/58/25bb5849-deb7-2b1a-ab72-8199b379b212/mzaf_9601740831220848134.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/00/f3/5700f331-2d06-7f5d-cb98-43970fd52874/14UMGIM00860.rgb.jpg/600x600bb.jpg
+- titulo: Tuesday's Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/ae/ff/04aeff14-d1be-b7d7-c1d2-a262ccfc669c/mzaf_8551168519800051882.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/92/68/419268e6-fead-2932-d11e-53bda648b00b/08UMGIM12184.rgb.jpg/600x600bb.jpg
+- titulo: That Smell
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ae/15/faae15d6-49e2-82eb-47a2-15189b132322/mzaf_3542644075823259090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/ca/0f/05ca0f72-8c40-2335-1651-a6057cd30565/06UMGIM37716.rgb.jpg/600x600bb.jpg
+- titulo: I Need You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/6a/e1/fa6ae1ff-dc78-aeb7-9ae1-1691beb3eddc/mzaf_3547959584882195925.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/d6/41/c2d64132-6a94-38ea-3309-3326f4680169/14UMGIM00873.rgb.jpg/600x600bb.jpg
+- titulo: God & Guns
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/8b/de/3e8bdebf-8347-f7d1-2cbd-fab65a2a9c40/mzaf_15256869113842469768.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c9/10/e8/mzi.yndqjhdx.jpg/600x600bb.jpg
+- titulo: Still Unbroken
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/d3/cf/76d3cf54-de74-bde3-688a-6e2c41a563cc/mzaf_13880880393580966380.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c9/10/e8/mzi.yndqjhdx.jpg/600x600bb.jpg
+- titulo: Call Me The Breeze
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/d0/bb/0dd0bbbf-5ee9-2df4-ad9c-2d747cc09f1d/mzaf_1937817107165872871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/92/68/419268e6-fead-2932-d11e-53bda648b00b/08UMGIM12184.rgb.jpg/600x600bb.jpg
+- titulo: Gimme Three Steps
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/38/aa/5a38aaaa-d3ff-a480-f002-0ceb95f0994b/mzaf_12540359578470343678.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/65/a4/e065a400-9d76-753f-e56d-4538de93ac05/06UMGIM01482.rgb.jpg/600x600bb.jpg
+- titulo: On The Hunt
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/60/40/c3604020-cd0e-92cf-0928-273613f3f248/mzaf_1183547747009777923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/2d/c9/c92dc94d-145d-bedf-a475-2f1d9690d7b6/06UMGIM02068.rgb.jpg/600x600bb.jpg
+- titulo: The Ballad Of Curtis Loew
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/ba/b6/a9bab64e-1fa7-fc3a-9258-772b62628289/mzaf_11344673167166687207.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/d6/41/c2d64132-6a94-38ea-3309-3326f4680169/14UMGIM00873.rgb.jpg/600x600bb.jpg
+- titulo: Floyd
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/77/9d/c4779de3-0cb0-c6c0-cb3d-8051d7dcd0ca/mzaf_6463918382698161587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c9/10/e8/mzi.yndqjhdx.jpg/600x600bb.jpg
+- titulo: The Last Rebel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a1/ea/3a/a1ea3a02-8fc1-c946-fc71-a897949bb772/mzaf_8062518025809624714.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/b7/17/de/b717de01-3cad-dc5e-ef42-3ef535393cdb/dj.dgdgzuyr.jpg/600x600bb.jpg
+- titulo: Saturday Night Special
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/ba/75/3dba75eb-9865-cce8-7d12-823d84e06ebe/mzaf_13416963701709420834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/00/97/d3009704-04d4-7155-6c16-cd5b0e14907d/06UMGIM02070.rgb.jpg/600x600bb.jpg
+- titulo: Longshot
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/4e/75/214e7589-ad86-22ca-925a-c88fc7d2bd3c/mzaf_5681456611093946991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/e9/51/dbe9514e-a2bd-500a-1dd7-759b1bcf1e5a/881453048555_cover.jpg/600x600bb.jpg
+- titulo: I Ain't The One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/a6/51/3aa6512d-8caf-9a32-b594-11815bf26acd/mzaf_14629055895696092860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/92/68/419268e6-fead-2932-d11e-53bda648b00b/08UMGIM12184.rgb.jpg/600x600bb.jpg
+- titulo: I Know A Little
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/43/ab/3943abc6-2e6f-cc43-a675-0d6ee9599c89/mzaf_9716403175398934539.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/41/92/68/419268e6-fead-2932-d11e-53bda648b00b/08UMGIM12184.rgb.jpg/600x600bb.jpg
+- titulo: Searching
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/1b/dc/a81bdc48-3eb7-88a9-5b33-1f164302c0b1/mzaf_15338658139926484679.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/50/1c/63501c8d-3c2a-90f5-243d-fe7bc150d79d/06UMGIM02065.rgb.jpg/600x600bb.jpg
+- titulo: Southern Ways
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/48/52/744852d4-033f-c72c-1515-30e815333b01/mzaf_6971742767227924891.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/c9/10/e8/mzi.yndqjhdx.jpg/600x600bb.jpg

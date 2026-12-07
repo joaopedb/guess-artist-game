@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: MC Marcinho
+revisado: true
+revisar: []
+estreia: 1998
+origem: RJ
+formacao: solo
+genero: Funk
+cor: '#ddc5ac'
+parecidos:
+- naldo-benny
+- dennis
+fontes:
+  musicbrainz: 950fec35-23cc-4541-b747-f8c11a16b5c0
+  deezer: 444082
+faixas:
+- titulo: Garota Nota 100
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/2c/69/562c69fb-a7fd-2fa1-e4f4-81c45c8827f5/mzaf_15797542430932839394.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Glamurosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1b/7e/59/1b7e59c8-20fc-13f1-178a-9ef02ec4e39c/mzaf_18223320208380689717.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/cb/54/b2/cb54b247-8f08-6ff4-71de-5835c91fd11a/718598404208.png/600x600bb.jpg
+- titulo: Rap do Solitário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/68/31/606831bd-2ce2-49c3-6591-725663f22e8c/mzaf_11330205635147495076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/50/45/f650452c-0354-b1dc-2955-6aa1becd2098/8720766181059.png/600x600bb.jpg
+- titulo: Rap da Princesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/a1/26/e1a1269f-1a26-0302-de5e-09be18cde8f8/mzaf_3581658349358082872.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/50/45/f650452c-0354-b1dc-2955-6aa1becd2098/8720766181059.png/600x600bb.jpg
+- titulo: Tudo é Festa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/27/d9/e3/27d9e3b9-b8b9-8e0b-d5e0-50794f073812/mzaf_8448242483814900815.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/a2/d6/41a2d66a-e1b3-bc8e-f410-d77ba444d5d3/795935695352.png/600x600bb.jpg
+- titulo: Quero Seu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/28/c1/8328c1ec-556b-afc7-07ee-6002ae0db237/mzaf_3436702534861305698.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Porque Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/1a/14/89/1a1489bc-7dae-d00c-01f1-053dceec92e1/mzaf_16315473178371925104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/a2/d6/41a2d66a-e1b3-bc8e-f410-d77ba444d5d3/795935695352.png/600x600bb.jpg
+- titulo: Catucar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/35/c6/bc35c6f2-66b3-3507-cf58-dad8990a3006/mzaf_14087475242310681305.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Zona Oeste
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/10/26/001026f5-65f8-5b82-4683-eb7642110ca1/mzaf_3983354901956913092.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Glamourosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/b0/88/aeb08896-f32f-ab6c-7822-0085fc941def/mzaf_16369173174650716325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Princesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/ff/78/89ff78cd-2d06-4fbc-1eef-695a43d3ee0c/mzaf_7080347684729981880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Escrito Pras Princesas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/73/af/46/73af4681-03b4-8526-4783-1742b534711b/mzaf_6850426071206683723.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/c0/7e/ebc07e5c-c459-a6f2-4e6f-f2b9ebc00d35/8720766181042.png/600x600bb.jpg
+- titulo: Quero Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/23/ed/5523ed14-5074-5812-a507-7017b2cbc617/mzaf_13469470986921984511.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/d7/c8/04d7c814-d4b4-7beb-d511-bda8095897e0/137195.jpg/600x600bb.jpg
+- titulo: Não Para Não
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a2/b6/d6/a2b6d6d5-7974-c51e-918a-500b8dfe68fd/mzaf_7807182713199289357.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3f/6b/2b/3f6b2b3e-a081-e036-0a70-9ededf69edea/0.jpg/600x600bb.jpg
+- titulo: Funk da Antiga
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/da/2d/65da2de5-269e-d109-bc49-cd1e37f47848/mzaf_10189304793399795093.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Sabe Chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/58/50/27/585027ce-d8b2-9299-186f-3f8bf92afd60/mzaf_14553589311761287597.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/0a/1d/c50a1d4f-79dd-c376-a30e-9f6f62f01722/753387356931.png/600x600bb.jpg
+- titulo: Primeiro Você Me Disse
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/b2/a4/27b2a434-e34e-2929-7a29-eed86f976502/mzaf_15398196142787484401.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/a5/0b/b0a50b28-39f5-d28e-f7b9-265d7e9204c3/7892514000088.jpg/600x600bb.jpg
+- titulo: Te Amo Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/26/ad/0126ad04-5e15-d29c-bec7-aac61a426ac2/mzaf_13556932047208288715.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/50/45/f650452c-0354-b1dc-2955-6aa1becd2098/8720766181059.png/600x600bb.jpg
+- titulo: Desce Travando
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/e1/d1/bc/e1d1bc20-04b8-30d8-c37b-932fd5dcb232/mzaf_15915785722563604147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8f/96/31/8f963136-68e6-131d-1aac-7a93ef6e8662/8720766181073.png/600x600bb.jpg
+- titulo: Ilusão (Extended)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/57/cf/8257cf6c-a427-7fa8-bb2b-9028b0b5c647/mzaf_1197230929808503035.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/a7/f5/baa7f5af-c3ea-426a-863a-ffb85f2ab548/447160.jpg/600x600bb.jpg

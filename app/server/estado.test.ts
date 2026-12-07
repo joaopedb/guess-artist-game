@@ -3,8 +3,8 @@ import { aplicar, novaPartida, type Partida } from "../shared/partida";
 import type { Artista } from "../shared/tipos";
 import { estadoPublico, type DesafioCompleto } from "./estado";
 
-const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda" };
-const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda" };
+const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock" };
+const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock" };
 const faixas = Array.from({ length: 8 }, (_, i) => ({
   titulo: `Música secreta ${i + 1}`,
   preview: `https://audio.exemplo/${i + 1}.m4a`,
@@ -40,7 +40,7 @@ describe("estadoPublico: o que sai para o navegador", () => {
 
   it("no fim, a revelação traz o artista, as 8 faixas completas, a capa e a cor", () => {
     const p = jogar(novaPartida(), { tipo: "palpite", artista: legiao, distancia: 0 });
-    const estado = estadoPublico(desafio, p);
+    const estado = estadoPublico(desafio, p, { jogaram: 10, acertaram: 5, somaTentativas: 15 });
     expect(estado.status).toBe("venceu");
     expect(estado.faixas).toHaveLength(8);
     expect(estado.revelacao).toEqual({
@@ -48,6 +48,7 @@ describe("estadoPublico: o que sai para o navegador", () => {
       faixas,
       capa: "https://capa.exemplo/8.jpg", // a da faixa mais ouvida, a última liberada
       cor: "#c0ffee",
+      numeros: { jogaram: 10, porcentagem: 50, mediaTentativas: 3, poucos: false },
     });
   });
 });

@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Toquinho
+revisado: true
+revisar: []
+estreia: 1966
+origem: SP
+formacao: solo
+genero: MPB
+cor: '#1e3e8e'
+parecidos:
+- elis-regina
+- gal-costa
+- vinicius-de-moraes
+- caetano-veloso
+- gilberto-gil
+- maria-bethania
+- ney-matogrosso
+- milton-nascimento
+fontes:
+  musicbrainz: 390ff98c-0614-4927-8b94-db7b40a92bbe
+  deezer: 80624
+faixas:
+- titulo: Aquarela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/07/12/100712f7-ae27-433d-44e6-94a250220377/mzaf_10653737571855531726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f4/cc/ad/f4ccadde-544c-8b2d-0a2f-ca2639ae2b54/13UAEIM08648.rgb.jpg/600x600bb.jpg
+- titulo: Onde Anda Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/1b/42/871b4292-bf12-7408-0aa5-39aee6b328eb/mzaf_10714225205227016025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: O Caderno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/1c/e2/801ce256-d3fe-2d70-574a-8a38d1ce568c/mzaf_14325040236674862946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/e7/07/61/e7076144-2db1-ba2e-1491-72c8debb6337/7898324759901.jpg/600x600bb.jpg
+- titulo: O Velho e a Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b1/ac/f3/b1acf3f9-0efe-656d-67d8-2bbd7b6b01f6/mzaf_8883780298174538692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cc/fd/81/ccfd8107-3f30-3148-4d98-f665deba2e71/7891430462420.jpg/600x600bb.jpg
+- titulo: Carta Ao Tom 74
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5c/e2/f5/5ce2f598-251a-0ef3-e13f-de2ae6b9ec25/mzaf_17818285669233307720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/5a/7c/15/mzi.hjjoqlmc.jpg/600x600bb.jpg
+- titulo: Carolina, Carol Bela
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/78/9a/d3789a8c-72cd-8e0f-2a04-a98aa7fc0a4a/mzaf_15522523505680562567.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/88/2e/04/882e041f-70ab-91ff-d644-1e77dcdc06e7/7891430086572.jpg/600x600bb.jpg
+- titulo: Tarde Em Itapuã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/c0/12/4ac0120b-a4ae-e6d5-831e-a1a85a352a60/mzaf_4443224194883542608.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/db/42/e8db425d-79be-5a82-f451-78174abd8928/7898594445528.png/600x600bb.jpg
+- titulo: Canto de Ossanha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/ec/8a/cbec8af4-b773-625f-4880-a9ac05feeadb/mzaf_14265910902866351969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/59/36/275936dc-e2d1-60ac-41ca-ab49576ad85e/7891430077471.jpg/600x600bb.jpg
+- titulo: Chega de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/25/a8/c1/25a8c1f3-f6a2-dea1-6b4f-8795f85a3cb6/mzaf_16998055761585882844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/59/36/275936dc-e2d1-60ac-41ca-ab49576ad85e/7891430077471.jpg/600x600bb.jpg
+- titulo: Escravo Da Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/77/cc/c377cc45-d596-dbc4-44cd-21fb719fe61e/mzaf_4303228826727605236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: Ao Que Vai Chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/3c/2e/293c2ebb-946d-ac51-3e51-26aa9424ac47/mzaf_7391254288399521615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/94/52/5294523d-df8c-1a5a-f616-8ae4d4887da6/17UM1IM25668.rgb.jpg/600x600bb.jpg
+- titulo: Regra Três
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/5f/4e/615f4ee2-6158-55a8-ad2e-94de71d59fe4/mzaf_1927286480238173018.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/e7/07/61/e7076144-2db1-ba2e-1491-72c8debb6337/7898324759901.jpg/600x600bb.jpg
+- titulo: Consolação
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/19/fb/4019fb15-57f2-a5d2-3d82-39351a2c0184/mzaf_12013754234057238480.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/3c/23/583c235e-6ed5-9965-8342-5ad16414d466/196874057636.jpg/600x600bb.jpg
+- titulo: Garota de Ipanema
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f0/21/6b/f0216b7c-714e-0092-fe33-4aba9a148a75/mzaf_3325615952508508324.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/59/36/275936dc-e2d1-60ac-41ca-ab49576ad85e/7891430077471.jpg/600x600bb.jpg
+- titulo: Só Tinha de Ser Com Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/13/d9/0a13d9dd-07ec-f2d7-6708-2bbb56a810b2/mzaf_3812153219462517176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/3c/23/583c235e-6ed5-9965-8342-5ad16414d466/196874057636.jpg/600x600bb.jpg
+- titulo: Águas de Março
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/75/5c/b1/755cb1e4-6349-e622-40a2-f8686de9e863/mzaf_16580197723932106726.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/2d/9f/8d/2d9f8d5f-8b92-3c57-c80f-3bf070e91267/76119005199.jpg/600x600bb.jpg
+- titulo: Insensatez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/48/03/0748030c-37e8-d387-d36a-2311d6196289/mzaf_18110523070738999029.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/59/36/275936dc-e2d1-60ac-41ca-ab49576ad85e/7891430077471.jpg/600x600bb.jpg
+- titulo: Sei Lá (A Vida Tem Sempre Razão)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/74/fe/6a74fe4f-b148-7db0-d127-3e6da44a5c1a/mzaf_2459905258870501454.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/74/5f/db/745fdb8a-9f2c-52b3-1b4d-0df272e22b6b/886444026123.jpg/600x600bb.jpg

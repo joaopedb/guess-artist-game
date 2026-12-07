@@ -1,0 +1,69 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rod Stewart
+revisado: true
+revisar: []
+estreia: 1969
+origem: GB
+formacao: solo
+genero: Pop
+cor: '#5c2628'
+parecidos:
+- elton-john
+- billy-joel
+- bee-gees
+- joe-cocker
+- tina-turner
+- paul-mccartney
+- fleetwood-mac
+fontes:
+  musicbrainz: a35237a0-4f47-40a6-b6f3-1e786db23402
+  deezer: 1440
+faixas:
+- titulo: I Don't Want to Talk About It
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/1f/ec/c81fece4-19e3-f480-e104-ba29d179d4a4/mzaf_825279169659654248.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f2/66/4d/f2664dcb-4bdb-1e42-c971-6fe7ae1538eb/mzi.jbjjhskq.jpg/600x600bb.jpg
+- titulo: Have You Ever Seen The Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/5b/46/be5b4661-8125-e067-de24-044ffc927f18/mzaf_5433199668458324621.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/02/3c/d1023ca0-f4db-6cc7-db3b-d6fef5293da2/mzi.progimfg.jpg/600x600bb.jpg
+- titulo: Baby Jane (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/e5/2f/36e52f6f-92be-76d6-0ea1-135b0fd02efe/mzaf_11429136191906288533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/b7/c2/57b7c22e-bc5a-8cd8-7bcf-065005e2b112/603497820061.jpg/600x600bb.jpg
+- titulo: Da Ya Think I'm Sexy?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/f9/69/9cf969fe-ab98-ead7-3ea6-9f65a320580e/mzaf_10091453960064903436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/7e/9f/37/mzi.uhxzzozn.jpg/600x600bb.jpg
+- titulo: It's A Heartache
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/77/3a/92773a92-9f06-2b71-afab-b1488d2c70c2/mzaf_2817104425092315862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/02/3c/d1023ca0-f4db-6cc7-db3b-d6fef5293da2/mzi.progimfg.jpg/600x600bb.jpg
+- titulo: Every Beat of My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/5c/8b/d55c8be3-84ae-cb8a-c0c0-74b0bba8ba5e/mzaf_8680430876878894934.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/92/70/45/mzi.hueorqyy.jpg/600x600bb.jpg
+- titulo: All for Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/ce/12/03ce1286-2faf-9f26-7fc5-02ec4572d779/mzaf_1411252649907964000.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/f7/58/2e/f7582edf-52aa-d27e-52a2-5f7a1301e558/dj.ocraeprq.jpg/600x600bb.jpg
+- titulo: Young Turks (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/82/36/e082365b-a2ea-33bf-8090-c543b755b3b7/mzaf_64932456408917996.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/b7/c2/57b7c22e-bc5a-8cd8-7bcf-065005e2b112/603497820061.jpg/600x600bb.jpg
+- titulo: Forever Young (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/c9/30/6bc9303c-059e-387f-cd86-c945b4eb3d96/mzaf_17807572736249886001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/b7/c2/57b7c22e-bc5a-8cd8-7bcf-065005e2b112/603497820061.jpg/600x600bb.jpg
+- titulo: I'll Stand By You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/3c/ef/c43cef5f-2210-5162-23c1-f06b1b67d947/mzaf_18418945816358675937.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/02/3c/d1023ca0-f4db-6cc7-db3b-d6fef5293da2/mzi.progimfg.jpg/600x600bb.jpg
+- titulo: My Heart Can't Tell Me No (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/e1/f7/f5e1f724-3ab3-2470-1eb8-161e59f23a98/mzaf_3331345918101279163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/b7/c2/57b7c22e-bc5a-8cd8-7bcf-065005e2b112/603497820061.jpg/600x600bb.jpg
+- titulo: Maggie May
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/e1/65/18e1658d-5aa7-e8f5-cc8d-201352614a3e/mzaf_833947314586663659.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7d/4f/20/7d4f200e-7b9f-1240-74ee-0fbb9a30c178/12UMGIM10698.rgb.jpg/600x600bb.jpg
+- titulo: The Way You Look Tonight
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/ac/1e/09ac1ea7-8768-adf9-7099-5f21042fc713/mzaf_7365226902160569664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/8e/98/a7/8e98a7f3-2ef7-8d00-08ec-c5fb298909aa/dj.rbfzxdas.tif/600x600bb.jpg
+- titulo: Everything I Own
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/80/20/db802019-b824-7162-4787-dc3ca19929f1/mzaf_2948874742253325005.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/02/3c/d1023ca0-f4db-6cc7-db3b-d6fef5293da2/mzi.progimfg.jpg/600x600bb.jpg
+- titulo: Have I Told You Lately (2008 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/b9/70/e5b9706b-866d-b0d0-5a4e-0a6b844ff10a/mzaf_12808989205234879587.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/42/d5/be42d5f9-227c-5bb0-0de4-a1a0c8a9f114/603497813247.jpg/600x600bb.jpg
+- titulo: Have Yourself A Merry Little Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/8a/0e/828a0e1e-c07f-2467-3782-38f3d02f2b09/mzaf_11959362056774895961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7b/0b/68/7b0b6823-7164-a21c-6932-aa9f97cde37a/12UMGIM47957.rgb.jpg/600x600bb.jpg

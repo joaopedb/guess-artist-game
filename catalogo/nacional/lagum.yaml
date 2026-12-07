@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lagum
+revisado: true
+revisar: []
+estreia: 2016
+origem: MG
+formacao: banda
+genero: Pop
+cor: '#392c1d'
+parecidos:
+- vitor-kley
+- anavitoria
+fontes:
+  musicbrainz: f18b8a7d-93b6-40ea-a9ef-122c6f3b787a
+  deezer: 8222632
+faixas:
+- titulo: Oi
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/6b/e7/016be7da-be96-51d7-9230-317e54120357/mzaf_4494179231403113981.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/18/88/f0/1888f0b3-b89d-40f6-a4d9-abf7345b07df/886447522103.jpg/600x600bb.jpg
+- titulo: NINGUÉM ME ENSINOU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/9f/29/919f2901-e999-445f-569e-9d620a08f716/mzaf_9824335341448732370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/c1/f1/73c1f10f-f25c-0fd3-145e-25141bf5cb78/886448792499.jpg/600x600bb.jpg
+- titulo: universo de coisas que eu desconheço
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/9a/e7/f29ae70c-bc45-7e59-20ca-f86d92484971/mzaf_12896980811452065589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f9/36/91/f9369157-1b4a-47bd-3ea2-f92fe16aa14f/196922258893_Cover.jpg/600x600bb.jpg
+- titulo: Será
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/77/92/a77792c5-1537-d453-6619-00a3b0848bf1/mzaf_17047434355019504064.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/7b/8d/fb7b8de5-5ae1-76dc-e9d9-3149cec23c9b/886448400295.jpg/600x600bb.jpg
+- titulo: Céu Rosé
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/43/18/d04318d7-58ae-9624-a0b8-51649304b3a2/mzaf_14058292579974561978.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/76/38/ec7638e5-e1c2-371a-02b1-6ec8c37ffbbf/cover.jpg/600x600bb.jpg
+- titulo: A Cidade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/44/59/2e4459ae-7f87-0048-a6b9-12437f308a9e/mzaf_364690482410488764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/8d/21/9f8d21b6-bc4e-efaa-dbd3-4bbd1ab956ac/199350591525.jpg/600x600bb.jpg
+- titulo: CAIXA POSTAL
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/19/07/d21907eb-3a30-a319-2ea3-b397c97c7f71/mzaf_8470729062173381172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f6/83/92/f683922f-f563-6365-8b1e-38f6bdf48be8/196589589231.jpg/600x600bb.jpg
+- titulo: Bem Melhor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/46/88/a6/4688a671-2723-2686-38f4-03e6dbf2c3c2/mzaf_1262223493811557447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8c/8d/2e/8c8d2e65-cf95-9900-9b48-3e10e38ee6f2/886447135303.jpg/600x600bb.jpg
+- titulo: Eu Não Valho Nada
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/bc/2b/b3bc2b4b-205f-f726-2da6-adaeef20dc82/mzaf_732161384547641210.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/c8/10/b1c810f4-cbce-5d12-6d81-d87b6f377660/820233137133.jpg/600x600bb.jpg
+- titulo: Reggae Bom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/2a/9b/d92a9b50-8fe9-78f9-58c5-2406a3e654de/mzaf_17966171987417287967.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/18/88/f0/1888f0b3-b89d-40f6-a4d9-abf7345b07df/886447522103.jpg/600x600bb.jpg
+- titulo: MUSA DO INVERNO
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/d9/a6/b2d9a631-928a-1f52-82bc-b3b03a2711f4/mzaf_15372758736182275361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/97/ce/32/97ce32d8-e8f0-4ef0-fd59-58dba6f7e18c/886449021666.jpg/600x600bb.jpg
+- titulo: As Desvantagens de Amar Alguém Que Mora Longe
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/3e/1b/383e1b50-ea04-456e-cc81-55c12566e4c2/mzaf_8807504924802770551.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/8d/21/9f8d21b6-bc4e-efaa-dbd3-4bbd1ab956ac/199350591525.jpg/600x600bb.jpg
+- titulo: Não Vou Mentir
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f6/7a/69/f67a69f9-2448-4e06-d0f1-f5b400e31158/mzaf_8681165442425550663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0c/19/ce/0c19ce34-7302-127c-ee04-fff9f783a84c/191924786184_cover.jpg/600x600bb.jpg
+- titulo: Hoje Eu Quero Me Perder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/a4/5c/b4a45cb3-ef72-ed86-07a1-7507598ac14a/mzaf_6469128715457588215.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b9/00/cb/b900cb6e-611f-617a-7410-c4a2970a3e23/886448298823.jpg/600x600bb.jpg
+- titulo: EITA MENINA
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/f0/dc/bcf0dc37-214e-52ab-c247-8c8c89726d1d/mzaf_15586570962287806195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/cc/e8/29cce8b7-c07d-9530-4759-ffa5a151683d/dj.evbyuttr.jpg/600x600bb.jpg
+- titulo: Bom Demais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b0/69/22b06938-5092-86f0-9ccc-91f2ff633390/mzaf_6821798986212672163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/a5/9b/3da59be6-9c0f-2fac-83b5-dd6ce53c62b2/711641058755.jpg/600x600bb.jpg
+- titulo: A Gente Nunca Conversou (Ei Moça)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/97/62/d2/9762d2ba-1b87-4189-1158-d61915b56692/mzaf_5993077528423736791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/83/6e/e6836eb0-351b-0b55-0674-cba27e69d7b3/191924072508_cover.jpg/600x600bb.jpg
+- titulo: Na Calada da Tarde
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/77/10/1477101d-717e-866b-8d44-25921cc25b4a/mzaf_11025033806562223229.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/40/88/934088b5-ef3e-7a78-8a4c-03bc7e21b735/885288206920.jpg/600x600bb.jpg

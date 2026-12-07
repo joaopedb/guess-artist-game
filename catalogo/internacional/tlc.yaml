@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: TLC
+revisado: true
+revisar: []
+estreia: 1991
+origem: US
+formacao: banda
+genero: R&B/Soul
+cor: '#8b9397'
+parecidos:
+- mary-j-blige
+- janet-jackson
+- brandy
+- usher
+- boyz-ii-men
+- destiny-s-child
+- toni-braxton
+- aaliyah
+- mariah-carey
+fontes:
+  musicbrainz: 99790314-885a-4975-8614-9c5bc890364d
+  deezer: 183
+faixas:
+- titulo: No Scrubs
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/64/38/c964385e-f18a-fd99-638c-76d4f9bdd4e2/mzaf_4744709234124158764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/0c/2d190ce6-a157-6364-b5b4-e9b00265d313/mzi.ucefobwj.jpg/600x600bb.jpg
+- titulo: Waterfalls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/81/4e/e9814ecd-7282-e0cf-6a19-70ea78117382/mzaf_10928185948311762507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/a8/69/14a86912-841d-3cb8-cf55-0439b15c6cab/dj.mjduepez.jpg/600x600bb.jpg
+- titulo: Creep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/10/31/15103180-5ffd-ed3d-207c-1db4711e6287/mzaf_12692344666291650940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8c/b8/2f/8cb82f6e-6e0d-6971-cc86-a293178c23ce/886444247122.jpg/600x600bb.jpg
+- titulo: Unpretty
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/bd/6d/58bd6dca-06d7-1125-a620-28a9a5334d98/mzaf_15597013057965862930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/0c/2d190ce6-a157-6364-b5b4-e9b00265d313/mzi.ucefobwj.jpg/600x600bb.jpg
+- titulo: Silly Ho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/32/ab/5a32ab06-5f29-e399-d0ac-f97c1da5151a/mzaf_16855638295903892511.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/0c/2d190ce6-a157-6364-b5b4-e9b00265d313/mzi.ucefobwj.jpg/600x600bb.jpg
+- titulo: Red Light Special
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/2d/54/712d5480-b265-b0bc-5919-25214b11cb48/mzaf_15105936919241030455.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4b/2e/90/4b2e90a1-5bd6-b9ce-e4ea-6d9674e30b0a/886448108672.jpg/600x600bb.jpg
+- titulo: Girl Talk (Radio Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/72/16/fc721645-e036-2d69-40ed-c3d321cc2451/mzaf_16773551869531300225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/51/46/80/mzi.zsdaoayo.jpg/600x600bb.jpg
+- titulo: All I Want For Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/b5/58/9db5580e-83df-3cc3-650e-def972f55755/mzaf_11537053316013228951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/45/8c/34/458c3481-253a-8aaf-647c-28e9db90e000/886446442297.jpg/600x600bb.jpg
+- titulo: Diggin' On You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/4f/45/454f4504-6122-6c59-34f3-d00818b022d6/mzaf_6557349981531425114.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/47/1a/38471a5b-66ef-50fb-b3d8-7fee74d2836a/196872534740.jpg/600x600bb.jpg
+- titulo: Dear Lie
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/1d/bf/531dbfc2-cf16-4e01-08a0-9d6e97fbe896/mzaf_6676842108923738225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/0c/2d190ce6-a157-6364-b5b4-e9b00265d313/mzi.ucefobwj.jpg/600x600bb.jpg
+- titulo: It's Sunny
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/2b/5b/102b5b89-de23-947a-7fd6-f41787701f3e/mzaf_10281559138015224479.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/ec/d7/08ecd76c-8975-3236-8ac4-7771808cef7d/40232615481.jpg/600x600bb.jpg
+- titulo: Baby-Baby-Baby
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/84/99/6c8499b1-b5bd-f3bb-ade5-df091330aaa2/mzaf_2839408984882892560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/8c/b8/2f/8cb82f6e-6e0d-6971-cc86-a293178c23ce/886444247122.jpg/600x600bb.jpg
+- titulo: Kick Your Game
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/a8/61/e5a86197-7ece-4738-0968-f65ffc7fa8a7/mzaf_17563132307499625290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/a8/69/14a86912-841d-3cb8-cf55-0439b15c6cab/dj.mjduepez.jpg/600x600bb.jpg
+- titulo: Take Our Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/8d/b3/fa8db345-5088-21de-8b35-7b4a646bc31d/mzaf_10098790925572913057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/a8/69/14a86912-841d-3cb8-cf55-0439b15c6cab/dj.mjduepez.jpg/600x600bb.jpg
+- titulo: I Miss You So Much
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/14/82/0c14826b-ce51-6e8d-6423-092aea264e4b/mzaf_1671711369975466239.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/19/0c/2d190ce6-a157-6364-b5b4-e9b00265d313/mzi.ucefobwj.jpg/600x600bb.jpg
+- titulo: Sleigh Ride
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/4d/de/af4dde3f-f5e2-2163-86ae-e7808082f053/mzaf_878709816454535890.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/46/02/2c4602a1-7c0f-198b-fc20-4dd73a71124f/mzi.omijuwxs.jpg/600x600bb.jpg
+- titulo: Come On Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/3e/b9/8c3eb97d-3c79-71e7-119e-5e0e1febd1ce/mzaf_2689276462259696343.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/94/0f/d0940f87-3c4e-4e47-7ca8-86272fc93aab/dj.egyjyybr.jpg/600x600bb.jpg

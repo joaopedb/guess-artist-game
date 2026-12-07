@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Police
+revisado: true
+revisar: []
+estreia: 1977
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#143844'
+parecidos:
+- david-bowie
+- u2
+- inxs
+- genesis
+- tears-for-fears
+- queen
+- simple-minds
+- r-e-m
+- dire-straits
+- pink-floyd
+- sting
+- the-rolling-stones
+- fleetwood-mac
+- duran-duran
+- billy-idol
+fontes:
+  musicbrainz: 9e0e2b01-41db-4008-bd8b-988977d6019a
+  deezer: 1981
+faixas:
+- titulo: Every Breath You Take
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/e4/66/fee46681-9bbc-358a-ba0f-51d39feabf8b/mzaf_16980938720718099101.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg
+- titulo: Message In A Bottle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/6f/6f/eb6f6f7b-9e96-b42b-01ff-1c9d85fa2260/mzaf_12652539612063264492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/2a/da/742ada22-9a00-1620-b72e-6667745b010a/16UMGIM60881.rgb.jpg/600x600bb.jpg
+- titulo: Roxanne
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/a7/6a/f7a76a18-cdc7-9222-12e8-98ceb6177f2d/mzaf_2178124545148447319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/de/29/47de29d9-5109-2020-d296-1021a7378574/16UMGIM60880.rgb.jpg/600x600bb.jpg
+- titulo: Every Little Thing She Does Is Magic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/1b/61/de1b6100-5666-bdbf-fe99-585f3522da99/mzaf_10461019432536329510.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/22/a8/8d22a8f9-fe4f-880a-667e-6127fbd78375/16UMGIM60878.rgb.jpg/600x600bb.jpg
+- titulo: Don't Stand So Close To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/d3/47/d5d3479e-e000-db05-700e-a0f6d7abbbd5/mzaf_8344955871442349381.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/6f/c1/2b6fc116-cb69-91eb-5401-e71383a7d1bc/16UMGIM60883.rgb.jpg/600x600bb.jpg
+- titulo: So Lonely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/bf/7b/62bf7bf0-75ed-13bb-6127-ca9033b222b1/mzaf_15251335101918607227.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/de/29/47de29d9-5109-2020-d296-1021a7378574/16UMGIM60880.rgb.jpg/600x600bb.jpg
+- titulo: De Do Do Do, De Da Da Da
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/e6/f3/9ae6f3be-b941-47b9-57de-fe3ea46d605a/mzaf_8246144083169711494.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/6f/c1/2b6fc116-cb69-91eb-5401-e71383a7d1bc/16UMGIM60883.rgb.jpg/600x600bb.jpg
+- titulo: King Of Pain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/b5/4b/57b54b97-e8f1-8ab9-9278-017d449b5803/mzaf_14077415660221328098.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg
+- titulo: Walking On The Moon
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/d2/cd/c0d2cd8a-0475-f536-1e45-f854160848a5/mzaf_4848104700318913919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/2a/da/742ada22-9a00-1620-b72e-6667745b010a/16UMGIM60881.rgb.jpg/600x600bb.jpg
+- titulo: Can't Stand Losing You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/cd/08/8ecd084d-df16-5262-bddf-2b94f3c4c226/mzaf_9202787750357708639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/de/29/47de29d9-5109-2020-d296-1021a7378574/16UMGIM60880.rgb.jpg/600x600bb.jpg
+- titulo: Spirits In The Material World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/68/01/d968011f-2c1a-53e3-ed21-7701df099e48/mzaf_11227312664514077969.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/22/a8/8d22a8f9-fe4f-880a-667e-6127fbd78375/16UMGIM60878.rgb.jpg/600x600bb.jpg
+- titulo: Synchronicity II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/f9/fb/b1f9fb93-dffd-cd0f-ad03-f84e55147734/mzaf_17115672058268955962.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg
+- titulo: Wrapped Around Your Finger
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/66/29/5a6629df-86ab-9f46-8151-407b328a9a90/mzaf_5283403741644575589.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg
+- titulo: Synchronicity I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/15/47/481547b8-c9d4-0db8-d0c2-242bb48def49/mzaf_17496794010612887796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg
+- titulo: Invisible Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/61/61/62616163-22f5-add5-a806-1d44472fa6a4/mzaf_17919602286552921224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d7/49/58/d74958bc-b4be-ccfb-5a66-1c355f2537d9/00602517920408.rgb.jpg/600x600bb.jpg
+- titulo: When The World Is Running Down, You Make The Best Of What's Still Around
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/9f/5b/bb9f5b17-3bad-5fe0-0d54-db506a3f44f8/mzaf_17833430856647740371.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2b/6f/c1/2b6fc116-cb69-91eb-5401-e71383a7d1bc/16UMGIM60883.rgb.jpg/600x600bb.jpg
+- titulo: Bring On The Night (Remastered 2003)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/da/4d/8cda4da8-6c7c-534c-10c9-93e9a808b7eb/mzaf_17603460147729877784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/2a/da/742ada22-9a00-1620-b72e-6667745b010a/16UMGIM60881.rgb.jpg/600x600bb.jpg
+- titulo: The Bed's Too Big Without You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/26/34/ac26348d-3c62-adb3-87de-629adba8d4a0/mzaf_8862027862769628720.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/e1/fa/62e1fa25-2c44-49d9-de33-34ab053ba5a7/07UMGIM08073.rgb.jpg/600x600bb.jpg
+- titulo: Driven To Tears
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/cb/4c/f9cb4c2d-a68d-7bc8-0d8f-a42308d52b1e/mzaf_18076026903618739080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/e1/fa/62e1fa25-2c44-49d9-de33-34ab053ba5a7/07UMGIM08073.rgb.jpg/600x600bb.jpg
+- titulo: Tea In The Sahara
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/9f/ad/4d9fad69-4469-c053-b0af-6037867baf92/mzaf_6483136172417754903.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a4/67/ba/a467ba62-87df-9d10-98d2-c517f68ac870/16UMGIM60882.rgb.jpg/600x600bb.jpg

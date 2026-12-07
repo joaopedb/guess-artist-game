@@ -4,8 +4,18 @@ revisar: []
 estreia: 1999
 origem: US
 formacao: banda
+genero: Indie/Alternativo
 cor: '#443734'
-parecidos: []
+parecidos:
+- thirty-seconds-to-mars
+- papa-roach
+- evanescence
+- nickelback
+- limp-bizkit
+- 3-doors-down
+- blink-182
+- three-days-grace
+- green-day
 fontes:
   musicbrainz: f59c5520-5f46-4d2c-b2c4-822eabf53419
   deezer: 92

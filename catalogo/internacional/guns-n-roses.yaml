@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Guns N' Roses
+revisado: true
+revisar: []
+estreia: 1986
+origem: US
+formacao: banda
+genero: Rock
+cor: '#745149'
+parecidos:
+- aerosmith
+- bon-jovi
+- ac-dc
+- kiss
+- pearl-jam
+- queen
+- metallica
+- slash
+- van-halen
+- deep-purple
+- scorpions
+- lynyrd-skynyrd
+- the-rolling-stones
+- the-who
+- black-sabbath
+- red-hot-chili-peppers
+- led-zeppelin
+- ozzy-osbourne
+- r-e-m
+fontes:
+  musicbrainz: eeb1195b-f213-4ce1-b28c-8565211f8e43
+  deezer: 663
+faixas:
+- titulo: Sweet Child O' Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/cb/f3/0dcbf381-7cbf-78b8-7f74-d5789adf65a1/mzaf_17081805577020235844.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/47/b7/5647b700-6b9d-9e72-ec9f-51140b6d4492/00602567673781.rgb.jpg/600x600bb.jpg
+- titulo: November Rain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/9a/55/e19a5588-dfc2-e881-f389-db9480bee664/mzaf_11886170249526146103.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/60/fe/ee/60feeeff-5679-5d14-aec8-b98e452ba81c/22UMGIM84636.rgb.jpg/600x600bb.jpg
+- titulo: Knockin' On Heaven's Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/89/c7/2589c7d3-0ff3-4c6a-9749-701905d04804/mzaf_10333496898164783588.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/8e/35/db8e356d-76e8-1e10-d7cb-87870bdbfad2/18UMGIM31437.rgb.jpg/600x600bb.jpg
+- titulo: Welcome To The Jungle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/0d/c5/600dc586-7fcc-f435-26be-751ad11c7692/mzaf_4053810104755384420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/600x600bb.jpg
+- titulo: Don't Cry (Original)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/96/9c/eb969c4a-a1a6-fac4-3e56-4519d4eaf1f9/mzaf_17863720350864695247.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/60/fe/ee/60feeeff-5679-5d14-aec8-b98e452ba81c/22UMGIM84636.rgb.jpg/600x600bb.jpg
+- titulo: Paradise City
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/2d/ec/0b2dec08-f03d-8a96-93a8-386a7d7b5091/mzaf_12821402190646617663.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/600x600bb.jpg
+- titulo: Patience
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/35/b5/8835b589-17b0-2c15-3658-80ac9790f435/mzaf_3359186037511875187.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f9/47/6a/f9476a43-2ea4-2db1-bfa1-852d463f8421/00602567673798.rgb.jpg/600x600bb.jpg
+- titulo: You Could Be Mine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/3a/30/6f3a303e-37e1-ea15-e8d5-329898dabde0/mzaf_13323902443864475244.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/8e/35/db8e356d-76e8-1e10-d7cb-87870bdbfad2/18UMGIM31437.rgb.jpg/600x600bb.jpg
+- titulo: Civil War
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/a9/44/c8a94470-f2d9-d5e3-f16d-56ab18eca48c/mzaf_2067465988855568811.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/8e/35/db8e356d-76e8-1e10-d7cb-87870bdbfad2/18UMGIM31437.rgb.jpg/600x600bb.jpg
+- titulo: Estranged
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/c1/e4/0fc1e492-d6aa-44d1-808a-700282282c4e/mzaf_6083624473043454847.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/d2/a7/36d2a729-330f-091f-334a-ca64d2d40d45/22UMGIM77901.rgb.jpg/600x600bb.jpg
+- titulo: Used To Love Her (Album Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/c4/ed/8cc4edb4-c131-06bb-9d36-0b6eadb98e0a/mzaf_2951948430510621868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8e/d9/ba/8ed9ba3b-bbb5-b7b1-7441-39e7f0f42699/00720642419823.rgb.jpg/600x600bb.jpg
+- titulo: This I Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/da/0a/29da0a0e-1fca-cd14-54b7-fffc12dcbbca/mzaf_1290960610025150928.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/7d/bb/cd7dbb63-491a-3d65-0b29-61886ef2cd84/00602517906099.rgb.jpg/600x600bb.jpg
+- titulo: Nightrain
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/ce/28/96ce28e2-6d24-6286-dec1-f82f4e1b85e5/mzaf_12555997845425757982.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/600x600bb.jpg
+- titulo: Yesterdays
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/06/7b/b1067b68-c536-2cd7-6974-35734eb7e416/mzaf_5225434022243837065.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/d2/a7/36d2a729-330f-091f-334a-ca64d2d40d45/22UMGIM77901.rgb.jpg/600x600bb.jpg
+- titulo: Rocket Queen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/20/0b/8b200b4d-a066-1aa9-de47-7e9d11d69406/mzaf_11902222878349127135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/600x600bb.jpg
+- titulo: Mr. Brownstone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/66/df/a566df3b-e04d-b16e-c131-24d300df44e8/mzaf_12162822361895285541.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cf/d7/0a/cfd70aa5-a0e7-e474-9f49-896d08290c4b/00606949055127.rgb.jpg/600x600bb.jpg
+- titulo: Sympathy For The Devil
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/55/e8/e755e813-40ef-8504-ad6a-c05a516e18a5/mzaf_3061429187179327213.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/4e/9c/b44e9c1c-54c4-0eab-544c-1c5d0933158a/20UMGIM52444.rgb.jpg/600x600bb.jpg
+- titulo: So Fine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/74/55/397455bf-70b6-ad97-1b05-25a145b36f1e/mzaf_18407911221516124992.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/db/8e/35/db8e356d-76e8-1e10-d7cb-87870bdbfad2/18UMGIM31437.rgb.jpg/600x600bb.jpg
+- titulo: My Michelle
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/54/27/a254279d-a28a-1983-890e-ea45bdb5a5a0/mzaf_2164923412967441258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/4d/c4/a04dc484-03cc-02aa-fa82-5334fcb4bc16/18UMGIM24878.rgb.jpg/600x600bb.jpg

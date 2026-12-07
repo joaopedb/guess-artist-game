@@ -1,0 +1,89 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Biquini Cavadão
+revisado: true
+revisar: []
+estreia: 1985
+origem: RJ
+formacao: banda
+genero: Rock
+cor: '#d38c47'
+parecidos:
+- capital-inicial
+- titas
+- os-paralamas-do-sucesso
+- nenhum-de-nos
+- barao-vermelho
+- ira
+- jota-quest
+- legiao-urbana
+- engenheiros-do-hawaii
+- lobao
+- skank
+- rpm
+- frejat
+- kid-abelha
+- ultraje-a-rigor
+fontes:
+  musicbrainz: null
+  deezer: 14570
+faixas:
+- titulo: Vento Ventania
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/ba/1f/18ba1f69-6c08-133c-2072-576f883dee98/mzaf_2673720868557551337.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/b8/09/04b809af-ea02-c29c-6a83-7bcb9136b66f/06UMGIM63373.rgb.jpg/600x600bb.jpg
+- titulo: Tédio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/e4/4d/9ee44d7b-694e-d216-a760-5aa4a90010f0/mzaf_1283376707594559136.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/e8/01/77e80146-66ca-a227-96b6-0783bf493df4/06UMGIM59318.rgb.jpg/600x600bb.jpg
+- titulo: Quando Eu Te Encontrar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/19/28/7719287a-cb08-f9be-8660-6803004aa23a/mzaf_842557161177850797.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a9/64/bf/a964bf4d-b440-f3f7-7428-39e74ced8aab/743217470029.jpg/600x600bb.jpg
+- titulo: Janaína
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/27/ef/ee27ef50-3850-32f4-9b84-70c52e17f389/mzaf_5321459599382286503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a3/26/ce/a326cef9-35b6-6b10-0e54-9240e1989f57/884977517729.jpg/600x600bb.jpg
+- titulo: Quanto Tempo Demora um Mês
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/53/36/7c/53367c58-a351-3232-52c8-af7d18b500fa/mzaf_11837506415438596880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/70/23/41/70234177-7192-6b7a-8d58-087cabf4e181/090222809093.jpg/600x600bb.jpg
+- titulo: Timidez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/69/61/f1/6961f16c-7917-9347-8aaa-c40a4d05996f/mzaf_10925372100670710695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/e8/01/77e80146-66ca-a227-96b6-0783bf493df4/06UMGIM59318.rgb.jpg/600x600bb.jpg
+- titulo: Vou Te Levar Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f3/ac/23/f3ac23c1-8473-10dd-7388-759554f64ca4/mzaf_14289450194484918330.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3c/2d/37/3c2d37af-f74d-4048-12a8-6707de183169/5054197240348.jpg/600x600bb.jpg
+- titulo: Dani
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/27/3c/db273cf8-077f-9562-85a3-bba0a6bbe565/mzaf_15970969228189132246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/f3/5c/bef35ce6-a036-1784-0ec9-bc80953fef5c/7898324309373.jpg/600x600bb.jpg
+- titulo: Zé Ninguém
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/53/5f/e6535f99-454b-121c-3891-c9a3fc0da931/mzaf_12007667260573257614.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/b8/09/04b809af-ea02-c29c-6a83-7bcb9136b66f/06UMGIM63373.rgb.jpg/600x600bb.jpg
+- titulo: Chove Chuva
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/7c/4d/987c4d9c-fb0f-6e79-416a-94f40e39eac9/mzaf_9768122102953562049.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/55/82/d2/mzi.tbahsjwe.jpg/600x600bb.jpg
+- titulo: Carta Aos Missionários
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/28/fe/4928fe0b-21a1-ed95-6299-c510fda95c80/mzaf_1314135787089611719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/2c/2d/04/2c2d049d-36de-a1a9-0de0-32fe5bb43e04/0.jpg/600x600bb.jpg
+- titulo: Impossível
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/c6/41/87c64161-3417-25d7-73d1-2323228b1ef1/mzaf_17609127655168227670.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/e8/01/77e80146-66ca-a227-96b6-0783bf493df4/06UMGIM59318.rgb.jpg/600x600bb.jpg
+- titulo: 'Múmias / Música Incidental: Wrap'
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/a7/12/5ca712c2-12a8-7912-a93c-4125c4e9974d/mzaf_9469977874853229193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2d/1f/3c/2d1f3c7b-72ba-05bc-f8ac-d058d1aa183a/00731458921424.rgb.jpg/600x600bb.jpg
+- titulo: No Mundo Da Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/cf/7b/9fcf7b14-8b1b-8fc6-36a5-9293ba909543/mzaf_695351691113316485.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/e8/01/77e80146-66ca-a227-96b6-0783bf493df4/06UMGIM59318.rgb.jpg/600x600bb.jpg
+- titulo: Camila, Camila
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/22/2e/57222e21-bc84-7688-b15f-162563351afa/mzaf_12845868769591066426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/f3/5c/bef35ce6-a036-1784-0ec9-bc80953fef5c/7898324309373.jpg/600x600bb.jpg
+- titulo: Múmias
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d2/31/66/d23166d9-4c4c-2b4c-6b72-e358976b86ae/mzaf_10754632046489186944.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/77/e8/01/77e80146-66ca-a227-96b6-0783bf493df4/06UMGIM59318.rgb.jpg/600x600bb.jpg
+- titulo: Aonde Quer Que Eu Vá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2e/1b/e8/2e1be820-e8b1-616a-2312-5130f5fac7ea/mzaf_15843128059847090858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/6e/ce/906ece60-12ae-4c51-91b3-3cd9ff119bb6/759108711607.jpg/600x600bb.jpg
+- titulo: Toda Forma de Poder
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/34/e3/c034e32f-1441-63aa-5a49-ee21aca80f25/mzaf_46524955505164241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/f3/5c/bef35ce6-a036-1784-0ec9-bc80953fef5c/7898324309373.jpg/600x600bb.jpg
+- titulo: Meu Reino
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/d0/d2/fad0d2a6-743b-d09a-e442-3dd22c5d46ac/mzaf_731259814302492859.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8e/fa/63/8efa6377-fa0e-caca-85c5-ea934906696b/752489255081.jpg/600x600bb.jpg
+- titulo: Então
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/8e/14/d38e1441-cca2-dc4f-7452-aa4198b8649d/mzaf_12000175706584972057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/4b/29/694b29dd-b10a-3801-58c4-206ef909f53a/1200214060442.jpg/600x600bb.jpg

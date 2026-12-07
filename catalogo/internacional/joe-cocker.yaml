@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Joe Cocker
+revisado: true
+revisar: []
+estreia: 1969
+origem: GB
+formacao: solo
+genero: Rock
+cor: '#cb3028'
+parecidos:
+- eric-clapton
+- rod-stewart
+- the-rolling-stones
+- tina-turner
+- elton-john
+- fleetwood-mac
+- bob-dylan
+- creedence-clearwater-revival
+- bruce-springsteen
+- dire-straits
+fontes:
+  musicbrainz: 32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb
+  deezer: 1866
+faixas:
+- titulo: Up Where We Belong
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/31/df/c231dfd4-80fc-edd0-0a6d-a27927864af0/mzaf_11183097834260216761.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/f3/26/d9f326b0-f196-82c7-15b8-5dcf85e20d9f/20UMGIM67235.rgb.jpg/600x600bb.jpg
+- titulo: With A Little Help From My Friends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/75/ae/c175aedb-d7cf-6959-b2fe-2eb9f175178e/mzaf_2824155462480965026.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/f3/bc/14f3bcca-264a-959e-f3eb-51b404cc081b/00602567821977.rgb.jpg/600x600bb.jpg
+- titulo: Unchain My Heart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/3d/e3/533de300-8d90-14b8-759e-9fa3f638b831/mzaf_17554555705008796968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e7/9b/22/e79b22b3-fa0d-9b9c-0d6c-7451488abce1/dj.favyedfk.jpg/600x600bb.jpg
+- titulo: You Can Leave Your Hat On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/3e/41/a93e41a9-68c6-7547-5a62-e6b311d8019e/mzaf_8622871346455487418.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/24/08/dd240898-9e04-5d72-2872-1de0820019ce/077774626859.jpg/600x600bb.jpg
+- titulo: You Are So Beautiful
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/7f/3b/887f3b30-145a-38ac-71c9-d13fa7eb4e50/mzaf_13242584046265435503.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/48/23/4348236d-60cc-4e0c-c386-f7a957106afd/06UMGIM32737.rgb.jpg/600x600bb.jpg
+- titulo: Don't You Love Me Anymore
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e8/9a/97/e89a974e-d76f-4631-7ac5-c1a157f4f331/mzaf_12468342761056475888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/fb/23/03/fb2303cf-561d-627c-6a2b-21a1df6b2861/5059460046825.jpg/600x600bb.jpg
+- titulo: Never Tear Us Apart
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/38/a9/be38a980-95d0-a082-9fcc-77a43bd978a1/mzaf_17468630050251376746.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/70/b5/5370b505-4ae4-c628-08a4-871d4ca63af3/dj.mxjclhcl.jpg/600x600bb.jpg
+- titulo: Woman To Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/6f/ee/536feed7-4b41-a034-c2ef-6031c8c1833f/mzaf_15808460865744633206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5b/ea/d1/5bead12e-ca98-112f-025e-e0c9a23bde9c/07UMGIM02208.rgb.jpg/600x600bb.jpg
+- titulo: N'Oubliez Jamais (Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/83/8f/22838f0e-8b30-0dc5-15a1-19337f14085c/mzaf_7894694582595121516.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/70/b5/5370b505-4ae4-c628-08a4-871d4ca63af3/dj.mxjclhcl.jpg/600x600bb.jpg
+- titulo: Hymn 4 My Soul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9a/b1/91/9ab1914d-2c7d-7f37-a6d9-6cc3ffb6cd94/mzaf_14590857221412925909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/aa/1f/b5/aa1fb5c3-c137-a43b-70cb-b03df2378557/dj.paqwsqar.jpg/600x600bb.jpg
+- titulo: When the Night Comes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f7/5c/9a/f75c9a15-3c99-74de-a18a-ad13dc47ccc8/mzaf_6661332131944976664.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/70/b5/5370b505-4ae4-c628-08a4-871d4ca63af3/dj.mxjclhcl.jpg/600x600bb.jpg
+- titulo: Feelin' Alright
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/78/e9/9878e907-3a3c-dbf9-a522-d5d477629224/mzaf_10534885674049343599.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/0e/63/980e639f-5a22-f1d4-7f48-f72e53e17889/15UMGIM78023.rgb.jpg/600x600bb.jpg
+- titulo: Don't Let Me Be Misunderstood
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/e3/ad/88e3ad01-f499-d07d-a787-471db51e112c/mzaf_2474834483909587773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features4/v4/9a/bb/1a/9abb1a47-9312-97a6-57ef-d36bb587f761/dj.apdmcidh.jpg/600x600bb.jpg
+- titulo: Sorry Seems to Be the Hardest Word
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/bb/68/f4bb68f9-281d-656b-3d21-e7cde96a6136/mzaf_1023524697442851708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/70/b5/5370b505-4ae4-c628-08a4-871d4ca63af3/dj.mxjclhcl.jpg/600x600bb.jpg
+- titulo: One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/45/c0/5545c08c-88fa-6278-3d27-a6ed7a1801e9/mzaf_15524876488798923807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/ec/00/0f/ec000fd4-1948-78df-73bc-4eca93f536d7/dj.svcqoizs.jpg/600x600bb.jpg
+- titulo: First We Take Manhattan
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/ed/24/d1ed24b1-7e15-4028-0290-63685f4f3df6/mzaf_17231810531383427671.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/70/b5/5370b505-4ae4-c628-08a4-871d4ca63af3/dj.mxjclhcl.jpg/600x600bb.jpg
+- titulo: I Shall Be Released
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/c8/74/8bc874e3-fcd9-fafc-8c62-33c8cbfb914e/mzaf_12699972633558690238.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/f3/bc/14f3bcca-264a-959e-f3eb-51b404cc081b/00602567821977.rgb.jpg/600x600bb.jpg
+- titulo: Summer in the City (Radio Edit)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/50/b5/8e50b5f2-bb7e-40ba-0320-2b7f2064cd74/mzaf_13926238937370304590.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/90/c4/7b/90c47b66-0cde-7460-b63c-d78c80136bbc/dj.vhjlbwdp.jpg/600x600bb.jpg
+- titulo: Night Calls
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/45/b6/c045b648-3238-f689-9e6f-bd1fc057e2f1/mzaf_8961984829233092826.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/b2/42/2d/b2422d74-460e-10f6-ad17-e10cadc6d8bb/077779888658.jpg/600x600bb.jpg
+- titulo: Ain't No Sunshine
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/e3/44/9fe34484-6a6b-1273-4017-f8db183b1fb8/mzaf_18162936098605623834.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/58/06/22/580622a6-e231-04cd-ec11-bff7812cdeaa/190295908058.jpg/600x600bb.jpg

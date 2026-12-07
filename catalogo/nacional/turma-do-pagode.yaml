@@ -1,0 +1,50 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Turma do Pagode
+revisado: true
+revisar: []
+estreia: 2003
+origem: SP
+formacao: banda
+genero: Pagode/Samba
+cor: '#c66a2e'
+parecidos:
+- pixote
+- mumuzinho
+- pericles
+- sorriso-maroto
+- thiaguinho
+- bom-gosto
+- ferrugem
+- di-proposito
+- doce-encontro
+- grupo-menos-e-mais
+- grupo-clareou
+- jeito-moleque
+- pique-novo
+- exaltasamba
+- tiee
+fontes:
+  musicbrainz: f8c99355-d4b3-433d-bef5-b584f915f509
+  deezer: 373974
+faixas:
+- titulo: Sua Mãe Vai Me Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/dd/ed/83ddedcd-86a8-975d-6687-ac7d7f792050/mzaf_7442511915411080000.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/85/6a/55856aee-91d6-7623-884f-57a2c157bbda/886447183533.jpg/600x600bb.jpg
+- titulo: Camisa 10 / Curtindo a Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/76/d3/7e76d3a9-09df-d36a-9303-856009bb8cf9/mzaf_9390803910870446675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/e6/98/77e69853-0824-1680-10bd-16eb3ef418c5/886447828205.jpg/600x600bb.jpg
+- titulo: Não Sou Brinquedo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/57/30/b3/5730b391-ece0-a9b8-fc4b-924fc5205481/mzaf_3632479508156263563.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4a/9e/af/4a9eafe7-fd36-a477-f295-7e5a99c60391/196871729499.jpg/600x600bb.jpg
+- titulo: Aonde Quer Chegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/3b/43/873b4365-7a51-c67a-afab-22dc7a9dbc0d/mzaf_4568498350997847540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a2/6c/77/a26c77b4-6b6e-e378-9cac-f1cfa1387669/886447313336.jpg/600x600bb.jpg
+- titulo: GPS
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/0f/8b/930f8bb1-5e16-04dd-6ff2-3d9b4262d699/mzaf_5536624497042247734.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/e3/c6/2de3c682-fc70-39bb-52ac-1bc144828c35/25UM1IM54306.rgb.jpg/600x600bb.jpg
+- titulo: Muito Cedo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/5f/5c/765f5cbe-9c3d-53a0-6aaf-2948caca5769/mzaf_6529608147587193498.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5f/f3/a6/5ff3a65f-d873-b484-c904-99db22a3e27b/886448075028.jpg/600x600bb.jpg
+- titulo: Fora dos Stories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/60/cc/dd60cc0a-118f-bab0-8ba0-72178d492906/mzaf_2327513772920502792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/98/73/37/98733739-0a71-6a62-e5e9-388c056c305f/886449761227.jpg/600x600bb.jpg

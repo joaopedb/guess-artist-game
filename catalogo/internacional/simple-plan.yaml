@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Simple Plan
+revisado: true
+revisar: []
+estreia: 2001
+origem: CA
+formacao: banda
+genero: Pop
+cor: '#1d333f'
+parecidos:
+- good-charlotte
+- blink-182
+- fall-out-boy
+- avril-lavigne
+- paramore
+- thirty-seconds-to-mars
+- green-day
+fontes:
+  musicbrainz: b345af35-205e-4eca-8006-029e5c20127e
+  deezer: 87
+faixas:
+- titulo: Welcome to My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/df/c2/0ddfc2a4-164c-fe09-22cd-b4dcf9a5386b/mzaf_10209171005670946447.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/54/f5/cf54f588-5d7a-daf8-4d83-687363fee798/mzi.vpdivcob.jpg/600x600bb.jpg
+- titulo: Perfect
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/ed/46/3eed46c8-36d2-ca76-57e6-764858fd612e/mzaf_14043666146912648988.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/42/2b/17422b02-e17a-5346-f184-4973ca24da91/603497859276.jpg/600x600bb.jpg
+- titulo: I'm Just a Kid
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/04/cb/fc04cbec-1009-65be-1f44-f074bb8c2f2f/mzaf_11200561571606537586.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/42/2b/17422b02-e17a-5346-f184-4973ca24da91/603497859276.jpg/600x600bb.jpg
+- titulo: Untitled (How Could This Happen to Me?)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/1c/7e/bc1c7ebc-f272-c0c5-23bc-e108ffb3f828/mzaf_7307032749279441249.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/c0/ee/a7c0ee52-66dd-25d8-c8fd-e50a7e556e6f/603497818440.jpg/600x600bb.jpg
+- titulo: Your Love Is a Lie (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5f/ca/ea/5fcaeae6-3570-7db2-84da-e3d9e59a391b/mzaf_10879589773848848673.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/a8/ea/be/mzi.dpyzmsps.jpg/600x600bb.jpg
+- titulo: Crazy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/32/ba/3732ba2d-2957-a254-b80c-19adec734f03/mzaf_12243931270705480281.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/54/f5/cf54f588-5d7a-daf8-4d83-687363fee798/mzi.vpdivcob.jpg/600x600bb.jpg
+- titulo: Shut Up!
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/9d/4d/049d4df7-6bb3-b5a2-f53f-c9b6f9a662e5/mzaf_17651441449539823702.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/54/f5/cf54f588-5d7a-daf8-4d83-687363fee798/mzi.vpdivcob.jpg/600x600bb.jpg
+- titulo: When I'm Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/39/21/ad3921a1-7b55-8843-eddf-22fdcd9fcc55/mzaf_12007814794132082370.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/02/50/96/mzi.sqhcrije.jpg/600x600bb.jpg
+- titulo: Astronaut
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/ac/ec/7aacec28-825d-626c-027b-e3184ea996dc/mzaf_6485810594994863957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/21/80/212180ca-2757-63c0-01f4-7ad2b3cb0362/mzi.jdaxvvib.jpg/600x600bb.jpg
+- titulo: I'd Do Anything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/be/6c/99be6ce3-3dfd-1a4a-18c9-ce64cc4ce4e8/mzaf_12388900137229979864.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/42/2b/17422b02-e17a-5346-f184-4973ca24da91/603497859276.jpg/600x600bb.jpg
+- titulo: Save You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/2c/f4/d62cf437-5128-6647-1baf-7a86435b387c/mzaf_8067816686018614223.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/02/50/96/mzi.sqhcrije.jpg/600x600bb.jpg
+- titulo: Perfect World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/d8/24/20d824ec-37d5-6c8f-1d25-861de459c65f/mzaf_16447570239585900002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/54/f5/cf54f588-5d7a-daf8-4d83-687363fee798/mzi.vpdivcob.jpg/600x600bb.jpg
+- titulo: Addicted
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/65/96/136596ee-30d0-ccbe-2947-81a7a83263e8/mzaf_13951078279497674245.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/42/2b/17422b02-e17a-5346-f184-4973ca24da91/603497859276.jpg/600x600bb.jpg
+- titulo: Take My Hand
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/c6/6d/15c66d28-aea3-f811-3b1f-bc270f36ab64/mzaf_10685871910380789255.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/69/b1/2769b136-8119-0424-7d81-71a878c3461c/mzi.uktpbqxg.jpg/600x600bb.jpg
+- titulo: Last One Standing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/a8/22/b5a82216-5ec8-391e-c8d8-79dfba17804a/mzaf_694731847290480384.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/90/6b/a7906bab-e126-2259-4f4b-e8ac30287726/075679961167.jpg/600x600bb.jpg
+- titulo: Jump
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/c2/4a/75c24a88-e8ff-8a25-57c2-d796e75ce7fd/mzaf_8331584692265580675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/54/f5/cf54f588-5d7a-daf8-4d83-687363fee798/mzi.vpdivcob.jpg/600x600bb.jpg
+- titulo: I Can Wait Forever
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/90/80/bd90807e-b7cc-2994-61ef-fb824659c319/mzaf_11089506616823090909.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/69/b1/2769b136-8119-0424-7d81-71a878c3461c/mzi.uktpbqxg.jpg/600x600bb.jpg
+- titulo: Me Against the World
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a5/e6/6a/a5e66ae9-fdf8-e576-5dc0-e90e5ff64b84/mzaf_1128714299781707617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/cc/00/e0cc0099-82cd-8890-edc9-2fd2c83920c5/mzi.zhayrodk.jpg/600x600bb.jpg
+- titulo: The Antidote
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/f8/1c/cff81cd5-3da8-f3ec-c6a9-dbc507b6ad54/mzaf_6714875752785146799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/ea/f7/7eeaf771-e29e-f373-3c1b-cda3d8a049ea/196292990300.jpg/600x600bb.jpg
+- titulo: This Song Saved My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/4d/56/024d56db-67a8-2e49-d2c0-ee3af8427bc3/mzaf_14590819857862025224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a7/90/6b/a7906bab-e126-2259-4f4b-e8ac30287726/075679961167.jpg/600x600bb.jpg

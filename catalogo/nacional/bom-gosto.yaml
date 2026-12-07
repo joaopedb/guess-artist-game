@@ -1,0 +1,48 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Bom Gosto
+revisado: true
+revisar: []
+estreia: 1997
+origem: RJ
+formacao: banda
+genero: Pagode/Samba
+cor: '#d2cbcc'
+parecidos:
+- pericles
+- turma-do-pagode
+- grupo-clareou
+- mumuzinho
+- tiee
+- pique-novo
+- pixote
+- doce-encontro
+- exaltasamba
+- thiaguinho
+fontes:
+  musicbrainz: 1cb71618-debf-444b-88bd-93be6ab07956
+  deezer: 192542
+faixas:
+- titulo: Camisa 10 / Curtindo a Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7e/76/d3/7e76d3a9-09df-d36a-9303-856009bb8cf9/mzaf_9390803910870446675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/e6/98/77e69853-0824-1680-10bd-16eb3ef418c5/886447828205.jpg/600x600bb.jpg
+- titulo: Agora Perdeu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/9a/5e/1c9a5e63-eecb-8e7a-90f3-e8591fcdd6e8/mzaf_12976268971510560791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/be/b4/37beb4d7-b04a-d7d2-0c64-f2eed7be8731/cover.jpg/600x600bb.jpg
+- titulo: Princípio, Meio e Fim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c2/b0/1f/c2b01fc2-1075-cf82-06f8-e3fe2e4e8278/mzaf_13839000319976470192.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/c0/37/d9c037bb-0c01-5ced-bfd0-3350edd90c3a/cover.jpg/600x600bb.jpg
+- titulo: Juramento do Dedinho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3b/96/9c/3b969c84-41cc-d010-5a9e-ba4b40e4c734/mzaf_17672900772248287880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ec/da/50/ecda509f-3867-cd1b-4ad5-be467236b042/cover.jpg/600x600bb.jpg
+- titulo: Pauperrecido
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/d5/91/76/d59176df-aafa-de76-9015-6d5f5e3620c6/mzaf_2827884514308888989.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/75/f8/24/75f824ce-31ee-0a01-9b3d-876cc6adc9f4/cover.jpg/600x600bb.jpg
+- titulo: Patricinha do Olho Azul
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/8e/c9/a0/8ec9a0d7-a39b-1211-7b67-0943d1c0f644/mzaf_14440671980052815544.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/ef/4f/d9ef4fe6-e0e4-11a3-2ae8-83d3585d3b5f/cover.jpg/600x600bb.jpg
+- titulo: Pega Senha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/69/1a/e7691ac6-4b5d-9d33-a195-5dce3d632a6c/mzaf_6569520758636267547.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8c/6b/01/8c6b0176-f48a-b827-957a-ec316458f09c/cover.jpg/600x600bb.jpg
+- titulo: Morar Com a Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/a1/85/0aa185dc-7c6c-f28a-231f-f31dba5a132f/mzaf_3589054756429821840.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6a/3c/d8/6a3cd8fc-817c-ad22-3264-ab9906b06898/0.jpg/600x600bb.jpg

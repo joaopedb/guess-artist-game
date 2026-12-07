@@ -1,0 +1,73 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ricky Martin
+revisado: true
+revisar: []
+estreia: 1991
+origem: PR
+formacao: solo
+genero: Pop
+cor: '#516877'
+parecidos:
+- enrique-iglesias
+- shakira
+fontes:
+  musicbrainz: 70ea63ea-70dc-4b63-951a-2c249d2b3b0a
+  deezer: 2789
+faixas:
+- titulo: Estranho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/c8/64/79c864fa-5958-399f-ed2f-ffc243db63f0/mzaf_8085973117962507090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/69/39/08693921-d9fb-8353-a451-cc034454e240/196874451960.jpg/600x600bb.jpg
+- titulo: Livin' la Vida Loca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/a7/cb/08a7cb6d-0618-3c01-6b80-2b92aaca7406/mzaf_15654413058067067771.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/600x600bb.jpg
+- titulo: María
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/b8/18/01b818ea-f24f-14a3-70bb-59f7bf38587b/mzaf_15108894054881284684.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/600x600bb.jpg
+- titulo: Puedes Llegar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/c5/86/73c586d2-ef64-70d5-40fd-c340ce7d5d5c/mzaf_1355517800991851036.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e7/8f/4e/e78f4eff-fdae-b432-ccc3-190517124ea6/05099997246657.jpg/600x600bb.jpg
+- titulo: She's All I Ever Had
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/0a/ee/b00aeecf-32a6-8a67-6ab1-e0675134fda4/mzaf_15492099523723614871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/600x600bb.jpg
+- titulo: Nobody Wants to Be Lonely (with Christina Aguilera)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/30/da/fd30da1c-6d27-d373-4dc9-3e0ee84252a8/mzaf_14729177281881349170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/79/7a/8d797a68-6df0-34d1-8792-e76ac1729f29/dj.yjbjtaqa.jpg/600x600bb.jpg
+- titulo: Canción Bonita
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/df/c5/f0dfc5d6-e5bb-0d90-7c1d-82ae1d7f4a2d/mzaf_12222622505910206701.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/75/7b/d8/757bd82b-0a9d-553b-a380-677ed5d2dfb9/886449160112.jpg/600x600bb.jpg
+- titulo: Qué Rico Fuera
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/05/80/38058023-8cdc-3c0d-9e0a-8d58e3bb71f5/mzaf_14857474681532224261.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d9/b9/11/d9b911da-bffd-a5b4-ea83-acbc95c3c48b/886449331833.jpg/600x600bb.jpg
+- titulo: La Copa de la Vida (La Canción Oficial de la Copa Mundial, Francia '98)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/8f/de/c78fded4-47d5-1d67-6a2d-94856b76bdef/mzaf_12856886368774527871.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/3c/ed/ab3cedd0-03a6-0802-ec42-2f48c4eb118c/074646989128.jpg/600x600bb.jpg
+- titulo: Asignatura Pendiente
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/84/bf/0d84bf0b-bb41-c93e-6ac1-dea52e48d1dc/mzaf_17495176144219105901.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/bd/2d/83bd2d82-2a48-e028-872f-d64c54c8fd81/886970090926.jpg/600x600bb.jpg
+- titulo: She Bangs (English Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/4c/a8/574ca87c-5c80-7f9c-911b-b504c3ccec13/mzaf_146236559742799458.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/79/7a/8d797a68-6df0-34d1-8792-e76ac1729f29/dj.yjbjtaqa.jpg/600x600bb.jpg
+- titulo: Tal Vez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/b4/36/67b43693-d76c-cce7-d621-d6bfc234fa0e/mzaf_5698179038868222171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/bd/d0/f8/bdd0f844-fe24-ecea-0334-9c17b060cded/mzm.ntotsynu.jpg/600x600bb.jpg
+- titulo: Vuelve
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/df/c7/badfc740-6642-d843-1428-39dbb2cc1bcb/mzaf_9062245046215460176.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4c/86/e0/4c86e052-080e-0cf4-b754-5938dc945c0d/dj.vkypdknq.jpg/600x600bb.jpg
+- titulo: Pégate (MTV Unplugged Version)[Radio Edit]
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/7a/bc/997abcb1-9092-2be3-545c-9e35b1083c0a/mzaf_7501438011728830764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/79/7a/8d797a68-6df0-34d1-8792-e76ac1729f29/dj.yjbjtaqa.jpg/600x600bb.jpg
+- titulo: La Bomba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/19/b9/da19b913-6030-67e7-0c16-274de8011310/mzaf_11111422479274029698.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8d/79/7a/8d797a68-6df0-34d1-8792-e76ac1729f29/dj.yjbjtaqa.jpg/600x600bb.jpg
+- titulo: Te Extraño, Te Olvido, Te Amo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/4a/8b/274a8ba4-bf13-4420-6586-8bd69dd4884a/mzaf_9335263874358571921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b8/f0/c4/b8f0c439-68b1-fdaf-c518-c14458218b1c/dj.guzgnbkw.jpg/600x600bb.jpg
+- titulo: Adiós
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/74/44/4474447a-7f8c-d82c-abc3-764b72e3bf4b/mzaf_1907457226795872628.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6f/7e/68/6f7e683d-1ef0-2724-edfc-c70f313350a1/dj.gpgasqyg.jpg/600x600bb.jpg
+- titulo: Tiburones
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/5c/2e/715c2eca-a0cb-acbf-c237-ea961cb42e33/mzaf_3692478051174740904.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ce/0b/54/ce0b545c-32ce-76ef-f1ec-88245d1957bb/886448245919.jpg/600x600bb.jpg
+- titulo: Falta Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d9/bf/95/d9bf950c-0fbf-a051-48db-330a9037d78c/mzaf_3142240714992644530.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/68/28/77/68287798-e245-5334-9bdc-1421288f859c/19UMGIM46784.rgb.jpg/600x600bb.jpg

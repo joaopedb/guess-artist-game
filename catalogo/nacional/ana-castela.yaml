@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ana Castela
+revisado: true
+revisar: []
+estreia: 2021
+origem: MS
+formacao: solo
+genero: Sertanejo
+cor: '#830706'
+parecidos:
+- lauana-prado
+- guilherme-benuto
+- luan-pereira
+- israel-rodolffo
+- diego-victor-hugo
+- ze-neto-cristiano
+- maiara-maraisa
+- clayton-romario
+- luan-santana
+- hugo-guilherme
+- naiara-azevedo
+- jorge-mateus
+- gusttavo-lima
+- matheus-kauan
+- icaro-e-gilmar
+- marcos-belutti
+- gustavo-mioto
+fontes:
+  musicbrainz: 276184c5-0fb1-4093-9158-d074941ca8b6
+  deezer: 123053672
+faixas:
+- titulo: Não é Pressa, é Pressão
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/bd/58/20bd5868-a9dc-068b-a361-a38af89ce147/mzaf_12444810847453973193.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/80/bd/2880bd95-2b9e-f30a-480c-a29fd3bf2108/7901055901478.jpg/600x600bb.jpg
+- titulo: Olha Onde Eu Tô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/43/01/5443014f-4ec7-75e1-0d31-24b1e6b0517d/mzaf_2114787832753399340.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/31/fb/d531fbc9-6f59-0268-71eb-6da4f5816cba/8447352922390.jpg/600x600bb.jpg
+- titulo: Sua Boca Mente (You're Still The One)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/5c/0f/005c0fd4-7c15-f9b4-acdb-d3eee5374853/mzaf_10501988349647992315.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/ac/ea/aeaceae3-1c9e-273c-ccbc-e323d62392c8/196873650159.jpg/600x600bb.jpg
+- titulo: É Que Eu Não Te Esqueci
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/5e/2e/a15e2e32-f124-fc6f-f6d4-a66b81fb8dfe/mzaf_3513549045859780622.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/09/67/02096771-6e9d-6ae3-1284-8994ddb03a9f/7901055901157.jpg/600x600bb.jpg
+- titulo: Solteiro Forçado (Boiadeira Internacional)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1c/45/e4/1c45e444-ab39-b0cc-ba21-24b5bb1d2b7a/mzaf_7821075173532336301.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/86/79/1b8679fe-bc58-68b2-3d36-12c8843f88a0/8721056717231.png/600x600bb.jpg
+- titulo: Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/00/02/99000295-3177-9fe0-03b0-9a5e6d1201d2/mzaf_10983864979374552676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/48/48/c14848af-ef9a-3ed7-3ef0-54da1ff18dbd/8721056665624.png/600x600bb.jpg
+- titulo: Era Sol Que Me Faltava
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/4a/e3/574ae3ae-5cd9-3a6c-3540-87e6dd8a5c92/mzaf_3328694119671983661.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/ec/db/1decdb19-9e87-393b-267d-74fea6f91736/7901055900310.jpg/600x600bb.jpg
+- titulo: Imagina o Trabalho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d6/8c/60d68c9e-2ab8-b5cf-c5dc-c92f586aed61/mzaf_5762795734513812744.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/d8/d9/54d8d901-d936-d8fc-6c41-6ccdf9e60e44/7901055901775.jpg/600x600bb.jpg
+- titulo: Processo Delicado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/44/39/8d44398e-7430-2b94-404d-a5bb57c239e7/mzaf_495316006013210079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/c4/64/a1c46483-d728-1fd2-ba32-77e967f12bed/26UMGIM12187.rgb.jpg/600x600bb.jpg
+- titulo: Nosso Quadro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/34/2b/97342bfe-053c-3af7-0bde-4f946740e110/mzaf_16655926684579155951.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/cc/61/13cc61a4-0c61-49be-fab8-1eba849ed05a/8720923452343.png/600x600bb.jpg
+- titulo: Ninguém Pode Saber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/81/9d/6a819d2a-8edf-cd03-f8d7-7338522d0751/mzaf_6042411656405667419.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/8a/8f/e68a8fcf-77b7-a9fa-26dc-fe1886b910cf/199806114742.jpg/600x600bb.jpg
+- titulo: DEJA VU
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/14/2d/1a142de8-3da4-010b-76bd-c87856bdd705/mzaf_5925603811242273067.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d0/2e/f7/d02ef752-d233-ceff-aa5c-00a8e3f2c0eb/196871663830.jpg/600x600bb.jpg
+- titulo: As Cowgirl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/b7/5f/a0b75fb4-27e8-dcbd-308b-ea6cb94bf446/mzaf_17465944399372248170.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/31/fb/d531fbc9-6f59-0268-71eb-6da4f5816cba/8447352922390.jpg/600x600bb.jpg
+- titulo: Duas Três
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2a/3f/c8/2a3fc8af-ba8a-6ea6-86fe-daa9d7d61957/mzaf_8572184618845982191.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/b5/31/bab531b2-50dd-a2df-b23f-2499e473dd77/196589871060.jpg/600x600bb.jpg
+- titulo: Jet em Balneário
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/41/df/9541dfd5-31b9-0d45-6057-506680bf0a6c/mzaf_5463743101581176289.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/a5/97/b4a597eb-fc30-cdd5-d0c0-05df11f6ab5c/8721253446491.png/600x600bb.jpg
+- titulo: Sem Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/bd/a0/77bda0a7-7477-7257-0eac-08568ae5c2a8/mzaf_15881883893505985426.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/70/99/5a709937-bc13-229b-e38c-ad5e4a267326/8721253405061.png/600x600bb.jpg
+- titulo: Roça Em Mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/45/36/ed453699-fe46-410c-238b-9436cb53ef18/mzaf_5466282110544167778.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/59/8c/e2598cc9-1259-be2b-1319-6a9ad4789a05/7891430735975.jpg/600x600bb.jpg
+- titulo: Não Vai Ver Nunca
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f6/3b/19/f63b1952-4ff8-9e6c-4dcc-7852fb3b12cb/mzaf_8805267407246889241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/47/fb/c0/47fbc09e-4967-a151-6ab7-1ec690e14dd4/8720996431832.png/600x600bb.jpg

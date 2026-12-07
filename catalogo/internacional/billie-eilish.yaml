@@ -4,9 +4,19 @@ revisar: []
 estreia: 2015
 origem: US
 formacao: solo
+genero: Indie/Alternativo
 cor: '#0e283f'
 parecidos:
+- lana-del-rey
+- labrinth
+- harry-styles
+- conan-gray
+- tom-odell
 - olivia-rodrigo
+- ellie-goulding
+- halsey
+- madison-beer
+- selena-gomez
 fontes:
   musicbrainz: f4abc0b5-3f7a-4eff-8f78-ac078dbce533
   deezer: 9635624

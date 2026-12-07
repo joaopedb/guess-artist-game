@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Pitbull
+revisado: true
+revisar: []
+estreia: 2004
+origem: US
+formacao: solo
+genero: Pop
+cor: '#989899'
+parecidos:
+- flo-rida
+- jennifer-lopez
+- jason-derulo
+- david-guetta
+- enrique-iglesias
+- black-eyed-peas
+- rihanna
+- timbaland
+- calvin-harris
+fontes:
+  musicbrainz: d262ea27-3ffe-40f7-b922-85c42d625e67
+  deezer: 776
+faixas:
+- titulo: Time of Our Lives
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/00/9e/b2009efe-79b6-9c37-9174-b40d8c20fe79/mzaf_14563046006140323165.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/75/81/4c/75814c15-a8a3-a505-4771-675410d26c9f/886446781617.jpg/600x600bb.jpg
+- titulo: Timber
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/d9/56/61d95679-bdac-4000-098e-8a56f61bfaab/mzaf_7998422178907458225.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/c5/af/1bc5af7d-ba57-a2a2-02ce-5a07c1a1074b/886444305686.jpg/600x600bb.jpg
+- titulo: I Know You Want Me (Calle Ocho)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/49/fa/a749fa9b-de55-f360-9172-b8c9717d46eb/mzaf_17243986298987820272.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0f/35/7f/0f357fb2-1cd4-7dd3-87cf-e89f5bc85412/mzi.yqtvqpor.jpg/600x600bb.jpg
+- titulo: Now Or Never
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/6d/0b/226d0bf3-19d8-5c77-aa3d-21e73955bbca/mzaf_3503794155441788224.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/89/72/0b8972b6-ce21-6390-d1d2-f5aea3897c99/198846486307.jpg/600x600bb.jpg
+- titulo: Hotel Room Service
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/e4/a2/e1e4a294-8da7-c2b6-e169-2a8d00a69a6f/mzaf_15173463376637994854.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0f/35/7f/0f357fb2-1cd4-7dd3-87cf-e89f5bc85412/mzi.yqtvqpor.jpg/600x600bb.jpg
+- titulo: Dance Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/59/50/fe5950c3-00bc-5e4b-62aa-dcf7935ffd8b/mzaf_3243677091030176860.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c1/bb/f7/c1bbf743-efcc-af8b-c37b-4aeb97c47900/886443535084.jpg/600x600bb.jpg
+- titulo: No Lo Trates
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/be/12/2bbe12ab-2015-2011-f304-f7ac93bff813/mzaf_16857990637604639150.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/65/1e/63651edf-6f48-ae85-e91a-c6da6e792cb7/193483675503.jpg/600x600bb.jpg
+- titulo: Back in Time (featured in "Men In Black 3")
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/4b/72/344b7247-28b9-00d0-a4f5-fd28c0326b8a/mzaf_16829935868577400792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/b7/29/1b/b7291bde-01f1-cb7e-4d57-b2fe22b21006/886443668492.jpg/600x600bb.jpg
+- titulo: Rock the Boat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/dd/64/dfdd64f8-68bb-9d63-5392-3830abbd4734/mzaf_5452407767102792836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/db/8d/e9db8d77-9b90-f396-19d5-c30f593735e6/3596975180399_cover.jpg/600x600bb.jpg
+- titulo: Como Yo Le Doy (Spanglish Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/04/a4/6304a416-089e-fefe-bdfb-e228eef72026/mzaf_13378137314133530623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/70/b4/3070b49b-b7fd-b31e-3e33-1203af0b4973/latinhits2015_iTunes.jpg/600x600bb.jpg
+- titulo: Echa Pa'lla (Manos Pa'rriba)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/5e/9d/575e9d06-fc11-a140-5b69-93716bb9bfe4/mzaf_7352902165087380780.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b3/59/c3/b359c3b2-b891-7ff0-5bde-04f4960a4e06/197188617905.jpg/600x600bb.jpg
+- titulo: Me Quedaré Contigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/ce/f8/fbcef86f-a5cf-b5ba-dcb8-d8b669c7ee12/mzaf_3528071345951403446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/85/76/708576e4-3947-8e82-5370-059a2f91afef/194491680657.jpg/600x600bb.jpg
+- titulo: Blanco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/e3/90/23e3909b-b398-7ee2-b8a5-253e6af0786d/mzaf_13877757569329029421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/17/e9/95/17e995d2-6877-e253-e6c6-065c970c9c96/15UMGIM06297.rgb.jpg/600x600bb.jpg
+- titulo: Mmm Yeah
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/d1/03/fdd10377-9dec-d717-62f2-140ff7e91e7b/mzaf_7582058548811987947.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/91/db/af91db10-09c2-bd7c-cd29-84bea6df16d5/4050538235999.jpg/600x600bb.jpg
+- titulo: The Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/81/0c/c6810cef-5ef3-edf4-00ea-70406ce4d578/mzaf_14302879860564766166.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/03/6b/b0/036bb0ff-56f0-3972-854c-be54527cf7ae/886788875234.tif/600x600bb.jpg
+- titulo: Tamo Bien
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/37/46/2e3746cf-fd22-95b4-2b04-a01a67214a87/mzaf_31531376229831942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/d0/fb/abd0fba8-d6d7-4b52-ba87-ffce314f0671/199066761458.jpg/600x600bb.jpg
+- titulo: Pa' Los Envidiosos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/58/85/ad588519-0acb-5fc6-6511-7b92cc81816f/mzaf_18108132516510822321.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/c2/fb/38c2fb5b-4af8-344a-af97-8f8e05567030/885288824254.jpg/600x600bb.jpg

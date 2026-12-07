@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Janet Jackson
+revisado: true
+revisar: []
+estreia: 1982
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#5f3e28'
+parecidos:
+- whitney-houston
+- mariah-carey
+- toni-braxton
+- mary-j-blige
+- destiny-s-child
+- tlc
+- brandy
+- kelly-rowland
+- boyz-ii-men
+- aaliyah
+- usher
+fontes:
+  musicbrainz: 6be2828f-6c0d-4059-99d4-fa18acf1a296
+  deezer: 262
+faixas:
+- titulo: Call On Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/9b/52/6f9b52f1-4ba5-4d58-8dd0-8997e6ac28f8/mzaf_7686799957086192057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e2/df/44/e2df44b8-bd0a-7288-1323-464a86bbe307/13UABIM57112.rgb.jpg/600x600bb.jpg
+- titulo: Come Back To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/69/e3/2a69e3df-217f-e05f-0938-76e6d13c6189/mzaf_6665849467440037099.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/76/e2/aa/76e2aace-64a2-7100-9205-ad87c654abee/19UMGIM80918.rgb.jpg/600x600bb.jpg
+- titulo: That's The Way Love Goes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/b8/60/31b8605f-cd47-d363-df10-be824fa8c55e/mzaf_1024093574116992093.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b6/3a/15/b63a15ba-dd50-62b0-4054-03a81241774a/00602567743217.rgb.jpg/600x600bb.jpg
+- titulo: All For You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/ff/3f/deff3ff3-b7c1-f840-f848-8e40af695727/mzaf_6226773527009167708.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/ab/25/04ab2585-dd7b-dfed-3afe-86800393a7c2/13ULAIM48853.rgb.jpg/600x600bb.jpg
+- titulo: Let's Wait Awhile
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/71/b6/15/71b61524-fe3e-6e07-f835-f448d717e0cb/mzaf_17038261892622239433.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a7/c5/68/a7c568b4-7d05-5d74-9f10-f1501b1c319b/19UMGIM40365.rgb.jpg/600x600bb.jpg
+- titulo: Got 'Til It's Gone
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/25/05/922505d5-1b8b-3b7a-5e02-ac3cf953b2d4/mzaf_9918017984505414719.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/ba/cf/21bacf43-5878-e76b-e018-ca936a8243a7/22UMGIM92303.rgb.jpg/600x600bb.jpg
+- titulo: Doesn't Really Matter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/d7/14/3fd7140c-ccdf-32a8-3334-832f7e8d5874/mzaf_11048236996397616197.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/89/fe/09/89fe0917-a118-e303-846c-bd7074a2b273/10UMGIM22167.rgb.jpg/600x600bb.jpg
+- titulo: Feedback (Single Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/f8/d0/aef8d0a2-9788-0ef3-efb6-c639da569749/mzaf_4771756980141095706.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/e9/df/90e9dfe8-dff2-be03-b453-8eca970c5538/08UMGIM07041.rgb.jpg/600x600bb.jpg
+- titulo: Together Again
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/bf/48/b7bf48f5-2dd4-3739-c37a-028f1ffeb4e6/mzaf_10888800868396462439.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/de/51/5a/de515a93-9268-c84b-48ea-4d0b67565437/13UABIM53092.rgb.jpg/600x600bb.jpg
+- titulo: Go Deep
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/79/74/817974a8-0a6d-fd05-7b56-e16dcd6f6e63/mzaf_2790057027272732400.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c3/c4/94/c3c494ca-7981-9b5b-ea15-4804ffd7edd8/13UABIM57025.rgb.jpg/600x600bb.jpg
+- titulo: Any Time, Any Place
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/61/b6/9f61b6ab-0a4a-db7f-3d6f-45bfa0477031/mzaf_13950839017517931950.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/4f/e6/544fe617-3dea-7e23-68a8-3a34f10be174/23UMGIM38698.rgb.jpg/600x600bb.jpg
+- titulo: Truly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/3c/b5/923cb506-3fcc-fb0d-0826-ed33dc52df23/mzaf_2135154894852795877.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b1/72/43/b1724362-7022-56f1-512a-6a4c10d356e4/13UABIM51454.rgb.jpg/600x600bb.jpg
+- titulo: Rhythm Nation
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/49/1b/a6491bd3-0617-ed61-0896-6307e0959ff1/mzaf_12782818203895059487.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/67/c2/0867c2b5-c9e8-81c9-8259-5dac2ba26971/00602567822424.rgb.jpg/600x600bb.jpg
+- titulo: So Excited
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/2e/b2/4e2eb2ec-6111-2c5b-6ca3-5736449cf2ef/mzaf_16675963603406525002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e2/df/44/e2df44b8-bd0a-7288-1323-464a86bbe307/13UABIM57112.rgb.jpg/600x600bb.jpg
+- titulo: All Nite (Don't Stop)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/29/8f/d3298f78-3b8c-abe8-7171-8d464078f741/mzaf_2409334298210638783.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d2/80/5c/d2805c1d-5521-9f49-bcb0-a255cf284d51/13UABIM32700.rgb.jpg/600x600bb.jpg
+- titulo: Made For Now
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/4c/56/ee4c56aa-ac69-652f-7aab-85312fe84944/mzaf_1737547292786047769.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/62/0b/12620b7b-1b78-8c69-4e03-933c248b50ee/050742343897_cover.jpg/600x600bb.jpg
+- titulo: Every Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/f0/71/04f071e3-7568-7318-f51d-bf9a1d57fcda/mzaf_14766421148391222648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/ba/cf/21bacf43-5878-e76b-e018-ca936a8243a7/22UMGIM92303.rgb.jpg/600x600bb.jpg
+- titulo: What Have You Done For Me Lately
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/f5/ed/2af5edf4-653e-d480-0d2e-0577874feffd/mzaf_8320994906426018495.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/67/c2/0867c2b5-c9e8-81c9-8259-5dac2ba26971/00602567822424.rgb.jpg/600x600bb.jpg
+- titulo: Funny How Time Flies (When You're Having Fun)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/2a/ed/9d2aed19-ea6f-3fb9-b438-511ffdb34e6a/mzaf_13408875900501384617.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/b0/20/edb02000-b77f-22f4-6b7f-c46f62d4517c/00602547592361.rgb.jpg/600x600bb.jpg
+- titulo: Runaway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/73/0e/ef730e85-75cf-66ff-82f1-62f224104e8d/mzaf_104858334567595118.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/67/c2/0867c2b5-c9e8-81c9-8259-5dac2ba26971/00602567822424.rgb.jpg/600x600bb.jpg

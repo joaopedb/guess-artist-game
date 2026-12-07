@@ -1,0 +1,70 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Trey Songz
+revisado: true
+revisar: []
+estreia: 2005
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#bdbdbd'
+parecidos:
+- usher
+- chris-brown
+- jeremih
+- ne-yo
+- ciara
+fontes:
+  musicbrainz: 4d7304f6-7fe3-4959-9d98-01a5af84afe6
+  deezer: 11134
+faixas:
+- titulo: Na Na
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/ae/fb/57aefb65-0529-1ba3-2362-c6300c72d255/mzaf_12927867140450357935.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/e2/6d/01/e26d0149-15e5-cb0c-2316-8ca9358b6e74/075679944085.jpg/600x600bb.jpg
+- titulo: I Need a Girl
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/ed/f9/7aedf935-d3d1-9a28-6db3-17e328d0df5e/mzaf_2945717106365937204.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/c5/eb/fcc5ebfa-2d10-8257-1c46-62e558385a08/mzi.lypsoapj.jpg/600x600bb.jpg
+- titulo: Can't Help but Wait
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/ad/2c/23ad2c50-3410-4503-e0bb-bd03bd2496e7/mzaf_2548454111671185181.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/83/c4/36/mzi.mfrzixiv.jpg/600x600bb.jpg
+- titulo: Slow Motion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/8d/70/068d702b-60e3-3d46-1827-a3889c9c6bc9/mzaf_16801841676193606651.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/b1/79/1e/b1791e4d-6b60-3cb1-5c5d-979e35b7197b/075679930613.jpg/600x600bb.jpg
+- titulo: Neighbors Know My Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/6b/e0/916be011-61dd-0262-bdb9-c14e120b8a9c/mzaf_14295857088692844836.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/c5/eb/fcc5ebfa-2d10-8257-1c46-62e558385a08/mzi.lypsoapj.jpg/600x600bb.jpg
+- titulo: Nobody Else but You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/6a/42/9b6a4250-a39c-c8de-4fdf-d49e43ded1a6/mzaf_8801855863675421812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/e1/f1/ade1f13d-8f08-1054-2427-092bf8cf3408/075679900876.jpg/600x600bb.jpg
+- titulo: Foreign
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/13/88/78138862-84bf-60c5-94d7-62ab86fb661a/mzaf_10836149074689665582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/80/63/d2/8063d290-9caa-e49f-7c51-c9bdb8f3eb52/075679927736.jpg/600x600bb.jpg
+- titulo: About You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/ac/b7/27acb757-a185-1046-1a94-9aec5d7917ea/mzaf_6772682316589015397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/80/63/d2/8063d290-9caa-e49f-7c51-c9bdb8f3eb52/075679927736.jpg/600x600bb.jpg
+- titulo: Lonely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/97/cb/8f97cb8c-c240-ab85-46f4-ad7a14f6f14a/mzaf_1212243453913409817.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/86/0d/e4860dab-6c7b-4672-27b9-f38c277639f3/198704373657_Cover.jpg/600x600bb.jpg
+- titulo: Heart Attack
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/2a/da/912ada6b-a888-83c1-3e78-06533fab51e3/mzaf_9494046088445273318.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/68/3c/25/683c253f-381f-6ea1-d4ee-909c13432e4c/075679961747.jpg/600x600bb.jpg
+- titulo: Can't Be Friends
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/fd/c9/9cfdc9e5-36d6-9b5b-38f6-fadf1c1ff9aa/mzaf_950035251522722451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/31/c1/c9/31c1c94b-3927-28b2-9327-0a8a4d2978fb/075679795540.jpg/600x600bb.jpg
+- titulo: All We Do
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/fe/87/effe872b-ca78-1fc5-a0be-bdfdb6d60883/mzaf_15749435331667670434.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/80/63/d2/8063d290-9caa-e49f-7c51-c9bdb8f3eb52/075679927736.jpg/600x600bb.jpg
+- titulo: Love Faces
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/45/cf/7d45cf05-92bb-7153-2232-ce9e4e39c380/mzaf_4906502614605264321.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/31/c1/c9/31c1c94b-3927-28b2-9327-0a8a4d2978fb/075679795540.jpg/600x600bb.jpg
+- titulo: Sex Ain't Better Than Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/ba/8b/59ba8b63-6930-7a33-588b-8856f475e80b/mzaf_2926704951527216402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a6/db/8a/a6db8a38-bcc0-74c6-9052-181c366d5592/mzi.zwqhgofn.jpg/600x600bb.jpg
+- titulo: Song Goes Off
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/59/d9/c859d92b-7796-2ae9-0904-23c51e14f858/mzaf_15201999858443211538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ad/e1/f1/ade1f13d-8f08-1054-2427-092bf8cf3408/075679900876.jpg/600x600bb.jpg
+- titulo: Missin' You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/13/94/5613946f-f827-1bd4-10da-32d98b392777/mzaf_5287937588372017406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/83/c4/36/mzi.mfrzixiv.jpg/600x600bb.jpg
+- titulo: Gimme a Chance
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/1c/04/4b1c0476-7fdb-571e-de75-5d3b3eeac24d/mzaf_4593261677324699910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/a4/55/92a45573-fc1b-26a1-a298-20dd52ef501f/198704444012_Cover.jpg/600x600bb.jpg

@@ -1,0 +1,90 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marcos & Belutti
+revisado: true
+revisar: []
+estreia: 2009
+origem: SP
+formacao: dupla
+genero: Sertanejo
+cor: '#d1732e'
+parecidos:
+- fernando-sorocaba
+- israel-rodolffo
+- joao-bosco-vinicius
+- maria-cecilia-rodolfo
+- henrique-diego
+- thaeme-thiago
+- bruninho-davi
+- cleber-cauan
+- humberto-ronaldo
+- maiara-maraisa
+- george-henrique-rodrigo
+- ze-neto-cristiano
+- diego-victor-hugo
+- jorge-mateus
+- felipe-araujo
+- munhoz-mariano
+- matheus-kauan
+- lauana-prado
+- lucas-lucco
+fontes:
+  musicbrainz: c05ad303-fad7-4919-9dc7-626eaccf923e
+  deezer: 263731
+faixas:
+- titulo: Eu Era
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/30/8a/08308a66-b97f-fc78-2667-4017305e03c2/mzaf_2206325619053885773.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/36/09/67/360967a9-9eba-a1b4-2005-710a944735a8/886446483023.jpg/600x600bb.jpg
+- titulo: Pena Que Cê Já Namora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/3e/6b/d23e6b36-09be-e659-056c-de96b91e8335/mzaf_15038411093509522107.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/0d/ee/730dee37-ce29-0490-7918-f659770050c0/196874541661.jpg/600x600bb.jpg
+- titulo: Do Que Seria Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/9c/52/3b9c5265-a72d-9397-bc76-7d426fc87366/mzaf_7870005576826448147.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/2b/4c/082b4c4a-672a-b05c-51f4-ee8a0699c877/196874954652.jpg/600x600bb.jpg
+- titulo: Domingo de Manhã
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/0e/c6/3f0ec6a7-d918-06f7-150b-f38f8b41076b/mzaf_3107545958584421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: Aquele 1%
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/64/f7/9264f719-6175-75fa-2524-f39a2153540c/mzaf_17691852813964949580.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/5d/ab/025dab66-5c25-43ee-5fa0-16953c5a2efb/886448525950.jpg/600x600bb.jpg
+- titulo: Romântico Anônimo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/ae/15/27ae154d-48c7-10d5-1a88-fd812b51bb50/mzaf_4530339728367633910.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/5d/ab/025dab66-5c25-43ee-5fa0-16953c5a2efb/886448525950.jpg/600x600bb.jpg
+- titulo: Tão Feliz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/ef/22/05ef2222-c0ed-6153-fa69-e4be6f9c4930/mzaf_6688623288747091945.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/5d/ab/025dab66-5c25-43ee-5fa0-16953c5a2efb/886448525950.jpg/600x600bb.jpg
+- titulo: Agenda Rabiscada / Você vai Ver / Vida Pelo Avesso
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/a3/48/cda348a6-ff37-c6bf-79ea-be26db0855d5/mzaf_12813745843257245960.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/5d/ab/025dab66-5c25-43ee-5fa0-16953c5a2efb/886448525950.jpg/600x600bb.jpg
+- titulo: Irracional
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/fd/b1/a3fdb1a0-0c1f-a220-74e4-232cc0a646b5/mzaf_17785020727693277914.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: Perdoa Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f9/15/a9/f915a951-049c-0c1b-d4d5-f1394ebe8b8d/mzaf_17625495098017695975.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6e/0c/f5/6e0cf50d-dd8a-2602-14a6-deed50ccd35f/05099968698751.jpg/600x600bb.jpg
+- titulo: Tudo No Olhar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/10/93/75/109375d2-9458-973c-cc05-ced79ce18430/mzaf_4402360024636323651.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/6e/0c/f5/6e0cf50d-dd8a-2602-14a6-deed50ccd35f/05099968698751.jpg/600x600bb.jpg
+- titulo: Homens Covardes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/11/a9/6111a9ec-483e-f412-27a0-f65b72eec107/mzaf_10453523232961353994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/2b/4c/082b4c4a-672a-b05c-51f4-ee8a0699c877/196874954652.jpg/600x600bb.jpg
+- titulo: Dupla Solidão / Silêncio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/0c/c4/1a0cc4ee-4955-c31c-b5db-479a47a7764b/mzaf_11330410883386654816.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: Amores São Coisas da Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/89/85/a6/8985a675-f044-9a4b-7002-f9c1902b4105/mzaf_5225258969739563336.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/b1/6c/78b16cec-7a26-d35e-bc50-a2c318d36a8c/886448842149.jpg/600x600bb.jpg
+- titulo: Mentirosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/b6/a3/12b6a394-1b6f-4d7a-598d-4295e539ae9a/mzaf_17142064927351866405.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: Os Corações Não São Iguais
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/c1/84/5ac184a2-6063-7386-37e2-925c58472bf1/mzaf_14767842623577282833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/b1/6c/78b16cec-7a26-d35e-bc50-a2c318d36a8c/886448842149.jpg/600x600bb.jpg
+- titulo: Tudo no Olhar / Sem Me Controlar / Perdoa Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/70/52/2370526a-6c5d-b7ee-3536-ea83cd380530/mzaf_2135450706795201117.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: 3,2,1
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/39/d7/8039d762-dc05-7011-4f8f-66aa37854b9a/mzaf_9114782933305088431.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/6d/dc/576ddc4e-79bf-0f0a-0ad0-e38208e2742b/886448525943.jpg/600x600bb.jpg
+- titulo: Poeira da Lua
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/49/4c/23494c12-e599-3613-dd41-719760cc0e32/mzaf_2080864786887339896.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/5d/ab/025dab66-5c25-43ee-5fa0-16953c5a2efb/886448525950.jpg/600x600bb.jpg

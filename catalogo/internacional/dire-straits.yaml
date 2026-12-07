@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Dire Straits
+revisado: true
+revisar: []
+estreia: 1978
+origem: GB
+formacao: banda
+genero: Rock
+cor: '#f4f4d2'
+parecidos:
+- pink-floyd
+- bruce-springsteen
+- the-rolling-stones
+- queen
+- joe-cocker
+- eric-clapton
+- fleetwood-mac
+- toto
+- the-police
+- genesis
+- rod-stewart
+- elton-john
+- the-who
+fontes:
+  musicbrainz: 614e3804-7d34-41ba-857f-811bad7c2b7a
+  deezer: 176
+faixas:
+- titulo: Sultans Of Swing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/97/ac/b697ac92-6cf1-19a4-803c-efe05b04dcd9/mzaf_3948405866313408921.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/6d/fb/676dfbc7-b763-582b-f60b-dab170b3c75e/06UMGIM60282.rgb.jpg/600x600bb.jpg
+- titulo: Money For Nothing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/00/49/6900491f-3304-305c-2c93-4f0af509b382/mzaf_10382975979045234546.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/09/4c/ec/094cecce-b9db-eee2-0763-4a9659148adf/22UMGIM34317.rgb.jpg/600x600bb.jpg
+- titulo: Walk Of Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/d7/71/9cd771e1-e984-26b3-accb-3c5fa7091116/mzaf_5807105140256757090.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: So Far Away (Full Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/03/11/7b03118a-2b4d-3264-e0c4-0a3e2029a066/mzaf_6143554803981535876.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/2e/58/e52e5826-29dc-0a9f-12b1-fafadb0b34ad/06UMGIM33900.rgb.jpg/600x600bb.jpg
+- titulo: Your Latest Trick
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/88/f3/ab88f30d-29cc-f431-2c2e-224826e5f32c/mzaf_15129629198937069378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: Brothers In Arms
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/9f/f8/949ff85d-7839-9282-8772-d880987377e6/mzaf_7050493810633576493.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: Lady Writer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/f3/e6/23f3e60f-35be-940e-0e04-bf80cbbf97d2/mzaf_14497610545210639585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/16/8d/69168d8a-ab5b-7406-8cf0-efcd4b5c12a8/06UMGIM43891.rgb.jpg/600x600bb.jpg
+- titulo: Why Worry (Remastered 1996)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/47/bc/4147bcd1-3fb7-20a3-836d-7d422d82a1bf/mzaf_4581049113338752325.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: Romeo And Juliet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/18/89/321889fc-ff8d-eb2a-583c-420e84da432a/mzaf_11817202016158130246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/55/c1/b955c130-6735-8f3c-3806-a361eaa860ae/06UMGIM38898.rgb.jpg/600x600bb.jpg
+- titulo: Down To The Waterline
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/f0/ca/3cf0ca93-4160-cf48-2863-aff97c675983/mzaf_9585373639975081852.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/6d/fb/676dfbc7-b763-582b-f60b-dab170b3c75e/06UMGIM60282.rgb.jpg/600x600bb.jpg
+- titulo: Telegraph Road
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/5c/86/015c8626-da8b-190f-0431-770996ec81c1/mzaf_11253027850979867300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/76/c7/01/76c701fc-c7dc-46ed-a3ab-d1fc729f373d/06UMGIM51073.rgb.jpg/600x600bb.jpg
+- titulo: Once Upon A Time In The West
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/cb/58/38cb58e8-aa93-071f-9c22-dd65d910d3c8/mzaf_8197838688133286893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/16/8d/69168d8a-ab5b-7406-8cf0-efcd4b5c12a8/06UMGIM43891.rgb.jpg/600x600bb.jpg
+- titulo: Six Blade Knife
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/53/90/615390a5-fb99-cf27-40e2-4dd2fa314a0a/mzaf_13708842613928816293.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/6d/fb/676dfbc7-b763-582b-f60b-dab170b3c75e/06UMGIM60282.rgb.jpg/600x600bb.jpg
+- titulo: Water Of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/37/a4/cd37a46d-2e39-23e4-7d9c-fc18d38dd038/mzaf_10569896527554038535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/6d/fb/676dfbc7-b763-582b-f60b-dab170b3c75e/06UMGIM60282.rgb.jpg/600x600bb.jpg
+- titulo: Ride Across The River (Remastered 1996)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/82/cd/b582cdef-bb87-4486-fc30-b2beb5fcdb86/mzaf_17078317804002010899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: You And Your Friend
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/c8/bc/e1c8bc81-83d9-150e-c621-e2167c52ff62/mzaf_9829576174572799799.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/df/ec/ba/dfecba2b-60ed-6ae1-137c-ad293182d3ee/23UM1IM04512.rgb.jpg/600x600bb.jpg
+- titulo: The Man's Too Strong (Remastered 1996)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/65/56/8b6556b7-ec38-3af8-de12-fabe4857bedd/mzaf_14532231495395357297.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/5c/4b/e65c4bc3-c707-7502-bff1-550815956bc6/21UMGIM32483.rgb.jpg/600x600bb.jpg
+- titulo: The Bug
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/56/f6/e456f649-eb84-5c93-9774-17401c91ff2d/mzaf_12692079862131331784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/a5/0b/ada50b09-34be-9715-0b80-130da5053cfa/06UMGIM59346.rgb.jpg/600x600bb.jpg
+- titulo: Heavy Fuel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/e9/5c/6ee95cb8-b7b8-4309-5e1b-e315c1ca3409/mzaf_8693322220695816956.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/a5/0b/ada50b09-34be-9715-0b80-130da5053cfa/06UMGIM59346.rgb.jpg/600x600bb.jpg

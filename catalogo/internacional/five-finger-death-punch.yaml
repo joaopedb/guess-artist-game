@@ -1,0 +1,59 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Five Finger Death Punch
+revisado: true
+revisar: []
+estreia: 2007
+origem: US
+formacao: banda
+genero: Rock
+cor: '#5e3f2d'
+parecidos:
+- disturbed
+- stone-sour
+- avenged-sevenfold
+fontes:
+  musicbrainz: 7e8571b1-7c5a-4739-bc51-73d422ee9d74
+  deezer: 158710
+faixas:
+- titulo: Wrong Side of Heaven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/fa/3c/b3fa3c01-b1bd-e993-590f-d890e3e9736d/mzaf_4965245220113829807.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/39/fd/cd39fda9-9044-dc52-8d75-9b66b2b86d41/846070096402.png/600x600bb.jpg
+- titulo: House of The Rising Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/94/0b/96940bd3-32b1-40a4-244a-356d64b41abe/mzaf_1026388194157519930.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6f/4d/09/6f4d0998-f97f-66e4-7d89-1452af06a306/193436353687_FDPVOLBoxSetCoverpxNOTOPBAR.jpg/600x600bb.jpg
+- titulo: Bad Company
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/b6/a0/84b6a085-8651-27b7-0398-8468164f3ff2/mzaf_4026077171354573940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/39/fd/cd39fda9-9044-dc52-8d75-9b66b2b86d41/846070096402.png/600x600bb.jpg
+- titulo: Far From Home
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/fc/e8/37fce8be-26f2-c4e6-4c63-b0b138509911/mzaf_11255431091748940423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/39/fd/cd39fda9-9044-dc52-8d75-9b66b2b86d41/846070096402.png/600x600bb.jpg
+- titulo: Gone Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/91/31/5f91314d-35e5-94db-1c0e-054f6903bc69/mzaf_16381426967947618151.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/03/26/6d0326d1-9e11-f24e-d2fc-f42641efa90b/849320021506.png/600x600bb.jpg
+- titulo: Wash It All Away
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/33/d3/de33d3de-4433-4477-803d-02e1739f164f/mzaf_1029311415840634582.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6d/03/26/6d0326d1-9e11-f24e-d2fc-f42641efa90b/849320021506.png/600x600bb.jpg
+- titulo: I Apologize
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/25/3c/38253cbe-698b-397a-65c0-fc984655869d/mzaf_9849508460564651733.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a1/cf/ba/a1cfba70-91ea-74fc-944e-9309a1611165/849320016489.png/600x600bb.jpg
+- titulo: Eye Of The Storm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/ab/c2/48abc2b3-80c1-920f-201f-610e311b3baf/mzaf_16798501671737356833.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/84/1a/1c841a53-ea24-bfb1-3802-b3b3da11f277/810202539105.png/600x600bb.jpg
+- titulo: Nails In The Coffin
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/52/ec/7052ec70-680f-5892-0193-636752c1d53a/mzaf_5629727416851312391.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/82/db/fb82db02-4018-569d-0626-abf8fb3551a9/810202539501.png/600x600bb.jpg
+- titulo: Lift Me Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/48/85/dd48852c-7dcb-5341-6f67-41ae93e6c13f/mzaf_6371292183048047051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/d5/63/5b/d5635b8d-b5c5-2a19-541c-1210f062a31f/0849320007463_1650x1650_72dpi.jpg/600x600bb.jpg
+- titulo: The Bleeding
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/0b/d8/240bd8a4-2bf7-48c5-c517-7e4f2182318e/mzaf_14432951266173811211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/39/fd/cd39fda9-9044-dc52-8d75-9b66b2b86d41/846070096402.png/600x600bb.jpg
+- titulo: Battle Born
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/c4/a7/37c4a742-a87b-67f6-33df-ff3ca646a02b/mzaf_8311160279576423402.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/39/fd/cd39fda9-9044-dc52-8d75-9b66b2b86d41/846070096402.png/600x600bb.jpg
+- titulo: Times Like These
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/1f/87/0b1f8734-2e01-0d58-aeee-043849e65783/mzaf_2385818432291745677.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/cb/50/c8cb50c5-de12-d33c-3a88-1bf2fd2606fa/846070064104.png/600x600bb.jpg
+- titulo: In Time
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/09/cc/0a09cc66-d454-1c8d-910f-3e23788ab4ed/mzaf_3755741765468568502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/82/db/fb82db02-4018-569d-0626-abf8fb3551a9/810202539501.png/600x600bb.jpg

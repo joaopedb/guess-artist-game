@@ -1,0 +1,78 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Metallica
+revisado: true
+revisar: []
+estreia: 1983
+origem: US
+formacao: banda
+genero: Metal
+cor: '#040a0a'
+parecidos:
+- iron-maiden
+- guns-n-roses
+- slash
+- ozzy-osbourne
+- ac-dc
+- aerosmith
+- black-sabbath
+- scorpions
+- kiss
+- pearl-jam
+fontes:
+  musicbrainz: 65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab
+  deezer: 119
+faixas:
+- titulo: Enter Sandman (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/0d/54/690d54ca-def2-65b3-7ca1-5fed8f7a5188/mzaf_5625822267190589148.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/9b/1d/c69b1ddb-f873-53b4-9fc9-87ca49af2062/21UMGIM48676.rgb.jpg/600x600bb.jpg
+- titulo: The Unforgiven (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/03/f9/a703f91b-b19e-2eed-ade4-7b859ffd8758/mzaf_3345885374929703615.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/9b/1d/c69b1ddb-f873-53b4-9fc9-87ca49af2062/21UMGIM48676.rgb.jpg/600x600bb.jpg
+- titulo: One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/03/7b/99037bc0-6561-64ab-b5ba-eaae8373014b/mzaf_6715097270237005979.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/94/33/e1/9433e135-8bce-efa3-0054-df5f3e64cd89/18UMGIM52109.rgb.jpg/600x600bb.jpg
+- titulo: Whiskey In The Jar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/3c/26/643c2634-e6b2-600e-8fc1-43454470e71a/mzaf_9471295629830091716.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/9b/8d/1b9b8d14-8214-5b95-f743-f205065d5e3d/06UMGIM38080.rgb.jpg/600x600bb.jpg
+- titulo: Master Of Puppets
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/41/0d/45410d76-5a71-aa65-fb64-77df22ac615c/mzaf_1901010669135819171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/94/f7/1b/94f71ba1-a4d5-1f97-9438-1694dd2a3490/17UM1IM19945.rgb.jpg/600x600bb.jpg
+- titulo: Fade To Black (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/cf/f6/80cff6f8-72a5-9a1d-26b6-417da2f364c6/mzaf_6159471697777409242.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/46/ed/18/46ed18f7-012c-58f0-33b8-95914a2197b2/15UMGIM25536.rgb.jpg/600x600bb.jpg
+- titulo: Fuel
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/f9/64/83f96479-4d57-6ed7-f35f-a7b696f9a76d/mzaf_3246295622933911528.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/3c/8b/8a3c8bd5-25c3-4dea-e0db-ef9cabc5b628/26UMGIM40887.rgb.jpg/600x600bb.jpg
+- titulo: The Unforgiven II
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/73/70/43737089-8444-e1e1-d437-c28d461b6741/mzaf_16315006568422313605.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7e/6f/6a/7e6f6ac7-17e4-93bd-9c46-630dfc69a367/06UMGIM58980.rgb.jpg/600x600bb.jpg
+- titulo: Sad But True (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/e2/a1/c1e2a179-4031-47b0-12d3-523e538a6bab/mzaf_14514653224158810230.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/9b/1d/c69b1ddb-f873-53b4-9fc9-87ca49af2062/21UMGIM48676.rgb.jpg/600x600bb.jpg
+- titulo: For Whom The Bell Tolls (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/f8/14/d2f814ed-a48d-becc-f4bd-489d1a89b104/mzaf_6373597021972057819.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/fe/d8/12fed8c3-c30b-c224-45ae-e3d03e702fae/15UMGIM25536.rgb.jpg/600x600bb.jpg
+- titulo: Wherever I May Roam (Remastered 2021)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/dc/96/68dc962e-b5af-f1d4-a822-c23e549959a9/mzaf_8973701973924814776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c6/9b/1d/c69b1ddb-f873-53b4-9fc9-87ca49af2062/21UMGIM48676.rgb.jpg/600x600bb.jpg
+- titulo: The Day That Never Comes
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/72/72/7e727251-3ab3-0450-1501-86e54f428de4/mzaf_3752275761737497863.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a4/0b/70a40b09-f131-1e0e-32a5-6f514a2819df/08UMGIM17708.rgb.jpg/600x600bb.jpg
+- titulo: Seek & Destroy (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/4f/32/dd4f32e0-7a30-728f-2e2b-4534260043a6/mzaf_236377122296736347.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/74/9a/26/749a260f-ee68-d04f-bb7a-541c8e472bf7/15UMGIM25534.rgb.jpg/600x600bb.jpg
+- titulo: Turn The Page
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/a5/27/cfa527eb-1cde-6191-bb66-cc544ceb66d3/mzaf_9497680640366490052.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/9b/8d/1b9b8d14-8214-5b95-f743-f205065d5e3d/06UMGIM38080.rgb.jpg/600x600bb.jpg
+- titulo: Mama Said (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/d7/40/b3d74025-0440-941b-257f-76960bea7a9d/mzaf_11887707130170645367.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/5a/21/375a219d-9f40-08b6-bdc3-ede2195a2f3c/25UMGIM57552.rgb.jpg/600x600bb.jpg
+- titulo: The Memory Remains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/20/ed/8820ed2c-4c11-2108-368d-fbffb99e0125/mzaf_2619612805227205883.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ee/d7/e4/eed7e46c-0680-e3fb-e582-30a717f6fa87/06UMGIM49982.rgb.jpg/600x600bb.jpg
+- titulo: The Unforgiven III
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/8d/d9/188dd9d5-f6ca-dc29-1d82-d9b50a3125a5/mzaf_2192300686237515942.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/70/a4/0b/70a40b09-f131-1e0e-32a5-6f514a2819df/08UMGIM17708.rgb.jpg/600x600bb.jpg
+- titulo: Welcome Home (Sanitarium)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c8/51/65c851aa-4ec8-41b6-0557-03115a0d03a7/mzaf_7429362972147849858.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/9a/c0/829ac046-9ef9-b027-3257-c2ed6a515707/17UM1IM18688.rgb.jpg/600x600bb.jpg

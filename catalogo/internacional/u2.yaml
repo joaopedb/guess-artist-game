@@ -1,0 +1,85 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: U2
+revisado: true
+revisar: []
+estreia: 1979
+origem: IE
+formacao: banda
+genero: Rock
+cor: '#ac9d6c'
+parecidos:
+- r-e-m
+- the-cranberries
+- simple-minds
+- inxs
+- the-police
+- lenny-kravitz
+- david-bowie
+- queen
+- depeche-mode
+- tears-for-fears
+- the-cure
+- sting
+- alanis-morissette
+- duran-duran
+- coldplay
+- bruce-springsteen
+- dire-straits
+fontes:
+  musicbrainz: a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432
+  deezer: 163
+faixas:
+- titulo: With Or Without You (Remastered 2007)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/1f/0b/b61f0be5-94e7-0487-6507-38f9c9c71ab7/mzaf_4732149650781342076.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ba/3e/1aba3e49-70e9-7443-4c00-32364a9205b7/17UMGIM81723.rgb.jpg/600x600bb.jpg
+- titulo: I Still Haven't Found What I'm Looking For (Remastered 2007)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/e9/c8/52e9c8f2-bc0a-45a1-118c-dafabe629c63/mzaf_6690642936878497483.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ba/3e/1aba3e49-70e9-7443-4c00-32364a9205b7/17UMGIM81723.rgb.jpg/600x600bb.jpg
+- titulo: Beautiful Day
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/ec/84/29ec846c-769f-91f2-5e28-768fa9de514b/mzaf_17613297004823866094.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/89/0578893b-9dac-d88a-ee9b-3c42ac40b6a0/17UMGIM95495.rgb.jpg/600x600bb.jpg
+- titulo: One
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/98/db/b898db3b-0f25-8373-848a-424c84c66fd7/mzaf_460969000919923488.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a9/0d/55/a90d5517-b61b-16d3-dd07-34f3c57de46c/06UMGIM49176.rgb.jpg/600x600bb.jpg
+- titulo: Stuck In A Moment You Can't Get Out Of
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/c3/4b/49c34bdf-8b80-4116-3bb8-c164df6616e3/mzaf_14189566574420788436.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/d0/76/b0d076da-9171-34ff-bc3a-2edc2c4213a3/20UMGIM77148.rgb.jpg/600x600bb.jpg
+- titulo: Pride (In The Name Of Love) (Remastered 2009)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/ea/cb/94eacb0b-badc-5baf-d7f8-5ff6bd0a16a7/mzaf_3957566616900451257.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ba/3e/1aba3e49-70e9-7443-4c00-32364a9205b7/17UMGIM81723.rgb.jpg/600x600bb.jpg
+- titulo: Vertigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/4e/6c/7a4e6cfd-8c82-d84b-e532-4dc251be3b0d/mzaf_4729366778423265194.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/96/14/21961489-3856-0329-410e-22e4e293bb02/17UMGIM87715.rgb.jpg/600x600bb.jpg
+- titulo: New Year's Day (Remastered 2008)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/83/05/80830529-6381-3f0b-047a-39180da165b9/mzaf_1269421082070549709.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1b/ef/d1/1befd1b9-1e88-5cf1-30d8-530924ce9415/23UMGIM79468.rgb.jpg/600x600bb.jpg
+- titulo: Walk On
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/9a/9e/1e9a9e72-584f-6f9b-07de-a624831809be/mzaf_5449435303496793922.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/89/0578893b-9dac-d88a-ee9b-3c42ac40b6a0/17UMGIM95495.rgb.jpg/600x600bb.jpg
+- titulo: Stay (Faraway, So Close!)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/02/16/99021669-133d-ed77-1483-eb71681c9d50/mzaf_5647725198227516296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/1e/55/781e55ac-b0e5-67f4-89c0-658325c3dafa/17UMGIM98832.rgb.jpg/600x600bb.jpg
+- titulo: The Greatest Show On Earth
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/49/dc/3349dce1-6991-058c-1a02-bfcfa9608d26/mzaf_3698589284748696808.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/aa/69/22aa69a4-2ab6-c37b-1491-8f0d6423c2a3/26UMGIM93067.rgb.jpg/600x600bb.jpg
+- titulo: Elevation
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/5e/8a/225e8ab8-f99f-dc81-53f0-93129326c922/mzaf_14136686466866089460.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/78/89/0578893b-9dac-d88a-ee9b-3c42ac40b6a0/17UMGIM95495.rgb.jpg/600x600bb.jpg
+- titulo: Where The Streets Have No Name
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/71/63/217163d0-f6ba-e7d8-5e8d-8eb9a302481e/mzaf_17857449285264422566.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ba/3e/1aba3e49-70e9-7443-4c00-32364a9205b7/17UMGIM81723.rgb.jpg/600x600bb.jpg
+- titulo: La Reina
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/39/b0/ee39b046-8449-1223-21c1-cd39703b9b32/mzaf_1187805501904192791.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/aa/69/22aa69a4-2ab6-c37b-1491-8f0d6423c2a3/26UMGIM93067.rgb.jpg/600x600bb.jpg
+- titulo: Go (Carnaval De Luz)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/7a/24/6c7a245d-cb2b-77d8-d0c4-102b844bf248/mzaf_15117605097766672675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/aa/69/22aa69a4-2ab6-c37b-1491-8f0d6423c2a3/26UMGIM93067.rgb.jpg/600x600bb.jpg
+- titulo: City Of Blinding Lights
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/4c/b0/4f4cb055-e347-d5ef-3563-995b6a0c5268/mzaf_15282941089403953423.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/46/ca/ba/46caba17-44a7-12c6-7516-0218e40c7605/18UMGIM31594.rgb.jpg/600x600bb.jpg
+- titulo: The Saints Are Coming
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/3f/c7/d23fc7b5-83c9-9d8f-16eb-36133db4d5ad/mzaf_6852259665618742300.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3e/9f/cc/3e9fcc1c-8666-e5a9-4212-e957e48fd726/00602517131378.rgb.jpg/600x600bb.jpg
+- titulo: Street Of Dreams
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/b7/da/6fb7dacd-a9fd-cdaf-ad72-a67e0b22768a/mzaf_9905578934018623378.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/65/62/ed65623b-0799-fc33-f879-f1d41432ef4c/26UMGIM68907.rgb.jpg/600x600bb.jpg

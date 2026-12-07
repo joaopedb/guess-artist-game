@@ -1,0 +1,83 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Galantis
+revisado: true
+revisar: []
+estreia: 2012
+origem: SE
+formacao: dupla
+genero: Eletrônica
+cor: '#0b281d'
+parecidos:
+- the-chainsmokers
+- avicii
+- martin-garrix
+- steve-aoki
+- alesso
+- tiesto
+- jonas-blue
+- kygo
+- robin-schulz
+- clean-bandit
+- calvin-harris
+- afrojack
+fontes:
+  musicbrainz: a7229e38-bab7-48c1-9f35-9b4c49738b0f
+  deezer: 3265001
+faixas:
+- titulo: Runaway (U & I)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/7f/76/667f767b-768e-7625-b8e0-bf9377e9a997/mzaf_12944714671160695459.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/87/6d/1c/876d1c18-7777-ca9c-133e-f1fa8f54c00e/075679933492.jpg/600x600bb.jpg
+- titulo: No Money
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/34/bd/a534bd2e-2cc6-aef2-7ade-09b3fde51eac/mzaf_12156175518445896929.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/ce/4c/e9/ce4ce9df-1d33-4154-2829-2c3b1c405a66/075679911278.jpg/600x600bb.jpg
+- titulo: Heartbreak Anthem
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/c3/6d/d7c36df7-cf5d-8965-0718-bf9f7701eb6d/mzaf_5343704915975285002.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cf/72/3d/cf723dce-7b1f-97f8-052f-82122116b358/075679790828.jpg/600x600bb.jpg
+- titulo: Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/76/3d/50763d9e-80fe-40cb-714b-3054964caa32/mzaf_14811126407031028404.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/b1/66/31b166b2-739d-48db-1cad-c6e602dcab9e/22UMGIM13470.rgb.jpg/600x600bb.jpg
+- titulo: Peanut Butter Jelly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/b2/64/64b2642f-8eee-2dda-0e59-e97cd3a8f01c/mzaf_9180097047790178171.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/82/82/25828228-7afd-026d-0778-340e1de3aec1/075679933652.jpg/600x600bb.jpg
+- titulo: Fading Like A Flower
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/a9/b3/fea9b33e-7a23-f4f0-f27b-c64212ce22a1/mzaf_9031456335429370283.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/3d/fb/843dfb36-c127-7455-2140-c63d9d838d68/190296265914.jpg/600x600bb.jpg
+- titulo: Lighter
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/29/e5/7e29e5f2-f12d-edc1-db99-5c43950773b7/mzaf_16053645822802774695.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/26/31/68/26316864-238c-9e08-9f71-aeea6ac788cc/075679656933.jpg/600x600bb.jpg
+- titulo: Dandelion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/bc/ad/00bcad4e-b505-577f-0a64-18ec1b023a08/mzaf_7098431277142602130.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/32/e9/a5/32e9a592-5865-d894-9361-09d956c11019/075679795953.jpg/600x600bb.jpg
+- titulo: Damn (You’ve Got Me Saying)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/be/57/73be57a2-b4c6-2958-f8ff-8367fca3b144/mzaf_13007212182195115870.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ee/d6/c0/eed6c0bf-8d25-abbe-feb6-f7d20a1b6328/075679709707.jpg/600x600bb.jpg
+- titulo: Good Luck
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/c8/75/a6c8752b-6708-8bc2-736b-6119b0b8aac5/mzaf_17711242672783109893.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d2/a0/19/d2a0198b-6e52-356a-09d7-ac303b08efdd/22UMGIM18116.rgb.jpg/600x600bb.jpg
+- titulo: Mountains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/cd/49/0dcd497f-b70c-ca49-2134-58a1922cf159/mzaf_1686776812722788350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/55/9b/87559b89-519b-76b0-866a-3b093eac14ea/24UMGIM06316.rgb.jpg/600x600bb.jpg
+- titulo: Sweet Talker
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/4d/d4/b54dd4c2-9de0-02a2-69fe-c463579e6b4c/mzaf_9499315121483209142.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/70/ed/4c/70ed4c55-f604-a3b0-96fc-bdb3c1f40b47/21UM1IM31465.rgb.jpg/600x600bb.jpg
+- titulo: Gold Dust
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/8e/45/bc8e4582-ee27-cd23-b80a-79c0b390a66d/mzaf_17450352191631097766.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/82/82/25828228-7afd-026d-0778-340e1de3aec1/075679933652.jpg/600x600bb.jpg
+- titulo: In My Head
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/98/18/8f9818ab-d61c-0325-6ed8-48d4ab16de73/mzaf_5116845072019371442.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/25/82/82/25828228-7afd-026d-0778-340e1de3aec1/075679933652.jpg/600x600bb.jpg
+- titulo: Tell Me You Love Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/6e/b9/d76eb9d4-6966-afb0-7ab8-803745491640/mzaf_1891138020327609311.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/f7/72/b5f772a2-f75b-3aa1-5590-f50713e31ab2/075679894755.jpg/600x600bb.jpg
+- titulo: Sunshine (My Girl) (Galantis Reshine)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/bd/ff/9dbdff90-735f-e4a7-8fc3-5338a964144b/mzaf_11376117130253528416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/34/fd/d634fd5e-15d0-1870-1605-3d5b1d9fcc7b/00609137083698_Cover.jpg/600x600bb.jpg
+- titulo: Stay A Little Longer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/17/9a/b9179acd-5420-2cc9-36d5-30a506388dbc/mzaf_7266075207177803915.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/5a/cc/eb5acc1a-7d75-e2a1-9b6f-322a534a1fae/3607738.jpg/600x600bb.jpg
+- titulo: You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/1f/cc/2d/1fcc2dc2-7644-90e0-18ea-4d48e285e8c3/mzaf_1146172209208048001.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/5d/53/2d/5d532d69-e1c8-3586-1071-0f826f546417/dj.wjsbsgmw.jpg/600x600bb.jpg
+- titulo: Pretty Please
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/2f/a4/d12fa438-cf7f-c6df-f867-38b369183c61/mzaf_16731867465332335612.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/d8/89/b8d88906-c7e9-22f1-ad67-30182356fcc1/190296818615.jpg/600x600bb.jpg

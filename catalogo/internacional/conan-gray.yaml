@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Conan Gray
+revisado: true
+revisar: []
+estreia: 2016
+origem: US
+formacao: solo
+genero: Pop
+cor: '#2f2a22'
+parecidos:
+- olivia-rodrigo
+- girl-in-red
+- harry-styles
+- billie-eilish
+- sabrina-carpenter
+- madison-beer
+fontes:
+  musicbrainz: 850a8b03-98a7-4fd3-afbd-5e5520b4ef5f
+  deezer: 50633812
+faixas:
+- titulo: Heather
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/b0/08/dfb008d8-bd86-4091-21d5-8216881e3414/mzaf_5288004330582456914.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/18/08/a1/1808a1be-b5a9-5e69-583d-b8a357efd760/19UM1IM12338.rgb.jpg/600x600bb.jpg
+- titulo: Memories
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/ee/49/e2ee49c1-6509-5213-665e-bda0761d7864/mzaf_10097291751443274521.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/13/eb/23/13eb23c3-ac62-f3c1-46f9-2d6f56a01b66/22UMGIM34487.rgb.jpg/600x600bb.jpg
+- titulo: The Cut That Always Bleeds
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/1b/6a/141b6a5b-ac59-914b-9198-358400c6d0b3/mzaf_3641296987593025974.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/18/08/a1/1808a1be-b5a9-5e69-583d-b8a357efd760/19UM1IM12338.rgb.jpg/600x600bb.jpg
+- titulo: Family Line
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/c4/ea/4dc4ea80-ae05-6c8b-d815-d5df4cfb6ffa/mzaf_12970539483294760507.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cd/ea/7f/cdea7f8e-9d63-3d7f-e54b-4df8bc3520c0/22UMGIM49870.rgb.jpg/600x600bb.jpg
+- titulo: Lonely Dancers
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/de/4b/efde4b36-556e-1095-07f3-b8c3004b536c/mzaf_13411201639563800421.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/8c/46/fa8c46c8-0668-b148-969b-d5ebc0df0159/24UMGIM06009.rgb.jpg/600x600bb.jpg
+- titulo: Vodka Cranberry
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/62/bf/c462bf83-ed08-5576-267b-ae8e4e00b87e/mzaf_16743630135382705752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/95/f6/1b95f6d8-dcbd-2ce0-2c35-f2336de9bbc2/25UMGIM71376.rgb.jpg/600x600bb.jpg
+- titulo: The Best
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/dd/c9/98ddc93e-2ee5-523b-1b74-c4dfd25c7a3d/mzaf_14345458580255538290.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/f2/58/7bf25874-f709-5a74-bbd9-bc2b22b380a0/26UMGIM34052.rgb.jpg/600x600bb.jpg
+- titulo: Telepath
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/42/c5/1b42c5e3-8151-2597-fdc9-d0a523879275/mzaf_8750624039620992685.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5e/c1/99/5ec1990c-5cba-461f-4951-4a90d727b57d/21UM1IM28321.rgb.jpg/600x600bb.jpg
+- titulo: The Exit
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/8a/7f/418a7f66-4dd0-b1af-7f45-8a3e9a2cebe0/mzaf_4098838189767278657.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cd/ea/7f/cdea7f8e-9d63-3d7f-e54b-4df8bc3520c0/22UMGIM49870.rgb.jpg/600x600bb.jpg
+- titulo: People Watching
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/fc/e1/c0fce162-eacd-fab6-2fce-4fdb334846d4/mzaf_7138175953200058902.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/80/a0/01/80a001d2-b069-48b5-8039-8d59ce8b6dcf/21UMGIM50538.rgb.jpg/600x600bb.jpg
+- titulo: Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/49/e6/4449e69f-51aa-24d5-36d7-ab6e176eb8d0/mzaf_9551523435214632965.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/5b/f7/ea5bf73c-d06d-8f92-3b6b-a7ccf1ec1f57/22UMGIM49871.rgb.jpg/600x600bb.jpg
+- titulo: Never Ending Song
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/de/5e/69de5e8e-8c4c-c72c-5c9a-2dd13d9de4d1/mzaf_16979398489809250881.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c0/c2/1f/c0c21f0a-4351-41fe-60eb-ab964d98d28f/23UMGIM50371.rgb.jpg/600x600bb.jpg
+- titulo: Door
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/2d/e1/102de144-574d-7cae-d11e-45f99fc49e39/mzaf_5598941809164604665.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/f2/58/7bf25874-f709-5a74-bbd9-bc2b22b380a0/26UMGIM34052.rgb.jpg/600x600bb.jpg
+- titulo: Eleven Eleven
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ae/79/13ae79be-b0c2-1a42-71a6-e9a0e8e7213c/mzaf_616929721166710451.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/0b/9a/500b9aba-d89a-8a93-dfaf-9d4177199c42/25UMGIM71376.rgb.jpg/600x600bb.jpg
+- titulo: Disaster
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/f5/d1/ecf5d1ba-d7b7-1e9b-817a-2da7c466cb48/mzaf_12207582748540787802.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cd/ea/7f/cdea7f8e-9d63-3d7f-e54b-4df8bc3520c0/22UMGIM49870.rgb.jpg/600x600bb.jpg
+- titulo: Lookalike
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/31/7e/a8317e08-e2d1-c04f-a1a2-a0c972a4e490/mzaf_11035417320925452051.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1e/6d/5e/1e6d5ebd-af93-8e47-dbfc-18969b72a9f9/18UMGIM66643.rgb.jpg/600x600bb.jpg
+- titulo: Bourgeoisieses
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/e8/b1/dae8b12a-6f4e-de92-9c67-439db189e97b/mzaf_13298617251477785868.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fa/8c/46/fa8c46c8-0668-b148-969b-d5ebc0df0159/24UMGIM06009.rgb.jpg/600x600bb.jpg
+- titulo: Wish You Were Sober
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/d1/52/90d1526e-6ec0-15e8-bcee-6bf03296b23a/mzaf_10017895773455629744.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/43/73/e5437393-f818-e097-76b8-082631284a98/19UM1IM12339.rgb.jpg/600x600bb.jpg
+- titulo: Moths
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/a9/7c/f6a97c0b-4782-ce81-a227-3a41a3e418b8/mzaf_10808813956804809828.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/f2/58/7bf25874-f709-5a74-bbd9-bc2b22b380a0/26UMGIM34052.rgb.jpg/600x600bb.jpg

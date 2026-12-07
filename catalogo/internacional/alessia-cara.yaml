@@ -1,0 +1,81 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alessia Cara
+revisado: true
+revisar: []
+estreia: 2015
+origem: CA
+formacao: solo
+genero: Pop
+cor: '#bdcbce'
+parecidos:
+- sam-smith
+- anne-marie
+- charlie-puth
+- selena-gomez
+- zayn
+- shawn-mendes
+- nick-jonas
+- james-arthur
+- ellie-goulding
+- madison-beer
+fontes:
+  musicbrainz: 97e69730-3791-423b-9770-287261588854
+  deezer: 7890062
+faixas:
+- titulo: Here
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/26/9f/88269f77-b7d0-aee1-a752-6257fe769d95/mzaf_6037369297586050163.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/28/2a/29282a49-3ee2-3a4d-3ff5-16c10806aaa6/15UMGIM55240.rgb.jpg/600x600bb.jpg
+- titulo: Wild Things
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/99/1c/d4991c14-4564-31b7-9ebf-c7d21c8b2b72/mzaf_7507514585505479804.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/28/2a/29282a49-3ee2-3a4d-3ff5-16c10806aaa6/15UMGIM55240.rgb.jpg/600x600bb.jpg
+- titulo: Out Of Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/bc/ff/02bcff5d-be2b-9498-35f5-3a08e5d43b3a/mzaf_16448534613929232894.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/cd/d7/7f/cdd77f89-3712-7305-2e9e-b815d779b65c/19UMGIM28888.rgb.jpg/600x600bb.jpg
+- titulo: I'm Yours
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/f0/ce/08f0ced2-2346-0783-dccf-5b4dcc8e2d94/mzaf_11915564908635954028.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/28/2a/29282a49-3ee2-3a4d-3ff5-16c10806aaa6/15UMGIM55240.rgb.jpg/600x600bb.jpg
+- titulo: Feels Right
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/c5/bf/02c5bfa6-8537-37cf-1528-bf66a4c8409e/mzaf_8920525177584497314.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/41/60/e3416037-daab-ec7f-0222-446a6d74073b/24UMGIM72459.rgb.jpg/600x600bb.jpg
+- titulo: River Of Tears
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/38/3d/e9383d74-de18-c8c7-d317-3d4bb7891c84/mzaf_17436389248620529199.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/28/2a/29282a49-3ee2-3a4d-3ff5-16c10806aaa6/15UMGIM55240.rgb.jpg/600x600bb.jpg
+- titulo: Enter Sandman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/77/0b/d3/770bd360-cdf9-ebb2-ebea-95c1c4af550c/mzaf_3101398335529516729.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/48/1d/0d/481d0dbe-87be-52c2-8618-9f58186dfdeb/21UM1IM07232.rgb.jpg/600x600bb.jpg
+- titulo: Nighttime Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/bc/80/f0bc8027-dff8-469a-cc30-f6a97ec17767/mzaf_13996418203687294429.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/41/60/e3416037-daab-ec7f-0222-446a6d74073b/24UMGIM72459.rgb.jpg/600x600bb.jpg
+- titulo: Make It To Christmas
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/00/69/4700698b-9820-f977-af77-e71b203e4ee2/mzaf_11945681169125588420.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/4b/0f/fe4b0f5c-9bde-2144-2dcb-ed22dafa5be0/19UMGIM97613.rgb.jpg/600x600bb.jpg
+- titulo: Clearly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/de/13/4ade134c-1f1d-e02d-4f3b-132e41db97d1/mzaf_17298853109392821317.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/41/60/e3416037-daab-ec7f-0222-446a6d74073b/24UMGIM72459.rgb.jpg/600x600bb.jpg
+- titulo: Seventeen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/f8/27/6df827ca-7e4f-2adf-307b-3898f03457db/mzaf_18142047527237656793.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/28/2a/29282a49-3ee2-3a4d-3ff5-16c10806aaa6/15UMGIM55240.rgb.jpg/600x600bb.jpg
+- titulo: Growing Pains
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/f8/91/9cf891b4-0524-1e12-90db-ca256ff7f48a/mzaf_17385467215022755486.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/ea/db/d5eadb6b-d38b-4a1a-5bfb-bcde6ffccfa5/18UMGIM35134.rgb.jpg/600x600bb.jpg
+- titulo: Drama Queen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/59/84/4b59843e-5c57-eb95-dbb9-1deedb777185/mzaf_785658384411949032.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a2/77/6a/a2776ac4-798a-7881-9403-9253c0ae1479/21UMGIM83636.rgb.jpg/600x600bb.jpg
+- titulo: Run Run
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/9a/69/479a691c-236c-56ef-a725-4916b2e307b8/mzaf_2020018848693130639.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/16/39/b41639e1-160f-7e07-7859-ab0ae5141fbc/24UMGIM72459.rgb.jpg/600x600bb.jpg
+- titulo: Another Place
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/3f/f2/343ff2a4-c619-752d-e15a-bf51b6a3c882/mzaf_500971087026994287.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/03/67/560367f9-1b84-fb75-1e46-c959a793915a/19UMGIM81078.rgb.jpg/600x600bb.jpg
+- titulo: Jingle Bell Rock
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/6d/ad/f36dad0c-787c-5aa1-bd70-98906b6e0d35/mzaf_12092774379960850265.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/83/64/df8364b6-2ae1-f692-77a4-3854fce58559/24UM1IM35650.rgb.jpg/600x600bb.jpg
+- titulo: Slow Motion
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/70/a0/1170a046-d9ca-f23f-87a1-0eee637702b6/mzaf_2388340994107001991.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/41/60/e3416037-daab-ec7f-0222-446a6d74073b/24UMGIM72459.rgb.jpg/600x600bb.jpg
+- titulo: You Let Me Down
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/d2/fb/f8d2fbc8-273c-aa5e-553b-28d71ec3f944/mzaf_17990061801650791173.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b8/e8/de/b8e8def0-c464-2ebb-8c7d-e09d65cce9f9/22UM1IM03991.rgb.jpg/600x600bb.jpg
+- titulo: Dead Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/21/be/dc21bed2-d2a9-a201-e719-cd12f7a4ee4a/mzaf_14497012614016756946.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/41/60/e3416037-daab-ec7f-0222-446a6d74073b/24UMGIM72459.rgb.jpg/600x600bb.jpg

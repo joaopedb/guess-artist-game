@@ -1,0 +1,50 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Lauana Prado
+revisado: true
+revisar: []
+estreia: 2016
+origem: GO
+formacao: solo
+genero: Sertanejo
+cor: '#946c70'
+parecidos:
+- maiara-maraisa
+- yasmin-santos
+- matheus-kauan
+- murilo-huff
+- felipe-araujo
+- diego-victor-hugo
+- israel-rodolffo
+- gustavo-mioto
+- guilherme-benuto
+- marcos-belutti
+- naiara-azevedo
+- jorge-mateus
+- ze-neto-cristiano
+- hugo-guilherme
+- lucas-lucco
+- cleber-cauan
+- gusttavo-lima
+- henrique-juliano
+fontes:
+  musicbrainz: 90073266-8ea1-4965-a65a-0a27f7513c85
+  deezer: 11242224
+faixas:
+- titulo: Acredite! Vai Passar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/55/56/215556c2-4758-6cc0-6862-80f9cce23df4/mzaf_13736119690578129446.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5a/37/60/5a376030-784a-62e7-16af-79416d208b90/0.jpg/600x600bb.jpg
+- titulo: Cobaia
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/14/34/3e143449-669a-e139-14d1-6fbc9ad7633d/mzaf_2967272859369376316.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/d3/a9/e4d3a95e-f1d2-ba3c-e23f-006adadd7850/18UMGIM48007.rgb.jpg/600x600bb.jpg
+- titulo: Papo Torto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/c8/a4/96c8a408-190c-6689-2e8b-1278c2526e4b/mzaf_2696906716656740296.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/13/bb/5813bb9f-1963-8beb-40d1-9b4145bd0949/dj.livbglir.jpg/600x600bb.jpg
+- titulo: Primeiro Eu
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/e3/2c/d6e32cc0-1324-5c03-a891-3d2e63f10739/mzaf_7056523616546632961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/e2/25/21e22579-6079-b4e5-c097-6f66ac8c130e/22UMGIM20650.rgb.jpg/600x600bb.jpg
+- titulo: MTG Whisky Vagabund0
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bc/b6/42bcb6fb-8a6e-fa98-8160-6f84c44f445d/mzaf_2552143362519020888.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/56/8d/8a568d31-1f0a-fa0d-a2e2-6ba8ed37621e/24UM1IM33777.rgb.jpg/600x600bb.jpg
+- titulo: MTG Efeitos
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/a7/18/02a71825-050c-9824-8f16-54595e83d798/mzaf_9991004355195855482.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/4f/1b/cf4f1b6c-7492-cee3-c781-0b5ae5bcf7d8/24UMGIM71357.rgb.jpg/600x600bb.jpg

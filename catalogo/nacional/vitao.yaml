@@ -1,0 +1,59 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Vitão
+revisado: true
+revisar: []
+estreia: 2019
+origem: SP
+formacao: solo
+genero: Rap
+cor: '#161d3b'
+parecidos:
+- um44k
+- iza
+- pk
+fontes:
+  musicbrainz: d240dfff-8634-49f3-b3d7-3c89b4b5648f
+  deezer: 5817388
+faixas:
+- titulo: Sei Lá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/23/36/0b/23360b61-ecd0-81b8-1d84-37f064bc5d95/mzaf_12986759291833750583.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/eb/f1/38ebf160-b6c4-91e3-e126-12c3cfac51a2/00602577806278.rgb.jpg/600x600bb.jpg
+- titulo: Penelope
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/23/89/e9/2389e959-2fa8-e7c7-b493-f3196cec3ef0/mzaf_752933696134733842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/02/3f/29/023f29b8-29fd-0065-eaa4-34f66b18dc1a/0.jpg/600x600bb.jpg
+- titulo: Café
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/a4/52/3da45222-aad5-c34e-f9c2-a56ef1972b90/mzaf_1003899206600339222.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/55/9e/ac559e9b-5ba3-dc61-2b7d-343b68dacca8/19UMGIM24628.rgb.jpg/600x600bb.jpg
+- titulo: Flores
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f5/0c/a5/f50ca5c2-9b95-4120-d659-8b81235c41c9/mzaf_17316498612693225017.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0e/c1/aa/0ec1aaf6-26e8-573f-42ea-f15d9bb4717d/20UMGIM42363.rgb.jpg/600x600bb.jpg
+- titulo: Embrasa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/4f/b2/c54fb2c6-82a4-007e-6cd2-64af2e4131ff/mzaf_14906895231440701752.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/55/9e/ac559e9b-5ba3-dc61-2b7d-343b68dacca8/19UMGIM24628.rgb.jpg/600x600bb.jpg
+- titulo: Complicado
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/bf/99/38/bf993819-da73-136f-65cb-2f675e4fc4f2/mzaf_2051419892297853757.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4b/3b/c1/4b3bc1b0-d17b-2942-22b1-601246c10699/19UMGIM79618.rgb.jpg/600x600bb.jpg
+- titulo: Te Liguei
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/d7/32/00d732f5-3921-e288-c154-405abb01f607/mzaf_8007444919731678848.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/55/9e/ac559e9b-5ba3-dc61-2b7d-343b68dacca8/19UMGIM24628.rgb.jpg/600x600bb.jpg
+- titulo: Bomba Relógio
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/41/37/dd413745-9d94-bd37-5de3-ea3e19562b1a/mzaf_761032859444594784.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/68/54/74/68547426-4405-edb0-1346-2314b7701ee9/19UMGIM47880.rgb.jpg/600x600bb.jpg
+- titulo: Edredom
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6c/bc/d1/6cbcd101-557d-c58c-995e-d7dc50db78c7/mzaf_15709158886110648961.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9b/55/71/9b55718e-7cab-5ab8-14c8-96895482d100/19UMGIM49918.rgb.jpg/600x600bb.jpg
+- titulo: Caderninho
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9e/95/b5/9e95b5ea-9e02-f52c-32b3-8da5f80d367e/mzaf_9485676778897778711.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/bb/ec/3bbbec71-fc13-d2ea-27f9-94c59ba3e794/19UMGIM02958.rgb.jpg/600x600bb.jpg
+- titulo: Um Pouco De Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/12/ce/f612ce27-9afa-4cca-15e3-168e6e981ab3/mzaf_3162844524617925795.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a4/15/74/a415749a-0ed8-f820-0076-e7c74848f470/20UMGIM00917.rgb.jpg/600x600bb.jpg
+- titulo: Romeu e Julieta 2
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/bd/19/33bd19bf-a1e9-95db-98af-9abda6a254ea/mzaf_10491965420159574843.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/03/a8/cf03a8ab-908c-1ee8-4c37-f4660a341844/885288094923.jpg/600x600bb.jpg
+- titulo: Onde Você Mora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/2f/f6/2c/2ff62c35-f513-bcc5-9dac-1100a60297b3/mzaf_2398289015263104112.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/af/6d/17af6d90-3ea7-4fdc-c109-138e1e6b094c/0.jpg/600x600bb.jpg
+- titulo: O que é amar?
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/57/74/715774a9-36ec-aef0-549e-b7f3c15b157f/mzaf_16147219581919191416.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/ad/19/37ad1928-adb7-22a0-3e2a-4b98696108d4/199806993132.jpg/600x600bb.jpg

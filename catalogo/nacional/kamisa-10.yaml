@@ -1,0 +1,39 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Kamisa 10
+revisado: true
+revisar: []
+estreia: 2023
+origem: GO
+formacao: banda
+genero: Pagode/Samba
+cor: '#03b2b3'
+parecidos:
+- dilsinho
+- suel
+- marvvila
+- di-proposito
+- sorriso-maroto
+- turma-do-pagode
+- ferrugem
+- thiaguinho
+- rodriguinho
+- grupo-menos-e-mais
+fontes:
+  musicbrainz: 3de0b4eb-425c-44da-a17e-ae7965551c2a
+  deezer: 114802912
+faixas:
+- titulo: Tira Ela de Mim / Cigana / Só por um Momento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/3f/ef/ef3fefc2-8628-fb1f-a3e3-d96c1fe2363f/mzaf_16412665995472979453.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/85/04/56/8504566b-a263-ea9f-9a0e-50bdcc460c01/0.jpg/600x600bb.jpg
+- titulo: Você Me Usava
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1f/98/2d/1f982d11-1ffc-fcc7-05c0-46ef1f00445e/mzaf_843141297716356920.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/46/c5/60/46c5608b-3c1c-134a-06ac-6e0967fd89de/886448973416.jpg/600x600bb.jpg
+- titulo: Assume
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/35/6f/d6356f9b-8e5e-0d63-b2f9-01ea7e15db8b/mzaf_6065271842051893135.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/87/cf/0f87cf4c-58b6-5d79-9d7b-dee8543d5686/7891430836771.jpg/600x600bb.jpg
+- titulo: Não Nego
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/10/da/df10dab1-e0b9-4fcf-b937-dfaef19352b9/mzaf_14023202074538556091.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/55/dd/ca55dd71-dbfa-f0e7-1508-1eb681dd7a7c/5021732525550.jpg/600x600bb.jpg
+- titulo: O Brabo É Ele
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/19/90/89/19908900-fa6a-393f-8793-cc9992598816/mzaf_16029295342809559861.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d1/31/e0/d131e016-3107-4d92-6775-462772fc7733/0.jpg/600x600bb.jpg

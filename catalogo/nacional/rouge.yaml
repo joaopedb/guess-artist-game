@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Rouge
+revisado: true
+revisar: []
+estreia: 2002
+origem: SP
+formacao: banda
+genero: Pop
+cor: '#7c1527'
+parecidos:
+- wanessa-camargo
+- kelly-key
+- manu-gavassi
+- anitta
+- iza
+- priscilla
+fontes:
+  musicbrainz: 812935b2-06fd-4e9d-a287-ced4845ec016
+  deezer: 13671951
+faixas:
+- titulo: Um Anjo Veio me Falar (Angel in my Heart)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/78/c6/04/78c604b6-c75d-b2da-8155-5fed3642697d/mzaf_15621581315397227837.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/17/86/b617866d-d693-ede3-96de-bb42173551e3/886446887487.jpg/600x600bb.jpg
+- titulo: Não Dá Pra Resistir (Irresistable)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/b0/87/9bb087b2-8beb-1634-365d-4f59f329c613/mzaf_2530919530990076427.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Brilha La Luna
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/18/b6/41/18b64152-e058-f976-6409-882b7648354f/mzaf_13808523294876022029.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/17/86/b617866d-d693-ede3-96de-bb42173551e3/886446887487.jpg/600x600bb.jpg
+- titulo: Sem Você (No Dejo de Sentir)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/c3/34/eec334bf-fc20-d353-7292-40862fe7cc40/mzaf_3227186380063858356.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e2/8d/6b/e28d6b00-6f02-827b-c361-f06705ba204c/886446767840.jpg/600x600bb.jpg
+- titulo: Beijo Molhado (Strawberry Kisses)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/23/49/ee2349e1-cc20-7282-1fc8-5a99504d64f9/mzaf_8287986951305412441.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Olha Só
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/61/9b/ad619b59-808b-9732-62de-6305febb615f/mzaf_14431229565997925606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Hoje Eu Sei (Just Another Day)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/d6/74/79d67476-a3b6-e204-a4d8-79b5011f9e14/mzaf_1671003113742974560.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: O que o Amor me Faz
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/c3/81/0fc3810a-76ad-9852-8e60-3a1016d9465c/mzaf_18015154711955581258.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Blá Blá Blá
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/7f/0a/4e7f0a5c-8efc-1b0c-405e-0b6d6abea739/mzaf_4232218186251752113.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e2/8d/6b/e28d6b00-6f02-827b-c361-f06705ba204c/886446767840.jpg/600x600bb.jpg
+- titulo: Dona da Minha Vida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/f8/d8/a0f8d883-c823-107e-3acf-81b501c2eb01/mzaf_388488626888262132.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/f4/b2/a2/f4b2a2e1-3bde-b951-5781-554866f3ecdf/886447244173.jpg/600x600bb.jpg
+- titulo: Vem, Habib (Wala Wala)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/e0/e3/6ee0e34d-9885-7484-ed45-e092332f5281/mzaf_4550759854346047939.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0e/b3/5d/0eb35df5-e6b8-4b64-3c74-86282933e414/886446887494.jpg/600x600bb.jpg
+- titulo: PopStar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/ea/3e/b7ea3e1f-680e-40c7-25fa-ab25d004eb53/mzaf_6060973074578364575.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Eu Quero Fugir (Runaway)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/23/ed/0f23edb5-d529-0791-137d-187e400c6be3/mzaf_6991361070729923599.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/17/86/b617866d-d693-ede3-96de-bb42173551e3/886446887487.jpg/600x600bb.jpg
+- titulo: Quero Estar com Voce (I Want to be There)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/3e/7a/913e7a15-b599-d6a6-6d70-8f591559dae2/mzaf_3222692662043199143.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: 1.000 Segredos (Come to Me)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/55/13/ab5513fb-9503-b992-79e7-faacb07c2d68/mzaf_7828951287834446469.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Deve Ser Amor (That´s What Love is Like)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/b7/43/39b74374-4044-a518-2680-039b5b7466ef/mzaf_5281282378427425842.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/53/7a/a0537a4e-11be-ba1c-42e1-033c5619ed84/886446891316.jpg/600x600bb.jpg
+- titulo: Vem Cair na Zueira
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/2a/3b/492a3b03-6029-a27c-6f05-c37db8dd6e21/mzaf_14814625659969197598.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0e/b3/5d/0eb35df5-e6b8-4b64-3c74-86282933e414/886446887494.jpg/600x600bb.jpg
+- titulo: Fantasma (Demon)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fb/48/51/fb4851ef-b779-b3a3-cfba-19aa371111ca/mzaf_15933096366075485540.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b6/17/86/b617866d-d693-ede3-96de-bb42173551e3/886446887487.jpg/600x600bb.jpg
+- titulo: O Amor É Ilusão (Torn)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/0c/20/df0c20d2-707c-5b63-da02-5ad231d7961b/mzaf_6688318422062380385.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0e/b3/5d/0eb35df5-e6b8-4b64-3c74-86282933e414/886446887494.jpg/600x600bb.jpg

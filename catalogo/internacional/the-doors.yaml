@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: The Doors
+revisado: true
+revisar: []
+estreia: 1967
+origem: US
+formacao: banda
+genero: Rock
+cor: '#70484c'
+parecidos:
+- jimi-hendrix
+- the-rolling-stones
+- the-who
+- david-bowie
+- janis-joplin
+- pink-floyd
+- creedence-clearwater-revival
+- deep-purple
+- led-zeppelin
+- bob-dylan
+- eric-clapton
+fontes:
+  musicbrainz: 9efff43b-3b29-4082-824e-bc82f646f93d
+  deezer: 847
+faixas:
+- titulo: Roadhouse Blues
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/91/e5/4b91e59f-1183-635f-1762-f6b2b12ebeeb/mzaf_4745680163159769669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/03/c6/2d/03c62d8a-487f-78c3-8416-488cfac664eb/dj.sboowgda.jpg/600x600bb.jpg
+- titulo: Riders on the Storm
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/1d/59/ba1d598c-e369-bb90-178d-de4be5ec642b/mzaf_14953698594657028707.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/03/c6/2d/03c62d8a-487f-78c3-8416-488cfac664eb/dj.sboowgda.jpg/600x600bb.jpg
+- titulo: Break on Through (To the Other Side)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/d3/9a/bfd39ab5-da3a-6356-b04b-4a8ad263e530/mzaf_13592991831784140212.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/600x600bb.jpg
+- titulo: Light My Fire
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/91/61/169161d4-4398-b5ab-0b0c-dc97b05e6eab/mzaf_1744138618818968080.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/03/c6/2d/03c62d8a-487f-78c3-8416-488cfac664eb/dj.sboowgda.jpg/600x600bb.jpg
+- titulo: L.A. Woman
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/ec/65/5eec654a-cc2c-1cae-e088-6238d23718bd/mzaf_7032145288104134585.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/64/a1/f2/64a1f20d-a16b-f27b-a5b7-338d6cf79c16/603497843381.jpg/600x600bb.jpg
+- titulo: Love Her Madly
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/73/46/bc734605-58b3-a76b-f7d9-3f768d3fae34/mzaf_1507264056635804792.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/14/5e/b3145eef-1db6-cea3-fadf-76ebc75fe56c/603497927913.jpg/600x600bb.jpg
+- titulo: The End
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d2/78/52d2788f-5bc2-a486-a805-a7c00109a6ea/mzaf_15424530324779408736.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/600x600bb.jpg
+- titulo: Soul Kitchen
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/90/47/2090477a-9995-4780-6b9b-b55baff14ba3/mzaf_5292300579962048741.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/600x600bb.jpg
+- titulo: Touch Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/2d/32/672d32e1-131b-41f1-b76f-46ded16ee25f/mzaf_2313638021690017862.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2c/e9/ed/2ce9edd5-cd5a-ff4c-a4bb-791fdfa55656/603497838714.jpg/600x600bb.jpg
+- titulo: Queen of the Highway
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/2f/77/ce2f77a1-32b2-5a77-83a9-0b8bda996ad7/mzaf_837686658622412188.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/d5/ac/53d5acd3-b589-caa8-dec1-76b1995b0890/603497845538.jpg/600x600bb.jpg
+- titulo: Love Street
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/5c/a4/335ca44a-67ae-e577-e052-59e1bb0c40d0/mzaf_2013111516184933619.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/03/c6/2d/03c62d8a-487f-78c3-8416-488cfac664eb/dj.sboowgda.jpg/600x600bb.jpg
+- titulo: Alabama Song (Whisky Bar)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/c9/c6/39c9c626-ae3a-0182-0ad2-4a7a35c9534d/mzaf_13439613145170771758.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/f6/14/43f61467-931b-21af-6b22-13717edc8ed9/603497870295.jpg/600x600bb.jpg
+- titulo: The Crystal Ship
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/16/9b/ae169bda-9446-e378-d3d7-fa28fc3e753d/mzaf_13227091062906444182.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/e2/ce/97e2ce16-02e1-54f6-3896-dcc55249ff7d/603497838738.jpg/600x600bb.jpg
+- titulo: Breakn' a Sweat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/80/b5/8a/80b58ad9-701a-21f8-0e36-7bb234d4c887/mzaf_4702619062230075368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/08/92/eb/mzi.biqhtpmr.jpg/600x600bb.jpg
+- titulo: Back Door Man
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/cc/f3/96ccf353-b71a-5124-9c1f-cf8cc4aafb6c/mzaf_1036754466153466806.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/b9/b9/0c/b9b90ccd-3b42-5e44-0ca9-b1c2ef042ab5/dj.psjfzukp.jpg/600x600bb.jpg
+- titulo: Waiting for the Sun
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/58/77/785877f2-c872-8cf9-adcf-1bf53187cb43/mzaf_2607223340925088319.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/ca/02/27ca02c0-77db-d51b-8734-5bf6fc6de529/603497927906.jpg/600x600bb.jpg
+- titulo: Peace Frog
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/eb/49/2ceb4929-62fa-7981-9d04-bf8522e437a8/mzaf_8769745867426834278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/ca/02/27ca02c0-77db-d51b-8734-5bf6fc6de529/603497927906.jpg/600x600bb.jpg

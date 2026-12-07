@@ -1,0 +1,84 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Stevie Wonder
+revisado: true
+revisar: []
+estreia: 1962
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#2d1a0e'
+parecidos:
+- marvin-gaye
+- aretha-franklin
+- james-brown
+- the-temptations
+- diana-ross
+- earth-wind-fire
+- jackson-5
+- barry-white
+- prince
+- michael-jackson
+fontes:
+  musicbrainz: 1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e
+  deezer: 166
+faixas:
+- titulo: I Just Called To Say I Love You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/e0/8b/a7e08ba4-683d-08eb-fb2f-c739aeb97b8d/mzaf_2611392445438035747.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/3a/92/293a9224-329d-3ede-ed4c-caba1c045e97/00602547215086.rgb.jpg/600x600bb.jpg
+- titulo: Part-Time Lover
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/7d/0b/497d0bf3-8b5f-851c-e59b-827390f15172/mzaf_8526237244145139700.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/0a/c6/b4/0ac6b4f3-a86f-ba5e-bbfd-61c61f6a33b0/00602577177392.rgb.jpg/600x600bb.jpg
+- titulo: Isn't She Lovely
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/ae/51/eaae51ea-109e-d5eb-4b90-97d79eb8cf74/mzaf_13476697823449911538.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/f4/bb/d1f4bbe5-bac3-2cdb-eebb-bb30b0fbde4e/19UMGIM40715.rgb.jpg/600x600bb.jpg
+- titulo: Overjoyed
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/30/d7/7e30d779-edf1-b920-8c55-10c68a09f203/mzaf_6969330248268634406.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/dd/6e/1e/dd6e1e4d-b430-7bda-ca31-41b9d7601227/00602537840823.rgb.jpg/600x600bb.jpg
+- titulo: Superstition
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/4b/88/594b880c-4744-0510-775c-73d8b06567e8/mzaf_14855748840810986812.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/61/61/626161c0-f4d7-e6ff-8586-768340ef278f/00602537002382.rgb.jpg/600x600bb.jpg
+- titulo: My Cherie Amour
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/53/c3/6653c36c-f8a6-edbf-9c24-769de86c3fd9/mzaf_5200513436420920056.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/06/1d/6e061d4b-1dad-c332-ca28-680be5e1ef39/14UMGIM51156.rgb.jpg/600x600bb.jpg
+- titulo: Ribbon In The Sky
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/80/72/3f807279-06d2-6f6e-1de1-fd018e464d4c/mzaf_4442996029496187648.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b6/0e/7d/b60e7db1-67cf-4491-9550-d266fdd1104d/00602537002290.rgb.jpg/600x600bb.jpg
+- titulo: You Are The Sunshine Of My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/c6/09/aac609b1-e959-ecc4-eaa4-a217b11ef12a/mzaf_5768445052689851350.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/62/61/61/626161c0-f4d7-e6ff-8586-768340ef278f/00602537002382.rgb.jpg/600x600bb.jpg
+- titulo: For Your Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/34/bc/4634bc06-69a4-1991-ee0c-a9d0ca151eb5/mzaf_84125047365901022.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5f/f8/d2/5ff8d266-1549-d70f-1fff-40436b27330a/00602547116000.rgb.jpg/600x600bb.jpg
+- titulo: It's You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/2e/a7/fc2ea787-4ed9-f33c-ae5c-875e6dd1aa41/mzaf_18387326456305579302.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c3/dd/f8/c3ddf870-42a0-d21b-b503-a8e09a589875/00602537840809.rgb.jpg/600x600bb.jpg
+- titulo: For Once In My Life
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/d5/10/cdd51067-5d87-c46c-0483-b4216f166df6/mzaf_11637324148973178250.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/b9/52/36b952f0-ae28-86e9-bea0-c8eda8ced06f/14UMGIM51153.rgb.jpg/600x600bb.jpg
+- titulo: Sir Duke
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/11/3e/be113e68-9b5f-2c6f-ec5c-0dbc2722c5da/mzaf_9731911182236251623.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/f4/bb/d1f4bbe5-bac3-2cdb-eebb-bb30b0fbde4e/19UMGIM40715.rgb.jpg/600x600bb.jpg
+- titulo: Signed, Sealed, Delivered (I'm Yours)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/14/ab/7d14abfe-9517-b3ca-e74b-3c756c7a7fba/mzaf_6269386496697229374.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/a1/24/53a12417-7bdf-aea3-9a2c-414345f5f772/14UMGIM51705.rgb.jpg/600x600bb.jpg
+- titulo: As
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/87/42/6a87428e-10e2-9f78-8084-3251900f1a27/mzaf_9748725745895820968.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/c6/f0/c0c6f069-66ab-2f74-ac86-0124027f2577/16UMGIM28895.rgb.jpg/600x600bb.jpg
+- titulo: I Wish
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a7/05/e4a705ef-c250-a307-026c-97f3bd8cc5a0/mzaf_6004571109379811397.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/f4/bb/d1f4bbe5-bac3-2cdb-eebb-bb30b0fbde4e/19UMGIM40715.rgb.jpg/600x600bb.jpg
+- titulo: Don't You Worry 'Bout A Thing
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/21/43/1e2143c3-df8b-0612-70af-f1957f6d75cc/mzaf_10487360586205121425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ff/c2/5f/ffc25f04-cb3b-b56e-dd28-8b77ae63e613/00602537070824.rgb.jpg/600x600bb.jpg
+- titulo: What Christmas Means To Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/27/8f/46278f52-75d6-22d0-d54d-bca699969660/mzaf_13857087916508257919.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/600x600bb.jpg
+- titulo: Lately
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/27/cb/9b27cbe3-2e73-bf91-38ec-d2ee2f6ef4ff/mzaf_2497529936496599361.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/71/7e/10717e68-72d1-e3ce-6173-a920506bf797/00602537779482.rgb.jpg/600x600bb.jpg
+- titulo: Happy Birthday
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/ec/49/c7ec49c2-928f-ca06-a3b8-d88ed558db1e/mzaf_7219514641896647669.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/71/7e/10717e68-72d1-e3ce-6173-a920506bf797/00602537779482.rgb.jpg/600x600bb.jpg
+- titulo: Master Blaster (Jammin')
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/3f/69/103f696b-8343-6d5b-2012-d92395b85b7e/mzaf_17720608028464607440.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/10/71/7e/10717e68-72d1-e3ce-6173-a920506bf797/00602537779482.rgb.jpg/600x600bb.jpg

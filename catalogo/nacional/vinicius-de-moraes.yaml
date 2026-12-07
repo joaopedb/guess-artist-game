@@ -1,0 +1,74 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Vinicius de Moraes
+revisado: true
+revisar: []
+estreia: 1956
+origem: RJ
+formacao: solo
+genero: MPB
+cor: '#a6abb1'
+parecidos:
+- toquinho
+- elis-regina
+- joao-gilberto
+- gilberto-gil
+- gal-costa
+- caetano-veloso
+fontes:
+  musicbrainz: 1c01cf84-07c7-408a-b5a8-7dae0b1312fc
+  deezer: 1968
+faixas:
+- titulo: Onde Anda Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/1b/42/871b4292-bf12-7408-0aa5-39aee6b328eb/mzaf_10714225205227016025.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: O Velho e a Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/d2/da/8dd2da14-8217-5c85-6ecd-0ce6df58b7f1/mzaf_5773417778233483046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/6a/ff/76/6aff7685-f771-03fa-3c7f-ce55aace4807/mzm.lrcqupyk.jpg/600x600bb.jpg
+- titulo: Carta Ao Tom 74
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/c1/1c/8ac11c59-b548-a4f9-406b-f5ba624bdb6a/mzaf_9452460475669376676.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: Canto De Ossanha
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/a8/2a/fda82abb-76f8-67e0-4a30-05e4ce34fa50/mzaf_5021979699067709994.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3b/c7/e4/3bc7e49c-e2e4-53bd-c13a-73b8bd921ecd/00602537555505.rgb.jpg/600x600bb.jpg
+- titulo: Chega de Saudade
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/36/c4/2e36c43a-ce72-74b7-ce90-8d4cc088f1bb/mzaf_10818800813206956971.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/6a/ff/76/6aff7685-f771-03fa-3c7f-ce55aace4807/mzm.lrcqupyk.jpg/600x600bb.jpg
+- titulo: Escravo Da Alegria
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/77/cc/c377cc45-d596-dbc4-44cd-21fb719fe61e/mzaf_4303228826727605236.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: Samba Da Benção
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/9c/c3/879cc329-7772-e1e8-d476-230d891c1634/mzaf_8720328655541955252.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/9c/68/3a9c6855-fe4b-9fb3-7b13-5502fca65266/07UMGIM12595.rgb.jpg/600x600bb.jpg
+- titulo: Canto De Xangô
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/f1/3d/95f13df6-c94b-d4b9-344a-e314409d3450/mzaf_10743857896103728084.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d8/93/44/d89344fa-7587-b699-a5d3-1302de1b1a65/18UMGIM76629.rgb.jpg/600x600bb.jpg
+- titulo: Regra Três
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/ac/97/2eac975d-0db8-7546-983b-ad853709abb6/mzaf_14782248539729347450.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: A Casa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/da/fe/e9/dafee92c-877c-ed3f-93af-f4ee7c134a55/mzaf_10545189557247063672.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/85/f7/8d/85f78d9c-6e51-26c2-3792-32727a2bc138/00601215981728.rgb.jpg/600x600bb.jpg
+- titulo: Insensatez
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/a9/17/42a917f9-66cc-643f-90f3-dd10b1e0b59c/mzaf_4931594557887948131.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/6a/ff/76/6aff7685-f771-03fa-3c7f-ce55aace4807/mzm.lrcqupyk.jpg/600x600bb.jpg
+- titulo: Sei Lá (A Vida Tem Sempre Razão)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/4f/d2/834fd265-2076-b6ef-cc79-2a4e5efdb349/mzaf_862122442037005796.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/ff/c8/46/ffc846c8-d885-a211-5e36-f0d313eef076/190374103787.jpg/600x600bb.jpg
+- titulo: Garota de Ipanema (Remastered)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/01/30/7e013008-5817-47e7-79b8-8f9c71793259/mzaf_11008837779587975172.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b3/ee/b2/b3eeb2d1-0a94-1051-a75a-41d252dcfdce/7798014095473.jpg/600x600bb.jpg
+- titulo: Samba Da Volta
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/8f/0a/358f0a4a-65ab-0694-37b5-edc2282568ff/mzaf_13671498786611504161.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/59/6f/b5596f52-12c4-725d-268c-7c4131c66fbd/06UMGIM34429.rgb.jpg/600x600bb.jpg
+- titulo: Testamento
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/12/85/04128555-00be-6b24-e32d-104d63150f81/mzaf_16272091713073055809.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/ff/c8/46/ffc846c8-d885-a211-5e36-f0d313eef076/190374103787.jpg/600x600bb.jpg
+- titulo: Morena Flor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/ca/6e/32ca6e07-7096-97b3-8587-d6fe8f0477fd/mzaf_1341364650255923466.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/c6/45/17c645d7-e359-3842-92c7-a602f8cc72b8/193483096858.jpg/600x600bb.jpg
+- titulo: Berimbau
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/3c/8a/d63c8a4f-6439-9434-b885-49db609d2967/mzaf_3772091375942031916.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3a/9c/68/3a9c6855-fe4b-9fb3-7b13-5502fca65266/07UMGIM12595.rgb.jpg/600x600bb.jpg
+- titulo: Tempo De Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/9e/0f/e69e0f82-8d24-2286-2b8d-c158cde6818d/mzaf_1772453823837142209.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b0/21/ea/b021ea8b-719a-c171-8e0c-47f0635b7845/00602537417100.rgb.jpg/600x600bb.jpg

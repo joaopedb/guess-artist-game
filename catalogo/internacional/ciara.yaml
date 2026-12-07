@@ -1,0 +1,76 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Ciara
+revisado: true
+revisar: []
+estreia: 2004
+origem: US
+formacao: solo
+genero: R&B/Soul
+cor: '#6e5b4b'
+parecidos:
+- kelly-rowland
+- usher
+- ne-yo
+- chris-brown
+- trey-songz
+- beyonce
+- destiny-s-child
+- brandy
+fontes:
+  musicbrainz: 03172286-f7ed-4864-a4db-459cd5ca9790
+  deezer: 2619
+faixas:
+- titulo: Like a Boy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/9c/e8/d59ce85a-211c-e0da-da5b-4f9dddbd7dd5/mzaf_15890668222928776604.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b7/e3/b4/mzi.detfvuqh.jpg/600x600bb.jpg
+- titulo: How We Roll
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/d7/2d/96d72da5-7269-88be-42bb-477f76c59f31/mzaf_5496925588223948.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/61/9c/9b619c23-26ed-7160-fc4d-15f0a8d539ee/617513743791.jpg/600x600bb.jpg
+- titulo: Body Party
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/05/4d/38054de7-6371-8ca3-608a-3d60ae1d528f/mzaf_12813973796949883880.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/41/89/bc/4189bccb-b6fc-6329-a1e3-681619901a64/886443904149.jpg/600x600bb.jpg
+- titulo: Level Up
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/ca/82/cbca8225-b827-ba32-a9fd-9455651f8fd0/mzaf_15544250058003236368.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/51/af/c951af0e-9857-b9aa-2fab-d3f3f4e1bf7b/190296900709.jpg/600x600bb.jpg
+- titulo: Promise
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/45/67/62456711-323b-c6bb-8565-82762617637a/mzaf_10606539461492256358.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b7/e3/b4/mzi.detfvuqh.jpg/600x600bb.jpg
+- titulo: I Bet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/e2/f6/31e2f68c-38fe-22f3-b68f-3639f67bab27/mzaf_15744603023293886978.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/d3/85/95d38576-d32d-eab3-72bf-8dd9d3a1bc14/886445054996.jpg/600x600bb.jpg
+- titulo: Evapora
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/31/96/3c319696-de62-8ab4-a632-d3d491c56829/mzaf_11252043702017072442.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/3e/e6/503ee6bd-c224-18d3-6c71-721037551e59/190296854774.jpg/600x600bb.jpg
+- titulo: Dance Like We're Making Love
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/2a/d7/1b2ad7d3-a9ea-4331-8bed-e2079e5b9818/mzaf_8801999604852888154.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/d3/85/95d38576-d32d-eab3-72bf-8dd9d3a1bc14/886445054996.jpg/600x600bb.jpg
+- titulo: Paint It, Black
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/da/3c/84da3c4a-8683-bc2c-7878-859f68a40c84/mzaf_8492417201386400814.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/5f/8d/fa5f8d23-e6f1-2a37-64bf-8809b75bbd04/886445536713.jpg/600x600bb.jpg
+- titulo: Thinkin Bout You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/a2/eb/0ea2eb6d-1789-5d69-9d1f-12f6fc06791c/mzaf_6833247408186614855.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/51/af/c951af0e-9857-b9aa-2fab-d3f3f4e1bf7b/190296900709.jpg/600x600bb.jpg
+- titulo: Yes (Unfinished Business)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/79/0b/b2790b24-ce44-2c47-5718-8b04772afeb1/mzaf_3045980849939149923.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/85/8c/98858cc7-db3b-2b1e-9abf-a5c35eb0e4e9/1200220207848.jpg/600x600bb.jpg
+- titulo: Ecstasy
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/40/b9/c540b9bd-209f-e500-4c75-8309cd416736/mzaf_124504548658325009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/d9/a9/04d9a936-5f4b-ec13-edcb-8acd2e032919/5034644547572.jpg/600x600bb.jpg
+- titulo: Got Me Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/74/f5/1e74f593-df24-5b51-9b0b-67b202c4dec3/mzaf_2475978030064184332.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a9/29/7b/a9297bd7-2b57-476c-4191-4c8a8adcf3d9/886443620810.jpg/600x600bb.jpg
+- titulo: And I
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/f7/a3/47f7a342-7a2e-9005-9605-cb6275d8bcc0/mzaf_8698601067572093492.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0e/de/33/0ede33e6-b1f6-991e-2a48-8fddebb3962d/mzi.mgsfmcfa.jpg/600x600bb.jpg
+- titulo: Slow
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/44/5d/ec445d69-167d-5a8d-011d-c0955092fb17/mzaf_13416484936647447140.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/e4/c9/26e4c908-827d-dfe8-0e1d-3eef55472dde/54391444738.jpg/600x600bb.jpg
+- titulo: Gimmie Dat
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e4/a7/3fe4a75e-91f7-14ad-449f-bab59fb6866f/mzaf_2200487127117270104.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/6f/33/8c/mzi.msfdmuvp.jpg/600x600bb.jpg
+- titulo: Dance With Me
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/9f/44/8d9f4426-730d-fd78-126e-d6b999f53ebc/mzaf_792183988612228054.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/aa/29/2aaa29af-0f68-e864-a88b-97158872e1a7/5034644602691.jpg/600x600bb.jpg
+- titulo: My Love (Main Version)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/f4/ae/27f4ae36-6d76-3b1c-4e45-c59172673d43/mzaf_9527771696651080501.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/b7/e3/b4/mzi.detfvuqh.jpg/600x600bb.jpg

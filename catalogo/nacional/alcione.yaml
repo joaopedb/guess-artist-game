@@ -1,0 +1,79 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alcione
+revisado: true
+revisar: []
+estreia: 1975
+origem: MA
+formacao: solo
+genero: Pagode/Samba
+cor: '#ae5e29'
+parecidos:
+- martinho-da-vila
+- beth-carvalho
+- zeca-pagodinho
+- paulinho-da-viola
+- diogo-nogueira
+fontes:
+  musicbrainz: 51bde19b-feed-4e6c-99e7-84327defabe2
+  deezer: 15846
+faixas:
+- titulo: Vou Festejar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/99/4b/a9994b5b-58d4-bf72-17fd-48a9983ad980/mzaf_129790660221354983.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music30/v4/5e/a7/63/5ea76322-3637-49ce-865d-a56d3d394f5f/0.jpg/600x600bb.jpg
+- titulo: A Loba
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/59/1a/56/591a56d3-a8c4-c104-d877-60ad2cded444/mzaf_12851517632618256801.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/ca/83/cdca837c-d2a3-a4ae-af87-866c7c56f47a/06UMGIM31762.rgb.jpg/600x600bb.jpg
+- titulo: Você Me Vira A Cabeça (Me Tira Do Sério)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/bd/cc/58bdcc4e-2551-65b1-222b-0591f04d279c/mzaf_13732999382057091302.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/ca/83/cdca837c-d2a3-a4ae-af87-866c7c56f47a/06UMGIM31762.rgb.jpg/600x600bb.jpg
+- titulo: Meu ébano
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/0f/ad/320fad25-081a-7565-90d8-348b391709b6/mzaf_17263408018153161211.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Features/v4/4b/67/89/4b67890b-0842-3139-de77-fcea5b83f1b7/V4HttpAssetRepositoryClient-ticket.sojlqpts.jpg-7311795440337080434.jpg/600x600bb.jpg
+- titulo: Não Deixe O Samba Morrer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/4a/b4/a54ab4bd-98c1-4ea5-90c3-0419b23071b6/mzaf_9027608214606402867.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c9/1b/3cc91b83-9cf4-7f0a-2870-ad6909b65f74/1200220526697.jpg/600x600bb.jpg
+- titulo: Sufoco
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/71/61/31716112-6bb8-79ed-b513-78bf0fe3a153/mzaf_17949103861783775936.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e6/30/79/e6307983-dd3c-ac03-e9d7-a281d2615b6e/16UMGIM69268.rgb.jpg/600x600bb.jpg
+- titulo: O Meu Amor
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/9a/86/6a9a8665-6739-7442-54f4-09ed365ebbfc/mzaf_5005226422666417502.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/92/1d/ed/921dede5-6f9b-152a-6ef9-d00dba28c941/19UMGIM18894.rgb.jpg/600x600bb.jpg
+- titulo: Volta Por Cima
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/66/58/a2665894-c734-a707-8f2d-e756d7f5cb1c/mzaf_15713609991629968595.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/a3/44/75a344eb-9e7e-f9e0-7ecd-c21945be6104/7908730003205.jpg/600x600bb.jpg
+- titulo: Faz uma loucura por mim
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/31/f2/2631f256-b321-a91d-76ac-7394825fa716/mzaf_10943390091668580303.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e9/4d/4f/e94d4fbe-6afd-50e7-64cf-99adcb9cd334/7898420122128.jpg/600x600bb.jpg
+- titulo: Não Mexe Comigo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/7b/f0/3d7bf08c-98d5-a8f6-9ba6-0a6fd177d198/mzaf_9917012376475095764.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/ad/21/10ad21f3-5bff-9bef-4d7d-555347ed219f/7908730004165.jpg/600x600bb.jpg
+- titulo: Figa De Guiné
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/e7/11/62e711e5-abce-640c-5e25-34ef245665b9/mzaf_3755654429779881970.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/48/a3/46/48a3464b-56a6-80ef-d012-8ec6eba303fd/00602557223620.rgb.jpg/600x600bb.jpg
+- titulo: Meu Vício é Você
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/59/5e/75595eac-552f-0e3c-faa9-0a4cd9c29703/mzaf_13246997858131394813.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/01/ae/61/mzi.wmdmgsup.jpg/600x600bb.jpg
+- titulo: Além Da Cama
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/15/03/dd150395-f3af-fa32-e139-aa7a9e459bd1/mzaf_18167524937357984911.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/3c/ca/7e3cca08-359b-7ff3-c2ff-4575358ea759/7908730001997.jpg/600x600bb.jpg
+- titulo: Acesa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b9/df/a7/b9dfa7fe-d793-840b-11ab-beba6c465e62/mzaf_16382745819960082425.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music/22/f1/b3/mzi.zhnogsii.jpg/600x600bb.jpg
+- titulo: Estranha Loucura
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/9a/dc/029adce8-8d1b-8b32-e7aa-a34719fb1824/mzaf_7113608411503022246.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/93/61/d49361a0-d844-e0da-6ec5-9074bfd179ac/06UMGIM72537.rgb.jpg/600x600bb.jpg
+- titulo: Garoto Maroto
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/a4/1b/dba41b13-2de6-e169-f13b-683c12072cf3/mzaf_3334927748636127794.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/93/61/d49361a0-d844-e0da-6ec5-9074bfd179ac/06UMGIM72537.rgb.jpg/600x600bb.jpg
+- titulo: Tijolo por Tijolo
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4b/07/ef/4b07efea-688b-198c-8a05-f65761ad0c60/mzaf_2884387213912776278.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/a8/1d/e2a81d9e-2713-c072-34c6-5ba6865924c4/7898539575693.jpg/600x600bb.jpg
+- titulo: É Terreiro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/73/8d/51738d81-249f-427a-5219-274ce3bf6f3e/mzaf_18109922731637909690.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/57/b5/cc57b5a2-f285-6d58-45a3-dce1de029b13/199538888065.jpg/600x600bb.jpg
+- titulo: Gostoso Veneno
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/0a/58/fa0a580c-868e-2b1d-6da4-2c17b9140214/mzaf_3762955497452858079.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d4/93/61/d49361a0-d844-e0da-6ec5-9074bfd179ac/06UMGIM72537.rgb.jpg/600x600bb.jpg
+- titulo: A Paixão Tem Memória
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/8d/d7/1f8dd738-41a1-837f-f5cc-a4068d6b410a/mzaf_1330895148828456379.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cd/ca/83/cdca837c-d2a3-a4ae-af87-866c7c56f47a/06UMGIM31762.rgb.jpg/600x600bb.jpg

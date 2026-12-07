@@ -1,0 +1,48 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Marvvila
+revisado: true
+revisar: []
+estreia: 2019
+origem: RJ
+formacao: solo
+genero: Pagode/Samba
+cor: '#0f165f'
+parecidos:
+- kamisa-10
+- di-proposito
+- ferrugem
+- dilsinho
+- suel
+- sorriso-maroto
+- thiaguinho
+- rodriguinho
+- mumuzinho
+- imaginasamba
+fontes:
+  musicbrainz: 8add33cd-582b-4b94-917f-784b945065e4
+  deezer: 70050122
+faixas:
+- titulo: Quando É Amor / Temporal / Meu Jeito de Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/d5/a2/bfd5a284-49dc-b3fd-3d57-b9b9982c9a0e/mzaf_14417632286785398637.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b7/ce/90/b7ce906c-593d-413a-c7d3-a15e1966bf51/0.jpg/600x600bb.jpg
+- titulo: Vendaval / Um Sonho Bom / Direito de Te Amar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/3d/a0/303da07a-f922-fbd0-809b-e17df92d922a/mzaf_14829294316800119543.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/71/fe/5771feca-1d0a-786c-908f-e461144b69de/5021732469045.jpg/600x600bb.jpg
+- titulo: Existe Vida Aí
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/d6/d9/03d6d982-260c-ac2a-422a-d51b175434d9/mzaf_18066328549961547057.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/e9/20/a2e920fe-5420-68da-491c-021f6d2d4dda/0.jpg/600x600bb.jpg
+- titulo: Canção da Despedida
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/0a/1e/9d0a1e0b-3645-204e-d439-0a79ec2075af/mzaf_10532030539631975542.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/22/83/2f228393-3207-4440-3af7-7fd962a89631/5054197646133.jpg/600x600bb.jpg
+- titulo: Maldito Pagode
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/b0/bc/f6b0bcdf-2f6a-2aa1-26f3-44aefd01e17c/mzaf_8420468731044170776.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/a4/21/6aa42106-7f9f-c035-8201-ee6028ad8501/24UM1IM28291.rgb.jpg/600x600bb.jpg
+- titulo: Maliciosa
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/e2/ed/4fe2edf5-4566-df4d-29d6-6a5becfa80f2/mzaf_10249101071660790940.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/cc/3b/00/cc3b0045-8b72-06b7-837f-408fdc696142/5054197329159.jpg/600x600bb.jpg
+- titulo: Primeiro Encontro
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1e/44/9a/1e449a6b-b4f0-dbd2-d71d-3ab9d730fca6/mzaf_16681146796609397537.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a4/57/c7/a457c7e0-e957-cead-ad88-6752f3f00427/5054197582790.jpg/600x600bb.jpg
+- titulo: Dona de Mim (TikTok Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/83/f5/9b/83f59b46-874f-e7c8-37af-7ae03c0c0134/mzaf_10754498352817841692.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/6c/45/e16c45c2-6e26-d83b-8200-4fb85f5016ab/190296759468.jpg/600x600bb.jpg

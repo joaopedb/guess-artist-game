@@ -1,0 +1,77 @@
+# Gerado por `buscar`. Revise os itens de `revisar`, corrija o que for preciso e troque `revisado` para true.
+nome: Alanis Morissette
+revisado: true
+revisar: []
+estreia: 1987
+origem: CA
+formacao: solo
+genero: Indie/Alternativo
+cor: '#487f86'
+parecidos:
+- the-cranberries
+- coldplay
+- u2
+- snow-patrol
+- keane
+- lenny-kravitz
+- r-e-m
+- oasis
+- robbie-williams
+fontes:
+  musicbrainz: 4bdcee62-4902-4773-8cd1-e252e2e31225
+  deezer: 177
+faixas:
+- titulo: Ironic
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/89/cb/0889cbf8-c16c-4efb-f03e-d621170fbb58/mzaf_7779258319361787899.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/600x600bb.jpg
+- titulo: Thank You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/c1/a6/58c1a679-9d76-9db3-f696-45486afd4357/mzaf_1554426387879204606.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/56/f2/63/56f26326-3101-c38c-343e-19c9ae67ef4e/603497885060.jpg/600x600bb.jpg
+- titulo: Head over Feet
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/12/b3/d612b302-d5ae-8b10-a83f-c419103cd222/mzaf_10094153015341319742.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/600x600bb.jpg
+- titulo: Hand in My Pocket (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/5d/d7/7f5dd780-5c6f-171a-28ea-75633d907313/mzaf_3562267501446031533.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/600x600bb.jpg
+- titulo: You Learn
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/e6/a0/5de6a03b-2cfe-b3df-b767-84f06a819379/mzaf_5149145750015720957.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/cb/14/1bcb14dc-e6fa-5c0f-4eb3-828edcf18f85/mzm.jgwccewt.jpg/600x600bb.jpg
+- titulo: Hands Clean
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/1f/b2/061fb20a-2fe9-cf01-09f7-06abc4fafdb6/mzaf_11945911774197325168.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/70/23/a9/7023a9a7-7768-2863-d725-4b1b248c5959/mzm.dhdtqdim.jpg/600x600bb.jpg
+- titulo: Uninvited
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/e8/65/18e86527-69da-5a3a-a08e-efb05d44ba54/mzaf_10153816106337704310.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/21/d8/5f/21d85f0f-a218-09f7-0772-5593bc85a3f5/mzi.krlvjtlp.jpg/600x600bb.jpg
+- titulo: Crazy (James Michael Mix)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/73/8f/75738f63-a625-34f7-6832-4b84e19e391a/mzaf_15940889163521058195.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/56/f2/63/56f26326-3101-c38c-343e-19c9ae67ef4e/603497885060.jpg/600x600bb.jpg
+- titulo: Offer
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/fa/be/32fabec1-dbf8-35bb-89d9-7b097bbf1238/mzaf_5590869147098677603.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a2/e4/65/a2e4657c-8764-faf4-24be-602571c51813/603497886227.jpg/600x600bb.jpg
+- titulo: That I Would Be Good
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/d9/e6/1dd9e645-5ac3-47b8-5fc8-8f34d22803eb/mzaf_1549757904796309046.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/cb/14/1bcb14dc-e6fa-5c0f-4eb3-828edcf18f85/mzm.jgwccewt.jpg/600x600bb.jpg
+- titulo: Guardian
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/f4/39/68f439f3-a752-2f0c-53c9-8fe519b39bf4/mzaf_15545139852998034009.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1c/9f/b1/1c9fb18f-196d-b198-1973-a4c377e6d857/195081355627.jpg/600x600bb.jpg
+- titulo: All I Really Want (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/f0/f6/46f0f6b1-f456-19cf-025e-484589c18400/mzaf_3659815139189305535.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/600x600bb.jpg
+- titulo: Everything
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/51/72/2551727c-2c96-6209-26aa-ff73e9c4ac4a/mzaf_15924994360522323241.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/7a/02/057a026e-95e9-1854-08e5-19451bf9c12d/mzm.ofecqphk.jpg/600x600bb.jpg
+- titulo: Joining You
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/55/ab/ee55abce-8c1b-4ab5-be06-d7419ba62db2/mzaf_15885751495748376675.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/cb/14/1bcb14dc-e6fa-5c0f-4eb3-828edcf18f85/mzm.jgwccewt.jpg/600x600bb.jpg
+- titulo: Princes Familiar
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/4e/67/d54e6759-8a71-77eb-5f42-018c5908db00/mzaf_10955880851604925576.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/cb/14/1bcb14dc-e6fa-5c0f-4eb3-828edcf18f85/mzm.jgwccewt.jpg/600x600bb.jpg
+- titulo: Perfect (2015 Remaster)
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/b9/1f/71b91ff3-65b7-5ea9-5b1a-78754bee0dc6/mzaf_1967192492984246206.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/7c/93/e87c93d6-6da7-6ac2-33f0-fe38c92c8fbf/603497826834.jpg/600x600bb.jpg
+- titulo: Reasons I Drink
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/62/5c/26625c4c-2e7c-51a2-d626-0f2069667d89/mzaf_9657279945822455070.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1e/31/d6/1e31d608-98fd-8562-8538-8be81152e960/194491655853.jpg/600x600bb.jpg
+- titulo: Precious Illusions
+  preview: https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/87/3e/24873e32-0bbd-e8d1-0e54-fb230c2032ab/mzaf_11591656762772816754.plus.aac.p.m4a
+  capa: https://is1-ssl.mzstatic.com/image/thumb/Music22/v4/70/23/a9/7023a9a7-7768-2863-d725-4b1b248c5959/mzm.dhdtqdim.jpg/600x600bb.jpg

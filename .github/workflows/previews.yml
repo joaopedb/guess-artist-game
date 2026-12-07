@@ -1,0 +1,45 @@
+name: Verificação dos previews
+
+# Todo dia às 05:00 de Brasília: testa as faixas dos próximos 7 dias, troca as quebradas e abre issue.
+on:
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  # Com os secrets da Cloudflare (fase 9), roda no banco de produção; sem eles, em modo ensaio.
+  WHOSING_D1: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && 'remoto' || 'ensaio' }}
+  CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+  CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -e curadoria
+      - run: .github/scripts/preparar-d1.sh
+      - run: python -m whosing_curadoria verificar-previews --dias 7 --relatorio "$RUNNER_TEMP/relatorio.md"
+        working-directory: curadoria
+      - name: Abrir issue se algo quebrou
+        if: env.WHOSING_D1 == 'remoto'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s "$RUNNER_TEMP/relatorio.md" ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "Previews quebrados em $(date -u +%F)" --body-file "$RUNNER_TEMP/relatorio.md"
+          fi
