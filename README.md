@@ -47,8 +47,9 @@ Por padrão tudo roda local: o D1 de desenvolvimento fica em `app/.wrangler/`.
 
 ## Produção
 
-- Site: https://whosing.pages.dev (Cloudflare Pages, deploy automático a cada push na `main`, raiz `app/`).
+- Site: https://whosing.com.br (também em https://whosing.pages.dev; Cloudflare Pages, deploy automático a cada push na `main`, raiz `app/`).
 - Banco: D1 `whosing`, ID no `app/wrangler.toml`. Migrações: `cd app && npx wrangler d1 migrations apply whosing --remote`.
 - Comandos da curadoria contra produção: prefixe com `WHOSING_D1=remoto` (exige `npx wrangler login` ou o token no ambiente).
 - Depois de `publicar`, faça commit de `app/public/artistas/*.json`: são as listas do autocomplete servidas pelo site.
+- Limite de requisições: regra `api-por-ip` no WAF do domínio (60 requisições em 10s por IP em `/api/`).
 - Workflows (`.github/workflows/`): sorteio semanal, verificação diária de previews e limpeza mensal. Sem os secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` eles rodam só como ensaio. Os três usam o mesmo grupo de `concurrency`, então nunca escrevem no D1 ao mesmo tempo; previews quebrados viram uma única issue com rótulo `previews`, comentada a cada dia.

@@ -127,8 +127,8 @@ Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7
 
 - [x] Conta e projeto no Cloudflare Pages (`whosing`, raiz `app/`), integração com o GitHub (deploy automático e pré-visualização por branch)
 - [x] D1 remoto, migrações e publicação do catálogo (desafios sorteados até 2027-01-12)
-- [ ] Regra de rate limiting por IP na Cloudflare
-- [ ] Domínio (`whosing.com.br` ou `whosing.app`)
-- [ ] Automações da fase 8 apontando para o D1 remoto (cadastrar os secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` no GitHub)
+- [x] Regra de rate limiting por IP na Cloudflare (`api-por-ip`: `/api/*`, 60 requisições em 10s, bloqueio de 10s)
+- [x] Domínio `whosing.com.br` (e `www`), DNS na Cloudflare, ligado ao projeto Pages
+- [x] Automações da fase 8 apontando para o D1 remoto (secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` cadastrados; os três workflows rodaram contra produção em 2026-12-07)
 
 **Pronto quando**: o site está no ar no domínio, com desafios sorteados para os próximos 30 dias.
