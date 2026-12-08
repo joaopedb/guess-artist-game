@@ -136,11 +136,11 @@ export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void
       <div className={s.passos}>
         <div className={s.passo}>
           <PlayCircleIcon weight="fill" size={26} aria-hidden />
-          <div><b>Ouça o pad.</b> Cada pad toca {String(TRECHO_DURACAO_S).replace(".", ",")}s de uma música diferente do mesmo artista.</div>
+          <div><b>Ouça o player.</b> Cada player toca {String(TRECHO_DURACAO_S).replace(".", ",")}s de uma música diferente do mesmo artista.</div>
         </div>
         <div className={s.passo}>
           <MicrophoneStageIcon weight="fill" size={26} aria-hidden />
-          <div><b>Chute o artista.</b> Cada erro (ou Pular) libera o próximo pad. São 8 tentativas.</div>
+          <div><b>Chute o artista.</b> Cada erro (ou Pular) libera a próxima música. São 8 tentativas.</div>
         </div>
         <div className={s.passo}>
           <SquaresFourIcon weight="fill" size={26} aria-hidden />

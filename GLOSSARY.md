@@ -45,7 +45,7 @@ Ano do primeiro lançamento oficial com aquele nome de artista, seja álbum ou s
 _Evitar_: Ano de formação, ano do primeiro álbum, ano da faixa
 
 **Trecho**:
-O 1,5 segundo do preview de uma das faixas do Desafio, a partir do segundo 1; cada tentativa libera um Trecho de uma faixa diferente.
+Os 2 segundos do preview de uma das faixas do Desafio, a partir do segundo 1; cada tentativa libera um Trecho de uma faixa diferente.
 _Evitar_: Clipe, sample, amostra
 
 **Rede de semelhança**:

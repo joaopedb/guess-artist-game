@@ -2,9 +2,9 @@ import { compararPalpite } from "./pistas";
 import type { Artista, Modo, Pista } from "./tipos";
 
 export const TENTATIVAS = 8;
-/** Cada Trecho: 1,5s fixos, começando 1s depois do início do preview (pula o fade-in da Apple). */
+/** Cada Trecho: 2s fixos, começando 1s depois do início do preview (pula o fade-in da Apple). */
 export const TRECHO_INICIO_S = 1;
-export const TRECHO_DURACAO_S = 1.5;
+export const TRECHO_DURACAO_S = 2;
 
 export type Tentativa = { tipo: "palpite"; artistaId: string; pistas: Pista[] } | { tipo: "pular" };
 

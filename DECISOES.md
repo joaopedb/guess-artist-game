@@ -14,7 +14,7 @@ Jogo diário em PT-BR. O jogador ouve um trecho de música e descobre **qual art
 
 Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io (grid de artista, 10 tentativas, ~1.000 artistas), gamedle.wtf/guess (grid com ✓/≈/✕, seta só em ano, dica única), lessgames.com/songless (adivinha a música a partir de 0,1s que vai crescendo), **artistle.io** (o mais parecido: adivinha o artista em 8 tentativas com grid de gênero, país, idade, carreira e colaborações, com "quente/frio"; **sem áudio**, global, 2.500 artistas) e Artle da National Gallery of Art (4 obras diferentes do mesmo pintor, da menos para a mais conhecida).
 
-**Diferencial**: o áudio (1,5s de 8 músicas diferentes do artista) e o foco brasileiro (modo Nacional com Estado). O grid sozinho não diferencia, porque o Artistle já o tem.
+**Diferencial**: o áudio (2s de 8 músicas diferentes do artista) e o foco brasileiro (modo Nacional com Estado). O grid sozinho não diferencia, porque o Artistle já o tem.
 
 ## Decidido
 
@@ -27,7 +27,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 5. **8 tentativas; cada uma libera um trecho de uma faixa diferente do artista.**
    - As 8 faixas vêm das até 20 mais ouvidas no **Deezer** (congeladas na curadoria, só as com preview no iTunes), fixas no Desafio e iguais para todos.
    - Ordem crescente de popularidade: a 1ª tentativa toca a menos ouvida das 8; a 8ª, a mais ouvida.
-   - Cada trecho tem **1,5s fixos**, começando **1s depois do início** do preview de 30s (pula o fade-in da Apple). Reduzido de 2s em 2026-12-04, depois de testado: com 2s, quem conhece muita música acertava fácil demais.
+   - Cada trecho tem **2s fixos**, começando **1s depois do início** do preview de 30s (pula o fade-in da Apple). Histórico: era 2s, foi reduzido para 1,5s em 2026-12-04 (no teste interno, quem conhece muita música acertava fácil demais) e voltou para 2s em 2026-12-07 por feedback dos primeiros jogadores, que achavam 1,5s curto demais para reconhecer.
    - Todos os trechos já liberados podem ser reouvidos à vontade.
    - Na revelação, as 8 faixas ficam liberadas inteiras (30s).
    - Artista sem 8 faixas com preview não é sorteável.
@@ -45,7 +45,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 
    **Parecidos** mede quantos passos separam o palpite do secreto na **Rede de semelhança**: ligações de "artistas relacionados" do Deezer (até 20 por artista), restritas ao catálogo do Modo, nos dois sentidos, congeladas e revisadas na curadoria. 🔥 Quente = 1 passo · 🌡️ Morno = 2 passos · ❄️ Frio = 3 ou mais (ou sem ligação). Usa cores e ícones de temperatura, distintos do verde/amarelo/cinza, porque indica proximidade e não acerto.
 
-   **Gênero** (adicionado em 2026-12-04, revertendo o descarte anterior): com o catálogo passando de 250 artistas por Modo e o Trecho reduzido a 1,5s, quem não reconhece o som precisa de uma pista de estilo. Um gênero principal por artista, de uma lista fechada por Modo (`app/shared/generos.json`). Nacional: Sertanejo, Pagode/Samba, MPB, Rock, Pop, Funk, Rap, Forró/Piseiro, Axé, Reggae. Internacional: Pop, Rock, Metal, Hip-hop, R&B/Soul, Eletrônica, Latina, Indie/Alternativo, Country, K-pop. **Só verde ou cinza**: gêneros vizinhos não contam como próximos. Sugerido pela curadoria a partir dos gêneros dos álbuns no Deezer (o "Pop" do Deezer pesa menos, porque é o padrão deles) e sempre revisado.
+   **Gênero** (adicionado em 2026-12-04, revertendo o descarte anterior): com o catálogo passando de 250 artistas por Modo e o Trecho curto, quem não reconhece o som precisa de uma pista de estilo. Um gênero principal por artista, de uma lista fechada por Modo (`app/shared/generos.json`). Nacional: Sertanejo, Pagode/Samba, MPB, Rock, Pop, Funk, Rap, Forró/Piseiro, Axé, Reggae. Internacional: Pop, Rock, Metal, Hip-hop, R&B/Soul, Eletrônica, Latina, Indie/Alternativo, Country, K-pop. **Só verde ou cinza**: gêneros vizinhos não contam como próximos. Sugerido pela curadoria a partir dos gêneros dos álbuns no Deezer (o "Pop" do Deezer pesa menos, porque é o padrão deles) e sempre revisado.
 
    Descartadas: Popularidade, Discografia (difícil de curar), Integrantes (ambígua) e Status (quase sempre igual). O grid foi enxugado depois de comparar com o Artistle, que já tem grid com "quente/frio" sem áudio.
 8. **Nome é o rótulo da linha**, não uma coluna de pista. O resumo compartilhável mostra 4 quadrados por linha.
