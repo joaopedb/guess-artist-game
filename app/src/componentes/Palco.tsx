@@ -128,7 +128,7 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: 
       </label>
       <div className={s.acoes}>
         <Botao primario disabled={ocupado} onClick={() => enviar()}>
-          Chutar
+          Adivinhar
         </Botao>
         <Botao disabled={ocupado} onClick={onPular}>
           Pular <SkipForwardIcon weight="bold" aria-hidden />

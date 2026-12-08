@@ -140,7 +140,7 @@ export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void
         </div>
         <div className={s.passo}>
           <MicrophoneStageIcon weight="fill" size={26} aria-hidden />
-          <div><b>Chute o artista.</b> Cada erro (ou Pular) libera a próxima música. São 8 tentativas.</div>
+          <div><b>Adivinhe o artista.</b> Cada erro (ou Pular) libera a próxima música. São 8 tentativas.</div>
         </div>
         <div className={s.passo}>
           <SquaresFourIcon weight="fill" size={26} aria-hidden />

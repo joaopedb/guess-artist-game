@@ -12,7 +12,7 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
     return (
       <div className={s.vazio}>
         <MusicNotesIcon size={28} aria-hidden />
-        Toque o primeiro pad e chute o artista.
+        Toque o primeiro player e adivinhe o artista.
         <br />
         Seus palpites aparecem aqui.
       </div>
