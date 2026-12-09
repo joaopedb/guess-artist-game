@@ -9,7 +9,10 @@ genero: Rock
 cor: '#0ba8c6'
 parecidos:
 - red-hot-chili-peppers
+- the-smashing-pumpkins
 - foo-fighters
+- rage-against-the-machine
+- soundgarden
 - blur
 - pearl-jam
 - the-cranberries
@@ -18,9 +21,12 @@ parecidos:
 - muse
 - aerosmith
 - the-white-stripes
+- the-offspring
 - metallica
 - queen
 - ac-dc
+- jet
+- skunk-anansie
 - r-e-m
 fontes:
   musicbrainz: 5b11f4ce-a62d-471e-81fc-a69a8278c7da

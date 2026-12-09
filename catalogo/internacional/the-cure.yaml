@@ -8,14 +8,23 @@ formacao: banda
 genero: Indie/Alternativo
 cor: '#dc5976'
 parecidos:
+- joy-division
+- new-order
 - depeche-mode
 - the-smiths
+- morrissey
+- echo-and-the-bunnymen
 - simple-minds
 - david-bowie
+- midnight-oil
 - u2
 - tears-for-fears
 - inxs
 - r-e-m
+- the-stranglers
+- the-b-52-s
+- blondie
+- talk-talk
 fontes:
   musicbrainz: 69ee3720-a7cb-4402-b48d-a02c366f2bcf
   deezer: 381

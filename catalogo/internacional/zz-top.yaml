@@ -8,13 +8,20 @@ formacao: banda
 genero: Rock
 cor: '#7c722a'
 parecidos:
+- rory-gallagher
 - deep-purple
 - lynyrd-skynyrd
 - ac-dc
 - the-rolling-stones
+- gary-moore
+- status-quo
 - aerosmith
+- stevie-ray-vaughan-double-trouble
+- ten-years-after
 - eric-clapton
 - led-zeppelin
+- santana
+- jeff-beck
 - jimi-hendrix
 fontes:
   musicbrainz: a81259a0-a2f5-464b-866e-71220f2739f1

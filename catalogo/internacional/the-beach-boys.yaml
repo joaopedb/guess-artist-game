@@ -8,9 +8,18 @@ formacao: banda
 genero: Rock
 cor: '#f3c802'
 parecidos:
+- the-mamas-the-papas
+- the-kinks
 - elvis-presley
+- the-beatles
+- the-hollies
 - bob-dylan
 - paul-mccartney
+- t-rex
+- donovan
+- neil-diamond
+- the-animals
+- the-moody-blues
 - john-lennon
 fontes:
   musicbrainz: ebfc1398-8d96-47e3-82c3-f782abcdb13d

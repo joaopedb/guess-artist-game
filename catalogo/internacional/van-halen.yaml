@@ -9,13 +9,23 @@ genero: Rock
 cor: '#8f4c3e'
 parecidos:
 - kiss
+- whitesnake
 - aerosmith
 - deep-purple
+- def-leppard
 - scorpions
 - ac-dc
+- alice-cooper
 - bon-jovi
 - guns-n-roses
+- mr-big
+- extreme
 - motley-crue
+- rush
+- rainbow
+- poison
+- thin-lizzy
+- skid-row
 - ozzy-osbourne
 fontes:
   musicbrainz: b665b768-0d83-4363-950c-31ed39317c15

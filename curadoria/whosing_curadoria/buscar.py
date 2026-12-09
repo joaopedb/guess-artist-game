@@ -140,14 +140,36 @@ def casar_preview(titulo: str, artista: str, resultados: list[dict]) -> dict | N
     return None
 
 
+# Nome do Deezer → ID do catálogo, quando o nome no jogo foi trocado na revisão.
+APELIDOS = {"kon": "korn", "olly-alexander-years-years": "years-years"}
+
+
 def parecidos(relacionados: list[str], catalogo: set[str], proprio: str) -> list[str]:
     """Relacionados do Deezer que já existem no catálogo do Modo (por ID)."""
     ids = []
     for nome in relacionados:
-        id_ = slug(nome)
+        id_ = APELIDOS.get(slug(nome), slug(nome))
         if id_ in catalogo and id_ != proprio and id_ not in ids:
             ids.append(id_)
     return ids
+
+
+def ranquear_candidatos(relacionados: list[list[tuple[str, int]]], existentes: set[str], limite: int) -> list[str]:
+    """Nomes para o catálogo só palpitável: os que mais aparecem como relacionados de artistas já
+    catalogados (são os que o jogador confunde com a resposta); empate decidido por fãs no Deezer."""
+    vezes: dict[str, int] = {}
+    fas: dict[str, int] = {}
+    nome_de: dict[str, str] = {}
+    for lista in relacionados:
+        for nome, n_fas in dict.fromkeys(lista):
+            id_ = APELIDOS.get(slug(nome), slug(nome))
+            if not id_ or id_ in existentes:
+                continue
+            vezes[id_] = vezes.get(id_, 0) + 1
+            fas[id_] = max(fas.get(id_, 0), n_fas)
+            nome_de.setdefault(id_, nome)
+    ordem = sorted(vezes, key=lambda i: (-vezes[i], -fas[i], i))
+    return [nome_de[i] for i in ordem[:limite]]
 
 
 def cor_dominante(imagem: Image.Image) -> str:

@@ -8,12 +8,21 @@ formacao: dupla
 genero: Rock
 cor: '#a9b392'
 parecidos:
+- yusuf-cat-stevens
+- paul-simon
+- joan-baez
 - bob-dylan
+- donovan
+- the-moody-blues
+- marianne-faithfull
 - rod-stewart
 - john-lennon
 - elvis-presley
 - the-beach-boys
+- the-mamas-the-papas
+- chris-isaak
 - elton-john
+- the-beatles
 fontes:
   musicbrainz: 5d02f264-e225-41ff-83f7-d9b1f0b1874a
   deezer: 2707

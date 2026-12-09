@@ -8,6 +8,7 @@ formacao: solo
 genero: Pop
 cor: '#98715b'
 parecidos:
+- marina
 - demi-lovato
 - lady-gaga
 - katy-perry
@@ -17,9 +18,12 @@ parecidos:
 - selena-gomez
 - tove-lo
 - britney-spears
+- carly-rae-jepsen
 - ellie-goulding
 - halsey
 - rihanna
+- hailee-steinfeld
+- kim-petras
 - zara-larsson
 - meghan-trainor
 - taylor-swift

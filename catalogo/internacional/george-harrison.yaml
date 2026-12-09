@@ -1,0 +1,31 @@
+nome: George Harrison
+revisado: true
+estreia: 1968
+origem: GB
+formacao: solo
+genero: Rock
+cor: null
+parecidos:
+- paul-mccartney
+- john-lennon
+- the-beatles
+- ringo-starr
+- bob-dylan
+- the-rolling-stones
+- fleetwood-mac
+- the-moody-blues
+- the-beach-boys
+- america
+- billy-joel
+- simon-garfunkel
+- electric-light-orchestra
+- neil-young
+- paul-simon
+- the-kinks
+- van-morrison
+- the-who
+- the-mamas-the-papas
+fontes:
+  musicbrainz: 42a8f507-8412-4611-854f-926571049fa0
+  deezer: 1129
+faixas: []

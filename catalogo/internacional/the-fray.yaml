@@ -8,14 +8,22 @@ formacao: banda
 genero: Rock
 cor: '#2e160b'
 parecidos:
+- kodaline
 - the-script
 - snow-patrol
 - bastille
+- x-ambassadors
 - james-bay
 - train
+- gavin-degraw
 - lewis-capaldi
+- dermot-kennedy
+- the-goo-goo-dolls
+- gavin-james
 - james-blunt
+- seafret
 - james-arthur
+- gabrielle-aplin
 fontes:
   musicbrainz: 2ddd167f-5b8a-4372-b350-6ad50493bac0
   deezer: 4527

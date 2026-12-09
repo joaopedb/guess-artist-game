@@ -9,14 +9,23 @@ genero: Rock
 cor: '#c5201c'
 parecidos:
 - ozzy-osbourne
+- dio
+- judas-priest
+- motorhead
 - kiss
+- rainbow
 - iron-maiden
 - deep-purple
 - scorpions
+- alice-cooper
 - van-halen
 - aerosmith
 - ac-dc
+- blue-oyster-cult
+- accept
 - metallica
+- whitesnake
+- w-a-s-p
 fontes:
   musicbrainz: 5182c1d9-c7d2-4dad-afa0-ccfeada921a8
   deezer: 647

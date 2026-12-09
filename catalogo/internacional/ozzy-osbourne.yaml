@@ -9,14 +9,23 @@ genero: Rock
 cor: '#6a4e3a'
 parecidos:
 - black-sabbath
+- dio
 - iron-maiden
 - kiss
+- judas-priest
 - motley-crue
 - metallica
+- motorhead
 - scorpions
+- black-label-society
+- skid-row
 - slash
+- w-a-s-p
 - van-halen
+- alice-cooper
+- whitesnake
 - guns-n-roses
+- megadeth
 fontes:
   musicbrainz: 8aa5b65a-5b3c-4029-92bf-47a544356934
   deezer: 823

@@ -8,7 +8,9 @@ formacao: solo
 genero: Rock
 cor: '#c0ab72'
 parecidos:
+- tom-jones
 - the-beach-boys
+- carpenters
 - rod-stewart
 fontes:
   musicbrainz: 01809552-4f87-45b0-afff-2c6f0730a3be

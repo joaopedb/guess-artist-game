@@ -1,0 +1,31 @@
+nome: The Beatles
+revisado: true
+estreia: 1963
+origem: GB
+formacao: banda
+genero: Rock
+cor: null
+parecidos:
+- john-lennon
+- paul-mccartney
+- george-harrison
+- the-rolling-stones
+- the-beach-boys
+- ringo-starr
+- the-doors
+- david-bowie
+- pink-floyd
+- the-mamas-the-papas
+- the-who
+- bob-dylan
+- elvis-presley
+- the-animals
+- the-kinks
+- elton-john
+- simon-garfunkel
+- yusuf-cat-stevens
+- t-rex
+fontes:
+  musicbrainz: b10bbbfc-cf9e-42e0-be17-e2c3e1d2600d
+  deezer: 1
+faixas: []

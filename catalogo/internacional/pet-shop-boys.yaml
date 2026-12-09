@@ -8,12 +8,24 @@ formacao: dupla
 genero: Pop
 cor: '#1a3991'
 parecidos:
+- erasure
 - duran-duran
 - a-ha
+- orchestral-manoeuvres-in-the-dark
+- alphaville
 - tears-for-fears
+- the-human-league
 - cyndi-lauper
 - simple-minds
+- bananarama
+- culture-club
+- kim-wilde
 - eurythmics
+- roxette
+- spandau-ballet
+- icehouse
+- level-42
+- frankie-goes-to-hollywood
 fontes:
   musicbrainz: be540c02-7898-4b79-9acc-c8122c7d9e83
   deezer: 986

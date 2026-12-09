@@ -1,0 +1,25 @@
+nome: The Offspring
+revisado: true
+estreia: 1986
+origem: US
+formacao: banda
+genero: Rock
+cor: null
+parecidos:
+- green-day
+- sum-41
+- blink-182
+- foo-fighters
+- linkin-park
+- the-pretty-reckless
+- red-hot-chili-peppers
+- rage-against-the-machine
+- pearl-jam
+- 3-doors-down
+- nirvana
+- bush
+- my-chemical-romance
+fontes:
+  musicbrainz: 23a03e33-a603-404e-bcbf-2c00159d7067
+  deezer: 882
+faixas: []

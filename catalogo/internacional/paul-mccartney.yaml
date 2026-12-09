@@ -8,7 +8,10 @@ formacao: solo
 genero: Rock
 cor: '#6c6c6c'
 parecidos:
+- george-harrison
 - john-lennon
+- the-beatles
+- ringo-starr
 - elton-john
 - rod-stewart
 - billy-joel
@@ -17,8 +20,13 @@ parecidos:
 - bob-dylan
 - fleetwood-mac
 - david-bowie
+- america
 - bruce-springsteen
+- electric-light-orchestra
+- supertramp
+- t-rex
 - queen
+- the-kinks
 fontes:
   musicbrainz: ba550d0e-adac-4864-b88b-407cab5e76af
   deezer: 1446

@@ -33,6 +33,8 @@ python3 -m venv .venv
 .venv/bin/pytest
 .venv/bin/python -m whosing_curadoria lista-inicial nacional          # nomes do ranking do Deezer
 .venv/bin/python -m whosing_curadoria buscar nacional "Legião Urbana" # rascunho em catalogo/ (revisado: false)
+.venv/bin/python -m whosing_curadoria candidatos internacional       # nomes fora do catálogo, dos relacionados do Deezer
+.venv/bin/python -m whosing_curadoria buscar internacional --so-palpite --arquivo ../catalogo/candidatos/so-palpite-internacional.txt  # só para a busca, nunca sorteado
 .venv/bin/python -m whosing_curadoria atualizar-parecidos             # refaz Parecidos após cada lote
 .venv/bin/python -m whosing_curadoria validar     # confere o catálogo
 .venv/bin/python -m whosing_curadoria publicar    # catálogo → D1 local (recusa tirar artista com Desafio futuro; --forcar)

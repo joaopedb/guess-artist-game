@@ -8,11 +8,23 @@ formacao: banda
 genero: Rock
 cor: '#b36b48'
 parecidos:
+- shinedown
 - three-days-grace
+- seether
 - linkin-park
 - breaking-benjamin
+- hoobastank
+- grey-daze
+- sick-puppies
+- theory-of-a-deadman
+- staind
+- saliva
 - nickelback
+- hollywood-undead
 - stone-sour
+- saint-asonia
+- rev-theory
+- bad-wolves
 - disturbed
 fontes:
   musicbrainz: c5eb9407-caeb-4303-b383-6929aa94021c

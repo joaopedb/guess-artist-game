@@ -8,14 +8,21 @@ formacao: banda
 genero: Indie/Alternativo
 cor: '#2197c6'
 parecidos:
+- new-order
 - the-cure
 - simple-minds
+- talk-talk
+- orchestral-manoeuvres-in-the-dark
 - tears-for-fears
 - pet-shop-boys
 - duran-duran
+- moby
+- ultravox
 - inxs
 - u2
+- the-human-league
 - eurythmics
+- erasure
 fontes:
   musicbrainz: 8538e728-ca0b-4321-b7e5-cff6565dd4c0
   deezer: 545

@@ -8,13 +8,20 @@ formacao: solo
 genero: Pop
 cor: '#967a60'
 parecidos:
+- delta-goodrem
 - christina-aguilera
 - kelly-clarkson
 - jessie-j
+- pixie-lott
+- jordin-sparks
 - olly-murs
+- ella-henderson
+- emeli-sande
 - sam-smith
 - paloma-faith
+- jess-glynne
 - james-arthur
+- jp-cooper
 fontes:
   musicbrainz: 8d552dfc-648f-401f-90de-e925013ca537
   deezer: 13639

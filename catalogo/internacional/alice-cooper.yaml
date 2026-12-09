@@ -1,0 +1,27 @@
+nome: Alice Cooper
+revisado: true
+estreia: 1975
+origem: US
+formacao: solo
+genero: Rock
+cor: null
+parecidos:
+- deep-purple
+- blue-oyster-cult
+- kiss
+- thin-lizzy
+- scorpions
+- aerosmith
+- whitesnake
+- motley-crue
+- def-leppard
+- ufo
+- ac-dc
+- van-halen
+- rainbow
+- ozzy-osbourne
+- europe
+fontes:
+  musicbrainz: ee58c59f-8e7f-4430-b8ca-236c4d3745ae
+  deezer: 687
+faixas: []

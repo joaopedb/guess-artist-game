@@ -8,14 +8,25 @@ formacao: solo
 genero: Hip-hop
 cor: '#1d252e'
 parecidos:
+- future
+- 21-savage
 - travis-scott
 - tory-lanez
+- young-thug
+- don-toliver
 - partynextdoor
 - big-sean
+- metro-boomin
+- offset
+- migos
+- quavo
+- mustard
 - lil-wayne
 - meek-mill
 - rae-sremmurd
 - kanye-west
+- j-cole
+- dj-khaled
 fontes:
   musicbrainz: 9fff2f8a-21e6-47de-a2b8-7f449929d43f
   deezer: 246791

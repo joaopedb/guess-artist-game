@@ -7,7 +7,11 @@ origem: US
 formacao: solo
 genero: Pop
 cor: '#252744'
-parecidos: []
+parecidos:
+- jamie-cullum
+- gregory-porter
+- diana-krall
+- tony-bennett
 fontes:
   musicbrainz: 985c709c-7771-4de3-9024-7bda29ebe3f9
   deezer: 810

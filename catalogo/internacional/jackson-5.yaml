@@ -8,6 +8,7 @@ formacao: banda
 genero: R&B/Soul
 cor: '#2d2516'
 parecidos:
+- the-jacksons
 - marvin-gaye
 - stevie-wonder
 - the-temptations
@@ -15,8 +16,16 @@ parecidos:
 - james-brown
 - earth-wind-fire
 - aretha-franklin
+- the-isley-brothers
+- the-supremes
+- gladys-knight-the-pips
+- billy-paul
+- isaac-hayes
 - kool-the-gang
+- four-tops
 - barry-white
+- al-green
+- commodores
 fontes:
   musicbrainz: null
   deezer: 75332

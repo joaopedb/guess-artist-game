@@ -1,0 +1,28 @@
+nome: Supertramp
+revisado: true
+estreia: 1970
+origem: GB
+formacao: banda
+genero: Rock
+cor: null
+parecidos:
+- genesis
+- the-alan-parsons-project
+- pink-floyd
+- dire-straits
+- peter-gabriel
+- the-rolling-stones
+- elton-john
+- david-bowie
+- the-police
+- sting
+- fleetwood-mac
+- santana
+- pretenders
+- paul-mccartney
+- rod-stewart
+- joe-cocker
+fontes:
+  musicbrainz: d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8
+  deezer: 3128
+faixas: []

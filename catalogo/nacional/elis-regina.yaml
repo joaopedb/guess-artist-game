@@ -8,15 +8,25 @@ formacao: solo
 genero: MPB
 cor: '#2b333d'
 parecidos:
+- chico-buarque
 - gal-costa
 - caetano-veloso
+- nara-leao
 - gilberto-gil
+- joao-bosco
 - toquinho
+- edu-lobo
+- quarteto-em-cy
 - maria-bethania
+- luiz-melodia
 - milton-nascimento
 - vinicius-de-moraes
+- mpb4
 - djavan
+- nana-caymmi
 - ney-matogrosso
+- dorival-caymmi
+- ivan-lins
 - gonzaguinha
 fontes:
   musicbrainz: e9e85a54-074c-4d29-a886-bcaaa9d44f9f

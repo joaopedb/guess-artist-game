@@ -9,9 +9,17 @@ genero: Rock
 cor: '#f3bfd5'
 parecidos:
 - linkin-park
+- korn
+- drowning-pool
 - papa-roach
+- staind
+- saliva
 - system-of-a-down
 - disturbed
+- seether
+- sevendust
+- slipknot
+- puddle-of-mudd
 - stone-sour
 fontes:
   musicbrainz: 8f9d6bb2-dba4-4cca-9967-cc02b9f4820c

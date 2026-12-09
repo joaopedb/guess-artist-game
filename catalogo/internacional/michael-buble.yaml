@@ -8,8 +8,16 @@ formacao: solo
 genero: Pop
 cor: '#753c15'
 parecidos:
+- tony-bennett
+- seal
 - frank-sinatra
 - robbie-williams
+- diana-krall
+- dean-martin
+- nat-king-cole
+- barbra-streisand
+- gregory-porter
+- jamie-cullum
 fontes:
   musicbrainz: 611700cf-27f0-4dc9-ae80-c513a767853e
   deezer: 1478

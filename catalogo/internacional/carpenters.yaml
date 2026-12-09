@@ -1,0 +1,20 @@
+nome: Carpenters
+revisado: true
+estreia: 1969
+origem: US
+formacao: banda
+genero: Pop
+cor: null
+parecidos:
+- bee-gees
+- olivia-newton-john
+- neil-diamond
+- carly-simon
+- elvis-presley
+- barbra-streisand
+- rod-stewart
+- tom-jones
+fontes:
+  musicbrainz: 4580d83b-093e-4241-91fb-2dd71f5f1f3f
+  deezer: 3102
+faixas: []

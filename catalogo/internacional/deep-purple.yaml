@@ -8,16 +8,24 @@ formacao: banda
 genero: Rock
 cor: '#92a5b0'
 parecidos:
+- thin-lizzy
 - ac-dc
+- alice-cooper
 - aerosmith
+- ufo
+- whitesnake
+- rainbow
+- blue-oyster-cult
 - scorpions
 - the-who
+- status-quo
 - lynyrd-skynyrd
 - zz-top
 - kiss
 - van-halen
 - the-rolling-stones
 - led-zeppelin
+- jethro-tull
 fontes:
   musicbrainz: 79491354-3d83-40e3-9d8e-7592d58d790a
   deezer: 864

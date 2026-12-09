@@ -8,9 +8,16 @@ formacao: banda
 genero: Rock
 cor: '#83654d'
 parecidos:
+- judas-priest
 - ozzy-osbourne
+- dio
 - black-sabbath
 - metallica
+- accept
+- motorhead
+- w-a-s-p
+- megadeth
+- rainbow
 - motley-crue
 fontes:
   musicbrainz: ca891d65-d9b0-4258-89f7-e6ba29d83767

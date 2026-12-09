@@ -1,4 +1,4 @@
-"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,atualizar-parecidos,preencher-generos,lista-inicial}."""
+"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,candidatos,atualizar-parecidos,preencher-generos,lista-inicial}."""
 
 from __future__ import annotations
 
@@ -117,7 +117,7 @@ def cmd_buscar(args: argparse.Namespace) -> None:
             continue
         catalogo = {a.stem for a in pasta.glob("*.yaml")}
         try:
-            dados = coletar(nome, args.modo, geografia, catalogo)
+            dados = coletar(nome, args.modo, geografia, catalogo, com_faixas=not args.so_palpite)
         except Exception as e:  # um artista com problema não derruba o lote
             print(f"{arquivo.name}: FALHOU ({e}); rode de novo depois")
             continue
@@ -173,6 +173,11 @@ def cmd_verificar_previews(args: argparse.Namespace) -> None:
     print(texto or f"Todos os previews de {hoje} a {ate} funcionam.")
 
 
+def cmd_candidatos(args: argparse.Namespace) -> None:
+    from .coletar import candidatos
+    print("\n".join(candidatos(CATALOGO, args.modo, args.limite)))
+
+
 def cmd_lista_inicial(args: argparse.Namespace) -> None:
     from .coletar import lista_inicial
     print("\n".join(lista_inicial(args.modo, args.limite)))
@@ -195,7 +200,12 @@ def main() -> None:
     b.add_argument("nomes", nargs="*")
     b.add_argument("--arquivo", help="lista de nomes, um por linha (ex.: catalogo/candidatos/nacional.txt)")
     b.add_argument("--substituir", action="store_true", help="sobrescreve um YAML existente")
+    b.add_argument("--so-palpite", action="store_true", help="sem faixas: o artista entra na busca do jogo mas nunca é sorteado")
     b.set_defaults(func=cmd_buscar)
+    c = sub.add_parser("candidatos", help="nomes fora do catálogo, tirados dos relacionados (Deezer) do Modo")
+    c.add_argument("modo", choices=MODOS)
+    c.add_argument("--limite", type=int, default=500)
+    c.set_defaults(func=cmd_candidatos)
     a = sub.add_parser("atualizar-parecidos", help="refaz os Parecidos com o catálogo atual")
     a.add_argument("modo", nargs="?", choices=MODOS)
     a.set_defaults(func=cmd_atualizar_parecidos)

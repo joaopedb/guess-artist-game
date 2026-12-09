@@ -9,14 +9,19 @@ genero: Pop
 cor: '#969392'
 parecidos:
 - madonna
+- cher
+- bananarama
 - donna-summer
+- kim-wilde
 - christina-aguilera
+- rick-astley
 - cyndi-lauper
 - lady-gaga
 - pet-shop-boys
 - whitney-houston
 - britney-spears
 - george-michael
+- erasure
 - dua-lipa
 fontes:
   musicbrainz: 2fddb92d-24b2-46a5-bf28-3aed46f4684c

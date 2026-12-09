@@ -8,19 +8,24 @@ formacao: banda
 genero: Indie/Alternativo
 cor: '#aa205a'
 parecidos:
+- the-offspring
 - foo-fighters
 - blink-182
+- sum-41
 - red-hot-chili-peppers
 - weezer
 - pearl-jam
 - the-killers
 - oasis
+- the-goo-goo-dolls
 - nickelback
 - aerosmith
 - nirvana
+- live
 - good-charlotte
 - guns-n-roses
 - linkin-park
+- jet
 - 3-doors-down
 fontes:
   musicbrainz: 084308bd-1654-436f-ba03-df6697104e19

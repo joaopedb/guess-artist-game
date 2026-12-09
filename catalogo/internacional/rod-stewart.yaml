@@ -9,12 +9,24 @@ genero: Pop
 cor: '#5c2628'
 parecidos:
 - elton-john
+- chicago
 - billy-joel
 - bee-gees
 - joe-cocker
+- carly-simon
+- electric-light-orchestra
+- america
+- eagles
 - tina-turner
+- peter-frampton
 - paul-mccartney
 - fleetwood-mac
+- chris-de-burgh
+- foreigner
+- neil-diamond
+- daryl-hall-john-oates
+- bryan-adams
+- chris-rea
 fontes:
   musicbrainz: a35237a0-4f47-40a6-b6f3-1e786db23402
   deezer: 1440

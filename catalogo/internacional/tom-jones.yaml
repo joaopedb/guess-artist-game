@@ -1,0 +1,20 @@
+nome: Tom Jones
+revisado: true
+estreia: 1965
+origem: GB
+formacao: solo
+genero: Pop
+cor: null
+parecidos:
+- elvis-presley
+- the-supremes
+- dionne-warwick
+- the-beach-boys
+- neil-diamond
+- rod-stewart
+- tina-turner
+- carpenters
+fontes:
+  musicbrainz: 57c6f649-6cde-48a7-8114-2a200247601a
+  deezer: 903
+faixas: []

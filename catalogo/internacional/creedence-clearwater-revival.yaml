@@ -9,13 +9,21 @@ genero: Rock
 cor: '#4d221f'
 parecidos:
 - the-rolling-stones
+- cream
+- steppenwolf
 - the-doors
 - jimi-hendrix
+- free
 - the-who
 - eric-clapton
+- ten-years-after
 - lynyrd-skynyrd
+- canned-heat
+- the-animals
+- status-quo
 - joe-cocker
 - bob-dylan
+- the-hollies
 - neil-young
 fontes:
   musicbrainz: 109958eb-a335-4c5e-907e-597ff4c6af46

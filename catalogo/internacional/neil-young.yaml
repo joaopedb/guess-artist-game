@@ -9,10 +9,18 @@ genero: Rock
 cor: '#e7d2a4'
 parecidos:
 - bob-dylan
+- crosby-stills-nash-young
 - the-rolling-stones
+- robert-plant
+- lou-reed
+- yusuf-cat-stevens
+- tom-petty-and-the-heartbreakers
+- van-morrison
 - bruce-springsteen
 - fleetwood-mac
 - eric-clapton
+- j-j-cale
+- paul-simon
 - the-who
 fontes:
   musicbrainz: 75167b8b-44e4-407b-9d35-effe87b223cf

@@ -8,15 +8,25 @@ formacao: solo
 genero: Rock
 cor: '#2c1027'
 parecidos:
+- big-brother-the-holding-company
 - the-doors
 - the-rolling-stones
 - jimi-hendrix
 - bob-dylan
 - joe-cocker
+- the-animals
+- santana
+- canned-heat
+- jefferson-airplane
+- lou-reed
 - eric-clapton
 - neil-young
+- ten-years-after
 - creedence-clearwater-revival
+- cream
 - the-who
+- van-morrison
+- j-j-cale
 - david-bowie
 fontes:
   musicbrainz: 76c9a186-75bd-436a-85c0-823e3efddb7f

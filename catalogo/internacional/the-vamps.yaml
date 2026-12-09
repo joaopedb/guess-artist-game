@@ -8,17 +8,24 @@ formacao: banda
 genero: Pop
 cor: '#aaa79a'
 parecidos:
+- why-don-t-we
+- new-hope-club
 - shawn-mendes
 - charlie-puth
 - jonas-brothers
 - liam-payne
 - anne-marie
 - louis-tomlinson
+- 5-seconds-of-summer
 - nick-jonas
 - one-direction
 - alessia-cara
 - niall-horan
+- cody-simpson
+- hailee-steinfeld
+- lauv
 - olly-murs
+- dnce
 fontes:
   musicbrainz: d8b20d45-4d9e-437b-b5da-fbb27d98f8eb
   deezer: 5171069

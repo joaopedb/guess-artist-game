@@ -24,7 +24,8 @@ def _escolher(candidatos: list[dict], nome: str, campo: str, fonte: str, avisos:
     return (iguais or candidatos)[0]
 
 
-def coletar(nome: str, modo: str, geografia: dict, catalogo: set[str]) -> dict:
+def coletar(nome: str, modo: str, geografia: dict, catalogo: set[str], com_faixas: bool = True) -> dict:
+    """`com_faixas=False`: artista só palpitável (aparece na busca, nunca é sorteado); pula o iTunes."""
     avisos: list[str] = []
     id_ = slug(nome)
 
@@ -54,14 +55,14 @@ def coletar(nome: str, modo: str, geografia: dict, catalogo: set[str]) -> dict:
     dz = _escolher(fontes.dz_procurar(nome), nome, "name", "Deezer", avisos)
     if dz:
         fontes_ids["deezer"] = dz["id"]
-        for faixa in regras.filtrar_faixas([{"titulo": t["title"]} for t in fontes.dz_top(dz["id"])]):
+        for faixa in regras.filtrar_faixas([{"titulo": t["title"]} for t in fontes.dz_top(dz["id"])]) if com_faixas else []:
             casada = regras.casar_preview(faixa["titulo"], nome, fontes.itunes_buscar(nome, faixa["titulo"]))
             if casada:
                 faixas.append(casada)
         relacionados = fontes.dz_relacionados(dz["id"])
         genero, aviso = regras.genero(fontes.dz_generos_albuns(dz["id"]), modo)
         avisos += [aviso] if aviso else []
-    if len(faixas) < 8:
+    if com_faixas and len(faixas) < 8:
         avisos.append(f"faixas: só {len(faixas)} com preview, não será sorteável")
 
     cor = regras.cor_dominante(fontes.imagem(faixas[0]["capa"])) if faixas else None
@@ -102,6 +103,17 @@ def lista_inicial(modo: str, limite: int) -> list[str]:
         return fontes.dz_ranking(0, limite)
     return fontes.dz_playlist_artistas(TOP_MUNDIAL)[:limite]  # brasileiros são barrados no `buscar`
 
+
+
+def candidatos(raiz_catalogo: Path, modo: str, limite: int) -> list[str]:
+    """Nomes ainda fora do catálogo, puxados dos relacionados do Deezer dos artistas do Modo."""
+    existentes = {a.stem for m in ("nacional", "internacional") for a in (raiz_catalogo / m).glob("*.yaml")}
+    relacionados = []
+    for arquivo in sorted((raiz_catalogo / modo).glob("*.yaml")):
+        deezer = (yaml.safe_load(arquivo.read_text(encoding="utf-8")).get("fontes") or {}).get("deezer")
+        if deezer:
+            relacionados.append(fontes.dz_relacionados_com_fas(deezer))
+    return regras.ranquear_candidatos(relacionados, existentes, limite)
 
 
 def preencher_generos(pasta: Path, modo: str) -> int:

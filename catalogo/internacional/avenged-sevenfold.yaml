@@ -8,9 +8,22 @@ formacao: banda
 genero: Rock
 cor: '#445f7c'
 parecidos:
+- alter-bridge
 - stone-sour
 - disturbed
+- slipknot
+- bullet-for-my-valentine
 - five-finger-death-punch
+- korn
+- corey-taylor
+- godsmack
+- drowning-pool
+- seether
+- halestorm
+- rob-zombie
+- fozzy
+- mudvayne
+- sevendust
 fontes:
   musicbrainz: 24e1b53c-3085-4581-8472-0b0088d2508c
   deezer: 406

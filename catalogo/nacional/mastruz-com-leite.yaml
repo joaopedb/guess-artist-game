@@ -7,7 +7,10 @@ origem: CE
 formacao: banda
 genero: Forró/Piseiro
 cor: '#3b124a'
-parecidos: []
+parecidos:
+- limao-com-mel
+- banda-magnificos
+- cavaleiros-do-forro
 fontes:
   musicbrainz: df4aace3-a8dc-43fe-9e02-2b67fd5904dd
   deezer: 1498442

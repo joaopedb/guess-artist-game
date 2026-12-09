@@ -8,16 +8,26 @@ formacao: solo
 genero: Rock
 cor: '#cb3028'
 parecidos:
+- chris-rea
 - eric-clapton
 - rod-stewart
+- santana
 - the-rolling-stones
 - tina-turner
+- van-morrison
+- eagles
 - elton-john
+- chicago
 - fleetwood-mac
+- peter-frampton
+- jeff-beck
+- america
 - bob-dylan
 - creedence-clearwater-revival
 - bruce-springsteen
+- the-animals
 - dire-straits
+- mark-knopfler
 fontes:
   musicbrainz: 32f2d6bd-c22b-42cf-a7bc-0c4b48cd2bcb
   deezer: 1866

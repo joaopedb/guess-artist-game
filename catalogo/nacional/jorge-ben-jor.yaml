@@ -8,6 +8,7 @@ formacao: solo
 genero: MPB
 cor: '#6da784'
 parecidos:
+- wilson-simonal
 - gilberto-gil
 - tim-maia
 - erasmo-carlos
@@ -15,9 +16,14 @@ parecidos:
 - novos-baianos
 - gal-costa
 - djavan
+- elza-soares
 - caetano-veloso
+- luiz-melodia
 - seu-jorge
+- tom-ze
 - toquinho
+- marcos-valle
+- chico-buarque
 fontes:
   musicbrainz: 19499124-36d4-4ccc-b28d-04dde3d2076f
   deezer: 4917

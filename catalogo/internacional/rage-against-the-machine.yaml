@@ -1,0 +1,27 @@
+nome: Rage Against the Machine
+revisado: true
+estreia: 1991
+origem: US
+formacao: banda
+genero: Rock
+cor: null
+parecidos:
+- nirvana
+- red-hot-chili-peppers
+- foo-fighters
+- pearl-jam
+- the-smashing-pumpkins
+- audioslave
+- metallica
+- alice-in-chains
+- limp-bizkit
+- soundgarden
+- system-of-a-down
+- korn
+- the-offspring
+- motorhead
+- green-day
+fontes:
+  musicbrainz: 3798b104-01cb-484c-a3b0-56adc6399b80
+  deezer: 113
+faixas: []

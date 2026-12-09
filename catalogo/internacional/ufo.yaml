@@ -1,0 +1,21 @@
+nome: UFO
+revisado: true
+estreia: 1970
+origem: GB
+formacao: banda
+genero: Rock
+cor: null
+parecidos:
+- deep-purple
+- thin-lizzy
+- whitesnake
+- blue-oyster-cult
+- rainbow
+- alice-cooper
+- kiss
+- van-halen
+- kansas
+fontes:
+  musicbrainz: c0bf9e20-2872-4897-ad1f-0882b83272a0
+  deezer: 94332
+faixas: []

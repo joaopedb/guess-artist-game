@@ -9,14 +9,23 @@ genero: Rock
 cor: '#957e76'
 parecidos:
 - van-halen
+- whitesnake
+- def-leppard
 - scorpions
 - aerosmith
+- alice-cooper
 - motley-crue
 - deep-purple
+- poison
+- quiet-riot
 - ozzy-osbourne
 - ac-dc
 - guns-n-roses
+- skid-row
 - bon-jovi
+- mr-big
+- extreme
+- europe
 fontes:
   musicbrainz: e1f1e33e-2e4c-4d43-b91b-7064068d3283
   deezer: 67

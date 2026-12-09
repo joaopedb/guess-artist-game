@@ -9,11 +9,22 @@ genero: Rock
 cor: '#3a3932'
 parecidos:
 - neil-young
+- van-morrison
 - the-rolling-stones
 - simon-garfunkel
+- yusuf-cat-stevens
+- joan-baez
+- donovan
+- paul-simon
 - bruce-springsteen
+- crosby-stills-nash-young
+- lou-reed
 - eric-clapton
+- tom-petty-and-the-heartbreakers
 - paul-mccartney
+- j-j-cale
+- the-kinks
+- marianne-faithfull
 fontes:
   musicbrainz: 72c536dc-7137-4477-a521-567eeb840fa8
   deezer: 808

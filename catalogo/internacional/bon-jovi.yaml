@@ -9,11 +9,21 @@ genero: Rock
 cor: '#ed1b3c'
 parecidos:
 - aerosmith
+- def-leppard
+- whitesnake
 - kiss
+- bryan-adams
 - guns-n-roses
+- europe
+- mr-big
+- poison
 - van-halen
 - scorpions
+- roxette
 - queen
+- foreigner
+- kansas
+- extreme
 fontes:
   musicbrainz: 5dcdb5eb-cb72-4e6e-9e63-b7bace604965
   deezer: 637

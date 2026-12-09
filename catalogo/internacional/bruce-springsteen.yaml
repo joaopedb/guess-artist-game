@@ -9,16 +9,23 @@ genero: Rock
 cor: '#a2655e'
 parecidos:
 - dire-straits
+- mark-knopfler
 - bob-dylan
+- chris-isaak
 - the-rolling-stones
+- tom-petty-and-the-heartbreakers
 - rod-stewart
 - fleetwood-mac
 - neil-young
+- eagles
+- pretenders
 - elton-john
 - eric-clapton
 - david-bowie
 - queen
 - joe-cocker
+- paul-simon
+- status-quo
 - billy-joel
 fontes:
   musicbrainz: 70248960-cb53-4ea4-943a-edb18f7d336f

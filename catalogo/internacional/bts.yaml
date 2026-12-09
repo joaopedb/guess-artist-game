@@ -7,7 +7,9 @@ origem: KR
 formacao: banda
 genero: K-pop
 cor: '#721425'
-parecidos: []
+parecidos:
+- exo
+- enhypen
 fontes:
   musicbrainz: 0d79fe8e-ba27-4859-bb8c-2f255f346853
   deezer: 6982223

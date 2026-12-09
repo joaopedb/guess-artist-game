@@ -9,15 +9,23 @@ genero: Pop
 cor: '#9b110f'
 parecidos:
 - simply-red
+- seal
 - madonna
 - tina-turner
 - phil-collins
+- lisa-stansfield
+- paul-young
 - eurythmics
 - elton-john
+- annie-lennox
 - lionel-richie
+- wham
 - sting
 - cyndi-lauper
+- sananda-maitreya
+- culture-club
 - prince
+- spandau-ballet
 - whitney-houston
 fontes:
   musicbrainz: ccb8f30e-4d71-40c4-8b1d-846dafe73e2c

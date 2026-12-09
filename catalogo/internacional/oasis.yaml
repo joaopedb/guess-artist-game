@@ -8,6 +8,10 @@ formacao: banda
 genero: Indie/Alternativo
 cor: '#654649'
 parecidos:
+- liam-gallagher
+- noel-gallagher-s-high-flying-birds
+- stereophonics
+- the-verve
 - u2
 - the-killers
 - red-hot-chili-peppers
@@ -16,8 +20,12 @@ parecidos:
 - kings-of-leon
 - the-cranberries
 - blur
+- richard-ashcroft
+- travis
 - pearl-jam
 - alanis-morissette
+- jet
+- kaiser-chiefs
 - green-day
 fontes:
   musicbrainz: 39ab1aed-75e0-4140-bd47-540276886b60

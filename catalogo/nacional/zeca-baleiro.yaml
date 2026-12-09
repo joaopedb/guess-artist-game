@@ -8,6 +8,9 @@ formacao: solo
 genero: MPB
 cor: '#9a824c'
 parecidos:
+- arnaldo-antunes
+- paulinho-moska
+- chico-cesar
 - lenine
 - ney-matogrosso
 - marisa-monte
@@ -15,6 +18,7 @@ parecidos:
 - gilberto-gil
 - adriana-calcanhotto
 - caetano-veloso
+- vander-lee
 - vanessa-da-mata
 - djavan
 - alceu-valenca
@@ -22,6 +26,8 @@ parecidos:
 - gal-costa
 - fagner
 - cassia-eller
+- luiz-melodia
+- fernanda-takai
 fontes:
   musicbrainz: a774549d-0bc6-470f-a055-c4b12dfd0085
   deezer: 12614

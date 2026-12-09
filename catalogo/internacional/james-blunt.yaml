@@ -9,6 +9,7 @@ genero: Pop
 cor: '#59403b'
 parecidos:
 - ed-sheeran
+- james-morrison
 - p-nk
 - coldplay
 - train
@@ -18,9 +19,14 @@ parecidos:
 - jason-mraz
 - snow-patrol
 - keane
+- dermot-kennedy
 - lewis-capaldi
+- calum-scott
+- the-corrs
 - onerepublic
 - the-script
+- gavin-james
+- bryan-adams
 fontes:
   musicbrainz: ebee61b4-bbdd-4087-9bcb-d5aa099088ec
   deezer: 287

@@ -8,18 +8,25 @@ formacao: banda
 genero: Rock
 cor: '#f4f4d2'
 parecidos:
+- supertramp
 - pink-floyd
 - bruce-springsteen
 - the-rolling-stones
+- mark-knopfler
 - queen
+- eagles
+- roger-waters
 - joe-cocker
 - eric-clapton
 - fleetwood-mac
 - toto
 - the-police
+- david-gilmour
 - genesis
 - rod-stewart
 - elton-john
+- status-quo
+- chris-rea
 - the-who
 fontes:
   musicbrainz: 614e3804-7d34-41ba-857f-811bad7c2b7a

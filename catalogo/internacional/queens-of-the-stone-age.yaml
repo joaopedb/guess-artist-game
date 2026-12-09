@@ -8,10 +8,22 @@ formacao: banda
 genero: Rock
 cor: '#ba1f3f'
 parecidos:
+- jack-white
+- the-smashing-pumpkins
+- pixies
 - the-white-stripes
 - foo-fighters
+- the-raconteurs
+- royal-blood
+- the-dandy-warhols
 - kasabian
+- placebo
+- the-hives
 - the-black-keys
+- the-vines
+- the-kills
+- black-rebel-motorcycle-club
+- skunk-anansie
 fontes:
   musicbrainz: 7dc8f5bd-9d0b-4087-9f73-dc164950bbd8
   deezer: 1177

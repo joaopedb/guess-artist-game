@@ -8,12 +8,17 @@ formacao: solo
 genero: Pop
 cor: '#f6a6c9'
 parecidos:
+- kim-petras
 - tove-lo
 - kesha
+- carly-rae-jepsen
 - troye-sivan
 - zara-larsson
+- raye
+- marina
 - madison-beer
 - ariana-grande
+- rebecca-black
 - selena-gomez
 fontes:
   musicbrainz: 260b6184-8828-48eb-945c-bc4cb6fc34ca

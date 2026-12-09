@@ -8,10 +8,23 @@ formacao: banda
 genero: Rock
 cor: '#282119'
 parecidos:
+- godsmack
 - disturbed
+- alter-bridge
+- seether
+- drowning-pool
+- corey-taylor
+- korn
+- staind
 - avenged-sevenfold
 - five-finger-death-punch
+- slipknot
+- shinedown
+- mudvayne
+- sevendust
 - papa-roach
+- volbeat
+- rob-zombie
 fontes:
   musicbrainz: 4ca783b7-5bf7-4348-b494-46680660050f
   deezer: 3701

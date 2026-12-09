@@ -8,12 +8,22 @@ formacao: banda
 genero: Rock
 cor: '#fbb830'
 parecidos:
+- pulp
+- pixies
 - oasis
 - franz-ferdinand
+- the-dandy-warhols
 - kasabian
 - radiohead
+- the-verve
+- arcade-fire
+- the-last-shadow-puppets
+- babyshambles
+- the-smashing-pumpkins
 - r-e-m
 - the-strokes
+- morrissey
+- stereophonics
 fontes:
   musicbrainz: ba853904-ae25-4ebb-89d6-c44cfbd71bd2
   deezer: 743

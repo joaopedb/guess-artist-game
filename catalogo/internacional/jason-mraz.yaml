@@ -8,12 +8,20 @@ formacao: solo
 genero: Pop
 cor: '#30363f'
 parecidos:
+- james-morrison
+- colbie-caillat
 - maroon-5
+- kt-tunstall
+- gavin-degraw
 - george-ezra
 - james-blunt
+- gavin-james
 - passenger
+- sara-bareilles
 - rag-n-bone-man
+- dido
 - alanis-morissette
+- matt-simons
 - coldplay
 fontes:
   musicbrainz: 82eb8936-7bf6-4577-8320-a2639465206d
