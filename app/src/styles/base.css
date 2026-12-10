@@ -182,10 +182,7 @@ svg { flex-shrink: 0; }
 .marca { font: 44px/1 var(--display); letter-spacing: 2px; margin: 0; white-space: nowrap; color: var(--text); text-decoration: none; }
 .marca span { color: var(--accent); text-shadow: 0 0 14px color-mix(in oklch, var(--accent) 80%, transparent), 0 0 32px color-mix(in oklch, var(--accent) 45%, transparent); }
 
-/* ---------- "O que é o WhoSing" e rodapé (no index.html e em todas as páginas) ---------- */
-.sobre-jogo { max-width: 720px; margin: 8px auto 0; padding: 0 24px; text-align: center; color: var(--muted); }
-.sobre-jogo h2 { font: 22px/1.1 var(--display); letter-spacing: 1.5px; color: var(--text); margin: 0 0 8px; }
-.sobre-jogo p { margin: 0 0 8px; }
+/* ---------- rodapé (no index.html e em todas as páginas) ---------- */
 .rodape-site { max-width: 1200px; margin: 0 auto; padding: 40px 24px 48px; display: grid; justify-items: center; gap: 18px; text-align: center; }
 .rodape-site .marca { display: inline-flex; align-items: center; gap: 10px; font-size: 26px; }
 .rodape-site .marca img { width: 30px; height: 30px; }
