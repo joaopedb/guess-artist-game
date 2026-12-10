@@ -1,77 +1,6 @@
-/* Estilo global do WhoSing. Referência visual: protótipo da branch prototipo/jogo-diario (ver front.md). */
-@import "@fontsource/inter/latin-400.css";
-@import "@fontsource/inter/latin-ext-400.css";
-@import "@fontsource/inter/latin-600.css";
-@import "@fontsource/inter/latin-ext-600.css";
-@import "@fontsource/inter/latin-700.css";
-@import "@fontsource/inter/latin-ext-700.css";
-@import "@fontsource/bebas-neue/latin-400.css";
-@import "@fontsource/bebas-neue/latin-ext-400.css";
+/* Estilo global do jogo. Fontes, tokens e temas ficam em base.css (compartilhado com as páginas estáticas). */
+@import "./base.css";
 
-/* ---------- tokens ---------- */
-:root {
-  color-scheme: dark;
-  /* profundidade: quanto mais à frente, mais clara a superfície */
-  --s0: oklch(13% 0.02 300); /* fundo */
-  --s1: oklch(18% 0.025 300); /* card */
-  --s2: oklch(23% 0.03 300); /* elemento dentro do card */
-  --s3: oklch(27% 0.035 300); /* hover / card sobreposto */
-  --line: oklch(100% 0 0 / 0.07);
-  --text: oklch(98% 0 0);
-  --muted: oklch(76% 0.02 300);
-  --dim: oklch(58% 0.02 300);
-  --accent: oklch(65% 0.25 350);
-  --accent2: oklch(55% 0.22 300);
-  --accent-soft: color-mix(in oklch, var(--accent) 32%, var(--s2));
-  --exact: oklch(80% 0.17 155);
-  --exact-t: oklch(20% 0.05 155);
-  --near: oklch(85% 0.14 85);
-  --near-t: oklch(22% 0.05 85);
-  --wrong: oklch(42% 0.02 260);
-  --wrong-t: var(--text);
-  --hot: oklch(66% 0.2 28);
-  --hot-t: oklch(99% 0 0);
-  --warm: oklch(78% 0.15 60);
-  --warm-t: oklch(22% 0.05 60);
-  --cold: oklch(72% 0.13 245);
-  --cold-t: oklch(18% 0.05 245);
-  /* luz de palco (muda para a cor da capa na revelação) */
-  --stage-a: var(--accent);
-  --stage-b: var(--accent2);
-  /* raios aninhados: interno = externo − padding */
-  --pad: 16px;
-  --r-card: 24px;
-  --r-in: calc(var(--r-card) - var(--pad));
-  --pad-modal: 20px;
-  --r-modal: 28px;
-  --r-modal-in: calc(var(--r-modal) - var(--pad-modal));
-  --panel: oklch(17% 0.025 300);
-  --tab-r: 14px;
-  --panel-pad: 16px;
-  --panel-r: calc(var(--r-card) + var(--panel-pad));
-  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --display: "Bebas Neue", Impact, sans-serif;
-  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-}
-
-* { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { background: var(--s0); }
-body { margin: 0; min-height: 100dvh; color: var(--text); font: 400 15px/1.45 var(--body); background: var(--s0); overflow-x: hidden; }
-button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
-button:disabled { cursor: not-allowed; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-svg { flex-shrink: 0; }
-
-/* ---------- luz de palco e estouro de vitória ---------- */
-.luz-de-palco {
-  position: fixed; inset: -20%; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(40% 35% at 22% 8%, color-mix(in oklch, var(--stage-a) 38%, transparent), transparent 70%),
-    radial-gradient(35% 32% at 82% 4%, color-mix(in oklch, var(--stage-b) 34%, transparent), transparent 70%),
-    radial-gradient(60% 40% at 50% 110%, color-mix(in oklch, var(--stage-b) 14%, transparent), transparent 70%);
-  transition: background 1.2s;
-}
 body.tocando .luz-de-palco { animation: varrer 4s ease-in-out infinite alternate; }
 @keyframes varrer { from { transform: translateX(-3%) rotate(-1.5deg); } to { transform: translateX(3%) rotate(1.5deg); } }
 .estouro { position: fixed; inset: 0; z-index: 50; pointer-events: none; opacity: 0;
@@ -83,15 +12,11 @@ body.tocando .luz-de-palco { animation: varrer 4s ease-in-out infinite alternate
 dialog {
   border: 1px solid var(--line); border-radius: var(--r-modal); padding: var(--pad-modal);
   width: min(560px, calc(100vw - 24px)); max-height: 90dvh;
-  background: var(--s3); color: var(--text); box-shadow: 0 30px 80px oklch(0% 0 0 / 0.7); overflow: auto;
+  background: var(--modal); color: var(--text); box-shadow: 0 30px 80px var(--sombra-forte); overflow: auto;
 }
-dialog::backdrop { background: oklch(8% 0.02 300 / 0.7); backdrop-filter: blur(4px); }
+dialog::backdrop { background: var(--fundo-modal); backdrop-filter: blur(4px); }
 dialog[open] { animation: surgir 0.35s cubic-bezier(0.2, 0.8, 0.3, 1.15); }
 @keyframes surgir { from { transform: translateY(16px) scale(0.96); opacity: 0; } }
 
 .aviso { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--text); color: var(--s0);
   padding: 10px 18px; border-radius: 999px; font-weight: 600; z-index: 60; }
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}

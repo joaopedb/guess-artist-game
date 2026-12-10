@@ -9,7 +9,7 @@
 
 **Noite de show**: fundo escuro e profundo, luz de palco (gradientes de holofote, brilho neon suave) e uma cor de destaque vibrante. O áudio é o protagonista; o resto da tela "acende" em volta dele.
 
-- **Só tema escuro.** Sem tema claro.
+- **Dois temas** (decidido em 2026-12-09): o escuro "noite de show" é a referência; o claro "palco de dia" usa o mesmo magenta sobre superfícies claras. Segue o tema do sistema; o botão no topo troca e grava a escolha. Cores em tokens no `app/src/styles/base.css`, compartilhado com as páginas estáticas.
 - **Site, não app**: pensado primeiro para o computador e adaptado ao navegador do celular. Sem PWA nem app de loja por enquanto (app fica para o futuro).
 
 ## Cores

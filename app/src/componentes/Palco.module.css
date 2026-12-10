@@ -23,9 +23,9 @@
 .campo input { flex: 1; min-width: 0; padding: 13px 0; background: none; border: 0; outline: 0; color: var(--text); font: inherit; }
 .campo input::placeholder { color: var(--dim); }
 .acoes { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
-.mensagem { min-height: 20px; color: var(--near); font-size: 13px; margin-top: 6px; }
+.mensagem { min-height: 20px; color: var(--aviso); font-size: 13px; margin-top: 6px; }
 .lista { position: absolute; top: 52px; left: 0; right: 0; z-index: 10; padding: 6px; margin: 0; list-style: none; border-radius: 18px;
-  background: var(--s3); border: 1px solid var(--line); box-shadow: 0 18px 40px oklch(0% 0 0 / 0.55); }
+  background: var(--s3); border: 1px solid var(--line); box-shadow: 0 18px 40px var(--sombra-forte); }
 .lista li { padding: 9px 12px; border-radius: 12px; cursor: pointer; }
 .lista li[aria-selected="true"], .lista li:not([aria-disabled="true"]):hover { background: color-mix(in oklch, var(--accent) 30%, var(--s3)); }
 .lista li[aria-disabled="true"] { color: var(--dim); text-decoration: line-through; cursor: not-allowed; }

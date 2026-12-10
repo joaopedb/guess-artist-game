@@ -39,3 +39,20 @@ export function primeiraVisita(): boolean {
     return false;
   }
 }
+
+const ULTIMO_MODO = "whosing:modo";
+export function ultimoModo(): Modo | null {
+  try {
+    const m = localStorage.getItem(ULTIMO_MODO);
+    return m === "nacional" || m === "internacional" ? m : null;
+  } catch {
+    return null;
+  }
+}
+export function guardarModo(modo: Modo): void {
+  try {
+    localStorage.setItem(ULTIMO_MODO, modo);
+  } catch {
+    // sem armazenamento: o "/" abre o Nacional
+  }
+}

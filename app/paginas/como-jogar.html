@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Como jogar · WhoSing</title>
+    <meta name="description" content="Regras completas do WhoSing: ouça trechos de 2 segundos, adivinhe o artista em 8 tentativas e use as pistas de estreia, origem, formação, gênero e parecidos." />
+    <!--#cabeca-->
+    <link rel="stylesheet" href="/src/styles/paginas.css" />
+  </head>
+  <body>
+    <div class="luz-de-palco" aria-hidden="true"></div>
+    <header class="pagina-topo">
+      <a class="marca" href="/">WHO<span>SING</span></a>
+      <a class="jogar" href="/">Jogar agora</a>
+    </header>
+    <main class="texto">
+      <h1>Como jogar</h1>
+      <p class="linha-fina">Ouça trechos curtos de músicas, use as pistas e descubra o artista secreto em até 8 tentativas.</p>
+
+      <h2>O desafio do dia</h2>
+      <p>O WhoSing tem dois modos: <strong>Nacional</strong>, só com artistas brasileiros, e <strong>Internacional</strong>, com artistas do resto do mundo. Cada modo tem <strong>3 desafios por dia</strong>, independentes e jogáveis em qualquer ordem. Os desafios são os mesmos para todos os jogadores e mudam à meia-noite, no horário de Brasília.</p>
+
+      <h2>Os trechos</h2>
+      <ul>
+        <li>Cada desafio tem <strong>8 players</strong>. Cada um toca <strong>2 segundos</strong> de uma música diferente do mesmo artista.</li>
+        <li>No começo só o primeiro player está liberado. Ele toca a menos famosa das 8 músicas; a cada tentativa, entra uma música mais conhecida, até a 8ª, que é a mais ouvida.</li>
+        <li>Os trechos já liberados podem ser ouvidos de novo quantas vezes você quiser.</li>
+      </ul>
+
+      <h2>Os palpites</h2>
+      <ul>
+        <li>Digite o nome do artista e escolha um da lista. Só valem artistas da lista do modo, e não dá para repetir um palpite.</li>
+        <li>Cada palpite errado gasta uma tentativa, libera o próximo player e ganha uma linha de pistas.</li>
+        <li>Sem ideia? Use <strong>Pular</strong>: gasta uma tentativa e libera o próximo player, sem linha de pistas.</li>
+        <li>Você tem <strong>8 tentativas</strong>. Acertou, venceu; acabaram as tentativas, o artista é revelado.</li>
+      </ul>
+
+      <h2>As pistas</h2>
+      <p>Cada palpite é comparado com o artista secreto em cinco colunas:</p>
+      <table class="pistas">
+        <colgroup><col /><col /><col /></colgroup>
+        <thead><tr><th>Coluna</th><th>O que compara</th><th>Cores</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Estreia</strong></td><td>Ano do primeiro lançamento oficial. A seta ↑ indica que o artista secreto estreou depois do seu palpite; ↓, antes.</td><td class="cores"><span class="cor exato">mesmo ano</span><span class="cor proximo">até 5 anos de diferença</span><span class="cor incorreto">mais de 5 anos</span></td></tr>
+          <tr><td><strong>Estado</strong> (Nacional) ou <strong>País</strong> (Internacional)</td><td>Onde o artista nasceu ou, no caso de bandas e duplas, onde se formou. Amarelo: mesma região do Brasil (Nacional) ou mesmo continente (Internacional).</td><td class="cores"><span class="cor exato">igual</span><span class="cor proximo">mesma região ou continente</span><span class="cor incorreto">diferente</span></td></tr>
+          <tr><td><strong>Formação</strong></td><td>Solo, dupla ou banda.</td><td class="cores"><span class="cor exato">igual</span><span class="cor incorreto">diferente</span></td></tr>
+          <tr><td><strong>Gênero</strong></td><td>O gênero principal do artista. Gêneros parecidos não contam como próximos.</td><td class="cores"><span class="cor exato">igual</span><span class="cor incorreto">diferente</span></td></tr>
+          <tr><td><strong>Parecidos</strong></td><td>O quanto o seu palpite está perto do artista secreto na rede de artistas relacionados.</td><td class="cores"><span><span class="cor quente">Quente</span> <span class="legenda">ligação direta</span></span><span><span class="cor morno">Morno</span> <span class="legenda">um artista no meio</span></span><span><span class="cor frio">Frio</span> <span class="legenda">longe ou sem ligação</span></span></td></tr>
+        </tbody>
+      </table>
+
+      <h3>Exemplo</h3>
+      <p>O artista secreto estreou em 2003 e é do Canadá. Você chuta uma banda dos EUA que estreou em 1995: a Estreia aparece <span class="cor incorreto">1995 ↑</span> (o secreto é mais recente, e são mais de 5 anos de diferença) e o País aparece <span class="cor proximo">EUA</span> (outro país, mas do mesmo continente).</p>
+
+      <h2>Depois do desafio</h2>
+      <ul>
+        <li>Ao terminar, o artista é revelado com as <strong>8 músicas</strong>, que você pode ouvir por 30 segundos cada, e com quantas pessoas acertaram aquele desafio no dia.</li>
+        <li>Ao terminar os 3 desafios de um modo, o <strong>Resumo do dia</strong> mostra o seu placar e um botão para compartilhar o resultado, sem revelar os artistas.</li>
+        <li>As <strong>Estatísticas</strong> mostram jogos, porcentagem de vitórias, em quantas tentativas você costuma acertar e a sua sequência de <strong>dias perfeitos</strong> (os 3 desafios do modo acertados). Elas ficam salvas só no seu navegador.</li>
+      </ul>
+
+      <p><a class="jogar" href="/">Jogar agora</a></p>
+    </main>
+    <!--#rodape-->
+  </body>
+</html>

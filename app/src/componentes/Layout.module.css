@@ -1,7 +1,5 @@
 .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
 .topo { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 16px; padding: 20px 0; }
-.logo { font: 44px/1 var(--display); letter-spacing: 2px; margin: 0; white-space: nowrap; }
-.logo span { color: var(--accent); text-shadow: 0 0 14px color-mix(in oklch, var(--accent) 80%, transparent), 0 0 32px color-mix(in oklch, var(--accent) 45%, transparent); }
 .icones { display: flex; gap: 6px; }
 .icone { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--s1); border: 1px solid var(--line); color: var(--muted);
   transition: transform 0.25s var(--spring), background 0.2s, color 0.2s; }
@@ -18,14 +16,14 @@
 .abas button[aria-current="true"]::before { left: calc(-1 * var(--tab-r)); background: radial-gradient(circle at 0 0, transparent calc(var(--tab-r) - 0.5px), var(--panel) var(--tab-r)); }
 .abas button[aria-current="true"]::after { right: calc(-1 * var(--tab-r)); background: radial-gradient(circle at 100% 0, transparent calc(var(--tab-r) - 0.5px), var(--panel) var(--tab-r)); }
 @media (hover: hover) {
-  .abas button:not([aria-current="true"]):hover { background: oklch(100% 0 0 / 0.06); color: var(--text); }
+  .abas button:not([aria-current="true"]):hover { background: var(--veu-1); color: var(--text); }
   .abas button:not([aria-current="true"]):hover svg { color: var(--accent); }
 }
 
 /* o painel do Modo é uma camada à frente do fundo: as superfícies dentro dele sobem um degrau */
 .painel { background: var(--panel); border-radius: var(--panel-r); padding: var(--panel-pad); margin-bottom: 40px;
-  --s1: oklch(21% 0.03 300); --s2: oklch(26% 0.033 300); --s3: oklch(30% 0.036 300);
-  box-shadow: 0 24px 60px oklch(0% 0 0 / 0.4); }
+  --s1: var(--painel-s1); --s2: var(--painel-s2); --s3: var(--painel-s3);
+  box-shadow: 0 24px 60px var(--sombra); }
 .painelTopo { display: flex; justify-content: flex-end; margin-bottom: var(--panel-pad); }
 
 .seg { display: flex; gap: 4px; padding: 4px; background: var(--s1); border: 1px solid var(--line); border-radius: 999px; }
@@ -41,7 +39,7 @@
 
 .tabuleiro { display: grid; grid-template-columns: 400px 1fr; gap: 16px; align-items: start; }
 .card { background: color-mix(in oklch, var(--s1) 88%, transparent); border: 1px solid var(--line); border-radius: var(--r-card); padding: var(--pad);
-  box-shadow: 0 1px 0 oklch(100% 0 0 / 0.05) inset, 0 18px 40px oklch(0% 0 0 / 0.35); backdrop-filter: blur(8px); }
+  box-shadow: 0 1px 0 var(--veu-1) inset, 0 18px 40px var(--sombra); backdrop-filter: blur(8px); }
 .palco { position: sticky; top: 16px; }
 .rotulo { font: 19px/1 var(--display); letter-spacing: 1.5px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; margin: 2px 2px 14px; }
 .rotulo b { color: var(--text); font-weight: 400; }
@@ -50,7 +48,7 @@
 @media (max-width: 860px) {
   .wrap { padding: 0 14px; }
   .topo { padding: 14px 0; }
-  .logo { font-size: 38px; }
+  .topo :global(.marca) { font-size: 38px; }
   .abas { padding-left: 0; }
   .abas button { flex: 1; justify-content: center; padding: 11px 8px 10px; }
   .abas button:first-child[aria-current="true"]::before, .abas button:last-child[aria-current="true"]::after { display: none; }
@@ -60,3 +58,12 @@
   .tabuleiro { grid-template-columns: 1fr; gap: 14px; }
   .palco { position: static; }
 }
+
+/* Menu ☰ */
+.menu { position: relative; }
+.menuLista { position: absolute; right: 0; top: 48px; z-index: 30; min-width: 230px; display: grid; gap: 2px; padding: 6px;
+  background: var(--modal); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 18px 40px var(--sombra-forte);
+  animation: surgir 0.2s ease-out; }
+.menuLista a { display: flex; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 12px; color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+.menuLista a svg { color: var(--accent); }
+.menuLista a:hover { background: var(--veu-2); }

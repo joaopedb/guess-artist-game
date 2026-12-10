@@ -1,0 +1,10 @@
+# Rotas do jogo (React): servem a página do jogo. Qualquer outro endereço desconhecido cai no 404.html.
+# Manter em sincronia com src/logica/rota.ts.
+/nacional / 200
+/nacional/estatisticas / 200
+/nacional/como-jogar / 200
+/internacional / 200
+/internacional/estatisticas / 200
+/internacional/como-jogar / 200
+/nacional/ /nacional 301
+/internacional/ /internacional 301

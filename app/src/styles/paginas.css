@@ -1,0 +1,55 @@
+/* Páginas estáticas (como jogar, sobre, perguntas, privacidade, termos, contato, 404): HTML puro, sem React. */
+@import "./base.css";
+
+.pagina-topo { max-width: 820px; margin: 0 auto; padding: 20px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.pagina-topo .marca { font-size: 40px; }
+.jogar { display: inline-flex; gap: 8px; align-items: center; padding: 10px 18px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none;
+  box-shadow: 0 6px 22px color-mix(in oklch, var(--accent) 40%, transparent); transition: transform 0.25s var(--spring), filter 0.2s; }
+.jogar:hover { filter: brightness(1.1); }
+@media (hover: hover) { .jogar:hover { transform: scale(1.04); } }
+
+.texto { max-width: 820px; margin: 0 auto; padding: 32px 40px 40px; background: var(--s1); border: 1px solid var(--line); border-radius: var(--r-card);
+  box-shadow: 0 18px 40px var(--sombra); line-height: 1.65; font-size: 16px; }
+.texto h1 { font: 48px/1 var(--display); letter-spacing: 1.5px; margin: 0 0 8px; }
+.texto .linha-fina { color: var(--muted); margin: 0 0 24px; font-size: 17px; }
+.texto h2 { font: 26px/1.1 var(--display); letter-spacing: 1.2px; margin: 32px 0 10px; color: var(--accent); }
+.texto h3 { font-size: 16px; margin: 20px 0 6px; }
+.texto p, .texto ul, .texto ol { margin: 0 0 14px; }
+.texto li { margin-bottom: 6px; }
+.texto strong { color: var(--text); }
+.texto .muted { color: var(--muted); }
+.texto table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 15px; }
+.texto .pistas col:nth-child(1) { width: 22%; }
+.texto .pistas col:nth-child(2) { width: 48%; }
+.texto .cores { display: grid; gap: 6px; justify-items: start; }
+.texto .cores span.legenda { color: var(--muted); font-size: 14px; }
+.texto th, .texto td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.texto th { font: 17px/1 var(--display); letter-spacing: 1px; color: var(--muted); }
+.cor { display: inline-block; padding: 1px 8px; border-radius: 6px; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.cor.exato { background: var(--exact); color: var(--exact-t); }
+.cor.proximo { background: var(--near); color: var(--near-t); }
+.cor.incorreto { background: var(--wrong); color: var(--wrong-t); }
+.cor.quente { background: var(--hot); color: var(--hot-t); }
+.cor.morno { background: var(--warm); color: var(--warm-t); }
+.cor.frio { background: var(--cold); color: var(--cold-t); }
+.texto details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.texto summary { cursor: pointer; font-weight: 600; font-size: 17px; }
+.texto details p { margin: 10px 0 0; color: var(--muted); }
+.atualizado { color: var(--dim); font-size: 14px; }
+.erro-404 { text-align: center; padding: 56px 32px; }
+.erro-404 .numero { font: 120px/1 var(--display); color: var(--accent); margin: 0;
+  text-shadow: 0 0 24px color-mix(in oklch, var(--accent) 60%, transparent); }
+
+@media (max-width: 700px) {
+  .pagina-topo { padding: 14px 16px; }
+  .pagina-topo .marca { font-size: 32px; }
+  .texto { margin: 0 12px; padding: 24px 20px; }
+  .texto h1 { font-size: 40px; }
+  .texto table { font-size: 14px; }
+  .texto th, .texto td { padding: 8px 6px; }
+  .texto .pistas, .texto .pistas tbody, .texto .pistas tr, .texto .pistas td { display: block; }
+  .texto .pistas thead { display: none; }
+  .texto .pistas tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .texto .pistas td { border: 0; padding: 2px 0; }
+  .texto .pistas td.cores { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 6px; }
+}
