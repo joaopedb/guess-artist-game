@@ -29,9 +29,6 @@
 .cor.exato { background: var(--exact); color: var(--exact-t); }
 .cor.proximo { background: var(--near); color: var(--near-t); }
 .cor.incorreto { background: var(--wrong); color: var(--wrong-t); }
-.cor.quente { background: var(--hot); color: var(--hot-t); }
-.cor.morno { background: var(--warm); color: var(--warm-t); }
-.cor.frio { background: var(--cold); color: var(--cold-t); }
 .texto details { border-bottom: 1px solid var(--line); padding: 14px 0; }
 .texto summary { cursor: pointer; font-weight: 600; font-size: 17px; }
 .texto details p { margin: 10px 0 0; color: var(--muted); }

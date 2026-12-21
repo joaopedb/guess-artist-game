@@ -52,8 +52,8 @@ def sortear(sorteaveis: list[str], historico: list[Desafio], inicio: date, dias:
 
 
 def faixas_do_desafio(faixas: tuple[Faixa, ...]) -> list[Faixa]:
-    """As 8 mais ouvidas, em ordem crescente de popularidade: a 1ª tentativa toca a menos ouvida."""
-    return list(reversed(faixas[:FAIXAS_POR_DESAFIO]))
+    """As 8 mais ouvidas, da mais para a menos ouvida: a 1ª tentativa toca a mais famosa."""
+    return list(faixas[:FAIXAS_POR_DESAFIO])
 
 
 def _embaralhar(ids: list[str], rng: random.Random) -> list[str]:

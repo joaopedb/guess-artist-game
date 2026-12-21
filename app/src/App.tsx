@@ -117,7 +117,7 @@ export function App() {
               ocupado={ocupado}
               mensagem={mensagem}
               onPalpite={(artista) => enviar({ data: dia.data, modo, desafio: desafio.numero, artista })}
-              onPular={() => enviar({ data: dia.data, modo, desafio: desafio.numero, pular: true })}
+              onDica={() => enviar({ data: dia.data, modo, desafio: desafio.numero, dica: true })}
               onVerRevelacao={() => abrir("revelacao")}
             />
             <section className={l.card} aria-label="Palpites">

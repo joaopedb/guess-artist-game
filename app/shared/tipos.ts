@@ -15,16 +15,18 @@ export interface Artista {
   formacao: Formacao;
   /** Gênero principal, de uma lista fechada por Modo (shared/generos.json). */
   genero: string;
+  /** Fãs no Deezer: base da Popularidade. */
+  fas: number;
 }
 
-export type Coluna = "estreia" | "origem" | "formacao" | "genero" | "parecidos";
-export type EstadoPista = "exato" | "proximo" | "incorreto" | "quente" | "morno" | "frio";
+export type Coluna = "genero" | "origem" | "formacao" | "decada" | "popularidade";
+export type EstadoPista = "exato" | "proximo" | "incorreto";
 
 /** Resultado de um campo ao comparar o Palpite com o Artista secreto. */
 export interface Pista {
   coluna: Coluna;
   estado: EstadoPista;
   valor: string;
-  /** Só na Estreia: "depois" = o secreto estreou depois do palpite (↑); "antes" = antes (↓). */
-  seta?: "depois" | "antes";
+  /** Década: "cima" = o secreto estreou depois do palpite (↑). Popularidade: "cima" = o secreto é mais popular (↑). */
+  seta?: "cima" | "baixo";
 }

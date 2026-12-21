@@ -112,6 +112,10 @@ def dz_relacionados(deezer_id: int) -> list[str]:
     return [a["name"] for a in _get("deezer", f"{DZ}/artist/{deezer_id}/related", {"limit": 20}).get("data", [])]
 
 
+def dz_fas(deezer_id: int) -> int:
+    return int(_get("deezer", f"{DZ}/artist/{deezer_id}").get("nb_fan") or 0)
+
+
 def dz_relacionados_com_fas(deezer_id: int) -> list[tuple[str, int]]:
     return [(a["name"], a.get("nb_fan", 0)) for a in _get("deezer", f"{DZ}/artist/{deezer_id}/related", {"limit": 20}).get("data", [])]
 

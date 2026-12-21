@@ -40,7 +40,8 @@
 .tabuleiro { display: grid; grid-template-columns: 400px 1fr; gap: 16px; align-items: start; }
 .card { background: color-mix(in oklch, var(--s1) 88%, transparent); border: 1px solid var(--line); border-radius: var(--r-card); padding: var(--pad);
   box-shadow: 0 1px 0 var(--veu-1) inset, 0 18px 40px var(--sombra); backdrop-filter: blur(8px); }
-.palco { position: sticky; top: 16px; }
+/* z-index: o backdrop-filter do .card cria um contexto de empilhamento; sem isto a lista de sugestões fica atrás do card de Palpites */
+.palco { position: sticky; top: 16px; z-index: 1; }
 .rotulo { font: 19px/1 var(--display); letter-spacing: 1.5px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; margin: 2px 2px 14px; }
 .rotulo b { color: var(--text); font-weight: 400; }
 .carregando { color: var(--muted); text-align: center; padding: 80px 0; }
@@ -56,7 +57,7 @@
   .seg { flex: 1; }
   .seg button { flex: 1; justify-content: center; padding: 8px 6px; }
   .tabuleiro { grid-template-columns: 1fr; gap: 14px; }
-  .palco { position: static; }
+  .palco { position: relative; }
 }
 
 /* Menu ☰ */

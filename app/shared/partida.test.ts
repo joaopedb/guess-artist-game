@@ -2,10 +2,13 @@ import { describe, expect, it } from "vitest";
 import { aplicar, faixasLiberadas, novaPartida } from "./partida";
 import type { Artista } from "./tipos";
 
-const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock" };
-const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock" };
+const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock", fas: 900 };
+const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock", fas: 700 };
+const anitta: Artista = { id: "anitta", nome: "Anitta", estreia: 2012, origem: "RJ", formacao: "solo", genero: "Pop", fas: 5000 };
 
-const chute = (artista: Artista, distancia: number | null = null) => ({ tipo: "palpite" as const, artista, distancia });
+const chute = (artista: Artista) => ({ tipo: "palpite" as const, artista });
+const ORDEM = ["genero", "origem", "formacao", "decada"] as const;
+const dica = { tipo: "dica" as const, ordem: ORDEM };
 
 describe("partida", () => {
   it("começa jogando, com só a 1ª faixa liberada", () => {
@@ -15,7 +18,7 @@ describe("partida", () => {
   });
 
   it("um palpite errado vira uma linha de Pistas e libera a próxima faixa", () => {
-    const r = aplicar(novaPartida(), chute(titas, 1), legiao, "nacional");
+    const r = aplicar(novaPartida(), chute(titas), legiao, "nacional");
     if (!r.ok) throw new Error(r.erro);
     expect(r.partida.status).toBe("jogando");
     expect(r.partida.tentativas).toHaveLength(1);
@@ -23,24 +26,42 @@ describe("partida", () => {
     expect(faixasLiberadas(r.partida)).toBe(2);
   });
 
-  it("Pular consome a tentativa e libera a próxima faixa, sem gerar Pistas", () => {
-    const r = ok(aplicar(novaPartida(), { tipo: "pular" }, legiao, "nacional"));
-    expect(r.tentativas).toEqual([{ tipo: "pular" }]);
+  it("a Dica consome a tentativa, libera a próxima faixa e revela a 1ª coluna da ordem", () => {
+    const r = ok(aplicar(novaPartida(), dica, legiao, "nacional"));
+    expect(r.tentativas).toEqual([{ tipo: "dica", coluna: "genero", valor: "Rock" }]);
     expect(faixasLiberadas(r)).toBe(2);
   });
 
+  it("a Dica pula as colunas já verdes; depois das colunas vem a inicial e, sem nada mais, vira Pular", () => {
+    let p = ok(aplicar(novaPartida(), chute(titas), legiao, "nacional")); // verdes: gênero, formação, década
+    p = ok(aplicar(p, dica, legiao, "nacional"));
+    p = ok(aplicar(p, dica, legiao, "nacional"));
+    p = ok(aplicar(p, dica, legiao, "nacional"));
+    expect(p.tentativas.slice(1)).toEqual([
+      { tipo: "dica", coluna: "origem", valor: "DF" },
+      { tipo: "dica", coluna: "inicial", valor: "L" },
+      { tipo: "pular" },
+    ]);
+  });
+
+  it("a Dica não pode gastar a última tentativa", () => {
+    let p = novaPartida();
+    for (let i = 0; i < 7; i++) p = ok(aplicar(p, dica, legiao, "nacional"));
+    expect(aplicar(p, dica, legiao, "nacional")).toEqual({ ok: false, erro: "ultima-tentativa" });
+  });
+
   it("acertar o artista termina com vitória e libera as 8 faixas", () => {
-    const r = ok(aplicar(novaPartida(), chute(legiao, 0), legiao, "nacional"));
+    const r = ok(aplicar(novaPartida(), chute(legiao), legiao, "nacional"));
     expect(r.status).toBe("venceu");
     expect(faixasLiberadas(r)).toBe(8);
   });
 
   it("8 tentativas sem acertar terminam com derrota e liberam as 8 faixas", () => {
     let p = novaPartida();
-    for (let i = 0; i < 7; i++) p = ok(aplicar(p, { tipo: "pular" }, legiao, "nacional"));
+    for (let i = 0; i < 7; i++) p = ok(aplicar(p, dica, legiao, "nacional"));
     expect(p.status).toBe("jogando");
     expect(faixasLiberadas(p)).toBe(8);
-    p = ok(aplicar(p, chute(titas), legiao, "nacional"));
+    p = ok(aplicar(p, chute(anitta), legiao, "nacional"));
     expect(p.status).toBe("perdeu");
     expect(p.tentativas).toHaveLength(8);
   });
@@ -51,8 +72,8 @@ describe("partida", () => {
   });
 
   it("nenhuma jogada é aceita depois que a partida termina", () => {
-    const fim = ok(aplicar(novaPartida(), chute(legiao, 0), legiao, "nacional"));
-    expect(aplicar(fim, { tipo: "pular" }, legiao, "nacional")).toEqual({ ok: false, erro: "partida-terminada" });
+    const fim = ok(aplicar(novaPartida(), chute(legiao), legiao, "nacional"));
+    expect(aplicar(fim, dica, legiao, "nacional")).toEqual({ ok: false, erro: "partida-terminada" });
     expect(aplicar(fim, chute(titas), legiao, "nacional")).toEqual({ ok: false, erro: "partida-terminada" });
   });
 });

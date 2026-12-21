@@ -2,39 +2,55 @@ import { describe, expect, it } from "vitest";
 import { compararPalpite } from "./pistas";
 import type { Artista } from "./tipos";
 
-const artista = (nome: string, estreia: number, origem: string, formacao: Artista["formacao"], genero = "Rock"): Artista => ({
+const artista = (nome: string, estreia: number, origem: string, formacao: Artista["formacao"], genero = "Rock", fas = 1000): Artista => ({
   id: nome.toLowerCase().replace(/\s+/g, "-"),
   nome,
   estreia,
   origem,
   formacao,
   genero,
+  fas,
 });
+const col = (pistas: ReturnType<typeof compararPalpite>, coluna: string) => pistas.find((p) => p.coluna === coluna);
 
 const legiao = artista("Legião Urbana", 1985, "DF", "banda");
 
-describe("compararPalpite: Estreia", () => {
-  it("mesmo ano é exato, sem seta", () => {
-    const capital = artista("Capital Inicial", 1985, "DF", "banda");
-    const [estreia] = compararPalpite(capital, legiao, "nacional", 1);
-    expect(estreia).toEqual({ coluna: "estreia", estado: "exato", valor: "1985" });
-  });
+describe("compararPalpite: Década", () => {
+  const decada = (ano: number) => col(compararPalpite(artista("X", ano, "DF", "banda"), legiao, "nacional"), "decada");
 
-  it("até 5 anos de diferença é próximo, com seta para onde está o secreto", () => {
-    const titas = artista("Titãs", 1984, "SP", "banda"); // secreto estreou depois → ↑
-    const capital = artista("Capital Inicial", 1990, "DF", "banda"); // 5 anos depois do secreto → ↓
-    expect(compararPalpite(titas, legiao, "nacional", 1)[0]).toEqual({ coluna: "estreia", estado: "proximo", valor: "1984", seta: "depois" });
-    expect(compararPalpite(capital, legiao, "nacional", 1)[0]).toEqual({ coluna: "estreia", estado: "proximo", valor: "1990", seta: "antes" });
+  it("mesma década é exato, sem seta", () => {
+    expect(decada(1981)).toEqual({ coluna: "decada", estado: "exato", valor: "anos 80" });
   });
+  it("década vizinha é próximo, com seta para a década do secreto", () => {
+    expect(decada(1979)).toEqual({ coluna: "decada", estado: "proximo", valor: "anos 70", seta: "cima" });
+    expect(decada(1990)).toEqual({ coluna: "decada", estado: "proximo", valor: "anos 90", seta: "baixo" });
+  });
+  it("mais longe é incorreto, ainda com seta; anos 2000 em diante com o ano inteiro", () => {
+    expect(decada(2004)).toEqual({ coluna: "decada", estado: "incorreto", valor: "anos 2000", seta: "baixo" });
+    expect(decada(1965)).toEqual({ coluna: "decada", estado: "incorreto", valor: "anos 60", seta: "cima" });
+  });
+});
 
-  it("mais de 5 anos de diferença é incorreto, ainda com seta", () => {
-    const raul = artista("Raul Seixas", 1979, "BA", "solo"); // 6 anos antes
-    expect(compararPalpite(raul, legiao, "nacional", null)[0]).toEqual({ coluna: "estreia", estado: "incorreto", valor: "1979", seta: "depois" });
+describe("compararPalpite: Popularidade", () => {
+  const secreto = artista("Legião Urbana", 1985, "DF", "banda", "Rock", 1000);
+  const pop = (fas: number) => col(compararPalpite(artista("X", 1985, "DF", "banda", "Rock", fas), secreto, "nacional"), "popularidade");
+
+  it("secreto com mais fãs: Mais popular ↑; com menos: Menos popular ↓", () => {
+    expect(pop(100)).toEqual({ coluna: "popularidade", estado: "incorreto", valor: "Mais popular", seta: "cima" });
+    expect(pop(5000)).toEqual({ coluna: "popularidade", estado: "incorreto", valor: "Menos popular", seta: "baixo" });
+  });
+  it("até 1,5× de diferença é próximo", () => {
+    expect(pop(1500)?.estado).toBe("proximo");
+    expect(pop(667)?.estado).toBe("proximo");
+    expect(pop(1501)?.estado).toBe("incorreto");
+  });
+  it("verde só no próprio secreto", () => {
+    expect(col(compararPalpite(secreto, secreto, "nacional"), "popularidade")).toEqual({ coluna: "popularidade", estado: "exato", valor: "É ele!" });
   });
 });
 
 describe("compararPalpite: Origem no Nacional", () => {
-  const origem = (uf: string) => compararPalpite(artista("X", 1985, uf, "banda"), legiao, "nacional", null)[1];
+  const origem = (uf: string) => col(compararPalpite(artista("X", 1985, uf, "banda"), legiao, "nacional"), "origem");
 
   it("mesmo estado é exato", () => {
     expect(origem("DF")).toEqual({ coluna: "origem", estado: "exato", valor: "DF" });
@@ -49,7 +65,7 @@ describe("compararPalpite: Origem no Nacional", () => {
 
 describe("compararPalpite: Origem no Internacional", () => {
   const queen = artista("Queen", 1973, "GB", "banda");
-  const origem = (pais: string) => compararPalpite(artista("X", 1973, pais, "banda"), queen, "internacional", null)[1];
+  const origem = (pais: string) => col(compararPalpite(artista("X", 1973, pais, "banda"), queen, "internacional"), "origem");
 
   it("mesmo país é exato, mostrando o nome em português", () => {
     expect(origem("GB")).toEqual({ coluna: "origem", estado: "exato", valor: "Reino Unido" });
@@ -66,39 +82,26 @@ describe("compararPalpite: Origem desconhecida", () => {
   it("dois lugares fora da tabela nunca contam como mesma região", () => {
     const a = artista("A", 1985, "XX", "banda");
     const b = artista("B", 1985, "YY", "banda");
-    expect(compararPalpite(a, b, "nacional", null)[1]?.estado).toBe("incorreto");
+    expect(col(compararPalpite(a, b, "nacional"), "origem")?.estado).toBe("incorreto");
   });
 });
 
 describe("compararPalpite: Formação", () => {
   it("igual é exato; diferente é incorreto (não há próximo)", () => {
     const dupla = artista("Jorge & Mateus", 1985, "GO", "dupla");
-    expect(compararPalpite(artista("Titãs", 1984, "SP", "banda"), legiao, "nacional", 1)[2]).toEqual({ coluna: "formacao", estado: "exato", valor: "banda" });
-    expect(compararPalpite(dupla, legiao, "nacional", null)[2]).toEqual({ coluna: "formacao", estado: "incorreto", valor: "dupla" });
+    expect(col(compararPalpite(artista("Titãs", 1984, "SP", "banda"), legiao, "nacional"), "formacao")).toEqual({ coluna: "formacao", estado: "exato", valor: "banda" });
+    expect(col(compararPalpite(dupla, legiao, "nacional"), "formacao")).toEqual({ coluna: "formacao", estado: "incorreto", valor: "dupla" });
   });
 });
 
-describe("compararPalpite: Parecidos", () => {
-  const titas = artista("Titãs", 1984, "SP", "banda");
-  const parecidos = (distancia: number | null) => compararPalpite(titas, legiao, "nacional", distancia)[4];
-
-  it("1 passo na Rede de semelhança é Quente", () => {
-    expect(parecidos(1)).toEqual({ coluna: "parecidos", estado: "quente", valor: "Quente" });
-  });
-  it("2 passos é Morno", () => {
-    expect(parecidos(2)).toEqual({ coluna: "parecidos", estado: "morno", valor: "Morno" });
-  });
-  it("3 ou mais passos, ou sem ligação, é Frio", () => {
-    expect(parecidos(3)).toEqual({ coluna: "parecidos", estado: "frio", valor: "Frio" });
-    expect(parecidos(null)).toEqual({ coluna: "parecidos", estado: "frio", valor: "Frio" });
-  });
+describe("compararPalpite: acerto", () => {
   it("acertar o artista deixa as 5 Pistas exatas", () => {
-    expect(compararPalpite(legiao, legiao, "nacional", 0).map((p) => p.estado)).toEqual(["exato", "exato", "exato", "exato", "exato"]);
+    expect(compararPalpite(legiao, legiao, "nacional").map((p) => p.estado)).toEqual(["exato", "exato", "exato", "exato", "exato"]);
   });
 });
 
 describe("compararPalpite: Gênero", () => {
-  const genero = (g: string) => compararPalpite(artista("X", 1985, "DF", "banda", g), legiao, "nacional", null)[3];
+  const genero = (g: string) => col(compararPalpite(artista("X", 1985, "DF", "banda", g), legiao, "nacional"), "genero");
 
   it("mesmo gênero é exato", () => {
     expect(genero("Rock")).toEqual({ coluna: "genero", estado: "exato", valor: "Rock" });
@@ -110,8 +113,8 @@ describe("compararPalpite: Gênero", () => {
 });
 
 describe("compararPalpite: ordem das colunas", () => {
-  it("Estreia, Origem, Formação, Gênero, Parecidos", () => {
-    const colunas = compararPalpite(legiao, legiao, "nacional", 0).map((p) => p.coluna);
-    expect(colunas).toEqual(["estreia", "origem", "formacao", "genero", "parecidos"]);
+  it("Gênero, Origem, Formação, Década, Popularidade", () => {
+    const colunas = compararPalpite(legiao, legiao, "nacional").map((p) => p.coluna);
+    expect(colunas).toEqual(["genero", "origem", "formacao", "decada", "popularidade"]);
   });
 });

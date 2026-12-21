@@ -132,3 +132,51 @@ Objetivo: catálogo mínimo para lançar. Pode correr em paralelo com as fases 7
 - [x] Automações da fase 8 apontando para o D1 remoto (secrets `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID` cadastrados; os três workflows rodaram contra produção em 2026-12-07)
 
 **Pronto quando**: o site está no ar no domínio, com desafios sorteados para os próximos 30 dias.
+
+## Fase 10: jogo mais fácil (Dica e pistas novas)
+
+> Decidida em 2026-12-14 e 2026-12-21. Por quê: com os números reais (64% de acerto no Nacional, 29% no Internacional, quem acerta acerta por volta da 3ª tentativa), o jogo premiava reconhecer a música, e as pistas quase não ajudavam. Regras em `DECISOES.md` (itens 5, 6, 7 e a seção do Publicar).
+
+Feito (local, testado, sem commit):
+
+- [x] Trechos começam pela música **mais famosa** (`faixas_do_desafio`); script de inversão dos desafios já sorteados testado no D1 local
+- [x] Pistas novas: **Gênero · Origem · Formação · Década · Popularidade**. Década com 🟡 para a década vizinha e seta; Popularidade "Mais/Menos popular" com seta, 🟡 até 1,5× de fãs, 🟢 só no próprio secreto. Saem Estreia e Parecidos
+- [x] **Dica** no lugar do Pular: gasta uma tentativa e revela uma coluna que o jogador ainda não tem verde (Gênero, Origem, Formação, Década; a Popularidade fica de fora), numa ordem sorteada igual para todos no Desafio; depois das colunas, a inicial do nome; não vale na última tentativa; sem nada a revelar, vira Pular; não aparece no compartilhar
+- [x] Linha "Dicas" no topo do grid; "Começa com X" acima da busca
+- [x] Fãs do Deezer em todos os artistas (`preencher-fas`, campo `fas` no YAML, validado)
+- [x] Migração `0005` (coluna `fas`); a `0006` (apaga `distancias`) só depois do deploy
+- [x] Trava no `publicar`: recusa gravar mais de 20 mil linhas (`--sem-limite`)
+- [x] Textos: Como jogar (página e card), FAQ, Sobre, `GLOSSARY.md`, `DECISOES.md`, `front.md`, `README.md`
+
+Correções antes do deploy (decididas em 2026-12-21, a partir da revisão de front-end):
+
+- [x] F6: página em branco para quem tem partida antiga **terminada** (estados Quente/Morno/Frio): o grid monta as células pelas colunas atuais (Estreia e Parecidos somem, as novas ficam vazias), estados antigos viram cinza, e `RedeDeSeguranca` em `main.tsx` troca a tela branca por um aviso. Conferido no navegador com partida antiga semeada no D1 local
+- [x] F1: botão "Dica · −1 tentativa" (o custo à vista; o botão não diz o que vai revelar)
+- [x] F3: a lista de sugestões não cobre o campo quando aparece o "Começa com"
+- [x] F4: aviso visível na última tentativa ("Última tentativa: só palpite"), com `aria-disabled`
+- [x] F2/F7: sem "?" na Popularidade e nas colunas que o jogador já tem verdes: célula neutra; as colunas que faltam mostram o nome ("Gênero ?"), que no celular não tem cabeçalho
+- [x] F5: a mensagem diz o que a Dica revelou ("Dica: Década anos 90")
+- [x] F9: o Como jogar abre de novo, uma vez, para quem já jogava (versão da regra no `localStorage`)
+- [x] Inicial pula prefixos: The, Os, As, O, A, MC, DJ ("The Weeknd" → W)
+- [x] Textos restantes: modal, `meta description` do `index.html`, "chutar" que sobrou nas páginas
+
+Deploy (depois da meia-noite de Brasília, para os desafios do dia seguinte já começarem no formato novo):
+
+- [x] Revisão de front-end pela sessão de revisão (2026-12-21: aprovada; corrigidos a lista de sugestões atrás do card de Palpites no celular, `role="img"` nas células para leitor de tela, o aviso de última tentativa na mensagem de status e "cada erro, ou Dica" no Como jogar)
+- [ ] Migração `0005` em produção e `publicar` (~3 mil linhas)
+- [ ] Inverter as faixas dos desafios já sorteados a partir do dia seguinte
+- [ ] Commit e push (o Pages publica)
+- [ ] Migração `0006` (apaga `distancias`, 111 mil linhas) num commit seguinte
+
+**Pronto quando**: no ar, um desafio é jogado com Dicas até a inicial, nas duas telas, e partidas antigas (em andamento ou terminadas) abrem sem erro.
+
+## Fase 11: redesign "revistinha de cifras de banca"
+
+> Brief confirmado em 2026-12-21; feito pela sessão do Impeccable **depois** do commit da fase 10 (reescreve quase todos os componentes). Detalhes em `.impeccable/critique/HANDOFF-redesign.md` e no surface brief.
+
+- [ ] Gravar o contrato de direção (`/impeccable shape`)
+- [ ] Construir: tokens, fontes, wordmark, trechos como diagramas de acorde, palpites como linhas de cifra (o mais novo no topo), índice dos desafios com ✓/✗, espaço de anúncio (300×600 na lateral a partir de 1280px; abaixo do tabuleiro no celular), modais, card de compartilhar, páginas estáticas, os dois temas (escuro grafite como padrão)
+- [ ] Na tela, continua "Desafio 1/2/3"; "edição" só como enfeite
+- [ ] Revisão final, `DESIGN.md` e `.impeccable/design.json`
+
+**Pronto quando**: a nova identidade está no ar, conferida no PC e no celular, e a crítica do Impeccable sobe da nota atual (23/40).

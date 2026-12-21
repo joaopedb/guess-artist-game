@@ -57,7 +57,7 @@ describe("GET /api/dia", () => {
 });
 
 describe("POST /api/palpite", () => {
-  it("palpite errado vira linha de Pistas (com Parecidos do banco), libera a próxima faixa e fica salvo na sessão", async () => {
+  it("palpite errado vira linha de Pistas (com a Popularidade do banco), libera a próxima faixa e fica salvo na sessão", async () => {
     as("2026-12-03T15:00:00Z");
     const c = cliente();
     await c.dia();
@@ -65,21 +65,25 @@ describe("POST /api/palpite", () => {
     expect(r.status).toBe(200);
     const d = await r.json() as { faixas: unknown[]; tentativas: { pistas: { estado: string }[] }[] };
     expect(d.faixas).toHaveLength(2);
-    expect(d.tentativas[0]!.pistas.map((p) => p.estado)).toEqual(["proximo", "incorreto", "exato", "exato", "quente"]);
+    expect(d.tentativas[0]!.pistas.map((p) => p.estado)).toEqual(["exato", "incorreto", "exato", "exato", "proximo"]);
 
     const dia = await (await c.dia()).json() as { desafios: { tentativas: unknown[] }[] };
     expect(dia.desafios[0]!.tentativas).toHaveLength(1);
   });
 
-  it("um desafio inteiro: 7 pulos e o acerto; nada do secreto sai antes da revelação", async () => {
+  it("um desafio inteiro: 7 dicas e o acerto; só o que a Dica revela sai antes da revelação", async () => {
     as("2026-12-03T15:00:00Z");
     const c = cliente();
     const respostas: string[] = [];
     for (let i = 0; i < 7; i++) {
-      const r = await c.palpite({ modo: "nacional", desafio: 1, pular: true });
+      const r = await c.palpite({ modo: "nacional", desafio: 1, dica: true });
       expect(r.status).toBe(200);
       respostas.push(await r.text());
     }
+    // 4 colunas em ordem sorteada, a inicial e, sem mais nada para revelar, 2 pulos
+    const { tentativas } = JSON.parse(respostas[6]!) as { tentativas: { tipo: string; coluna?: string; valor?: string }[] };
+    expect(tentativas.slice(0, 4).map((t) => t.coluna).sort()).toEqual(["decada", "formacao", "genero", "origem"]);
+    expect(tentativas.slice(4)).toEqual([{ tipo: "dica", coluna: "inicial", valor: "L" }, { tipo: "pular" }, { tipo: "pular" }]);
     for (const texto of respostas) {
       for (const segredo of ["Legião", "1985", "Música secreta", "capa.exemplo", "#c0ffee"]) expect(texto).not.toContain(segredo);
     }
@@ -96,10 +100,19 @@ describe("POST /api/palpite", () => {
     await c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" });
     expect((await c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" })).status).toBe(409);
     expect((await c.palpite({ modo: "nacional", desafio: 2, artista: "queen" })).status).toBe(400);
-    expect((await c.palpite({ modo: "nacional", desafio: 4, pular: true })).status).toBe(400);
-    expect((await c.palpite({ modo: "internacional", desafio: 1, pular: true })).status).toBe(404);
+    expect((await c.palpite({ modo: "nacional", desafio: 4, dica: true })).status).toBe(400);
+    expect((await c.palpite({ modo: "internacional", desafio: 1, dica: true })).status).toBe(404);
     await c.palpite({ modo: "nacional", desafio: 2, artista: "titas" });
-    expect((await c.palpite({ modo: "nacional", desafio: 2, pular: true })).status).toBe(409);
+    expect((await c.palpite({ modo: "nacional", desafio: 2, dica: true })).status).toBe(409);
+  });
+
+  it("a Dica não pode gastar a última tentativa", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    for (let i = 0; i < 7; i++) await c.palpite({ modo: "nacional", desafio: 1, dica: true });
+    const r = await c.palpite({ modo: "nacional", desafio: 1, dica: true });
+    expect(r.status).toBe(409);
+    expect(((await r.json()) as { erro: string }).erro).toBe("ultima-tentativa");
   });
 });
 
@@ -109,12 +122,12 @@ describe("números da revelação", () => {
 
   it("cada partida terminada conta uma vez; a revelação traz % de acerto e média de quem acertou", async () => {
     as("2026-12-03T15:00:00Z");
-    const a = cliente(); // perde (8 pulos)
+    const a = cliente(); // perde (7 dicas e um palpite errado)
     for (let i = 0; i < 7; i++) {
-      const r = await a.palpite({ modo: "nacional", desafio: 3, pular: true });
+      const r = await a.palpite({ modo: "nacional", desafio: 3, dica: true });
       expect(await numeros(r)).toBeUndefined(); // nada de números antes do fim
     }
-    expect(await numeros(await a.palpite({ modo: "nacional", desafio: 3, pular: true }))).toEqual({
+    expect(await numeros(await a.palpite({ modo: "nacional", desafio: 3, artista: "anitta" }))).toEqual({
       jogaram: 1, porcentagem: 0, mediaTentativas: null, poucos: true,
     });
 
@@ -130,7 +143,7 @@ describe("números da revelação", () => {
     });
 
     // jogada depois do fim é recusada e não conta de novo; o GET mostra os mesmos números
-    expect((await c.palpite({ modo: "nacional", desafio: 3, pular: true })).status).toBe(409);
+    expect((await c.palpite({ modo: "nacional", desafio: 3, dica: true })).status).toBe(409);
     const dia = (await (await c.dia()).json()) as { desafios: { revelacao?: { numeros: Numeros } }[] };
     expect(dia.desafios[2]!.revelacao!.numeros.jogaram).toBe(3);
   });
@@ -156,8 +169,8 @@ describe("jogadas simultâneas", () => {
     as("2026-12-03T15:00:00Z");
     const c = cliente();
     await c.dia();
-    for (let i = 0; i < 7; i++) await c.palpite({ modo: "nacional", desafio: 2, pular: true });
-    const rs = await Promise.all([1, 2, 3].map(() => c.palpite({ modo: "nacional", desafio: 2, pular: true })));
+    for (let i = 0; i < 7; i++) await c.palpite({ modo: "nacional", desafio: 2, dica: true });
+    const rs = await Promise.all([1, 2, 3].map(() => c.palpite({ modo: "nacional", desafio: 2, artista: "anitta" })));
     expect(rs.filter((r) => r.status === 200)).toHaveLength(1);
     const ok = rs.find((r) => r.status === 200)!;
     const { revelacao } = (await ok.json()) as { revelacao: { numeros: { jogaram: number } } };
@@ -170,15 +183,15 @@ describe("virada do dia", () => {
   it("partida começada antes da meia-noite continua no dia dela; não dá para começar outra desse dia", async () => {
     as("2026-12-03T02:50:00Z"); // 23:50 de 02/12 em Brasília
     const c = cliente();
-    await c.palpite({ modo: "nacional", desafio: 1, pular: true });
+    await c.palpite({ modo: "nacional", desafio: 1, dica: true });
 
     as("2026-12-03T03:10:00Z"); // 00:10 de 03/12
-    const r = await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 1, pular: true });
+    const r = await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 1, dica: true });
     expect(r.status).toBe(200);
     expect((await r.json() as { tentativas: unknown[] }).tentativas).toHaveLength(2);
 
-    expect((await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 2, pular: true })).status).toBe(409);
-    expect((await c.palpite({ data: "2026-12-04", modo: "nacional", desafio: 1, pular: true })).status).toBe(400);
+    expect((await c.palpite({ data: "2026-12-02", modo: "nacional", desafio: 2, dica: true })).status).toBe(409);
+    expect((await c.palpite({ data: "2026-12-04", modo: "nacional", desafio: 1, dica: true })).status).toBe(400);
     expect((await (await c.dia()).json() as { data: string }).data).toBe("2026-12-03");
   });
 });

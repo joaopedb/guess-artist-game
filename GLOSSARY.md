@@ -7,7 +7,7 @@ Jogo diário em PT-BR em que o jogador descobre um artista a partir de trechos p
 ### Sorteio e dia
 
 **Modo**:
-Nacional (artistas brasileiros, pela origem) ou Internacional (os demais); o jogador escolhe antes de jogar, e cada Modo tem seus próprios Desafios, catálogo e Rede de semelhança.
+Nacional (artistas brasileiros, pela origem) ou Internacional (os demais); o jogador escolhe antes de jogar, e cada Modo tem seus próprios Desafios e catálogo.
 _Evitar_: Categoria, nível, dificuldade
 
 **Artista secreto**:
@@ -48,14 +48,18 @@ _Evitar_: Ano de formação, ano do primeiro álbum, ano da faixa
 Os 2 segundos do preview de uma das faixas do Desafio, a partir do segundo 1; cada tentativa libera um Trecho de uma faixa diferente.
 _Evitar_: Clipe, sample, amostra
 
-**Rede de semelhança**:
-As ligações de "artista similar" entre artistas do catálogo, sem direção, congeladas na curadoria.
-_Evitar_: Grafo, artistas relacionados
+**Década**:
+A Pista que compara a década da Estreia do Palpite com a do Artista secreto; a década vizinha é próxima.
+_Evitar_: Época, era
 
-**Parecidos**:
-A Pista que diz a quantos passos, na Rede de semelhança, o Palpite está do Artista secreto: Quente (1), Morno (2) ou Frio (3 ou mais).
-_Evitar_: Similaridade, temperatura (como nome da coluna)
+**Popularidade**:
+A Pista que diz se o Artista secreto é mais ou menos popular que o Palpite, pelos fãs no Deezer; só é exata no próprio secreto.
+_Evitar_: Fama, ranking
+
+**Dica**:
+Jogada que consome uma tentativa e revela algo do Artista secreto que o jogador ainda não sabe: uma coluna do grid ou, por último, a inicial do nome.
+_Evitar_: Pista (é outra coisa), ajuda
 
 **Pista**:
-O resultado de um campo ao comparar o Palpite com o Artista secreto (Estreia, Origem, Formação, Gênero e Parecidos): exato, próximo ou incorreto (mais seta quando houver), ou Quente, Morno ou Frio na coluna Parecidos. Formação e Gênero são só exato ou incorreto.
-_Evitar_: Dica, enigma
+O resultado de um campo ao comparar o Palpite com o Artista secreto (Gênero, Origem, Formação, Década e Popularidade): exato, próximo ou incorreto, mais seta na Década e na Popularidade. Formação e Gênero são só exato ou incorreto.
+_Evitar_: Dica (é outra coisa), enigma

@@ -18,7 +18,7 @@ export const buscarDia = (modo: Modo) => pedir<EstadoDia>(`/api/dia?modo=${modo}
 
 export const buscarArtistas = (modo: Modo) => pedir<ArtistaDaLista[]>(`/artistas/${modo}.json`);
 
-export type Jogada = { data: string; modo: Modo; desafio: number } & ({ artista: string } | { pular: true });
+export type Jogada = { data: string; modo: Modo; desafio: number } & ({ artista: string } | { dica: true });
 
 export const jogar = (jogada: Jogada) =>
   pedir<EstadoDesafio>("/api/palpite", {
@@ -31,6 +31,7 @@ const MENSAGENS: Record<string, string> = {
   "palpite-repetido": "Você já tentou esse artista.",
   "artista-desconhecido": "Escolha um artista da lista.",
   "partida-terminada": "Esse desafio já terminou.",
+  "ultima-tentativa": "Na última tentativa não dá para pedir dica: arrisque um palpite!",
   "dia-encerrado": "Esse dia já virou. Recarregue a página para jogar os desafios de hoje.",
   "jogada-simultanea": "Essa jogada cruzou com outra. Recarregue a página para ver o desafio atualizado.",
   "sem-desafios": "Os desafios de hoje ainda não chegaram. Volte daqui a pouco.",

@@ -116,6 +116,29 @@ def candidatos(raiz_catalogo: Path, modo: str, limite: int) -> list[str]:
     return regras.ranquear_candidatos(relacionados, existentes, limite)
 
 
+def preencher_fas(pasta: Path, todos: bool = False) -> int:
+    """Preenche `fas` (número de fãs no Deezer, base da pista de Popularidade). Com `todos`, atualiza quem já tem."""
+    feitos = 0
+    for arquivo in sorted(pasta.glob("*.yaml")):
+        texto = arquivo.read_text(encoding="utf-8")
+        dados = yaml.safe_load(texto)
+        deezer = (dados.get("fontes") or {}).get("deezer")
+        if not deezer or ("fas" in dados and not todos):
+            continue
+        valor = fontes.dz_fas(deezer)
+        novo = {}
+        for chave, v in dados.items():  # fas logo após genero
+            if chave == "fas":
+                continue
+            novo[chave] = v
+            if chave == "genero":
+                novo["fas"] = valor
+        cabecalho = "".join(l + "\n" for l in texto.splitlines() if l.startswith("#"))
+        arquivo.write_text(cabecalho + yaml.safe_dump(novo, allow_unicode=True, sort_keys=False, width=120), encoding="utf-8")
+        feitos += 1
+    return feitos
+
+
 def preencher_generos(pasta: Path, modo: str) -> int:
     """Preenche `genero` onde falta. Se o gênero sair duvidoso, o artista volta para revisão."""
     feitos = 0

@@ -30,10 +30,12 @@ export function registrarDia(dia: EstadoDia): Resultado[] {
 }
 
 const VIU_COMO_JOGAR = "whosing:viu-como-jogar";
+/** Suba quando as regras mudarem: quem já jogava vê o Como jogar de novo, uma vez. 2 = Dica e pistas novas (2026-12). */
+const VERSAO_DAS_REGRAS = "2";
 export function primeiraVisita(): boolean {
   try {
-    if (localStorage.getItem(VIU_COMO_JOGAR)) return false;
-    localStorage.setItem(VIU_COMO_JOGAR, "1");
+    if (localStorage.getItem(VIU_COMO_JOGAR) === VERSAO_DAS_REGRAS) return false;
+    localStorage.setItem(VIU_COMO_JOGAR, VERSAO_DAS_REGRAS);
     return true;
   } catch {
     return false;

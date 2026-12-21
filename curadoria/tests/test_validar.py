@@ -5,7 +5,7 @@ FAIXA = {"titulo": "T", "preview": "https://audio.exemplo/a.m4a", "capa": "https
 
 
 def artista(**muda):
-    base = {"nome": "Legião Urbana", "estreia": 1985, "origem": "DF", "formacao": "banda", "parecidos": [], "faixas": []}
+    base = {"nome": "Legião Urbana", "estreia": 1985, "origem": "DF", "formacao": "banda", "fas": 1000, "parecidos": [], "faixas": []}
     return {**base, **muda}
 
 
@@ -23,6 +23,7 @@ def test_campos_obrigatorios_e_valores_permitidos():
     assert "nacional/x: estreia deve ser um ano inteiro" in erros
     assert "nacional/x: origem 'ZZ' não é uma UF conhecida" in erros
     assert "nacional/x: formacao deve ser solo, dupla ou banda" in erros
+    assert "nacional/x: fas deve ser um inteiro >= 0 (rode `preencher-fas`)" in erros
 
 
 def test_pais_precisa_estar_na_tabela_de_geografia():

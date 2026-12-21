@@ -1,6 +1,7 @@
-import { LockSimpleIcon, MagnifyingGlassIcon, PauseIcon, PlayIcon, SkipForwardIcon, SparkleIcon, SpeakerSlashIcon } from "@phosphor-icons/react";
+import { LightbulbIcon, LockSimpleIcon, MagnifyingGlassIcon, PauseIcon, PlayIcon, SkipForwardIcon, SparkleIcon, SpeakerSlashIcon } from "@phosphor-icons/react";
 import { useState, type KeyboardEvent } from "react";
 import type { ArtistaDaLista, EstadoDesafio } from "../../shared/api";
+import { temDica } from "../../shared/dicas";
 import { TENTATIVAS } from "../../shared/partida";
 import type { Modo } from "../../shared/tipos";
 import type { Player } from "../hooks/usePlayer";
@@ -17,11 +18,11 @@ interface Props {
   ocupado: boolean;
   mensagem: string;
   onPalpite: (artistaId: string) => void;
-  onPular: () => void;
+  onDica: () => void;
   onVerRevelacao: () => void;
 }
 
-export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, onPalpite, onPular, onVerRevelacao }: Props) {
+export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, onPalpite, onDica, onVerRevelacao }: Props) {
   const jogando = desafio.status === "jogando";
   return (
     <section className={`${l.card} ${l.palco}`} aria-label="Palco">
@@ -33,7 +34,7 @@ export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, onPa
       </div>
       <Pads desafio={desafio} player={player} />
       {jogando ? (
-        <CampoPalpite key={desafio.numero + modo} desafio={desafio} modo={modo} artistas={artistas} ocupado={ocupado} onPalpite={onPalpite} onPular={onPular} />
+        <CampoPalpite key={desafio.numero + modo} desafio={desafio} modo={modo} artistas={artistas} ocupado={ocupado} onPalpite={onPalpite} onDica={onDica} />
       ) : (
         <Botao primario className={s.reabrir} onClick={onVerRevelacao}>
           <SparkleIcon weight="bold" aria-hidden /> Ver revelação
@@ -73,7 +74,7 @@ function Pads({ desafio, player }: { desafio: EstadoDesafio; player: Player }) {
   );
 }
 
-function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: Omit<Props, "player" | "mensagem" | "onVerRevelacao">) {
+function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onDica }: Omit<Props, "player" | "mensagem" | "onVerRevelacao">) {
   const [texto, setTexto] = useState("");
   const [aberto, setAberto] = useState(false);
   const [sel, setSel] = useState(0);
@@ -81,6 +82,9 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: 
   const opcoes = buscar(artistas, texto);
   const livres = opcoes.map((o, i) => (tentados.has(o.id) ? -1 : i)).filter((i) => i >= 0);
   const atual = livres.includes(sel) ? sel : (livres[0] ?? -1);
+  const inicial = desafio.tentativas.find((t) => t.tipo === "dica" && t.coluna === "inicial")?.valor;
+  const ultima = desafio.tentativas.length >= TENTATIVAS - 1;
+  const comDica = temDica(desafio);
 
   const enviar = (id?: string) => {
     const exato = artistas.find((a) => normalizar(a.nome) === normalizar(texto));
@@ -107,6 +111,12 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: 
 
   return (
     <div className={s.palpite}>
+      {inicial && (
+        <p className={s.inicial}>
+          <LightbulbIcon weight="fill" aria-hidden /> Começa com <b>{inicial}</b>
+        </p>
+      )}
+      <div className={s.busca}>
       <label className={s.campo}>
         <MagnifyingGlassIcon size={18} aria-hidden />
         <input
@@ -126,14 +136,6 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: 
           onBlur={() => setTimeout(() => setAberto(false), 120)}
         />
       </label>
-      <div className={s.acoes}>
-        <Botao primario disabled={ocupado} onClick={() => enviar()}>
-          Adivinhar
-        </Botao>
-        <Botao disabled={ocupado} onClick={onPular}>
-          Pular <SkipForwardIcon weight="bold" aria-hidden />
-        </Botao>
-      </div>
       {aberto && texto.trim() && (
         <ul className={s.lista} id="sugestoes" role="listbox">
           {opcoes.length === 0 && <li className={s.nenhum}>Nenhum artista encontrado neste Modo.</li>}
@@ -152,6 +154,32 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onPular }: 
             </li>
           ))}
         </ul>
+      )}
+      </div>
+      <div className={s.acoes}>
+        <Botao primario disabled={ocupado} onClick={() => enviar()}>
+          Adivinhar
+        </Botao>
+        {/* aria-disabled (e não disabled) na última tentativa: o botão continua focável e explica por que não age */}
+        <Botao
+          disabled={ocupado}
+          aria-disabled={ultima || undefined}
+          className={ultima ? s.bloqueado : undefined}
+          onClick={() => (ultima ? undefined : onDica())}
+          aria-describedby={ultima ? "aviso-ultima" : undefined}
+        >
+          <span className={s.dica}>
+            <span>
+              {comDica ? "Dica" : "Pular"} {comDica ? <LightbulbIcon weight="bold" aria-hidden /> : <SkipForwardIcon weight="bold" aria-hidden />}
+            </span>
+            <small>−1 tentativa</small>
+          </span>
+        </Botao>
+      </div>
+      {ultima && (
+        <p className={s.ultima} id="aviso-ultima">
+          Última tentativa: agora só vale palpite!
+        </p>
       )}
     </div>
   );

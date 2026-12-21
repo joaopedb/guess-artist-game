@@ -33,15 +33,13 @@ export const FAIXAS = Array.from({ length: 8 }, (_, i) => ({
 /** Catálogo mínimo do Nacional e os 3 Desafios de um dia. Secretos: Legião (1), Titãs (2), Skank (3). */
 export async function semear(db: D1Database, data: string) {
   const artistas = [
-    ["legiao-urbana", "Legião Urbana", 1985, "DF", "banda", "Rock"],
-    ["titas", "Titãs", 1984, "SP", "banda", "Rock"],
-    ["skank", "Skank", 1992, "MG", "banda", "Rock"],
-    ["anitta", "Anitta", 2012, "RJ", "solo", "Pop"],
+    ["legiao-urbana", "Legião Urbana", 1985, "DF", "banda", "Rock", 900000],
+    ["titas", "Titãs", 1984, "SP", "banda", "Rock", 700000],
+    ["skank", "Skank", 1992, "MG", "banda", "Rock", 800000],
+    ["anitta", "Anitta", 2012, "RJ", "solo", "Pop", 5000000],
   ] as const;
   await db.batch([
-    ...artistas.map((a) => db.prepare("INSERT OR IGNORE INTO artistas VALUES ('nacional', ?, ?, ?, ?, ?, ?)").bind(...a)),
-    db.prepare("INSERT OR IGNORE INTO distancias VALUES ('nacional', 'titas', 'legiao-urbana', 1)"),
-    db.prepare("INSERT OR IGNORE INTO distancias VALUES ('nacional', 'legiao-urbana', 'titas', 1)"),
+    ...artistas.map((a) => db.prepare("INSERT OR IGNORE INTO artistas VALUES ('nacional', ?, ?, ?, ?, ?, ?, ?)").bind(...a)),
     ...["legiao-urbana", "titas", "skank"].map((id, i) =>
       db.prepare("INSERT INTO desafios (data, modo, numero, artista_id, ciclo, faixas, cor) VALUES (?, 'nacional', ?, ?, 1, ?, '#c0ffee')")
         .bind(data, i + 1, id, JSON.stringify(FAIXAS)),

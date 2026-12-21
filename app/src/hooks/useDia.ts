@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ArtistaDaLista, EstadoDesafio, EstadoDia } from "../../shared/api";
 import { MODOS, type Modo } from "../../shared/tipos";
+import { TENTATIVAS } from "../../shared/partida";
+import { rotuloDaColuna } from "../logica/colunas";
 import { buscarArtistas, buscarDia, jogar, mensagemDeErro, type Jogada } from "../logica/api";
 import { registrarDia } from "../logica/armazenamento";
 import { terminou } from "../logica/resumo";
@@ -8,7 +10,7 @@ import { terminou } from "../logica/resumo";
 export interface Reacoes {
   /** O Desafio acabou de terminar (vitória ou derrota). */
   onTerminou: (desafio: EstadoDesafio) => void;
-  /** Erro ou Pular liberou um novo Trecho (índice da faixa). */
+  /** Erro ou Dica liberou um novo Trecho (índice da faixa). */
   onTrechoLiberado: (preview: string, indice: number) => void;
 }
 
@@ -67,13 +69,19 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
         const atualizado = await jogar(jogada);
         const novoDia = { ...dia, desafios: dia.desafios.map((d) => (d.numero === atualizado.numero ? atualizado : d)) };
         setDias((d) => ({ ...d, [dia.modo]: novoDia }));
-        setNovaLinha("artista" in jogada);
+        setNovaLinha(true);
         if (terminou(atualizado)) {
           registrarDia(novoDia);
           ultimas.current.onTerminou(atualizado);
         } else {
           const n = atualizado.faixas.length;
-          setMensagem("artista" in jogada ? `Errou! Trecho ${n} liberado.` : `Pulou. Trecho ${n} liberado.`);
+          const ultima = atualizado.tentativas.at(-1);
+          const feito =
+            ultima?.tipo === "palpite" ? "Errou!"
+            : ultima?.tipo === "dica" ? (ultima.coluna === "inicial" ? `Dica: começa com ${ultima.valor}.` : `Dica: ${rotuloDaColuna(ultima.coluna, dia.modo)} ${ultima.valor}.`)
+            : "Pulou.";
+          const ultimaTentativa = atualizado.tentativas.length === TENTATIVAS - 1 ? " Última tentativa: só palpite!" : "";
+          setMensagem(`${feito} Trecho ${n} liberado.${ultimaTentativa}`);
           const proxima = atualizado.faixas[n - 1];
           if (proxima) ultimas.current.onTrechoLiberado(proxima.preview, n - 1);
         }

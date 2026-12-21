@@ -4,18 +4,18 @@ import type { FaixaCompleta } from "../shared/api";
 import type { DesafioCompleto } from "./estado";
 import type { Resumo } from "../shared/numeros";
 
-type LinhaArtista = { id: string; nome: string; estreia: number; origem: string; formacao: Formacao; genero: string };
-const comoArtista = (l: LinhaArtista): Artista => ({ id: l.id, nome: l.nome, estreia: l.estreia, origem: l.origem, formacao: l.formacao, genero: l.genero });
+type LinhaArtista = { id: string; nome: string; estreia: number; origem: string; formacao: Formacao; genero: string; fas: number };
+const comoArtista = (l: LinhaArtista): Artista => ({ id: l.id, nome: l.nome, estreia: l.estreia, origem: l.origem, formacao: l.formacao, genero: l.genero, fas: l.fas });
 
 export async function buscarArtista(db: D1Database, modo: Modo, id: string): Promise<Artista | null> {
-  const l = await db.prepare("SELECT id, nome, estreia, origem, formacao, genero FROM artistas WHERE modo = ? AND id = ?").bind(modo, id).first<LinhaArtista>();
+  const l = await db.prepare("SELECT id, nome, estreia, origem, formacao, genero, fas FROM artistas WHERE modo = ? AND id = ?").bind(modo, id).first<LinhaArtista>();
   return l ? comoArtista(l) : null;
 }
 
 export async function buscarDesafios(db: D1Database, data: string, modo: Modo): Promise<DesafioCompleto[]> {
   const { results } = await db
     .prepare(
-      `SELECT d.numero, d.faixas, d.cor, a.id, a.nome, a.estreia, a.origem, a.formacao, a.genero
+      `SELECT d.numero, d.faixas, d.cor, a.id, a.nome, a.estreia, a.origem, a.formacao, a.genero, a.fas
          FROM desafios d JOIN artistas a ON a.modo = d.modo AND a.id = d.artista_id
         WHERE d.data = ? AND d.modo = ? ORDER BY d.numero`,
     )
@@ -29,13 +29,6 @@ export async function buscarDesafios(db: D1Database, data: string, modo: Modo): 
     faixas: JSON.parse(l.faixas) as FaixaCompleta[],
     cor: l.cor,
   }));
-}
-
-/** Passos na Rede de semelhança: 0 = o próprio; null = 3 ou mais, ou sem ligação. */
-export async function distancia(db: D1Database, modo: Modo, de: string, ate: string): Promise<number | null> {
-  if (de === ate) return 0;
-  const l = await db.prepare("SELECT passos FROM distancias WHERE modo = ? AND origem_id = ? AND destino_id = ?").bind(modo, de, ate).first<{ passos: number }>();
-  return l?.passos ?? null;
 }
 
 export async function buscarPartidas(db: D1Database, sessao: string, data: string, modo: Modo): Promise<Map<number, Partida>> {

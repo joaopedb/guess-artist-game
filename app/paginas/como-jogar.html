@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Como jogar · WhoSing</title>
-    <meta name="description" content="Regras completas do WhoSing: ouça trechos de 2 segundos, adivinhe o artista em 8 tentativas e use as pistas de estreia, origem, formação, gênero e parecidos." />
+    <meta name="description" content="Regras completas do WhoSing: ouça trechos de 2 segundos, adivinhe o artista em 8 tentativas e use as pistas de gênero, origem, formação, década e popularidade e peça dicas quando travaidos." />
     <!--#cabeca-->
     <link rel="stylesheet" href="/src/styles/paginas.css" />
   </head>
@@ -24,7 +24,7 @@
       <h2>Os trechos</h2>
       <ul>
         <li>Cada desafio tem <strong>8 players</strong>. Cada um toca <strong>2 segundos</strong> de uma música diferente do mesmo artista.</li>
-        <li>No começo só o primeiro player está liberado. Ele toca a menos famosa das 8 músicas; a cada tentativa, entra uma música mais conhecida, até a 8ª, que é a mais ouvida.</li>
+        <li>No começo só o primeiro player está liberado. Ele toca a mais famosa das 8 músicas; a cada tentativa, entra uma música menos conhecida, até a 8ª.</li>
         <li>Os trechos já liberados podem ser ouvidos de novo quantas vezes você quiser.</li>
       </ul>
 
@@ -32,7 +32,7 @@
       <ul>
         <li>Digite o nome do artista e escolha um da lista. Só valem artistas da lista do modo, e não dá para repetir um palpite.</li>
         <li>Cada palpite errado gasta uma tentativa, libera o próximo player e ganha uma linha de pistas.</li>
-        <li>Sem ideia? Use <strong>Pular</strong>: gasta uma tentativa e libera o próximo player, sem linha de pistas.</li>
+        <li>Travou? Peça uma <strong>Dica</strong>: ela gasta uma tentativa, libera o próximo player e revela uma coluna do artista secreto que você ainda não acertou (gênero, origem, formação ou década), que aparece na linha de Dicas no topo das pistas. As colunas saem numa ordem sorteada, a mesma para todos no desafio. Depois de todas, a dica revela a <strong>inicial do nome</strong>. Na última tentativa não dá para pedir dica; e, quando não há mais nada a revelar, o botão vira <strong>Pular</strong>.</li>
         <li>Você tem <strong>8 tentativas</strong>. Acertou, venceu; acabaram as tentativas, o artista é revelado.</li>
       </ul>
 
@@ -42,16 +42,16 @@
         <colgroup><col /><col /><col /></colgroup>
         <thead><tr><th>Coluna</th><th>O que compara</th><th>Cores</th></tr></thead>
         <tbody>
-          <tr><td><strong>Estreia</strong></td><td>Ano do primeiro lançamento oficial. A seta ↑ indica que o artista secreto estreou depois do seu palpite; ↓, antes.</td><td class="cores"><span class="cor exato">mesmo ano</span><span class="cor proximo">até 5 anos de diferença</span><span class="cor incorreto">mais de 5 anos</span></td></tr>
+          <tr><td><strong>Gênero</strong></td><td>O gênero principal do artista. Gêneros parecidos não contam como próximos.</td><td class="cores"><span class="cor exato">igual</span><span class="cor incorreto">diferente</span></td></tr>
           <tr><td><strong>Estado</strong> (Nacional) ou <strong>País</strong> (Internacional)</td><td>Onde o artista nasceu ou, no caso de bandas e duplas, onde se formou. Amarelo: mesma região do Brasil (Nacional) ou mesmo continente (Internacional).</td><td class="cores"><span class="cor exato">igual</span><span class="cor proximo">mesma região ou continente</span><span class="cor incorreto">diferente</span></td></tr>
           <tr><td><strong>Formação</strong></td><td>Solo, dupla ou banda.</td><td class="cores"><span class="cor exato">igual</span><span class="cor incorreto">diferente</span></td></tr>
-          <tr><td><strong>Gênero</strong></td><td>O gênero principal do artista. Gêneros parecidos não contam como próximos.</td><td class="cores"><span class="cor exato">igual</span><span class="cor incorreto">diferente</span></td></tr>
-          <tr><td><strong>Parecidos</strong></td><td>O quanto o seu palpite está perto do artista secreto na rede de artistas relacionados.</td><td class="cores"><span><span class="cor quente">Quente</span> <span class="legenda">ligação direta</span></span><span><span class="cor morno">Morno</span> <span class="legenda">um artista no meio</span></span><span><span class="cor frio">Frio</span> <span class="legenda">longe ou sem ligação</span></span></td></tr>
+          <tr><td><strong>Década</strong></td><td>A década do primeiro lançamento oficial. A seta ↑ indica que o artista secreto é de uma década depois do seu palpite; ↓, antes.</td><td class="cores"><span class="cor exato">mesma década</span><span class="cor proximo">década vizinha</span><span class="cor incorreto">mais longe</span></td></tr>
+          <tr><td><strong>Popularidade</strong></td><td>Se o artista secreto é <strong>mais popular ↑</strong> ou <strong>menos popular ↓</strong> que o seu palpite, pelo número de fãs no Deezer. Verde só quando você acerta o artista.</td><td class="cores"><span class="cor exato">é ele</span><span class="cor proximo">popularidade parecida</span><span class="cor incorreto">bem diferente</span></td></tr>
         </tbody>
       </table>
 
       <h3>Exemplo</h3>
-      <p>O artista secreto estreou em 2003 e é do Canadá. Você chuta uma banda dos EUA que estreou em 1995: a Estreia aparece <span class="cor incorreto">1995 ↑</span> (o secreto é mais recente, e são mais de 5 anos de diferença) e o País aparece <span class="cor proximo">EUA</span> (outro país, mas do mesmo continente).</p>
+      <p>O artista secreto estreou em 2003, é do Canadá e tem muitos fãs. Você tenta uma banda dos EUA que estreou em 1995 e é bem menos conhecida: a Década aparece <span class="cor proximo">anos 90 ↑</span> (o secreto é da década seguinte), o País aparece <span class="cor proximo">EUA</span> (outro país, mas do mesmo continente) e a Popularidade aparece <span class="cor incorreto">Mais popular ↑</span> (o secreto é bem mais popular que o seu palpite).</p>
 
       <h2>Depois do desafio</h2>
       <ul>

@@ -128,8 +128,8 @@ export function ResumoDoDia(props: {
 }
 
 export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void }) {
-  const ex = (estado: Parameters<typeof Pista>[0]["pista"]["estado"], valor: string, seta?: "depois") => (
-    <Pista pequena pista={{ coluna: "estreia", estado, valor, seta }} />
+  const ex = (estado: Parameters<typeof Pista>[0]["pista"]["estado"], valor: string, seta?: "cima", coluna: "decada" | "popularidade" = "decada") => (
+    <Pista pequena pista={{ coluna, estado, valor, seta }} />
   );
   return (
     <>
@@ -140,20 +140,18 @@ export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void
         </div>
         <div className={s.passo}>
           <MicrophoneStageIcon weight="fill" size={26} aria-hidden />
-          <div><b>Adivinhe o artista.</b> Cada erro (ou Pular) libera a próxima música. São 8 tentativas.</div>
+          <div><b>Adivinhe o artista.</b> Começa pela música mais famosa; cada erro, ou Dica, libera a próxima. São 8 tentativas. Travou? A <b>Dica</b> gasta uma tentativa e revela algo do artista secreto: uma coluna ou, por último, a inicial do nome.</div>
         </div>
         <div className={s.passo}>
           <SquaresFourIcon weight="fill" size={26} aria-hidden />
           <div>
-            <b>Leia as pistas.</b> Estreia, {modo === "nacional" ? "Estado" : "País"}, Formação, Gênero e Parecidos comparam seu palpite com o artista secreto.
+            <b>Leia as pistas.</b> Gênero, {modo === "nacional" ? "Estado" : "País"}, Formação, Década e Popularidade comparam seu palpite com o artista secreto.
             <div className={s.legenda}>
               {ex("exato", "Igual")}
               {ex("proximo", "Perto")}
               {ex("incorreto", "Errado")}
-              {ex("proximo", "1990", "depois")}
-              {ex("quente", "Quente")}
-              {ex("morno", "Morno")}
-              {ex("frio", "Frio")}
+              {ex("proximo", "anos 90", "cima")}
+              {ex("incorreto", "Mais popular", "cima", "popularidade")}
             </div>
           </div>
         </div>

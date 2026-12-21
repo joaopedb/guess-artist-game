@@ -1,15 +1,16 @@
 import { diaDoJogo } from "../../shared/dia";
-import { aplicar, novaPartida, type Acao } from "../../shared/partida";
+import { ordemDasDicas } from "../../shared/dicas";
+import { aplicar, formatoAntigo, novaPartida, type Acao } from "../../shared/partida";
 import { estadoPublico } from "../../server/estado";
 import { ehModo, erro, json } from "../../server/http";
-import { buscarArtista, buscarDesafios, buscarPartidas, buscarResumos, distancia, salvarPartida } from "../../server/repositorio";
+import { buscarArtista, buscarDesafios, buscarPartidas, buscarResumos, salvarPartida } from "../../server/repositorio";
 import { sessaoDa } from "../../server/sessao";
 import type { Env } from "../env";
 
-type Corpo = { data?: unknown; modo?: unknown; desafio?: unknown; artista?: unknown; pular?: unknown };
+type Corpo = { data?: unknown; modo?: unknown; desafio?: unknown; artista?: unknown; dica?: unknown; pular?: unknown };
 
-/** POST /api/palpite com {modo, desafio, artista} ou {modo, desafio, pular: true}; `data` só para terminar
- *  uma partida que começou antes da virada do dia. */
+/** POST /api/palpite com {modo, desafio, artista} ou {modo, desafio, dica: true}; `data` só para terminar
+ *  uma partida que começou antes da virada do dia. `pular: true` (versão antiga do site) vale como Dica. */
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const sessao = sessaoDa(request);
   const falha = (status: number, codigo: string) => erro(status, codigo, sessao.setCookie);
@@ -32,15 +33,17 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (data !== hoje && existente?.status !== "jogando") return falha(409, "dia-encerrado");
 
   let acao: Acao;
-  if (corpo.pular === true) {
-    acao = { tipo: "pular" };
+  if (corpo.dica === true || corpo.pular === true) {
+    acao = { tipo: "dica", ordem: ordemDasDicas(`${data}:${modo}:${numero}`) };
   } else {
     const artista = typeof corpo.artista === "string" ? await buscarArtista(env.DB, modo, corpo.artista) : null;
     if (!artista) return falha(400, "artista-desconhecido");
-    acao = { tipo: "palpite", artista, distancia: await distancia(env.DB, modo, artista.id, desafio.secreto.id) };
+    acao = { tipo: "palpite", artista };
   }
 
-  const r = aplicar(existente ?? novaPartida(), acao, desafio.secreto, modo);
+  // Partida em jogo no formato de antes da Dica: recomeça do zero (a gravação ainda confere a antiga).
+  const base = existente && existente.status === "jogando" && formatoAntigo(existente) ? novaPartida() : (existente ?? novaPartida());
+  const r = aplicar(base, acao, desafio.secreto, modo);
   if (!r.ok) return falha(409, r.erro);
   // aplicar() recusa jogada em partida terminada, então só chega aqui terminando quem ainda jogava: conta uma vez.
   const terminouAgora = r.partida.status !== "jogando";

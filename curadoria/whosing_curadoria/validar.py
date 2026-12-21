@@ -40,6 +40,9 @@ def validar(entradas: list[tuple[str, str, object]], geografia: dict, generos: d
         if modo == "internacional" and origem not in geografia["paises"]:
             erro(f"origem '{origem}' não é um país conhecido (geografia.json)")
 
+        fas = dados.get("fas")
+        if not isinstance(fas, int) or isinstance(fas, bool) or fas < 0:
+            erro("fas deve ser um inteiro >= 0 (rode `preencher-fas`)")
         if generos is not None and dados.get("genero") not in generos[modo]:
             erro(f"genero '{dados.get('genero')}' não está na lista do Modo (generos.json)")
 

@@ -3,6 +3,8 @@
 .cabecalho span { font: 16px/1 var(--display); letter-spacing: 1.2px; color: var(--dim); text-align: center; }
 .cabecalho span:first-child { text-align: left; padding-left: 4px; }
 .nome { font-weight: 600; padding-left: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dicas { padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.dicas .nome { display: flex; align-items: center; gap: 6px; color: var(--muted); }
 .nome small { color: var(--dim); font-weight: 400; margin-right: 6px; }
 .vazio { color: var(--dim); text-align: center; padding: 40px 12px; border: 1px dashed var(--line); border-radius: var(--r-in); }
 .vazio svg { display: block; margin: 0 auto 8px; }

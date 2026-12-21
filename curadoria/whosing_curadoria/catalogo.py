@@ -29,6 +29,7 @@ class Artista:
     origem: str
     formacao: str
     genero: str
+    fas: int  # fãs no Deezer: base da pista de Popularidade
     parecidos: tuple[str, ...]
     # Da mais ouvida para a menos ouvida (ordem do top do Deezer).
     faixas: tuple[Faixa, ...]
@@ -65,6 +66,7 @@ def montar(modo: str, id_: str, dados: dict) -> Artista:
         origem=dados["origem"],
         formacao=dados["formacao"],
         genero=dados.get("genero") or "",
+        fas=dados.get("fas") or 0,
         parecidos=tuple(dados.get("parecidos") or ()),
         faixas=tuple(Faixa(f["titulo"], f["preview"], f["capa"]) for f in dados.get("faixas") or ()),
         provisorio=bool(dados.get("provisorio", False)),

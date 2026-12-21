@@ -3,8 +3,8 @@ import { aplicar, novaPartida, type Partida } from "../shared/partida";
 import type { Artista } from "../shared/tipos";
 import { estadoPublico, type DesafioCompleto } from "./estado";
 
-const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock" };
-const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock" };
+const legiao: Artista = { id: "legiao-urbana", nome: "Legião Urbana", estreia: 1985, origem: "DF", formacao: "banda", genero: "Rock", fas: 900 };
+const titas: Artista = { id: "titas", nome: "Titãs", estreia: 1984, origem: "SP", formacao: "banda", genero: "Rock", fas: 700 };
 const faixas = Array.from({ length: 8 }, (_, i) => ({
   titulo: `Música secreta ${i + 1}`,
   preview: `https://audio.exemplo/${i + 1}.m4a`,
@@ -31,7 +31,7 @@ describe("estadoPublico: o que sai para o navegador", () => {
   });
 
   it("cada tentativa libera mais uma faixa, ainda sem título nem capa", () => {
-    const p = jogar(novaPartida(), { tipo: "palpite", artista: titas, distancia: 1 }, { tipo: "pular" });
+    const p = jogar(novaPartida(), { tipo: "palpite", artista: titas }, { tipo: "dica", ordem: ["genero", "origem", "formacao", "decada"] });
     const estado = estadoPublico(desafio, p);
     expect(estado.faixas).toEqual([1, 2, 3].map((n) => ({ preview: `https://audio.exemplo/${n}.m4a` })));
     expect(estado.revelacao).toBeUndefined();
@@ -39,14 +39,14 @@ describe("estadoPublico: o que sai para o navegador", () => {
   });
 
   it("no fim, a revelação traz o artista, as 8 faixas completas, a capa e a cor", () => {
-    const p = jogar(novaPartida(), { tipo: "palpite", artista: legiao, distancia: 0 });
+    const p = jogar(novaPartida(), { tipo: "palpite", artista: legiao });
     const estado = estadoPublico(desafio, p, { jogaram: 10, acertaram: 5, somaTentativas: 15 });
     expect(estado.status).toBe("venceu");
     expect(estado.faixas).toHaveLength(8);
     expect(estado.revelacao).toEqual({
       artista: { id: "legiao-urbana", nome: "Legião Urbana" },
       faixas,
-      capa: "https://capa.exemplo/8.jpg", // a da faixa mais ouvida, a última liberada
+      capa: "https://capa.exemplo/1.jpg", // a da faixa mais ouvida, a primeira liberada
       cor: "#c0ffee",
       numeros: { jogaram: 10, porcentagem: 50, mediaTentativas: 3, poucos: false },
     });

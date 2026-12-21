@@ -20,7 +20,6 @@
 | Secundária | violeta, ~`oklch(55% 0.22 300)` | só nos gradientes de luz de palco |
 | Fundo e superfícies | escuros, levemente arroxeados | ver "Profundidade" |
 | Pistas | 🟢 verde · 🟡 amarelo · ⬛ cinza | exato · próximo · incorreto |
-| Parecidos | vermelho · laranja · azul | Quente · Morno · Frio |
 
 - **Mesma cor de destaque nos dois Modos**; o Modo se identifica pelo nome e pelo ícone.
 - O destaque nunca é verde, amarelo, vermelho, laranja ou azul, para não se confundir com uma Pista.
@@ -36,7 +35,7 @@
 
 - **Phosphor**, importando só os ícones usados.
 - **Ícone ao lado de texto tem a mesma espessura do texto**: o peso do Phosphor acompanha o peso da fonte (texto normal → `regular`, texto em negrito → `bold`).
-- Pistas: `Check` (exato), `ApproximateEquals` (próximo), `X` (incorreto), `ArrowUp`/`ArrowDown` (Estreia), `Flame` (Quente), `Thermometer` (Morno), `Snowflake` (Frio).
+- Pistas: `Check` (exato), `ApproximateEquals` (próximo), `X` (incorreto), `ArrowUp`/`ArrowDown` (Década e Popularidade), `Lightbulb` (Dica).
 - Cabeçalho: `Question` (Como jogar), `ChartBar` (Estatísticas).
 - Pad com erro: `SpeakerSlash`.
 - **Toda Pista mostra cor + ícone + valor** (ex.: "↓ 1984"), nunca só cor.
@@ -71,7 +70,7 @@
 ```
 
 - **Palco** (esquerda, fixo ao rolar): 8 pads em 4×2, campo de palpite, Chutar e Pular. Sem texto de tentativas restantes nem de Modo/dia: o contador "N de 8" no topo dos pads já mostra o progresso.
-- **Grid** (direita): só acumula os palpites, **sem linhas vazias**. Pular não gera linha.
+- **Grid** (direita): só acumula os palpites, **sem linhas vazias**. As Dicas ficam numa linha própria no topo (colunas não reveladas com "?"); Pular não gera linha. A inicial revelada aparece acima da busca.
 
 **Celular**: uma coluna, palco em cima e grid embaixo. Cada palpite vira um bloco: nome do artista numa linha e as 5 Pistas lado a lado logo abaixo (fonte menor e quebra de linha em nomes longos, como "Pagode/Samba").
 

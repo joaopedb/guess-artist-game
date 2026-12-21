@@ -1,4 +1,4 @@
-"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,candidatos,atualizar-parecidos,preencher-generos,lista-inicial}."""
+"""Linha de comando da curadoria: python -m whosing_curadoria {validar,publicar,sortear,limpar,verificar-previews,buscar,candidatos,atualizar-parecidos,preencher-generos,preencher-fas,lista-inicial}."""
 
 from __future__ import annotations
 
@@ -14,7 +14,6 @@ from zoneinfo import ZoneInfo
 from . import d1
 from .catalogo import MODOS, ler_yaml, montar, slug
 from .consistencia import removidos_em_uso, sorteaveis_publicados
-from .rede import distancias
 from .sorteio import Desafio, faixas_do_desafio, sortear
 from .validar import validar
 
@@ -46,6 +45,11 @@ def _hoje() -> date:
     return datetime.now(ZoneInfo("America/Sao_Paulo")).date()
 
 
+# O D1 grátis aceita 100 mil linhas gravadas por dia; acima disso as gravações param até 00:00 UTC
+# e o jogo deixa de salvar partidas. Um publicar normal grava ~3 mil (apaga e reinsere os artistas).
+LIMITE_DE_LINHAS = 20_000
+
+
 def cmd_publicar(args: argparse.Namespace) -> None:
     artistas = carregar_validado()
     d1.aplicar_migracoes()
@@ -57,16 +61,19 @@ def cmd_publicar(args: argparse.Namespace) -> None:
         lista = ", ".join(f"{m}/{i}" for m, i in sumiriam)
         sys.exit(f"Esses artistas têm Desafio sorteado de hoje em diante e sairiam do D1: {lista}.\n"
                  "Volte o YAML (ou o nome) ou use --forcar sabendo que esses Desafios somem do jogo.")
-    linhas = ["DELETE FROM distancias;", "DELETE FROM artistas;"]
+    existentes = d1.consultar("SELECT COUNT(*) AS n FROM artistas")[0]["n"]
+    gravaria = existentes + len(artistas)  # apagar todos + inserir todos
+    if gravaria > LIMITE_DE_LINHAS and not args.sem_limite:
+        sys.exit(f"O publicar gravaria ~{gravaria} linhas no D1, acima da trava de {LIMITE_DE_LINHAS} "
+                 "(o limite diário do plano grátis é 100 mil e, estourado, o jogo para de salvar partidas).\n"
+                 "Se for de propósito, rode com --sem-limite.")
+    linhas = ["DELETE FROM artistas;"]
     for a in artistas:
-        linhas.append(f"INSERT INTO artistas VALUES ({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)}, {t(a.genero)});")
-    for modo in MODOS:
-        rede = distancias({a.id: list(a.parecidos) for a in artistas if a.modo == modo})
-        for (origem, destino), passos in sorted(rede.items()):
-            linhas.append(f"INSERT INTO distancias VALUES ({t(modo)}, {t(origem)}, {t(destino)}, {passos});")
+        linhas.append(f"INSERT INTO artistas (modo, id, nome, estreia, origem, formacao, genero, fas) VALUES "
+                      f"({t(a.modo)}, {t(a.id)}, {t(a.nome)}, {a.estreia}, {t(a.origem)}, {t(a.formacao)}, {t(a.genero)}, {a.fas});")
     d1.executar_sql("\n".join(linhas))
     escrever_listas(artistas)
-    print(f"Publicados {len(artistas)} artistas e a Rede de semelhança no D1 {'remoto' if os.environ.get('WHOSING_D1') == 'remoto' else 'local'}.")
+    print(f"Publicados {len(artistas)} artistas no D1 {'remoto' if os.environ.get('WHOSING_D1') == 'remoto' else 'local'}.")
 
 
 def escrever_listas(artistas) -> None:
@@ -137,6 +144,12 @@ def cmd_preencher_generos(args: argparse.Namespace) -> None:
         print(f"{modo}: {preencher_generos(CATALOGO / modo, modo)} arquivo(s) com gênero preenchido")
 
 
+def cmd_preencher_fas(args: argparse.Namespace) -> None:
+    from .coletar import preencher_fas
+    for modo in [args.modo] if args.modo else MODOS:
+        print(f"{modo}: {preencher_fas(CATALOGO / modo, args.todos)} arquivo(s) com fãs preenchidos")
+
+
 def cmd_limpar(args: argparse.Namespace) -> None:
     from .limpeza import sql_limpeza
     d1.aplicar_migracoes()
@@ -187,8 +200,9 @@ def main() -> None:
     p = argparse.ArgumentParser(prog="python -m whosing_curadoria")
     sub = p.add_subparsers(required=True)
     sub.add_parser("validar", help="confere o catálogo").set_defaults(func=cmd_validar)
-    pb = sub.add_parser("publicar", help="publica catálogo e Rede de semelhança no D1 (local; remoto com WHOSING_D1=remoto)")
+    pb = sub.add_parser("publicar", help="publica o catálogo no D1 (local; remoto com WHOSING_D1=remoto)")
     pb.add_argument("--forcar", action="store_true", help="publica mesmo tirando do D1 artistas com Desafio futuro")
+    pb.add_argument("--sem-limite", action="store_true", help=f"passa da trava de {LIMITE_DE_LINHAS} linhas gravadas")
     pb.set_defaults(func=cmd_publicar)
     s = sub.add_parser("sortear", help="sorteia os Desafios dos próximos dias no D1 (local; remoto com WHOSING_D1=remoto)")
     s.add_argument("--dias", type=int, default=30)
@@ -212,6 +226,10 @@ def main() -> None:
     g = sub.add_parser("preencher-generos", help="preenche o gênero (Deezer) dos YAML que ainda não têm")
     g.add_argument("modo", nargs="?", choices=MODOS)
     g.set_defaults(func=cmd_preencher_generos)
+    f = sub.add_parser("preencher-fas", help="preenche os fãs no Deezer (pista de Popularidade)")
+    f.add_argument("modo", nargs="?", choices=MODOS)
+    f.add_argument("--todos", action="store_true", help="atualiza também quem já tem")
+    f.set_defaults(func=cmd_preencher_fas)
     lp = sub.add_parser("limpar", help="apaga partidas antigas do D1 (local; remoto com WHOSING_D1=remoto; os resumos ficam)")
     lp.add_argument("--dias", type=int, default=90)
     lp.set_defaults(func=cmd_limpar)

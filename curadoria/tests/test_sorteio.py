@@ -52,6 +52,6 @@ def test_precisa_de_pelo_menos_tres_sorteaveis():
         sortear(["a", "b"], [], date(2026, 12, 3), dias=1, rng=random.Random(0))
 
 
-def test_faixas_do_desafio_vao_da_menos_para_a_mais_ouvida_das_8_primeiras():
+def test_faixas_do_desafio_vao_da_mais_para_a_menos_ouvida_das_8_primeiras():
     faixas = tuple(Faixa(f"t{i}", f"https://p/{i}", f"https://c/{i}") for i in range(1, 11))  # t1 = mais ouvida
-    assert [f.titulo for f in faixas_do_desafio(faixas)] == ["t8", "t7", "t6", "t5", "t4", "t3", "t2", "t1"]
+    assert [f.titulo for f in faixas_do_desafio(faixas)] == ["t1", "t2", "t3", "t4", "t5", "t6", "t7", "t8"]

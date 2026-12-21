@@ -173,7 +173,7 @@ def test_genero_fora_da_lista_ou_sem_albuns_fica_vazio_para_revisao():
 def test_validar_exige_genero_da_lista_do_modo():
     from whosing_curadoria.validar import validar
     geo = {"regiaoDaUf": {"DF": "Centro-Oeste"}, "paises": {}}
-    base = {"nome": "Legião Urbana", "estreia": 1985, "origem": "DF", "formacao": "banda"}
+    base = {"nome": "Legião Urbana", "estreia": 1985, "origem": "DF", "formacao": "banda", "fas": 1000}
     generos = {"nacional": ["Rock"], "internacional": ["Metal"]}
     assert validar([("nacional", "legiao-urbana", {**base, "genero": "Rock"})], geo, generos) == []
     assert validar([("nacional", "legiao-urbana", {**base, "genero": "Metal"})], geo, generos) == [

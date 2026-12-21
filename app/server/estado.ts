@@ -9,7 +9,7 @@ export interface DesafioCompleto {
   modo: Modo;
   numero: number;
   secreto: Artista;
-  /** As 8 faixas na ordem em que são liberadas (da menos para a mais ouvida). */
+  /** As 8 faixas na ordem em que são liberadas (da mais para a menos ouvida). */
   faixas: FaixaCompleta[];
   cor: string | null;
 }
@@ -30,7 +30,7 @@ export function estadoPublico(desafio: DesafioCompleto, partida: Partida | null,
     estado.revelacao = {
       artista: { id: desafio.secreto.id, nome: desafio.secreto.nome },
       faixas: desafio.faixas,
-      capa: desafio.faixas[desafio.faixas.length - 1]?.capa ?? "",
+      capa: desafio.faixas[0]?.capa ?? "", // a da faixa mais ouvida
       cor: desafio.cor,
       numeros: numerosDaRevelacao(resumo),
     };
