@@ -21,7 +21,9 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
   const [numero, setNumero] = useState<Record<Modo, number>>({ nacional: 1, internacional: 1 });
   const [erroGeral, setErroGeral] = useState("");
   const [ocupado, setOcupado] = useState(false);
+  // mensagem: o que a jogada fez (só para leitor de tela); aviso: erro da jogada (visível).
   const [mensagem, setMensagem] = useState("");
+  const [aviso, setAviso] = useState("");
   const [novaLinha, setNovaLinha] = useState(false);
   // As reações mudam a cada render do App; o ref evita refazer `enviar` por causa delas.
   const ultimas = useRef(reacoes);
@@ -49,6 +51,7 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
 
   const limparAvisos = useCallback(() => {
     setMensagem("");
+    setAviso("");
     setNovaLinha(false);
   }, []);
 
@@ -65,6 +68,7 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
       if (!dia) return;
       setOcupado(true);
       setMensagem("");
+      setAviso("");
       try {
         const atualizado = await jogar(jogada);
         const novoDia = { ...dia, desafios: dia.desafios.map((d) => (d.numero === atualizado.numero ? atualizado : d)) };
@@ -86,7 +90,7 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
           if (proxima) ultimas.current.onTrechoLiberado(proxima.preview, n - 1);
         }
       } catch (e) {
-        setMensagem(mensagemDeErro(e));
+        setAviso(mensagemDeErro(e));
       } finally {
         setOcupado(false);
       }
@@ -94,7 +98,7 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
     [dia],
   );
 
-  return { dias, dia, desafio, artistas, nomes, numero, erroGeral, ocupado, mensagem, novaLinha, escolherDesafio, limparAvisos, enviar };
+  return { dias, dia, desafio, artistas, nomes, numero, erroGeral, ocupado, mensagem, aviso, novaLinha, escolherDesafio, limparAvisos, enviar };
 }
 
 function primeiroAberto(dia: EstadoDia): number {

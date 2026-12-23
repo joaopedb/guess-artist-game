@@ -1,196 +1,160 @@
 /* Base compartilhada pelo jogo e pelas páginas estáticas: fontes, tokens dos dois temas e estilo do corpo.
-   Tema: segue o sistema; o botão do jogo grava a escolha em localStorage e marca <html data-tema="claro|escuro">. */
-@import "@fontsource/inter/latin-400.css";
-@import "@fontsource/inter/latin-ext-400.css";
-@import "@fontsource/inter/latin-600.css";
-@import "@fontsource/inter/latin-ext-600.css";
-@import "@fontsource/inter/latin-700.css";
-@import "@fontsource/inter/latin-ext-700.css";
-@import "@fontsource/bebas-neue/latin-400.css";
-@import "@fontsource/bebas-neue/latin-ext-400.css";
+   Identidade: revistinha de cifras de banca. Grafite escuro é o padrão; o claro (papel-jornal) só vale pela escolha no botão,
+   que grava em localStorage e marca <html data-tema="claro|escuro">. */
+
+/* ---------- fontes (servidas pelo próprio site) ---------- */
+@font-face { font-family: "Anybody"; font-weight: 100 900; font-stretch: 50% 150%; font-display: swap;
+  src: url("./fontes/anybody-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Anybody"; font-weight: 100 900; font-stretch: 50% 150%; font-display: swap;
+  src: url("./fontes/anybody-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Libre Franklin"; font-weight: 400 900; font-display: swap;
+  src: url("./fontes/libre-franklin-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Libre Franklin"; font-weight: 400 900; font-display: swap;
+  src: url("./fontes/libre-franklin-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2C60-2C7F, U+A720-A7FF; }
+/* Courier: a camada de cifra (rótulos, cabeçalhos de coluna e a inicial revelada pela Dica), como os acordes datilografados da revistinha. */
+@font-face { font-family: "Courier Prime"; font-weight: 700; font-display: swap; src: url("./fontes/courier-prime-700-latin.woff2") format("woff2"); }
 
 /* ---------- tokens comuns aos dois temas ---------- */
 :root {
-  /* raios aninhados: interno = externo − padding */
+  --display: "Anybody", "Arial Narrow", sans-serif; /* títulos: grotesca pesada e larga de capa de revista */
+  --largura: 106%; /* largura dos títulos na Anybody, rimando com o logo (112%) */
+  --body: "Libre Franklin", system-ui, sans-serif; /* texto: grotesca de impresso, de revista de banca */
+  --cifra: "Courier Prime", "Courier New", monospace;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1); /* saída exponencial: o único movimento da casa */
+  /* raios: papel impresso, cantos curtos */
   --pad: 16px;
-  --r-card: 24px;
-  --r-in: calc(var(--r-card) - var(--pad));
-  --pad-modal: 20px;
-  --r-modal: 28px;
-  --r-modal-in: calc(var(--r-modal) - var(--pad-modal));
-  --tab-r: 14px;
-  --panel-pad: 16px;
-  --panel-r: calc(var(--r-card) + var(--panel-pad));
-  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --display: "Bebas Neue", Impact, sans-serif;
-  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
-  /* luz de palco (muda para a cor da capa na revelação) */
-  --stage-a: var(--accent);
-  --stage-b: var(--accent2);
+  --r-card: 10px;
+  --r-in: 6px;
+  --r-modal: 12px;
+  --r-modal-in: 6px;
+  --pad-modal: 22px;
+  --fio-grosso: 3px; /* régua de tinta sob os títulos de seção */
+  /* capa amarela de banca: igual nos dois temas */
+  --amarelo: oklch(88% 0.17 95);
+  --amarelo-tinta: oklch(22% 0.03 90);
+  --amarelo-reticula: oklch(22% 0.03 90 / 0.16);
+  --verde-tinta: oklch(20% 0.05 150);
+  --perto-tinta: oklch(24% 0.06 85);
 }
 
-/* ---------- tema escuro: noite de show (padrão) ---------- */
+/* ---------- tema escuro: papel grafite (padrão) ---------- */
 :root {
   color-scheme: dark;
-  /* profundidade: quanto mais à frente, mais clara a superfície */
-  --s0: oklch(13% 0.02 300); /* fundo */
-  --s1: oklch(18% 0.025 300); /* card */
-  --s2: oklch(23% 0.03 300); /* elemento dentro do card */
-  --s3: oklch(27% 0.035 300); /* hover / card sobreposto */
-  --panel: oklch(17% 0.025 300);
-  /* superfícies dentro do painel do Modo, um degrau acima */
-  --painel-s1: oklch(21% 0.03 300);
-  --painel-s2: oklch(26% 0.033 300);
-  --painel-s3: oklch(30% 0.036 300);
-  --modal: var(--s3);
-  --line: oklch(100% 0 0 / 0.07);
-  --text: oklch(98% 0 0);
-  --muted: oklch(76% 0.02 300);
-  --dim: oklch(58% 0.02 300);
-  --accent: oklch(65% 0.25 350);
-  --accent2: oklch(55% 0.22 300);
-  --accent-soft: color-mix(in oklch, var(--accent) 32%, var(--s2));
-  --exact: oklch(80% 0.17 155);
-  --exact-t: oklch(20% 0.05 155);
-  --near: oklch(85% 0.14 85);
-  --near-t: oklch(22% 0.05 85);
-  --wrong: oklch(42% 0.02 260);
-  --wrong-t: var(--text);
-  --hot: oklch(66% 0.2 28);
-  --hot-t: oklch(99% 0 0);
-  --warm: oklch(78% 0.15 60);
-  --warm-t: oklch(22% 0.05 60);
-  --cold: oklch(72% 0.13 245);
-  --cold-t: oklch(18% 0.05 245);
-  --aviso: var(--near);
-  /* véus: realce translúcido sobre qualquer superfície (hover, botões redondos) */
+  --s0: oklch(20.5% 0.004 85);  /* papel */
+  --s1: oklch(24% 0.005 85);    /* caixa impressa */
+  --s2: oklch(27% 0.006 85);    /* caixa dentro de caixa / hover */
+  --s3: oklch(31% 0.007 85);    /* sobreposto (lista, menu) */
+  --modal: oklch(24% 0.005 85);
+  --line: oklch(37% 0.006 85);  /* fio fino */
+  --text: oklch(93% 0.012 90);  /* tinta */
+  --muted: oklch(78% 0.01 90);
+  --dim: oklch(66% 0.01 90);
+  --spot: oklch(54% 0.215 27);        /* vermelho de banca: fundos (texto branco ≥ 4.5:1) */
+  --spot-texto: oklch(72% 0.17 27);   /* vermelho legível sobre o papel */
+  --accent: var(--spot);
+  --exact: oklch(72% 0.15 150);
+  --exact-t: var(--verde-tinta);
+  --near: oklch(84% 0.15 85);
+  --near-t: var(--perto-tinta);
+  --wrong: var(--s1);
+  --wrong-t: var(--muted);
+  --hot: var(--spot-texto);
+  --marca-texto: oklch(88% 0.17 95 / 0.13); /* fundo do que a Dica revelou */
+  --marca-fio: oklch(88% 0.17 95 / 0.7);
+  --marca-rotulo: var(--amarelo);
+  --aviso: var(--amarelo);
   --veu-1: oklch(100% 0 0 / 0.05);
-  --veu-2: oklch(100% 0 0 / 0.08);
-  --veu-3: oklch(100% 0 0 / 0.12);
-  --poco: oklch(0% 0 0 / 0.2); /* área rebaixada dentro de um card */
-  --sombra: oklch(0% 0 0 / 0.4);
+  --veu-2: oklch(100% 0 0 / 0.09);
+  --veu-3: oklch(100% 0 0 / 0.14);
+  --sombra: oklch(0% 0 0 / 0.45);
   --sombra-forte: oklch(0% 0 0 / 0.7);
-  --fundo-modal: oklch(8% 0.02 300 / 0.7);
-  --luz: 1; /* intensidade da luz de palco */
+  --fundo-modal: oklch(10% 0.004 85 / 0.72);
 }
 
-/* ---------- tema claro: palco de dia (o bloco se repete: um vale pelo sistema, outro pela escolha no botão) ---------- */
-@media (prefers-color-scheme: light) {
-  :root:not([data-tema="escuro"]) {
-    color-scheme: light;
-    --s0: oklch(95% 0.012 300);
-    --s1: oklch(99% 0.004 300);
-    --s2: oklch(95.5% 0.012 300);
-    --s3: oklch(92% 0.018 300);
-    --panel: oklch(98.5% 0.006 300);
-    --painel-s1: oklch(100% 0 0);
-    --painel-s2: oklch(95% 0.013 300);
-    --painel-s3: oklch(91% 0.02 300);
-    --modal: oklch(99.5% 0.003 300);
-    --line: oklch(30% 0.05 300 / 0.12);
-    --text: oklch(22% 0.03 300);
-    --muted: oklch(42% 0.03 300);
-    --dim: oklch(54% 0.025 300);
-    --accent: oklch(58% 0.25 350);
-    --accent2: oklch(55% 0.22 300);
-    --accent-soft: color-mix(in oklch, var(--accent) 20%, var(--s2));
-    --exact: oklch(74% 0.17 155);
-    --exact-t: oklch(20% 0.05 155);
-    --near: oklch(84% 0.15 85);
-    --near-t: oklch(24% 0.06 85);
-    --wrong: oklch(52% 0.02 260);
-    --wrong-t: oklch(99% 0 0);
-    --hot: oklch(60% 0.21 28);
-    --hot-t: oklch(99% 0 0);
-    --warm: oklch(76% 0.15 60);
-    --warm-t: oklch(22% 0.05 60);
-    --cold: oklch(68% 0.13 245);
-    --cold-t: oklch(16% 0.05 245);
-    --aviso: oklch(52% 0.13 70);
-    --veu-1: oklch(30% 0.05 300 / 0.05);
-    --veu-2: oklch(30% 0.05 300 / 0.08);
-    --veu-3: oklch(30% 0.05 300 / 0.12);
-    --poco: oklch(30% 0.05 300 / 0.05);
-    --sombra: oklch(30% 0.08 300 / 0.12);
-    --sombra-forte: oklch(30% 0.08 300 / 0.25);
-    --fundo-modal: oklch(25% 0.04 300 / 0.35);
-    --luz: 0.55;
-  }
-}
+/* ---------- tema claro: papel-jornal ---------- */
 :root[data-tema="claro"] {
   color-scheme: light;
-  --s0: oklch(95% 0.012 300);
-  --s1: oklch(99% 0.004 300);
-  --s2: oklch(95.5% 0.012 300);
-  --s3: oklch(92% 0.018 300);
-  --panel: oklch(98.5% 0.006 300);
-  --painel-s1: oklch(100% 0 0);
-  --painel-s2: oklch(95% 0.013 300);
-  --painel-s3: oklch(91% 0.02 300);
-  --modal: oklch(99.5% 0.003 300);
-  --line: oklch(30% 0.05 300 / 0.12);
-  --text: oklch(22% 0.03 300);
-  --muted: oklch(42% 0.03 300);
-  --dim: oklch(54% 0.025 300);
-  --accent: oklch(58% 0.25 350);
-  --accent2: oklch(55% 0.22 300);
-  --accent-soft: color-mix(in oklch, var(--accent) 20%, var(--s2));
-  --exact: oklch(74% 0.17 155);
-  --exact-t: oklch(20% 0.05 155);
-  --near: oklch(84% 0.15 85);
-  --near-t: oklch(24% 0.06 85);
-  --wrong: oklch(52% 0.02 260);
-  --wrong-t: oklch(99% 0 0);
-  --hot: oklch(60% 0.21 28);
-  --hot-t: oklch(99% 0 0);
-  --warm: oklch(76% 0.15 60);
-  --warm-t: oklch(22% 0.05 60);
-  --cold: oklch(68% 0.13 245);
-  --cold-t: oklch(16% 0.05 245);
-  --aviso: oklch(52% 0.13 70);
-  --veu-1: oklch(30% 0.05 300 / 0.05);
-  --veu-2: oklch(30% 0.05 300 / 0.08);
-  --veu-3: oklch(30% 0.05 300 / 0.12);
-  --poco: oklch(30% 0.05 300 / 0.05);
-  --sombra: oklch(30% 0.08 300 / 0.12);
-  --sombra-forte: oklch(30% 0.08 300 / 0.25);
-  --fundo-modal: oklch(25% 0.04 300 / 0.35);
-  --luz: 0.55;
+  --s0: oklch(95.5% 0.014 90);
+  --s1: oklch(98.5% 0.006 90);
+  --s2: oklch(92.5% 0.016 90);
+  --s3: oklch(99.5% 0.003 90);
+  --modal: oklch(98.5% 0.006 90);
+  --line: oklch(80% 0.015 85);
+  --text: oklch(21% 0.012 85);
+  --muted: oklch(38% 0.012 85);
+  --dim: oklch(46% 0.012 85);
+  --spot: oklch(52% 0.21 27);
+  --spot-texto: oklch(50% 0.2 27);
+  --exact: oklch(70% 0.16 150);
+  --near: oklch(85% 0.15 85);
+  --wrong: var(--s1);
+  --wrong-t: var(--muted);
+  --marca-texto: oklch(88% 0.17 95 / 0.35);
+  --marca-fio: oklch(62% 0.14 85);
+  --marca-rotulo: oklch(42% 0.1 80);
+  --aviso: oklch(46% 0.12 70);
+  --veu-1: oklch(21% 0.012 85 / 0.05);
+  --veu-2: oklch(21% 0.012 85 / 0.08);
+  --veu-3: oklch(21% 0.012 85 / 0.13);
+  --sombra: oklch(25% 0.03 85 / 0.14);
+  --sombra-forte: oklch(25% 0.03 85 / 0.28);
+  --fundo-modal: oklch(25% 0.02 85 / 0.4);
 }
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { background: var(--s0); }
-body { margin: 0; min-height: 100dvh; color: var(--text); font: 400 15px/1.45 var(--body); background: var(--s0); overflow-x: hidden; }
+html { background: var(--s0); scrollbar-color: var(--line) var(--s0); }
+body { margin: 0; min-height: 100dvh; color: var(--text); font: 400 15px/1.45 var(--body); background: var(--s0); overflow-x: hidden;
+  -webkit-font-smoothing: antialiased; }
+/* rodapé no pé da tela em páginas curtas: o conteúdo (jogo ou matéria) estica entre o topo e o rodapé */
+body { display: flex; flex-direction: column; }
+body > #root, body > main { flex: 1 0 auto; width: 100%; }
+body > .rodape-site { width: 100%; }
+/* números alinhados só onde contam (contadores, placares); no corpo, tnum alarga vírgula e ponto desta fonte */
+.num { font-variant-numeric: tabular-nums; }
 button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; }
 button:disabled { cursor: not-allowed; }
-a { color: var(--accent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: var(--spot-texto); text-underline-offset: 3px; }
+::selection { background: var(--amarelo); color: var(--amarelo-tinta); }
+:focus-visible { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+:root[data-tema="claro"] :focus-visible { outline-color: var(--spot); }
+input { caret-color: var(--spot-texto); }
 svg { flex-shrink: 0; }
 
-/* ---------- luz de palco ---------- */
-.luz-de-palco {
-  position: fixed; inset: -20%; z-index: -1; pointer-events: none; opacity: var(--luz);
-  background:
-    radial-gradient(40% 35% at 22% 8%, color-mix(in oklch, var(--stage-a) 38%, transparent), transparent 70%),
-    radial-gradient(35% 32% at 82% 4%, color-mix(in oklch, var(--stage-b) 34%, transparent), transparent 70%),
-    radial-gradient(60% 40% at 50% 110%, color-mix(in oklch, var(--stage-b) 14%, transparent), transparent 70%);
-  transition: background 1.2s;
-}
+/* ---------- logo: WHOSING em grotesca larga, SING no vermelho de banca ---------- */
+.marca { font: 900 44px/0.82 var(--display); font-stretch: 112%; letter-spacing: -0.01em; margin: 0; white-space: nowrap; color: inherit; text-decoration: none; text-transform: uppercase; }
+.marca span { color: var(--spot); }
 
-/* ---------- logo ---------- */
-.marca { font: 44px/1 var(--display); letter-spacing: 2px; margin: 0; white-space: nowrap; color: var(--text); text-decoration: none; }
-.marca span { color: var(--accent); text-shadow: 0 0 14px color-mix(in oklch, var(--accent) 80%, transparent), 0 0 32px color-mix(in oklch, var(--accent) 45%, transparent); }
+/* ---------- capa amarela (topo do jogo e das páginas) ---------- */
+/* sem overflow: hidden, para o menu ☰ poder abrir por cima do miolo */
+.capa { background: var(--amarelo); color: var(--amarelo-tinta); position: relative; z-index: 5; }
+.capa::after { /* retícula de impressão no canto */
+  content: ""; position: absolute; inset: 0 0 0 auto; width: min(560px, 70%); pointer-events: none;
+  background: radial-gradient(circle, var(--amarelo-reticula) 1.4px, transparent 1.6px) 0 0 / 9px 9px;
+  mask: radial-gradient(farthest-side at 100% 0, #000 25%, transparent); }
+.capa > * { position: relative; z-index: 1; }
+.capa :focus-visible { outline-color: var(--amarelo-tinta); }
 
 /* ---------- rodapé (no index.html e em todas as páginas) ---------- */
-.rodape-site { max-width: 1200px; margin: 0 auto; padding: 40px 24px 48px; display: grid; justify-items: center; gap: 18px; text-align: center; }
-.rodape-site .marca { display: inline-flex; align-items: center; gap: 10px; font-size: 26px; }
-.rodape-site .marca img { width: 30px; height: 30px; }
+.rodape-site { max-width: 1440px; margin: 0 auto; padding: 22px 32px 40px; border-top: 1px solid var(--line);
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 24px; color: var(--dim); font-size: 14px; }
+.rodape-site .marca { display: inline-flex; align-items: center; gap: 10px; font-size: 22px; color: var(--text); }
+.rodape-site .marca img { width: 26px; height: 26px; }
 .rodape-site .marca b { font-weight: inherit; }
-.rodape-site nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; }
-.rodape-site nav a { color: var(--muted); text-decoration: none; font-weight: 600; font-size: 14px; }
+.rodape-site nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.rodape-site nav a { color: var(--muted); font-weight: 600; }
 .rodape-site nav a:hover { color: var(--text); }
-.rodape-site small { color: var(--dim); font-size: 13px; }
+.rodape-site small { font-size: 13px; }
+@media (max-width: 700px) {
+  .rodape-site { padding: 22px 16px 36px; flex-direction: column; align-items: flex-start; }
+}
+
+/* esconde da tela, mantém para o leitor de tela */
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }

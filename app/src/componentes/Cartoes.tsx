@@ -1,12 +1,13 @@
 import {
-  ArrowRightIcon, ConfettiIcon, ListChecksIcon, MicrophoneStageIcon, PauseIcon, PlayCircleIcon, PlayIcon, ShareNetworkIcon, SmileySadIcon, SquaresFourIcon, UsersThreeIcon,
+  ArrowRightIcon, ConfettiIcon, ListChecksIcon, PauseIcon, PlayIcon, ShareNetworkIcon, SmileySadIcon, UsersThreeIcon,
 } from "@phosphor-icons/react";
 import type { EstadoDesafio } from "../../shared/api";
+import type { Pista as TPista } from "../../shared/tipos";
 import type { Numeros as TNumeros } from "../../shared/numeros";
-import { TRECHO_DURACAO_S } from "../../shared/partida";
 import type { Modo } from "../../shared/tipos";
 import type { Player } from "../hooks/usePlayer";
 import type { Estatisticas as TEstatisticas } from "../logica/estatisticas";
+import { rotuloDaColuna } from "../logica/colunas";
 import { placarTexto } from "../logica/resumo";
 import { Botao } from "./Botao";
 import s from "./Cartoes.module.css";
@@ -127,35 +128,52 @@ export function ResumoDoDia(props: {
   );
 }
 
+/** Exemplo do modal Como jogar: um palpite inventado, anotado coluna a coluna como cifra sobre a letra. Não tem relação com o artista do dia. */
+const EXEMPLO: Record<Modo, { palpite: string; pistas: { pista: TPista; nota: string }[] }> = {
+  nacional: {
+    palpite: "Caetano Veloso",
+    pistas: [
+      { pista: { coluna: "genero", estado: "exato", valor: "MPB" }, nota: "mesmo gênero" },
+      { pista: { coluna: "origem", estado: "proximo", valor: "BA" }, nota: "mesma região" },
+      { pista: { coluna: "formacao", estado: "incorreto", valor: "Solo" }, nota: "não é solo" },
+      { pista: { coluna: "decada", estado: "proximo", valor: "anos 60", seta: "cima" }, nota: "estreou na década seguinte" },
+      { pista: { coluna: "popularidade", estado: "incorreto", valor: "Mais popular", seta: "cima" }, nota: "tem bem mais fãs" },
+    ],
+  },
+  internacional: {
+    palpite: "Coldplay",
+    pistas: [
+      { pista: { coluna: "genero", estado: "exato", valor: "Rock" }, nota: "mesmo gênero" },
+      { pista: { coluna: "origem", estado: "proximo", valor: "Reino Unido" }, nota: "mesmo continente" },
+      { pista: { coluna: "formacao", estado: "incorreto", valor: "Banda" }, nota: "não é banda" },
+      { pista: { coluna: "decada", estado: "proximo", valor: "anos 90", seta: "cima" }, nota: "estreou na década seguinte" },
+      { pista: { coluna: "popularidade", estado: "incorreto", valor: "Menos popular", seta: "baixo" }, nota: "tem bem menos fãs" },
+    ],
+  },
+};
+
 export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void }) {
-  const ex = (estado: Parameters<typeof Pista>[0]["pista"]["estado"], valor: string, seta?: "cima", coluna: "decada" | "popularidade" = "decada") => (
-    <Pista pequena pista={{ coluna, estado, valor, seta }} />
-  );
+  const exemplo = EXEMPLO[modo];
   return (
     <>
-      <div className={s.passos}>
-        <div className={s.passo}>
-          <PlayCircleIcon weight="fill" size={26} aria-hidden />
-          <div><b>Ouça o player.</b> Cada player toca {String(TRECHO_DURACAO_S).replace(".", ",")}s de uma música diferente do mesmo artista.</div>
-        </div>
-        <div className={s.passo}>
-          <MicrophoneStageIcon weight="fill" size={26} aria-hidden />
-          <div><b>Adivinhe o artista.</b> Começa pela música mais famosa; cada erro, ou Dica, libera a próxima. São 8 tentativas. Travou? A <b>Dica</b> gasta uma tentativa e revela algo do artista secreto: uma coluna ou, por último, a inicial do nome.</div>
-        </div>
-        <div className={s.passo}>
-          <SquaresFourIcon weight="fill" size={26} aria-hidden />
-          <div>
-            <b>Leia as pistas.</b> Gênero, {modo === "nacional" ? "Estado" : "País"}, Formação, Década e Popularidade comparam seu palpite com o artista secreto.
-            <div className={s.legenda}>
-              {ex("exato", "Igual")}
-              {ex("proximo", "Perto")}
-              {ex("incorreto", "Errado")}
-              {ex("proximo", "anos 90", "cima")}
-              {ex("incorreto", "Mais popular", "cima", "popularidade")}
+      <p className={s.lide}>
+        Toque o trecho e digite quem você acha que canta. Cada palpite errado libera mais um trecho, de uma música menos conhecida, e mostra o quanto você chegou perto:
+      </p>
+      <figure className={s.exemplo}>
+        <figcaption>Palpite: <b>{exemplo.palpite}</b></figcaption>
+        <div className={s.anotado}>
+          {exemplo.pistas.map(({ pista, nota }) => (
+            <div key={pista.coluna} className={s.coluna}>
+              <span className={s.cabeca}>{rotuloDaColuna(pista.coluna, modo)}</span>
+              <Pista pista={pista} />
+              <span className={s.nota}>{nota}</span>
             </div>
-          </div>
+          ))}
         </div>
-      </div>
+      </figure>
+      <p className={s.fecho}>
+        São 8 tentativas. Travou? A <b>Dica</b> gasta uma tentativa e revela uma coluna do artista secreto e, no fim, a inicial do nome.
+      </p>
       <div className={s.rodape}>
         <Botao primario onClick={onFechar}>Bora jogar</Botao>
       </div>

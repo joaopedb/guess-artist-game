@@ -1,12 +1,16 @@
-import { ChartBarIcon, FlagIcon, GlobeHemisphereWestIcon, MoonIcon, QuestionIcon, SunIcon } from "@phosphor-icons/react";
+import { ChartBarIcon, CheckIcon, MoonIcon, QuestionIcon, SunIcon, XIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 import { diaDoJogo } from "../shared/dia";
+import { TENTATIVAS } from "../shared/partida";
 import { MODOS, type Modo } from "../shared/tipos";
+import type { EstadoDesafio } from "../shared/api";
+import { Anuncio } from "./componentes/Anuncio";
 import { ComoJogar, Numeros, ResumoDoDia, Revelacao } from "./componentes/Cartoes";
 import { Dialogo } from "./componentes/Dialogo";
 import { Grid } from "./componentes/Grid";
 import l from "./componentes/Layout.module.css";
 import { Menu } from "./componentes/Menu";
+import { Abertura } from "./componentes/Abertura";
 import { Palco } from "./componentes/Palco";
 import { useDia } from "./hooks/useDia";
 import { useNavegacao } from "./hooks/useNavegacao";
@@ -22,7 +26,7 @@ export function App() {
   const [aviso, setAviso] = useState("");
   const estouro = useRef<HTMLDivElement>(null);
   const player = usePlayer();
-  const { dias, dia, desafio, artistas, nomes, numero, erroGeral, ocupado, mensagem, novaLinha, escolherDesafio: escolher, limparAvisos, enviar } =
+  const { dias, dia, desafio, artistas, nomes, numero, erroGeral, ocupado, mensagem, aviso: avisoDaJogada, novaLinha, escolherDesafio: escolher, limparAvisos, enviar } =
     useDia(modo, {
       onTerminou: (d) => {
         player.parar();
@@ -47,26 +51,25 @@ export function App() {
     limparAvisos();
   }, [modo, player.parar, limparAvisos]);
 
-  // Luz de palco: cor da capa na revelação; magenta durante o jogo.
-  useEffect(() => {
-    const raiz = document.documentElement.style;
-    const cor = desafio && terminou(desafio) ? desafio.revelacao?.cor : null;
-    if (cor) {
-      raiz.setProperty("--stage-a", cor);
-      raiz.setProperty("--stage-b", `color-mix(in oklch, ${cor} 60%, var(--accent2))`);
-    } else {
-      raiz.removeProperty("--stage-a");
-      raiz.removeProperty("--stage-b");
-    }
-  }, [desafio]);
-
   const trocarModo = (m: Modo, substituir = false) => navegarPara(m, substituir);
   const escolherDesafio = (n: number) => {
     player.parar();
     escolher(n);
   };
 
-  if (erroGeral && !dia) return <Moldura onAjuda={() => abrir("como-jogar")} onEstatisticas={() => {}}><p className={l.carregando}>{erroGeral}</p></Moldura>;
+  const abas = (
+    <nav className={l.abas} aria-label="Modo">
+      {MODOS.map((m) => (
+        <button key={m} aria-current={m === modo} disabled={ocupado} onClick={() => trocarModo(m)}>
+          {NOME[m]}
+        </button>
+      ))}
+    </nav>
+  );
+
+  if (erroGeral && !dia) return <Moldura abas={abas} onAjuda={() => abrir("como-jogar")} onEstatisticas={() => {}}><p className={l.carregando}>{erroGeral}</p></Moldura>;
+  // Até o primeiro dia chegar, a abertura (a mesma do index.html); depois, trocar de Modo nunca volta para ela.
+  if (!dias.nacional && !dias.internacional) return <Abertura />;
 
   const proximoAberto = dia?.desafios.find((d) => d.numero !== numero[modo] && !terminou(d));
   const outro: Modo = modo === "nacional" ? "internacional" : "nacional";
@@ -82,29 +85,22 @@ export function App() {
   };
 
   return (
-    <Moldura onAjuda={() => abrir("como-jogar")} onEstatisticas={() => abrir("estatisticas")}>
-      <nav className={l.abas} aria-label="Modo">
-        {MODOS.map((m) => {
-          const Icone = m === "nacional" ? FlagIcon : GlobeHemisphereWestIcon;
-          return (
-            <button key={m} aria-current={m === modo} disabled={ocupado} onClick={() => trocarModo(m)}>
-              <Icone weight="bold" aria-hidden />
-              {NOME[m]}
+    <Moldura abas={abas} onAjuda={() => abrir("como-jogar")} onEstatisticas={() => abrir("estatisticas")}>
+      <nav className={l.indice} aria-label="Desafios de hoje">
+        <div className={l.desafios}>
+          {(dia ? dia.desafios : [1, 2, 3].map((numero) => ({ numero }) as Partial<EstadoDesafio> & { numero: number })).map((d) => (
+            <button key={d.numero} className={l.desafio} aria-current={d.numero === numero[modo]} disabled={ocupado} onClick={() => escolherDesafio(d.numero)}>
+              <SeloDoDesafio d={d} />
+              <span>
+                Desafio {d.numero}
+                {situacao(d) && <span className="oculto">, {situacao(d)}</span>}
+              </span>
             </button>
-          );
-        })}
-      </nav>
-      <div className={l.painel}>
-        <div className={l.painelTopo}>
-          <nav className={l.seg} aria-label="Desafio">
-            {(dia ? dia.desafios.map((d) => d.numero) : [1, 2, 3]).map((n) => (
-              <button key={n} aria-current={n === numero[modo]} disabled={ocupado} onClick={() => escolherDesafio(n)}>
-                Desafio {n}
-              </button>
-            ))}
-          </nav>
+          ))}
         </div>
-        {erroGeral && dia && <p className={l.carregando}>{erroGeral}</p>}
+      </nav>
+      {erroGeral && dia && <p className={l.carregando}>{erroGeral}</p>}
+      <div className={l.miolo}>
         {!dia || !desafio ? (
           <p className={l.carregando}>Carregando…</p>
         ) : (
@@ -116,18 +112,21 @@ export function App() {
               player={player}
               ocupado={ocupado}
               mensagem={mensagem}
+              aviso={avisoDaJogada}
               onPalpite={(artista) => enviar({ data: dia.data, modo, desafio: desafio.numero, artista })}
               onDica={() => enviar({ data: dia.data, modo, desafio: desafio.numero, dica: true })}
               onVerRevelacao={() => abrir("revelacao")}
             />
-            <section className={l.card} aria-label="Palpites">
+            <section className={l.cifras} aria-labelledby="titulo-cifras">
               <div className={l.rotulo}>
-                <span>Palpites</span>
+                <h2 id="titulo-cifras">As cifras</h2>
+                <span>{contagem(desafio)}</span>
               </div>
               <Grid desafio={desafio} modo={modo} nomes={nomes} novaLinha={novaLinha} />
             </section>
           </main>
         )}
+        <Anuncio />
       </div>
 
       <Dialogo aberto={card === "revelacao" && !!desafio?.revelacao} titulo={`${NOME[modo]} · Desafio ${numero[modo]}`} onFechar={() => { player.parar(); fechar(); }}>
@@ -169,16 +168,43 @@ export function App() {
   );
 }
 
-function Moldura({ children, onAjuda, onEstatisticas }: { children: React.ReactNode; onAjuda: () => void; onEstatisticas: () => void }) {
+/** "3 palpites · 2 dicas" no título das cifras. */
+function contagem(d: EstadoDesafio): string {
+  const palpites = d.tentativas.filter((t) => t.tipo === "palpite").length;
+  const dicas = d.tentativas.length - palpites;
+  const p = palpites === 1 ? "1 palpite" : `${palpites} palpites`;
+  return dicas ? `${p} · ${dicas === 1 ? "1 dica" : `${dicas} dicas`}` : p;
+}
+
+/** Estado de cada Desafio no índice, só para leitores de tela (na tela fica o selo): sem revelar nada além do placar. */
+function situacao(d: Partial<EstadoDesafio>): string {
+  if (!d.status) return "";
+  if (d.status === "venceu") return `acertou em ${d.tentativas?.length}`;
+  if (d.status === "perdeu") return "não foi dessa vez";
+  const feitas = d.tentativas?.length ?? 0;
+  return feitas === 0 ? "não começou" : `tentativa ${feitas + 1} de ${TENTATIVAS}`;
+}
+
+function SeloDoDesafio({ d }: { d: Partial<EstadoDesafio> & { numero: number } }) {
+  if (d.status === "venceu") return <span className={`${l.selo} ${l.venceu}`}><CheckIcon weight="bold" size={14} aria-hidden /></span>;
+  if (d.status === "perdeu") return <span className={`${l.selo} ${l.perdeu}`}><XIcon weight="bold" size={14} aria-hidden /></span>;
+  return <span className={l.numeroDesafio} aria-hidden>{d.numero}</span>;
+}
+
+
+function Moldura({ children, abas, onAjuda, onEstatisticas }: { children: React.ReactNode; abas: React.ReactNode; onAjuda: () => void; onEstatisticas: () => void }) {
   const { tema, alternar } = useTema();
   return (
     <>
-      <div className="luz-de-palco" aria-hidden />
-      <div className={l.wrap}>
-        <header className={l.topo}>
-          <h1 className="marca">
-            WHO<span>SING</span>
-          </h1>
+      <header className={`capa ${l.capa}`}>
+        <div className={l.capaDentro}>
+          <div className={l.logo}>
+            <h1 className="marca">
+              WHO<span>SING</span>
+            </h1>
+            <p className={l.chamada}>Ouça o trecho.<br />Adivinhe quem canta.</p>
+          </div>
+          {abas}
           <div className={l.icones}>
             <button className={l.icone} aria-label="Como jogar" onClick={onAjuda}>
               <QuestionIcon size={20} aria-hidden />
@@ -191,9 +217,9 @@ function Moldura({ children, onAjuda, onEstatisticas }: { children: React.ReactN
             </button>
             <Menu />
           </div>
-        </header>
-        {children}
-      </div>
+        </div>
+      </header>
+      {children}
     </>
   );
 }

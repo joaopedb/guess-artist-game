@@ -47,7 +47,7 @@ function paginas(): Plugin {
           tema,
           `<link rel="icon" href="/favicon.svg" type="image/svg+xml" />`,
           `<link rel="apple-touch-icon" href="/apple-touch-icon.png" />`,
-          `<meta name="theme-color" content="#1b1222" />`,
+          `<meta name="theme-color" content="#fbd530" />`, // a capa amarela continua na barra do navegador, nos dois temas
           nome === "404" ? `<meta name="robots" content="noindex" />` : `<link rel="canonical" href="${site.dominio}${caminho}" />`,
           `<meta property="og:site_name" content="WhoSing" />`,
           `<meta property="og:type" content="website" />`,

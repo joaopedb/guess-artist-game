@@ -1,11 +1,12 @@
+/* Botões da revistinha: o principal é tinta chapada com título de capa; o comum é contorno de tinta. */
 .btn {
-  padding: 12px 20px; border-radius: 999px; font-weight: 600; background: var(--s2); border: 1px solid var(--line);
+  min-height: 48px; padding: 10px 18px; border-radius: 8px; font-weight: 700; border: 2px solid var(--dim); background: transparent; color: var(--text);
   display: inline-flex; gap: 8px; align-items: center; justify-content: center;
-  transition: transform 0.25s var(--spring), background 0.2s, box-shadow 0.25s, filter 0.2s;
+  transition: transform 0.25s var(--ease), background 0.2s, border-color 0.2s;
 }
-.btn:hover:not(:disabled) { background: var(--s3); }
-.btn:disabled { opacity: 0.4; }
-.primario { background: var(--accent); border-color: transparent; color: #fff; box-shadow: 0 6px 22px color-mix(in oklch, var(--accent) 40%, transparent); }
-.primario:hover:not(:disabled) { filter: brightness(1.1); background: var(--accent); }
-@media (hover: hover) { .btn:hover:not(:disabled) { transform: scale(1.03); } }
-.btn:active:not(:disabled) { transform: scale(0.95); transition-duration: 0.08s; }
+.btn:hover:not(:disabled):not([aria-disabled="true"]) { border-color: var(--text); }
+.btn:disabled, .btn[aria-disabled="true"] { opacity: 0.45; cursor: not-allowed; }
+.primario { background: var(--text); border-color: var(--text); color: var(--s0);
+  font: 900 20px/1 var(--display); font-stretch: var(--largura); letter-spacing: 0.02em; text-transform: uppercase; box-shadow: 0 8px 18px -10px var(--sombra-forte); }
+.primario:hover:not(:disabled):not([aria-disabled="true"]) { background: color-mix(in oklch, var(--text) 85%, var(--amarelo)); }
+.btn:active:not(:disabled):not([aria-disabled="true"]) { transform: scale(0.97); transition-duration: 0.08s; }

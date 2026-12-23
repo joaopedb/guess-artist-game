@@ -3,11 +3,9 @@ import { useCallback, useState } from "react";
 export type Tema = "claro" | "escuro";
 const CHAVE = "whosing:tema";
 
-/** Tema efetivo: a escolha gravada (aplicada no <head>, antes de pintar) ou o do sistema. */
+/** Tema efetivo: a escolha gravada (aplicada no <head>, antes de pintar); sem escolha, o escuro (grafite) é o padrão. */
 function temaAtual(): Tema {
-  const marcado = document.documentElement.dataset.tema;
-  if (marcado === "claro" || marcado === "escuro") return marcado;
-  return matchMedia("(prefers-color-scheme: light)").matches ? "claro" : "escuro";
+  return document.documentElement.dataset.tema === "claro" ? "claro" : "escuro";
 }
 
 export function useTema() {

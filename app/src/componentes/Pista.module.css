@@ -1,16 +1,35 @@
-.celula { border-radius: var(--r-in); padding: 10px 6px; min-height: 44px; display: flex; gap: 6px; align-items: center; justify-content: center;
-  font-weight: 600; font-size: 14px; text-transform: capitalize; }
-.celula span { text-align: center; line-height: 1.15; overflow-wrap: break-word; hyphens: auto; }
-.nova { animation: virar 0.45s cubic-bezier(0.2, 0.8, 0.3, 1.2) both; animation-delay: calc(var(--i) * 110ms); }
-@keyframes virar { from { transform: rotateX(90deg); opacity: 0; } to { transform: none; opacity: 1; } }
-.pequena { min-height: 0; padding: 4px 8px; font-size: 12px; border-radius: 8px; text-transform: none; }
+/* Células das cifras. Verde/âmbar/neutro só para o veredito de um palpite; marca-texto amarelo para o que a Dica revelou. */
+.celula { min-height: 58px; padding: 6px 4px; border-radius: var(--r-in); display: flex; flex-direction: column; gap: 3px; align-items: center; justify-content: center;
+  text-align: center; font: 700 14px/1.15 var(--body); }
+.valor { overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
+.setaInline { vertical-align: -2px; margin-right: 3px; }
+.valor::first-letter { text-transform: uppercase; }
+.oculta span, .colunaCelular { overflow-wrap: anywhere; hyphens: auto; max-width: 100%; }
+.nova { animation: carimbar 0.5s var(--ease) both; animation-delay: calc(var(--i, 0) * 90ms); }
+@keyframes carimbar { from { transform: scale(1.25); opacity: 0; } }
+.pequena { min-height: 0; padding: 4px 8px; flex-direction: row; gap: 5px; font-size: 12px; border-radius: 4px; }
 .exato { background: var(--exact); color: var(--exact-t); }
 .proximo { background: var(--near); color: var(--near-t); }
-.incorreto { background: var(--wrong); color: var(--wrong-t); }
-/* coluna ainda sem dica na linha de Dicas */
-.oculta { border: 1px dashed var(--line); color: var(--muted); font-size: 12px; font-weight: 600; text-transform: none; }
-/* coluna sem nada a mostrar */
-.vazia { background: none; border: 1px solid transparent; }
+.incorreto { background: var(--wrong); color: var(--wrong-t); border: 1px solid var(--line); }
+.direcao { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 600; }
+
+/* revelado por Dica */
+.dica { background: var(--marca-texto); border: 2px dashed var(--marca-fio); color: var(--text); font-size: 15px; }
+.selo { font: 700 11.5px/1 var(--cifra); letter-spacing: 0.04em; text-transform: uppercase; color: var(--marca-rotulo); }
+.colunaCelular { display: none; font: 700 10px/1 var(--body); letter-spacing: 0.04em; text-transform: uppercase; color: var(--dim); }
+.dica .colunaCelular { color: var(--marca-rotulo); }
+/* coluna ainda sem dica */
+.oculta { border: 2px dashed var(--line); color: var(--dim); font-size: 12px; font-weight: 600; }
+/* sem valor */
+.vazia { color: var(--dim); font-weight: 500; }
+.vazia small { font-size: 12px; line-height: 1.15; }
+
 @media (max-width: 860px) {
-  .celula:not(.pequena) { border-radius: calc(8px - 2px); font-size: 12px; padding: 8px 2px; flex-direction: column; gap: 2px; }
+  .celula:not(.pequena) { min-height: 54px; padding: 6px 2px; font-size: 12px; gap: 2px; }
+  .dica .selo { display: none; }
+  .colunaCelular { display: block; font-size: 9.5px; letter-spacing: 0; }
+  .oculta { font-size: 10.5px; }
+  .vazia .colunaCelular { display: none; }
+  .vazia small:not(.colunaCelular) { font-size: 10px; }
+  .direcao { font-size: 11px; }
 }

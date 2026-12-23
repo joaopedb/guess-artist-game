@@ -6,9 +6,25 @@
     <title>WhoSing · Ouça o trecho, adivinhe o artista</title>
     <meta name="description" content="Jogo diário de música em português: ouça trechos de 2 segundos e descubra o artista em até 8 tentativas, com pistas de gênero, origem, formação, década e popularidade, e dicas quando travar. Modos Nacional e Internacional." />
     <!--#cabeca-->
+    <!-- Abertura: CSS embutido para valer antes de qualquer arquivo carregar (no dev o CSS chega pelo JS). O App mostra a mesma marcação até o dia chegar. -->
+    <style>
+      body:has(> #root > .abertura) { margin: 0; background: #1a1917; }
+      :root[data-tema="claro"] body:has(> #root > .abertura) { background: #f3f0e6; }
+      body:has(> #root > .abertura) > .rodape-site { display: none; }
+      .abertura { min-height: 100dvh; display: grid; place-content: center; justify-items: center; gap: 22px; animation: abertura-surgir 0.3s 0.15s both; }
+      .abertura svg { width: 76px; height: 76px; display: block; animation: abertura-carimbo 0.5s 0.15s cubic-bezier(0.16, 1, 0.3, 1) both, abertura-pulso 0.9s 0.65s ease-in-out infinite alternate; }
+      .abertura-barra { width: 76px; height: 4px; border-radius: 2px; background: #4a4844; overflow: hidden; }
+      :root[data-tema="claro"] .abertura-barra { background: #cdc8bb; }
+      .abertura-barra i { display: block; height: 100%; background: #c8102e; transform-origin: left; animation: abertura-encher 2s 0.65s linear infinite both; }
+      @keyframes abertura-surgir { from { opacity: 0; } }
+      @keyframes abertura-carimbo { from { transform: rotate(-12deg) scale(1.6); opacity: 0; } }
+      @keyframes abertura-pulso { to { transform: scale(1.07); } }
+      @keyframes abertura-encher { from { transform: scaleX(0); } }
+      @media (prefers-reduced-motion: reduce) { .abertura, .abertura svg, .abertura-barra i { animation: none; } }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><div class="abertura" role="status" aria-label="Carregando o WhoSing"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="10" fill="#fbd530"/><path d="M7 17 L13.5 47 L20 26 L26.5 47 L33 17" fill="none" stroke="#26231b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M55 21.5 C51.5 16.5 39.5 16 39.5 24.5 C39.5 32.5 55.5 29.5 55.5 39 C55.5 48 42 48.5 38 42.5" fill="none" stroke="#c8102e" stroke-width="6" stroke-linecap="round"/></svg><span class="abertura-barra"><i></i></span></div></div>
     <!--#rodape-->
     <script type="module" src="/src/main.tsx"></script>
   </body>
