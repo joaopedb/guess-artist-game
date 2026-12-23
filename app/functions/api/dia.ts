@@ -1,6 +1,5 @@
 import { diaDoJogo } from "../../shared/dia";
 import { estadoPublico } from "../../server/estado";
-import { formatoAntigo, type Partida } from "../../shared/partida";
 import { ehModo, erro, json } from "../../server/http";
 import { buscarDesafios, buscarPartidas, buscarResumos } from "../../server/repositorio";
 import { sessaoDa } from "../../server/sessao";
@@ -21,6 +20,5 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
   if (desafios.length === 0) return erro(404, "sem-desafios", sessao.setCookie);
 
   // Partida em jogo do formato de antes da Dica aparece como nova (o palpite seguinte a sobrescreve).
-  const atual = (p: Partida | undefined) => (p && p.status === "jogando" && formatoAntigo(p) ? null : (p ?? null));
-  return json({ data, modo, desafios: desafios.map((d) => estadoPublico(d, atual(partidas.get(d.numero)), resumos.get(d.numero))) }, 200, sessao.setCookie);
+  return json({ data, modo, desafios: desafios.map((d) => estadoPublico(d, partidas.get(d.numero) ?? null, resumos.get(d.numero))) }, 200, sessao.setCookie);
 };

@@ -7,7 +7,7 @@ export const TENTATIVAS = 8;
 export const TRECHO_INICIO_S = 1;
 export const TRECHO_DURACAO_S = 2;
 
-/** "pular" = Dica pedida quando não havia mais nada para revelar (e partidas antigas, de antes da Dica). */
+/** "pular" = Dica pedida quando não havia mais nada para revelar. */
 export type Tentativa = { tipo: "palpite"; artistaId: string; pistas: Pista[] } | ({ tipo: "dica" } & Revelado) | { tipo: "pular" };
 
 export interface Partida {
@@ -51,7 +51,3 @@ export function aplicar(partida: Partida, acao: Acao, secreto: Artista, modo: Mo
   return { ok: true, partida: { status, tentativas } };
 }
 
-/** Partida do formato de antes da Dica (pistas Estreia/Parecidos). Se ainda estava em jogo, é descartada. */
-export function formatoAntigo(partida: Partida): boolean {
-  return partida.tentativas.some((t) => t.tipo === "palpite" && t.pistas.some((p) => (p.coluna as string) === "estreia" || (p.coluna as string) === "parecidos"));
-}

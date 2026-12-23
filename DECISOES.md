@@ -86,7 +86,7 @@ Referências estudadas: musicle.app (3 álbuns/dia, áudio da Apple), spotle.io 
 - **API** (mesmo domínio do site):
   - lista de artistas do Modo (nome + ID) como arquivo estático gerado do `catalogo/` a cada deploy;
   - `GET /api/dia?modo=` → estado dos 3 desafios do jogador (linhas, tentativas, URLs das faixas liberadas e, se terminou, a revelação);
-  - `POST /api/palpite` com `{modo, desafio, artista}` ou `{modo, desafio, dica: true}` (`pular: true`, da versão antiga, vale como Dica) → nova linha, próxima faixa e, se terminou, a revelação.
+  - `POST /api/palpite` com `{modo, desafio, artista}` ou `{modo, desafio, dica: true}` → nova linha, próxima faixa e, se terminou, a revelação.
 - **Sessão**: ID aleatório em cookie `HttpOnly`/`Secure`/`SameSite`; no D1, cada partida guarda (sessão, data, modo, desafio, palpites, status). O limite de 8 tentativas fica no código; o limite por IP é uma regra de rate limiting do Cloudflare.
 - **Virada do dia com partida aberta**: a partida continua até terminar, presa ao dia em que começou; ao recarregar a página, o jogo passa para o dia novo.
 - **"X% acertaram hoje"** e média de tentativas do desafio aparecem na revelação. A média conta só quem acertou; com menos de 5 partidas terminadas, o card diz "Você está entre os primeiros a jogar este desafio hoje" em vez da porcentagem (100% com 1 jogador engana).
