@@ -207,7 +207,7 @@ O sistema rejeita a linguagem de boate neon que o WhoSing usava antes: nada de m
 - Títulos de seção em Anybody caixa alta estreita sobre régua de tinta de 3px.
 - Papel chapado: caixas planas separadas por fio fino, sombra só em camadas flutuantes.
 - Cantos curtos de papel impresso (4 a 12px).
-- Tracejado para trancado, vazio ou revelado por Dica; marca-texto amarelo para tudo que a Dica revelou.
+- Tracejado para trancado ou vazio; contorno fino amarelo na ficha de Dicas; traço de marca-texto amarelo sob tudo que a Dica revelou.
 - Um único movimento da casa: saída exponencial.
 
 ## Colors
@@ -232,7 +232,7 @@ Paleta de banca: papel neutro quente (grafite ou jornal), uma capa amarela satur
 ### Neutral
 Tema escuro, **papel grafite** (padrão, `color-scheme: dark`):
 - **Papel** (oklch(20.5% 0.004 85)): fundo da página e do campo da aba ativa.
-- **Caixa impressa** (oklch(24% 0.005 85)): pads, campo de busca, linha de Dicas, célula "errou", diálogos e menu.
+- **Caixa impressa** (oklch(24% 0.005 85)): pads, campo de busca, ficha de Dicas, célula "errou", diálogos e menu.
 - **Caixa funda** (oklch(27% 0.006 85)): pad atual, selos neutros, hover.
 - **Sobreposto** (oklch(31% 0.007 85)): lista de sugestões.
 - **Fio** (oklch(37% 0.006 85)): todas as linhas finas, bordas de pad, tracejados neutros.
@@ -243,7 +243,7 @@ Tema claro, **papel-jornal** (`:root[data-tema="claro"]`, só por escolha do jog
 Véus de hover (`--veu-1/2/3`) são a tinta do tema a 5%, 8–9% e 13–14%; o fundo dos diálogos é oklch(10% 0.004 85 / 0.72) no escuro e oklch(25% 0.02 85 / 0.4) no claro.
 
 ### Named Rules
-**A Regra do Marca-texto.** Tudo que uma Dica revelou fica em marca-texto amarelo com contorno tracejado de 2px e o rótulo "Dica". Uma Dica nunca usa o verde de acerto nem o âmbar de perto: o jogador precisa distinguir pista de palpite certo num relance.
+**A Regra do Marca-texto.** Tudo que uma Dica revelou ganha um traço de marca-texto amarelo (faixa de 0.3em logo abaixo da palavra, uma por linha), com o texto em tinta plena. O bloco amarelo cheio é exclusivo da inicial. Uma Dica nunca usa o verde de acerto nem o âmbar de perto, nem a forma de célula preenchida: o jogador precisa distinguir pista de palpite certo num relance.
 
 **A Regra do Veredito.** Verde, âmbar e neutro só aparecem como veredito de um palpite (células, legenda, selos e placares de resultado), e cada veredito leva ícone e texto além da cor.
 
@@ -268,7 +268,7 @@ As três famílias são servidas pelo próprio site em woff2 (`app/src/styles/fo
 - **Corpo** (Libre Franklin 400, 15px, line-height 1.45): interface. Matérias: 17px/1.5 (16px no celular), medida de 34em (~70 caracteres), itens de lista com 12px entre si; linha fina 19px/1.4 em 44ch. Negrito só para termos que aparecem na tela (Dica, Pular, Resumo do dia); o resto do destaque vai de marca-texto amarelo (`mark`).
 - **Célula** (Libre Franklin 700, 14px, line-height 1.15; 12px no celular): valores das cifras.
 - **Rótulo de cifra** (Courier Prime 700, 11.5–13px, line-height 1, tracking 0.02–0.08em, caixa alta, tinta apagada): cabeçalho das colunas, "Nesta edição", "Dicas", "Publicidade", rótulos dos diálogos, cabeçalho das tabelas e "Exemplo" nas matérias, selo "Dica". O selo "Novo" fica em Libre Franklin 800 10px.
-- **Inicial** (Courier Prime 700, 26px na linha de Dicas, 22px no celular, 16px no chip da busca).
+- **Inicial** (Courier Prime 700, 32px na ficha de Dicas, 26px no celular, 16px no chip da busca).
 
 ### Named Rules
 **A Regra da Grotesca Apertada.** Anybody aparece só em 900, caixa alta, com largura declarada; nunca em texto corrido, rótulo ou célula.
@@ -306,7 +306,7 @@ Papel chapado. Caixas no miolo não têm sombra: a hierarquia vem da tonalidade 
 
 ## Shapes
 
-Cantos curtos de papel impresso: 4px em selos, chips, legendas e células pequenas; 6px em células da tabela, caixas internas e topo das abas de modo; 8px em pads, campo, botões e lista; 10px em blocos (tocando agora, linha de Dicas, cartão do palpite no celular, menu); 12px em diálogos. Ferramentas da capa, play e fechar são círculos.
+Cantos curtos de papel impresso: 4px em selos, chips, legendas e células pequenas; 6px em células da tabela, caixas internas e topo das abas de modo; 8px em pads, campo, botões e lista; 10px em blocos (tocando agora, ficha de Dicas, cartão do palpite no celular, menu); 12px em diálogos. Ferramentas da capa, play e fechar são círculos.
 
 Linhas: fio de 1px para separar; régua de tinta de 3px (`--fio-grosso`) sob todo título de seção e de página; régua de 4px em vermelho sob o desafio ativo; contorno de 2px em controles (pads, campo, botões, ícones da capa). Tracejado de 2px marca o que está trancado (pads 7 e 8), ainda oculto (coluna sem dica), vazio (tabela sem palpites) ou revelado por Dica. A retícula da capa é um padrão de pontos de 1.4px a cada 9px, esmaecido do canto superior direito.
 
@@ -331,7 +331,7 @@ O bloco vermelho da página: fundo vermelho de banca, texto branco, cantos de 10
 Grade 4×2 com 10px de vão (8px no celular), proporção 1:1.1. Cada pad mostra um diagrama de acorde em SVG e o número em Anybody. Estados: normal (caixa impressa, contorno de 2px em fio, diagrama apagado a 75%); hover sobe 2px e o contorno vai para tinta média; clique 96%; atual (contorno e diagrama em vermelho texto sobre caixa funda); tocando (fundo vermelho de banca, conteúdo branco); carregando (diagrama respira); trancado (sem fundo, contorno tracejado, cadeado, diagrama a 25%); falhou (vermelho texto). Selo NOVO no canto: vermelho de banca, Libre Franklin 800 10px. Atalhos de teclado (Espaço, 1–8) aparecem em `kbd` só em telas com hover.
 
 ### Busca "Quem canta?" com chip da inicial
-Campo de 54px, contorno de 2px em tinta média sobre caixa impressa, lupa à esquerda, texto Libre Franklin 500 17px. Foco: contorno amarelo de capa (no claro, tinta). Quando a Dica revela a inicial, um chip amarelo com a letra em Courier Prime 16px aparece dentro do campo como lembrete (o destaque principal fica na linha de Dicas). Lista de sugestões flutuante em sobreposto, cantos 8px, itens com véu no hover e contorno interno de 2px em tinta no selecionado; artistas já tentados ficam riscados e apagados.
+Campo de 54px, contorno de 2px em tinta média sobre caixa impressa, lupa à esquerda, texto Libre Franklin 500 17px. Foco: contorno amarelo de capa (no claro, tinta). Quando a Dica revela a inicial, um chip amarelo com a letra em Courier Prime 16px aparece dentro do campo como lembrete (o destaque principal fica na ficha de Dicas). Lista de sugestões flutuante em sobreposto, cantos 8px, itens com véu no hover e contorno interno de 2px em tinta no selecionado; artistas já tentados ficam riscados e apagados.
 
 ### Botões
 - **Principal** ("Adivinhar"): fundo tinta, texto papel, Anybody 22px caixa alta, 56px de altura no palco; hover mistura 15% de amarelo na tinta.
@@ -339,16 +339,14 @@ Campo de 54px, contorno de 2px em tinta média sobre caixa impressa, lupa à esq
 - Todos: clique encolhe a 97% em 0.08s; desabilitado a 45% de opacidade com cursor bloqueado.
 
 ### Tabela de cifras
-Palpites como linhas de cifra, mais recente no topo. Grade `minmax(140px, 1.3fr)` + 5 colunas iguais, 6px de vão; cabeçalho em rótulo de 10.5px. Coluna do artista: nome em 16px negrito e "Nº palpite" em 12px apagado. Linha de Dicas fixa acima de todos, numa caixa impressa de 10px com o rótulo "Dicas" e a inicial em Courier Prime 26px num carimbo amarelo inclinado -2deg.
+Palpites como linhas de cifra, mais recente no topo. Grade `minmax(140px, 1.3fr)` + 5 colunas iguais, 6px de vão; cabeçalho em rótulo de 10.5px. Coluna do artista: nome em 16px negrito e "Nº palpite" em 12px apagado. O cabeçalho das colunas só aparece quando há palpites.
+
+**Ficha de Dicas.** Bloco à parte acima dos palpites, que aparece com a primeira Dica: caixa impressa com contorno sólido fino (1.5px) em fio de marca-texto (os cartões de palpite têm fio cinza), rótulo "Dicas" em cifra no topo e cinco campos com o próprio rótulo (Gênero, Estado ou País, Formação, Década, Inicial), separados por fio tracejado. A Popularidade não entra (a Dica não a revela) e o lugar dela é da inicial. Estados de cada campo: revelado por Dica (valor 17px negrito com traço de marca-texto; valores com mais de 10 letras em 15px; quebra permitida depois da barra), já acertado num palpite (✓ verde e valor em tinta média, para a ficha resumir tudo o que se sabe), falta revelar (? em Courier sobre um branco tracejado de formulário). A inicial revelada é um carimbo amarelo em Courier 32px inclinado -2deg, e o rótulo "Inicial" fica amarelo. No celular: grade 2×2 com a inicial numa faixa própria embaixo; rótulos de 11.5px e valores de 16px (14px os longos).
 
 **Células de veredito** (cantos 6px, mínimo 58px de altura, Libre Franklin 700 14px): acertou (verde, ícone de check), perto (âmbar, seta para cima/baixo ou ≈ com "antes/depois"), errou (caixa com fio, ícone X). Cada célula tem `role="img"` e `aria-label` com coluna, valor e veredito.
 
-**Células de Dica** (marca-texto com tracejado de 2px, selo "Dica" em 10px, valor em 15px tinta plena); coluna ainda sem dica fica tracejada em fio com o texto em apagado.
 
-Tabela vazia: tracejado de 2px em fio, cantos 10px, texto centralizado. No celular cada palpite é um cartão em caixa impressa e cada célula mostra o nome da coluna em 9.5px.
-
-### Legenda
-Linha em 13px tinta apagada: quadradinhos de 12px com cantos 3px para acertou, perto, errou (com fio) e revelado por Dica (marca-texto com tracejado).
+Tabela vazia: fio sólido de 1px, cantos 10px, ícone e uma frase centralizados ("Toque o primeiro player e adivinhe o artista."). No celular cada palpite é um cartão em caixa impressa, sem cabeçalho de colunas.
 
 ### Espaço de anúncio
 Rótulo "Publicidade" (Libre Franklin 700 11px, caixa alta, tracking 0.14em, centralizado) sobre a reserva: 300×600 no PC, 160×600 entre 1180 e 1400px, faixa de até 728×100 abaixo do tabuleiro e 336×250 no celular. A reserva visível (tracejado de 1px, cantos 4px, caixa impressa) só aparece em desenvolvimento; sem AdSense configurado o espaço não existe.
@@ -367,7 +365,7 @@ Fio de 1px em cima, logo de 22px com o favicon de 26px, links em tinta média 60
 
 ### Movimento
 
-Um único movimento da casa: `--ease: cubic-bezier(0.16, 1, 0.3, 1)` (saída exponencial). Cor e borda mudam em 0.2s; deslocamentos de hover em 0.25s; clique em 0.08s. Entradas: diálogo sobe 14px em 0.4s, menu desce 6px em 0.25s, nome do palpite entra da esquerda em 0.45s, células carimbam de 125% em 0.5s com 90ms de escalonamento entre colunas, chip da inicial pulsa em 0.6s, carimbo da inicial cai de -12deg e 160% em 0.7s, acerto dispara um clarão amarelo radial único de 0.9s. Exceções sem a curva da casa: barra de progresso linear e o pad carregando, que respira em ease-in-out. Com `prefers-reduced-motion: reduce`, toda animação e transição é desligada.
+Um único movimento da casa: `--ease: cubic-bezier(0.16, 1, 0.3, 1)` (saída exponencial). Cor e borda mudam em 0.2s; deslocamentos de hover em 0.25s; clique em 0.08s. Entradas: diálogo sobe 14px em 0.4s, menu desce 6px em 0.25s, nome do palpite entra da esquerda em 0.45s, células carimbam de 125% em 0.5s com 90ms de escalonamento entre colunas, chip da inicial pulsa em 0.6s, o traço de marca-texto passa da esquerda para a direita em 0.45s quando a Dica revela, carimbo da inicial cai de -12deg e 160% em 0.7s só quando ela acaba de sair, acerto dispara um clarão amarelo radial único de 0.9s. Exceções sem a curva da casa: barra de progresso linear e o pad carregando, que respira em ease-in-out. Com `prefers-reduced-motion: reduce`, toda animação e transição é desligada.
 
 ### Acessibilidade
 
@@ -381,7 +379,7 @@ Um único movimento da casa: `--ease: cubic-bezier(0.16, 1, 0.3, 1)` (saída exp
 ## Do's and Don'ts
 
 ### Do:
-- **Do** marcar tudo que uma Dica revelou com marca-texto (oklch(88% 0.17 95 / 0.13) no escuro, / 0.35 no claro) e tracejado de 2px.
+- **Do** marcar tudo que uma Dica revelou com o traço de marca-texto amarelo sob a palavra (oklch(80% 0.16 90) no claro), e reservar o bloco amarelo cheio para a inicial.
 - **Do** pôr toda seção sob um título Anybody 900 caixa alta com largura 78–90% e régua de 3px em tinta.
 - **Do** reservar o fundo vermelho de banca (oklch(54% 0.215 27)) para o que está tocando agora e para marcas pequenas de destaque, com texto branco.
 - **Do** usar a curva cubic-bezier(0.16, 1, 0.3, 1) em todo movimento e desligar tudo com reduced motion.
@@ -393,7 +391,7 @@ Um único movimento da casa: `--ease: cubic-bezier(0.16, 1, 0.3, 1)` (saída exp
 - **Don't** usar o verde de acerto (oklch(72% 0.15 150)) ou o âmbar de perto em qualquer coisa que a Dica revelou.
 - **Don't** usar brilho (glow), neon, magenta, roxo escuro ou cartões de vidro com blur.
 - **Don't** usar easing com quique (bounce, elastic, overshoot).
-- **Don't** usar Courier Prime fora da inicial revelada, nem Anybody em texto corrido.
+- **Don't** usar Courier Prime fora dos rótulos curtos em caixa alta e da inicial revelada, nem Anybody em texto corrido.
 - **Don't** pôr rótulo pequeno em caixa alta acima de um título (eyebrow): rótulos servem a cabeçalhos de coluna, ao índice e ao anúncio.
 - **Don't** usar cantos acima de 12px em caixas, nem sombra em caixas que não flutuam.
 - **Don't** compor texto de leitura em vermelho de banca (oklch(54% 0.215 27)) sobre o papel; ele só vai em letreiro grande (SING do logo, 404). Texto vermelho comum usa o vermelho texto (oklch(72% 0.17 27) no escuro).

@@ -9,18 +9,36 @@
 .entrando .nome { animation: entrar 0.45s var(--ease) both; }
 @keyframes entrar { from { transform: translateX(-8px); opacity: 0; } }
 
-/* linha de Dicas: uma caixa só, acima dos palpites */
-.dicas { padding: 8px; margin: 0 -8px 6px; border-radius: var(--r-card); background: var(--s1); border: 1px solid var(--line); }
-.dicas .nome { gap: 8px; }
-.rotuloDicas { display: flex; align-items: center; gap: 6px; font: 700 13px/1 var(--cifra); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-.rotuloDicas svg { color: var(--marca-rotulo); }
-/* A inicial: o destaque principal da Dica (carimbo de cifra); pulso curto só quando aparece. */
-.inicial { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--muted); }
-.inicial b { display: inline-block; padding: 4px 10px 2px; border-radius: 4px; background: var(--amarelo); color: var(--amarelo-tinta); font: 700 26px/1 var(--cifra);
-  transform: rotate(-2deg); animation: carimbo 0.7s var(--ease) both; }
+/* Ficha de Dicas: o que já se sabe do artista secreto, separada dos palpites. Contorno fino amarelo (os palpites têm fio cinza).
+   Cada campo traz o próprio rótulo. O que a Dica revelou ganha um traço de marca-texto embaixo; o que se acertou num palpite, ✓;
+   o que falta, um branco de formulário. O bloco amarelo cheio é só da inicial, o destaque principal. */
+.ficha { display: grid; gap: 14px; margin-bottom: 28px; padding: 14px 10px 16px; border-radius: var(--r-card); background: var(--s1); border: 1.5px solid var(--marca-fio); }
+.fichaTitulo { display: flex; align-items: center; gap: 6px; margin: 0; padding-left: 4px; font: 700 13px/1 var(--cifra); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.fichaTitulo svg { color: var(--marca-rotulo); }
+.campos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; }
+.campo { display: grid; grid-template-rows: auto 1fr; justify-items: center; gap: 8px; padding: 0 6px; text-align: center; min-width: 0; }
+.campo + .campo { border-left: 1px dashed var(--line); }
+.campo dt { font: 700 12.5px/1 var(--cifra); letter-spacing: 0.02em; text-transform: uppercase; color: var(--dim); }
+.campo dd { margin: 0; align-self: center; min-width: 0; max-width: 100%; font: 700 17px/1.3 var(--body); hyphens: auto; overflow-wrap: break-word; text-wrap: balance; }
+.campo dd.longo { font-size: 15px; }
+/* traço de marca-texto: faixa grossa logo abaixo da palavra, uma por linha; o texto mantém contraste pleno */
+.marcado { --traco: var(--amarelo); padding: 0 2px 0.16em; background: linear-gradient(var(--traco), var(--traco)) no-repeat 0 100% / 100% 0.3em;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+:global(:root[data-tema="claro"]) .marcado { --traco: oklch(80% 0.16 90); }
+/* a passada da caneta, da esquerda para a direita, quando a Dica acaba de revelar */
+.passada { animation: passada 0.45s var(--ease) both; }
+@keyframes passada { from { background-size: 0% 0.3em; } }
+.acertado { color: var(--muted); font-weight: 600 !important; }
+.check { display: inline; vertical-align: -1px; margin-right: 4px; color: var(--exact); }
+:global(:root[data-tema="claro"]) .check { color: oklch(45% 0.13 150); }
+.falta span[aria-hidden] { display: inline-block; min-width: 2.4em; padding-bottom: 2px; border-bottom: 2px dashed var(--line); font: 700 18px/1 var(--cifra); color: var(--dim); }
+/* A inicial: o destaque principal da Dica (carimbo de cifra); o carimbo só anima quando ela acaba de sair. */
+.campoInicial:has(.inicial) dt { color: var(--marca-rotulo); }
+.inicial b { display: inline-block; padding: 5px 12px 3px; border-radius: 4px; background: var(--amarelo); color: var(--amarelo-tinta); font: 700 32px/1 var(--cifra); transform: rotate(-2deg); }
+.carimbando { animation: carimbo 0.7s var(--ease) both; }
 @keyframes carimbo { from { transform: rotate(-12deg) scale(1.6); opacity: 0; } }
 
-.vazio { display: grid; justify-items: center; gap: 8px; padding: 44px 16px; text-align: center; color: var(--dim); border: 2px dashed var(--line); border-radius: var(--r-card); }
+.vazio { display: grid; justify-items: center; gap: 8px; padding: 44px 16px; text-align: center; color: var(--dim); border: 1px solid var(--line); border-radius: var(--r-card); }
 .vazio p { margin: 0; }
 
 
@@ -28,7 +46,16 @@
   .cabecalho { display: none; }
   .linha { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 8px; border-radius: var(--r-card); background: var(--s1); border: 1px solid var(--line); }
   .linha .nome { grid-column: 1 / -1; flex-direction: row; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 2px 4px; }
-  .dicas { margin: 0 0 4px; }
-  .dicas .nome { align-items: center; }
-  .inicial b { font-size: 22px; }
+  /* ficha em grade 2×2, com a inicial numa faixa própria embaixo */
+  .ficha { gap: 10px; margin-bottom: 20px; padding: 12px 8px 14px; }
+  .campos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .campo { padding: 10px 8px; gap: 6px; }
+  .campo + .campo { border-left: 0; }
+  .campo:nth-child(even) { border-left: 1px dashed var(--line); }
+  .campo:nth-child(n + 3) { border-top: 1px dashed var(--line); }
+  .campoInicial { grid-column: 1 / -1; grid-template-columns: auto auto; grid-template-rows: none; justify-content: center; align-items: center; gap: 14px; }
+  .campo dt { font-size: 11.5px; }
+  .campo dd { font-size: 16px; }
+  .campo dd.longo { font-size: 14px; }
+  .inicial b { font-size: 26px; }
 }

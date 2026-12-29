@@ -118,10 +118,8 @@ export function App() {
               onVerRevelacao={() => abrir("revelacao")}
             />
             <section className={l.cifras} aria-labelledby="titulo-cifras">
-              <div className={l.rotulo}>
-                <h2 id="titulo-cifras">As cifras</h2>
-                <span>{contagem(desafio)}</span>
-              </div>
+              {/* sem título visível: o h2 fica só para leitores de tela */}
+              <h2 id="titulo-cifras" className="oculto">As cifras</h2>
               <Grid desafio={desafio} modo={modo} nomes={nomes} novaLinha={novaLinha} />
             </section>
           </main>
@@ -166,14 +164,6 @@ export function App() {
       {aviso && <div className="aviso" role="status">{aviso}</div>}
     </Moldura>
   );
-}
-
-/** "3 palpites · 2 dicas" no título das cifras. */
-function contagem(d: EstadoDesafio): string {
-  const palpites = d.tentativas.filter((t) => t.tipo === "palpite").length;
-  const dicas = d.tentativas.length - palpites;
-  const p = palpites === 1 ? "1 palpite" : `${palpites} palpites`;
-  return dicas ? `${p} · ${dicas === 1 ? "1 dica" : `${dicas} dicas`}` : p;
 }
 
 /** Estado de cada Desafio no índice, só para leitores de tela (na tela fica o selo): sem revelar nada além do placar. */

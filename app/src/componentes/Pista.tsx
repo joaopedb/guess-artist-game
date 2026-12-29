@@ -48,32 +48,7 @@ export function Pista({ pista, nova, indice = 0, pequena }: { pista: TPista; nov
   );
 }
 
-/** O que uma Dica revelou: marca-texto amarelo, nunca o verde de acerto. */
-export function PistaDica({ coluna, valor, nova }: { coluna: string; valor: string; nova?: boolean }) {
-  return (
-    <div className={[s.celula, s.dica, nova && s.nova].filter(Boolean).join(" ")} role="img" aria-label={`${coluna}: ${valor}, revelado por Dica`}>
-      <small className={s.selo}>Dica</small>
-      <small className={s.colunaCelular}>{coluna}</small>
-      <span className={s.valor}>{valor.replace("/", "/\u200b")}</span>
-    </div>
-  );
-}
-
-/** Coluna da linha de Dicas que uma Dica ainda pode revelar: leva o nome da coluna (no celular não há cabeçalho). */
-export function PistaOculta({ coluna }: { coluna: string }) {
-  return (
-    <div className={`${s.celula} ${s.oculta}`} role="img" aria-label={`${coluna}: ainda não revelado`}>
-      <span>{coluna} ?</span>
-    </div>
-  );
-}
-
-/** Célula sem valor: a Dica não revela essa coluna, ela já foi acertada, ou não existe numa partida antiga. */
-export function PistaVazia({ motivo, coluna, texto }: { motivo: string; coluna?: string; texto?: string }) {
-  return (
-    <div className={`${s.celula} ${s.vazia}`} role="img" aria-label={motivo}>
-      {coluna && texto && <small className={s.colunaCelular}>{coluna}</small>}
-      {texto && <small>{texto}</small>}
-    </div>
-  );
+/** Célula de palpite sem Pista naquela coluna. */
+export function PistaVazia({ motivo }: { motivo: string }) {
+  return <div className={`${s.celula} ${s.vazia}`} role="img" aria-label={motivo} />;
 }

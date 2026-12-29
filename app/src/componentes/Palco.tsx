@@ -29,9 +29,7 @@ export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, avis
   useAtalhos(desafio, player);
   return (
     <section className={`${l.card} ${l.palco}`} aria-labelledby="titulo-trechos">
-      <div className={l.rotulo}>
-        <h2 id="titulo-trechos">Os trechos</h2>
-      </div>
+      <h2 id="titulo-trechos" className="oculto">Os trechos</h2>
       <TocandoAgora desafio={desafio} player={player} />
       <Pads desafio={desafio} player={player} />
       {jogando ? (

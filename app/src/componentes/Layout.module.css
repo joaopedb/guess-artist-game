@@ -1,7 +1,8 @@
 /* Moldura da revistinha: capa amarela, índice dos Desafios, miolo em colunas (trechos | cifras | anúncio). */
 
 /* ---------- capa ---------- */
-/* A capa ocupa a largura toda: o logo fica sempre no canto esquerdo, mesmo em telas largas. */
+/* A capa ocupa a largura toda: logo no canto esquerdo e ferramentas no direito, mesmo em telas largas.
+   As abas ficam no centro da tela, alinhadas com os links do rodapé (que também ficam no centro). */
 .capaDentro { padding: 8px 32px 0; display: grid; grid-template-columns: 1fr auto 1fr; align-items: end; gap: 12px 28px; }
 .logo { display: flex; align-items: center; gap: 12px; padding-bottom: 8px; }
 .logo :global(.marca) { font-size: 44px; }
@@ -44,11 +45,6 @@
 /* a coluna dos trechos fica à vista enquanto as cifras crescem */
 .palco { position: sticky; top: 20px; z-index: 1; }
 
-/* título de seção: grotesca pesada sobre régua de tinta */
-.rotulo { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-bottom: 8px; margin-bottom: 16px; border-bottom: var(--fio-grosso) solid var(--text);
-  font-size: 14px; color: var(--muted); }
-.rotulo > :first-child { margin: 0; font: 900 28px/0.92 var(--display); font-stretch: var(--largura); text-transform: uppercase; color: var(--text); }
-.rotulo b { color: var(--text); }
 .carregando { color: var(--muted); text-align: center; padding: 80px 0; margin: 0; }
 
 /* ---------- anúncio ---------- */
@@ -84,8 +80,7 @@
   .desafio { padding-bottom: 11px; gap: 8px; font-size: 12px; }
   .miolo { padding: 18px 14px 36px; gap: 24px; }
   .tabuleiro { grid-template-columns: 1fr; gap: 28px; }
-  .palco { position: relative; }
-  .rotulo > :first-child { font-size: 25px; }
+  .palco { position: static; } /* sem sticky no celular; static também zera o top: 20px */
   .anuncioEspaco { height: 250px; max-width: 336px; }
 }
 
