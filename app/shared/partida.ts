@@ -7,7 +7,7 @@ export const TENTATIVAS = 8;
 export const TRECHO_INICIO_S = 1;
 export const TRECHO_DURACAO_S = 2;
 
-/** "pular" = Dica pedida quando não havia mais nada para revelar. */
+/** "pular" = Dica pedida quando não havia mais nada para revelar, ou Desistir na última tentativa. */
 export type Tentativa = { tipo: "palpite"; artistaId: string; pistas: Pista[] } | ({ tipo: "dica" } & Revelado) | { tipo: "pular" };
 
 export interface Partida {
@@ -15,9 +15,9 @@ export interface Partida {
   tentativas: Tentativa[];
 }
 
-export type Acao = { tipo: "palpite"; artista: Artista } | { tipo: "dica"; ordem: readonly ColunaDeDica[] };
+export type Acao = { tipo: "palpite"; artista: Artista } | { tipo: "dica"; ordem: readonly ColunaDeDica[] } | { tipo: "desistir" };
 
-export type ErroJogada = "partida-terminada" | "palpite-repetido" | "ultima-tentativa";
+export type ErroJogada = "partida-terminada" | "palpite-repetido" | "ultima-tentativa" | "so-na-ultima";
 export type Resultado = { ok: true; partida: Partida } | { ok: false; erro: ErroJogada };
 
 export function novaPartida(): Partida {
@@ -37,9 +37,14 @@ export function aplicar(partida: Partida, acao: Acao, secreto: Artista, modo: Mo
     return { ok: false, erro: "palpite-repetido" };
   }
   // A Dica não pode gastar a última tentativa: seria perder sem chance de palpite.
-  if (acao.tipo === "dica" && partida.tentativas.length >= TENTATIVAS - 1) return { ok: false, erro: "ultima-tentativa" };
+  const naUltima = partida.tentativas.length >= TENTATIVAS - 1;
+  if (acao.tipo === "dica" && naUltima) return { ok: false, erro: "ultima-tentativa" };
+  // Desistir existe só na última tentativa (antes, a Dica já passa a vez) e é uma derrota como outra qualquer.
+  if (acao.tipo === "desistir" && !naUltima) return { ok: false, erro: "so-na-ultima" };
   let tentativa: Tentativa;
-  if (acao.tipo === "dica") {
+  if (acao.tipo === "desistir") {
+    tentativa = { tipo: "pular" };
+  } else if (acao.tipo === "dica") {
     const revelado = proximaDica(partida, secreto, modo, acao.ordem);
     tentativa = revelado ? { tipo: "dica", ...revelado } : { tipo: "pular" };
   } else {

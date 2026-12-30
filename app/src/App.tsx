@@ -115,6 +115,7 @@ export function App() {
               aviso={avisoDaJogada}
               onPalpite={(artista) => enviar({ data: dia.data, modo, desafio: desafio.numero, artista })}
               onDica={() => enviar({ data: dia.data, modo, desafio: desafio.numero, dica: true })}
+              onDesistir={() => enviar({ data: dia.data, modo, desafio: desafio.numero, desistir: true })}
               onVerRevelacao={() => abrir("revelacao")}
             />
             <section className={l.cifras} aria-labelledby="titulo-cifras">

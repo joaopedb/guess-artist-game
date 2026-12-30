@@ -172,7 +172,7 @@ export function ComoJogar({ modo, onFechar }: { modo: Modo; onFechar: () => void
         </div>
       </figure>
       <p className={s.fecho}>
-        São 8 tentativas. Travou? A <b>Dica</b> gasta uma tentativa e revela uma coluna do artista secreto e, no fim, a inicial do nome.
+        São 8 tentativas. Travou? A <b>Dica</b> gasta uma tentativa e revela uma coluna do artista secreto e, no fim, a inicial do nome. Na última tentativa, ou você palpita ou <b>Desiste</b>.
       </p>
       <div className={s.rodape}>
         <Botao primario onClick={onFechar}>Bora jogar</Botao>

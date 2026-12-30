@@ -50,6 +50,17 @@ describe("partida", () => {
     expect(aplicar(p, dica, legiao, "nacional")).toEqual({ ok: false, erro: "ultima-tentativa" });
   });
 
+  it("Desistir na última tentativa termina com derrota; antes dela, é recusado", () => {
+    let p = novaPartida();
+    for (let i = 0; i < 6; i++) p = ok(aplicar(p, dica, legiao, "nacional"));
+    expect(aplicar(p, { tipo: "desistir" }, legiao, "nacional")).toEqual({ ok: false, erro: "so-na-ultima" });
+    p = ok(aplicar(p, dica, legiao, "nacional"));
+    const r = ok(aplicar(p, { tipo: "desistir" }, legiao, "nacional"));
+    expect(r.status).toBe("perdeu");
+    expect(r.tentativas.at(-1)).toEqual({ tipo: "pular" });
+    expect(faixasLiberadas(r)).toBe(8);
+  });
+
   it("acertar o artista termina com vitória e libera as 8 faixas", () => {
     const r = ok(aplicar(novaPartida(), chute(legiao), legiao, "nacional"));
     expect(r.status).toBe("venceu");

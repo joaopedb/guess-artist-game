@@ -1,4 +1,4 @@
-import { LightbulbIcon, LockSimpleIcon, MagnifyingGlassIcon, PauseIcon, PlayIcon, SkipForwardIcon, SparkleIcon, SpeakerSlashIcon, WarningCircleIcon } from "@phosphor-icons/react";
+import { FlagIcon, LightbulbIcon, LockSimpleIcon, MagnifyingGlassIcon, PauseIcon, PlayIcon, SkipForwardIcon, SparkleIcon, SpeakerSlashIcon, WarningCircleIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import type { ArtistaDaLista, EstadoDesafio } from "../../shared/api";
 import { temDica } from "../../shared/dicas";
@@ -21,10 +21,11 @@ interface Props {
   aviso: string;
   onPalpite: (artistaId: string) => void;
   onDica: () => void;
+  onDesistir: () => void;
   onVerRevelacao: () => void;
 }
 
-export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, aviso, onPalpite, onDica, onVerRevelacao }: Props) {
+export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, aviso, onPalpite, onDica, onDesistir, onVerRevelacao }: Props) {
   const jogando = desafio.status === "jogando";
   useAtalhos(desafio, player);
   return (
@@ -33,7 +34,7 @@ export function Palco({ desafio, modo, artistas, player, ocupado, mensagem, avis
       <TocandoAgora desafio={desafio} player={player} />
       <Pads desafio={desafio} player={player} />
       {jogando ? (
-        <CampoPalpite key={desafio.numero + modo} desafio={desafio} modo={modo} artistas={artistas} ocupado={ocupado} onPalpite={onPalpite} onDica={onDica} />
+        <CampoPalpite key={desafio.numero + modo} desafio={desafio} modo={modo} artistas={artistas} ocupado={ocupado} onPalpite={onPalpite} onDica={onDica} onDesistir={onDesistir} />
       ) : (
         <Botao primario className={s.reabrir} onClick={onVerRevelacao}>
           <SparkleIcon weight="bold" aria-hidden /> Ver revelação
@@ -159,7 +160,7 @@ function Pads({ desafio, player }: { desafio: EstadoDesafio; player: Player }) {
   );
 }
 
-function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onDica }: Omit<Props, "player" | "mensagem" | "aviso" | "onVerRevelacao">) {
+function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onDica, onDesistir }: Omit<Props, "player" | "mensagem" | "aviso" | "onVerRevelacao">) {
   const [texto, setTexto] = useState("");
   const [aberto, setAberto] = useState(false);
   const [sel, setSel] = useState(0);
@@ -170,6 +171,19 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onDica }: O
   const inicial = desafio.tentativas.find((t) => t.tipo === "dica" && t.coluna === "inicial")?.valor;
   const ultima = desafio.tentativas.length >= TENTATIVAS - 1;
   const comDica = temDica(desafio);
+  // Desistir pede um segundo toque: o primeiro só arma o botão por alguns segundos.
+  const [confirmando, setConfirmando] = useState(false);
+  useEffect(() => {
+    if (!confirmando) return;
+    const t = setTimeout(() => setConfirmando(false), 4000);
+    return () => clearTimeout(t);
+  }, [confirmando]);
+  const desistir = () => {
+    if (ocupado) return;
+    if (!confirmando) return setConfirmando(true);
+    setConfirmando(false);
+    onDesistir();
+  };
 
   const enviar = (id?: string) => {
     const exato = artistas.find((a) => normalizar(a.nome) === normalizar(texto));
@@ -250,23 +264,28 @@ function CampoPalpite({ desafio, modo, artistas, ocupado, onPalpite, onDica }: O
         <Botao primario aria-disabled={ocupado || undefined} onClick={() => enviar()}>
           Adivinhar
         </Botao>
-        {/* aria-disabled na última tentativa: o botão continua focável e explica por que não age */}
-        <Botao
-          aria-disabled={ultima || ocupado || undefined}
-          className={`${s.dica} ${ultima ? s.bloqueado : ""}`}
-          onClick={() => (ultima || ocupado ? undefined : onDica())}
-          aria-describedby={ultima ? "aviso-ultima" : undefined}
-        >
-          {comDica ? <LightbulbIcon weight="bold" size={20} aria-hidden /> : <SkipForwardIcon weight="bold" size={20} aria-hidden />}
-          <span>
-            <b>{comDica ? "Dica" : "Pular"}</b>
-            <span className="oculto">, gasta 1 tentativa</span>
-          </span>
-        </Botao>
+        {ultima ? (
+          // Na última tentativa a Dica não vale (perderia sem chance de palpite): o lugar dela é do Desistir.
+          <Botao aria-disabled={ocupado || undefined} className={`${s.dica} ${confirmando ? s.confirmando : ""}`} onClick={desistir} aria-describedby="aviso-ultima">
+            <FlagIcon weight="bold" size={20} aria-hidden />
+            <span>
+              <b>{confirmando ? "Confirmar?" : "Desistir"}</b>
+              {confirmando && <span className="oculto">: toque de novo para desistir e perder este Desafio</span>}
+            </span>
+          </Botao>
+        ) : (
+          <Botao aria-disabled={ocupado || undefined} className={s.dica} onClick={() => (ocupado ? undefined : onDica())}>
+            {comDica ? <LightbulbIcon weight="bold" size={20} aria-hidden /> : <SkipForwardIcon weight="bold" size={20} aria-hidden />}
+            <span>
+              <b>{comDica ? "Dica" : "Pular"}</b>
+              <span className="oculto">, gasta 1 tentativa</span>
+            </span>
+          </Botao>
+        )}
       </div>
       {ultima && (
         <p className={s.ultima} id="aviso-ultima">
-          Última tentativa: agora só vale palpite!
+          Última tentativa: dê um palpite ou desista.
         </p>
       )}
     </div>

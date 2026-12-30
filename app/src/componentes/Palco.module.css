@@ -47,7 +47,7 @@
 .campo { display: flex; align-items: center; gap: 10px; height: 54px; padding: 0 14px; border-radius: 8px; border: 2px solid var(--muted); background: var(--s1); color: var(--dim); }
 .campo:focus-within { border-color: var(--amarelo); }
 :root[data-tema="claro"] .campo:focus-within { border-color: var(--text); }
-.campo input { flex: 1; min-width: 0; padding: 0; background: none; border: 0; outline: 0; color: var(--text); font: 500 17px var(--body); }
+.campo input { flex: 1; min-width: 0; padding: 0; background: none; border: 0; outline: 0; color: var(--text); font: 600 20px var(--miudo); letter-spacing: 0.01em; }
 .campo input::placeholder { color: var(--dim); }
 /* Lembrete da inicial dentro da busca: apoio; o destaque principal fica na linha de Dicas. Pulso curto ao aparecer. */
 .inicial { flex: none; padding: 5px 9px 4px; border-radius: 4px; background: var(--amarelo); color: var(--amarelo-tinta); font: 700 16px/1 var(--cifra);
@@ -66,7 +66,7 @@
 .acoes > button { height: 56px; }
 .dica { gap: 10px; padding: 0 18px; text-align: left; }
 .dica b { display: block; font-size: 16px; line-height: 1.05; }
-.bloqueado { opacity: 0.45; cursor: not-allowed; }
+.confirmando { border-color: var(--spot-texto); color: var(--spot-texto); }
 .ultima { margin: 0; color: var(--aviso); font-size: 14px; font-weight: 700; }
 .aviso { display: flex; gap: 8px; align-items: flex-start; margin: 12px 0 0; padding: 10px 12px; border: 1px solid var(--spot-texto); border-radius: var(--r-in); font-size: 14px; line-height: 1.35; color: var(--text); }
 .aviso svg { flex: none; color: var(--spot-texto); margin-top: 1px; }

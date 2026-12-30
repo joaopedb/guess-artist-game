@@ -7,9 +7,9 @@ import { buscarArtista, buscarDesafios, buscarPartidas, buscarResumos, salvarPar
 import { sessaoDa } from "../../server/sessao";
 import type { Env } from "../env";
 
-type Corpo = { data?: unknown; modo?: unknown; desafio?: unknown; artista?: unknown; dica?: unknown };
+type Corpo = { data?: unknown; modo?: unknown; desafio?: unknown; artista?: unknown; dica?: unknown; desistir?: unknown };
 
-/** POST /api/palpite com {modo, desafio, artista} ou {modo, desafio, dica: true}; `data` só para terminar
+/** POST /api/palpite com {modo, desafio, artista}, {modo, desafio, dica: true} ou, na última tentativa, {modo, desafio, desistir: true}; `data` só para terminar
  *  uma partida que começou antes da virada do dia. */
 export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   const sessao = sessaoDa(request);
@@ -33,7 +33,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
   if (data !== hoje && existente?.status !== "jogando") return falha(409, "dia-encerrado");
 
   let acao: Acao;
-  if (corpo.dica === true) {
+  if (corpo.desistir === true) {
+    acao = { tipo: "desistir" };
+  } else if (corpo.dica === true) {
     acao = { tipo: "dica", ordem: ordemDasDicas(`${data}:${modo}:${numero}`) };
   } else {
     const artista = typeof corpo.artista === "string" ? await buscarArtista(env.DB, modo, corpo.artista) : null;

@@ -114,6 +114,18 @@ describe("POST /api/palpite", () => {
     expect(r.status).toBe(409);
     expect(((await r.json()) as { erro: string }).erro).toBe("ultima-tentativa");
   });
+
+  it("Desistir só vale na última tentativa e termina o Desafio com derrota", async () => {
+    as("2026-12-03T15:00:00Z");
+    const c = cliente();
+    const cedo = await c.palpite({ modo: "nacional", desafio: 1, desistir: true });
+    expect(cedo.status).toBe(409);
+    expect(((await cedo.json()) as { erro: string }).erro).toBe("so-na-ultima");
+    for (let i = 0; i < 7; i++) await c.palpite({ modo: "nacional", desafio: 1, dica: true });
+    const r = await c.palpite({ modo: "nacional", desafio: 1, desistir: true });
+    expect(r.status).toBe(200);
+    expect(((await r.json()) as { status: string }).status).toBe("perdeu");
+  });
 });
 
 describe("números da revelação", () => {

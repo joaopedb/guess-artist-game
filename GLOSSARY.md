@@ -60,6 +60,10 @@ _Evitar_: Fama, ranking
 Jogada que consome uma tentativa e revela algo do Artista secreto que o jogador ainda não sabe: uma coluna do grid ou, por último, a inicial do nome.
 _Evitar_: Pista (é outra coisa), ajuda
 
+**Desistir**:
+Encerrar o Desafio na última tentativa sem dar Palpite; conta como derrota, igual a errar a última.
+_Evitar_: Abandonar, render-se
+
 **Pista**:
 O resultado de um campo ao comparar o Palpite com o Artista secreto (Gênero, Origem, Formação, Década e Popularidade): exato, próximo ou incorreto, mais seta na Década e na Popularidade. Formação e Gênero são só exato ou incorreto.
 _Evitar_: Dica (é outra coisa), enigma

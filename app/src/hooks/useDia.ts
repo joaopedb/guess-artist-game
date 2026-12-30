@@ -84,7 +84,7 @@ export function useDia(modo: Modo, reacoes: Reacoes) {
             ultima?.tipo === "palpite" ? "Errou!"
             : ultima?.tipo === "dica" ? (ultima.coluna === "inicial" ? `Dica: começa com ${ultima.valor}.` : `Dica: ${rotuloDaColuna(ultima.coluna, dia.modo)} ${ultima.valor}.`)
             : "Pulou.";
-          const ultimaTentativa = atualizado.tentativas.length === TENTATIVAS - 1 ? " Última tentativa: só palpite!" : "";
+          const ultimaTentativa = atualizado.tentativas.length === TENTATIVAS - 1 ? " Última tentativa: dê um palpite ou desista." : "";
           setMensagem(`${feito} Trecho ${n} liberado.${ultimaTentativa}`);
           const proxima = atualizado.faixas[n - 1];
           if (proxima) ultimas.current.onTrechoLiberado(proxima.preview, n - 1);
