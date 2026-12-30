@@ -33,7 +33,10 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
   return (
     <>
       {(dicas.size > 0 || inicial) && (
-        <section className={s.ficha} aria-labelledby="titulo-dicas">
+        // Ingresso com canhoto: o corpo traz as quatro colunas; a inicial é o canhoto, do outro lado do picote.
+        // A ficha só entra animada quando a primeira Dica acaba de sair (não a cada recarga).
+        <section className={`${s.ficha} ${ultimaDica && dicas.size + (inicial ? 1 : 0) === 1 ? s.bilheteria : ""}`} aria-labelledby="titulo-dicas">
+          <div className={s.corpo}>
           <h3 id="titulo-dicas" className={s.fichaTitulo}>
             <LightbulbIcon weight="fill" size={16} aria-hidden /> Dicas
           </h3>
@@ -66,6 +69,10 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
                 </div>
               );
             })}
+          </dl>
+          </div>
+          <div className={s.canhoto}>
+          <dl className={s.campos}>
             <div className={`${s.campo} ${s.campoInicial}`}>
               <dt>Inicial</dt>
               {inicial ? (
@@ -83,6 +90,8 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
               )}
             </div>
           </dl>
+          <p className={s.serie} aria-hidden>Vale 1 artista</p>
+          </div>
         </section>
       )}
       {linhas.length > 0 && (
@@ -107,7 +116,7 @@ export function Grid({ desafio, modo, nomes, novaLinha }: { desafio: EstadoDesaf
                 {COLUNAS.map((c, j) => {
                   // Por coluna, não pela ordem gravada: partidas antigas têm colunas que saíram (Estreia, Parecidos).
                   const p = l.pistas.find((x) => x.coluna === c);
-                  return p ? <Pista key={c} pista={p} nova={nova} indice={j} /> : <PistaVazia key={c} motivo={`${rotuloDaColuna(c, modo)}: sem pista`} />;
+                  return p ? <Pista key={c} pista={p} nova={nova} indice={j} /> : <PistaVazia key={c} motivo={`${rotuloDaColuna(c, modo)}: sem pista`} nova={nova} indice={j} />;
                 })}
               </div>
             );

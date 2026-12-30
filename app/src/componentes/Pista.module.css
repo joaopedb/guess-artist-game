@@ -4,12 +4,22 @@
 .valor { overflow-wrap: break-word; hyphens: auto; max-width: 100%; }
 .setaInline { vertical-align: -2px; margin-right: 3px; }
 .valor::first-letter { text-transform: uppercase; }
-.nova { animation: carimbar 0.5s var(--ease) both; animation-delay: calc(var(--i, 0) * 90ms); }
-@keyframes carimbar { from { transform: scale(1.25); opacity: 0; } }
+/* Formato de ingresso picotado: bordas serrilhadas em cima e embaixo, como o ingresso destacado do bloco.
+   (só nas células de veredito; a pequena e a vazia ficam retas) */
+.celula:not(.pequena):not(.vazia) { --z: 4px; border-radius: 0;
+  -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / calc(2 * var(--z)) 51% repeat-x,
+                conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / calc(2 * var(--z)) 51% repeat-x;
+          mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / calc(2 * var(--z)) 51% repeat-x,
+                conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / calc(2 * var(--z)) 51% repeat-x; }
+/* entrada: o ingresso cai levemente torto e assenta, como se tivesse acabado de ser destacado (o atraso de cada card vem de Pista.tsx) */
+.nova { animation: destacar 0.6s var(--ease) both; }
+@keyframes destacar { 0% { transform: translateY(-14px) rotate(-7deg); opacity: 0; } 60% { transform: translateY(1px) rotate(1.5deg); opacity: 1; } }
 .pequena { min-height: 0; padding: 4px 8px; flex-direction: row; gap: 5px; font-size: 12px; border-radius: 4px; }
 .exato { background: var(--exact); color: var(--exact-t); }
 .proximo { background: var(--near); color: var(--near-t); }
 .incorreto { background: var(--wrong); color: var(--wrong-t); border: 1px solid var(--line); }
+/* no ingresso picotado a borda seria cortada pelo serrilhado: o "errou" vira papel um tom acima do cartão */
+.celula.incorreto:not(.pequena) { border: 0; background: color-mix(in oklch, var(--wrong), var(--text) 9%); }
 .direcao { display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 600; }
 
 /* palpite sem pista naquela coluna */

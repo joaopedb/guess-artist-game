@@ -12,10 +12,25 @@
 /* Ficha de Dicas: o que já se sabe do artista secreto, separada dos palpites. Contorno fino amarelo (os palpites têm fio cinza).
    Cada campo traz o próprio rótulo. O que a Dica revelou ganha um traço de marca-texto embaixo; o que se acertou num palpite, ✓;
    o que falta, um branco de formulário. O bloco amarelo cheio é só da inicial, o destaque principal. */
-.ficha { display: grid; gap: 14px; margin-bottom: 28px; padding: 14px 10px 16px; border-radius: var(--r-card); background: var(--s1); border: 1.5px solid var(--marca-fio); }
+/* Ingresso com canhoto: corpo (4 colunas) | picote com meias-luas em cima e embaixo | canhoto com a inicial. */
+.ficha { --canhoto: 150px; --mordida: 10px; display: grid; grid-template-columns: minmax(0, 1fr) var(--canhoto); margin-bottom: 28px;
+  border-radius: var(--r-card); background: var(--s1); border: 1.5px solid var(--marca-fio);
+  -webkit-mask: radial-gradient(circle var(--mordida) at calc(100% - var(--canhoto)) 0, #0000 97%, #000), radial-gradient(circle var(--mordida) at calc(100% - var(--canhoto)) 100%, #0000 97%, #000);
+  -webkit-mask-composite: source-in;
+  mask: radial-gradient(circle var(--mordida) at calc(100% - var(--canhoto)) 0, #0000 97%, #000), radial-gradient(circle var(--mordida) at calc(100% - var(--canhoto)) 100%, #0000 97%, #000);
+  mask-composite: intersect; }
+.corpo { display: grid; gap: 14px; padding: 14px 10px 16px; min-width: 0; }
+.canhoto { display: grid; grid-template-rows: 1fr auto; justify-items: center; padding: 14px 8px 10px; border-left: 2px dotted var(--marca-fio);
+  background: color-mix(in oklch, var(--s1), var(--amarelo) 5%); }
+.canhoto .campos { grid-template-columns: 1fr; align-content: center; }
+.canhoto .campo { gap: 10px; }
+.serie { margin: 10px 0 0; font: 700 10px/1 var(--cifra); letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); }
+/* entra deslizando como um ingresso saindo da bilheteria */
+.bilheteria { animation: bilheteria 0.7s var(--ease) both; }
+@keyframes bilheteria { 0% { transform: translateY(-18px); clip-path: inset(0 0 100% 0); } 70% { transform: translateY(2px); clip-path: inset(0); } }
 .fichaTitulo { display: flex; align-items: center; gap: 6px; margin: 0; padding-left: 4px; font: 700 13px/1 var(--cifra); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .fichaTitulo svg { color: var(--marca-rotulo); }
-.campos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; }
+.campos { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; }
 .campo { display: grid; grid-template-rows: auto 1fr; justify-items: center; gap: 8px; padding: 0 6px; text-align: center; min-width: 0; }
 .campo + .campo { border-left: 1px dashed var(--line); }
 .campo dt { font: 700 12.5px/1 var(--cifra); letter-spacing: 0.02em; text-transform: uppercase; color: var(--dim); }
@@ -38,7 +53,7 @@
 .carimbando { animation: carimbo 0.7s var(--ease) both; }
 @keyframes carimbo { from { transform: rotate(-12deg) scale(1.6); opacity: 0; } }
 
-.vazio { display: grid; justify-items: center; gap: 8px; padding: 44px 16px; text-align: center; color: var(--dim); border: 1px solid var(--line); border-radius: var(--r-card); }
+.vazio { display: grid; justify-items: center; gap: 8px; padding: 44px 16px; text-align: center; color: var(--dim); border: 2px dashed var(--line); border-radius: var(--r-card); }
 .vazio p { margin: 0; }
 
 
@@ -46,14 +61,21 @@
   .cabecalho { display: none; }
   .linha { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 8px; border-radius: var(--r-card); background: var(--s1); border: 1px solid var(--line); }
   .linha .nome { grid-column: 1 / -1; flex-direction: row; align-items: baseline; justify-content: space-between; gap: 8px; padding: 0 2px 4px; }
-  /* ficha em grade 2×2, com a inicial numa faixa própria embaixo */
-  .ficha { gap: 10px; margin-bottom: 20px; padding: 12px 8px 14px; }
-  .campos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* ficha em grade 2×2; o canhoto da inicial vai para baixo, com o picote na horizontal */
+  .ficha { --canhoto: 76px; grid-template-columns: 1fr; grid-template-rows: auto var(--canhoto); margin-bottom: 20px;
+    -webkit-mask: radial-gradient(circle var(--mordida) at 0 calc(100% - var(--canhoto)), #0000 97%, #000), radial-gradient(circle var(--mordida) at 100% calc(100% - var(--canhoto)), #0000 97%, #000);
+    -webkit-mask-composite: source-in;
+    mask: radial-gradient(circle var(--mordida) at 0 calc(100% - var(--canhoto)), #0000 97%, #000), radial-gradient(circle var(--mordida) at 100% calc(100% - var(--canhoto)), #0000 97%, #000);
+    mask-composite: intersect; }
+  .corpo { gap: 10px; padding: 12px 8px 12px; }
+  .corpo .campos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .campo { padding: 10px 8px; gap: 6px; }
   .campo + .campo { border-left: 0; }
-  .campo:nth-child(even) { border-left: 1px dashed var(--line); }
-  .campo:nth-child(n + 3) { border-top: 1px dashed var(--line); }
-  .campoInicial { grid-column: 1 / -1; grid-template-columns: auto auto; grid-template-rows: none; justify-content: center; align-items: center; gap: 14px; }
+  .corpo .campo:nth-child(even) { border-left: 1px dashed var(--line); }
+  .corpo .campo:nth-child(n + 3) { border-top: 1px dashed var(--line); }
+  .canhoto { border-left: 0; border-top: 2px dotted var(--marca-fio); grid-template-rows: none; align-content: center; padding: 6px 8px; }
+  .campoInicial { grid-template-columns: auto auto; grid-template-rows: none; justify-content: center; align-items: center; gap: 14px; }
+  .serie { display: none; }
   .campo dt { font-size: 11.5px; }
   .campo dd { font-size: 16px; }
   .campo dd.longo { font-size: 14px; }

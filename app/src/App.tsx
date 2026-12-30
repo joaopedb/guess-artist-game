@@ -12,6 +12,8 @@ import l from "./componentes/Layout.module.css";
 import { Menu } from "./componentes/Menu";
 import { Abertura } from "./componentes/Abertura";
 import { Palco } from "./componentes/Palco";
+import { tempoParaRevelar } from "./componentes/Pista";
+import { COLUNAS } from "./logica/colunas";
 import { useDia } from "./hooks/useDia";
 import { useNavegacao } from "./hooks/useNavegacao";
 import { usePlayer } from "./hooks/usePlayer";
@@ -30,13 +32,17 @@ export function App() {
     useDia(modo, {
       onTerminou: (d) => {
         player.parar();
-        if (d.status === "venceu") {
-          const e = estouro.current;
-          e?.classList.remove("ativo");
-          void e?.offsetWidth;
-          e?.classList.add("ativo");
-        }
-        setTimeout(() => abrir("revelacao"), d.status === "venceu" ? 700 : 300);
+        // Terminou num palpite: espera os cards dele aparecerem antes de comemorar e abrir a revelação.
+        const espera = d.tentativas.at(-1)?.tipo === "palpite" ? tempoParaRevelar(COLUNAS.length) : 0;
+        setTimeout(() => {
+          if (d.status === "venceu") {
+            const e = estouro.current;
+            e?.classList.remove("ativo");
+            void e?.offsetWidth;
+            e?.classList.add("ativo");
+          }
+          setTimeout(() => abrir("revelacao"), d.status === "venceu" ? 700 : 300);
+        }, espera);
       },
       onTrechoLiberado: (preview, indice) => player.tocarTrecho(preview, indice),
     });

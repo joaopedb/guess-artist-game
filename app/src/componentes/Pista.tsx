@@ -4,6 +4,19 @@ import type { EstadoPista, Pista as TPista } from "../../shared/tipos";
 import { rotuloDaColuna } from "../logica/colunas";
 import s from "./Pista.module.css";
 
+/** Os cards de um palpite novo aparecem um por um, para o jogador ler cada Pista com calma. */
+const INTERVALO_MS = 600;
+const DURACAO_MS = 600; // igual à animação .nova (destacar) em Pista.module.css
+
+/** Quanto tempo a linha de um palpite novo leva para revelar todos os cards (0 com movimento reduzido). */
+export function tempoParaRevelar(cards: number): number {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return 0;
+  return (cards - 1) * INTERVALO_MS + DURACAO_MS;
+}
+
+const atraso = (nova: boolean | undefined, indice: number): CSSProperties | undefined =>
+  nova ? { animationDelay: `${indice * INTERVALO_MS}ms` } : undefined;
+
 const ICONE: Record<EstadoPista, Icon> = { exato: CheckIcon, proximo: ApproximateEqualsIcon, incorreto: XIcon };
 
 const SETA: Record<string, Record<"cima" | "baixo", string>> = {
@@ -27,7 +40,7 @@ export function Pista({ pista, nova, indice = 0, pequena }: { pista: TPista; nov
   return (
     <div
       className={[s.celula, s[estado], nova && s.nova, pequena && s.pequena].filter(Boolean).join(" ")}
-      style={{ "--i": indice } as CSSProperties}
+      style={atraso(nova, indice)}
       role="img" // aria-label em div genérica é ignorado por leitores de tela no modo de leitura
       aria-label={`${rotuloDaColuna(pista.coluna)}: ${pista.valor} (${estado}${seta})`}
     >
@@ -49,6 +62,6 @@ export function Pista({ pista, nova, indice = 0, pequena }: { pista: TPista; nov
 }
 
 /** Célula de palpite sem Pista naquela coluna. */
-export function PistaVazia({ motivo }: { motivo: string }) {
-  return <div className={`${s.celula} ${s.vazia}`} role="img" aria-label={motivo} />;
+export function PistaVazia({ motivo, nova, indice = 0 }: { motivo: string; nova?: boolean; indice?: number }) {
+  return <div className={[s.celula, s.vazia, nova && s.nova].filter(Boolean).join(" ")} style={atraso(nova, indice)} role="img" aria-label={motivo} />;
 }
